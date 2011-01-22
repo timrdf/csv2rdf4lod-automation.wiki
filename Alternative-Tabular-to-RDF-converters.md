@@ -9,3 +9,5 @@ OWL spreadsheets
 Spain I-SEM submission
 
 Tetherless World's data-gov converter
+* Chunks output into multiple files to suit Tabulator's memory constraints.
+* Uses hash-based URIs for quick and easy Linked Data deployment.
