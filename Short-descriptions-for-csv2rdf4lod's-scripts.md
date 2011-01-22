@@ -17,3 +17,5 @@
 
 
 * You will rarely need this to convert csv data. Run with a data.gov datasetID to get the web server modificationd date.
+
+### bin/util/symbol-interpretation.awk
