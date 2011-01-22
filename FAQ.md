@@ -8,7 +8,7 @@ Most dependencies are included, but some are not:
 
 * tidy - http://tidy.sourceforge.net/
 * rapper
-* [[How csv2rdf4lod uses RDF::Trine]]
+* RDF::Trine, see [[How csv2rdf4lod uses RDF::Trine]]
 
 FYI, some dependencies that we include are:
 * lod-materialize (though you'll need to 'make')
