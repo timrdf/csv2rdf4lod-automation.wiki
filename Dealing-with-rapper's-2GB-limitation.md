@@ -1,0 +1,7 @@
+The converter outputs ttl and rapper cannot parse turtle files >2GB.
+* this will not break batch processing with other datasets; it will just fail to contribute the big dataset's RDF.
+* From data.gov/, "find */version/*/automatic -size +1900M" to find output files that rapper will fail to parse.
+* split_ttl.pl will take a list of files (do all in automatic/ at same time to avoid overwriting) and split them into "chunk-FILENAME-NNN.ttl"
+* "du -sch *.raw.ttl | tail -1" will show file size of all raw ttl
+* "du -sch chunk* | tail -1" will show file size of all chunked versions
+* when everything is split, re-running dg-publish-raw.sh will pick up the chunks and fail silently on the unchunked.
