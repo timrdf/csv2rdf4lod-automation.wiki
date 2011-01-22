@@ -21,3 +21,18 @@ was there any update on this question? Is running the sparql query as below at h
    }
  } 
  GROUP BY ?g
+
+
+
+bad sources:
+ prefix dcterms:    <http://purl.org/dc/terms/>
+ prefix conversion: <http://purl.org/twc/vocab/conversion/>
+  
+ SELECT count(distinct ?organization) as ?count
+ WHERE {    
+   graph <http://logd.tw.rpi.edu/vocab/Dataset> {      
+     ?dataset a conversion:Dataset;
+              dcterms:source ?organization .
+     filter(!regex(str(?organization),".*provenance_file.*"))
+   }
+ }
