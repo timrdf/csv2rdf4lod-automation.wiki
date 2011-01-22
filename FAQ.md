@@ -6,6 +6,7 @@ __Q__: *What dependencies does csv2rdf4lod-automation have?*
 
 * rapper
 * [[How csv2rdf4lod uses RDF::Trine]]
+* lod-materialize
 
 __Q__: *[[Is pcurl.sh hanging?]]*
 
