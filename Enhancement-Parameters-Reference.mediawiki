@@ -4,16 +4,16 @@
 
 ==== Data collection's base URI ====
 e.g. http://logd.tw.rpi.edu
+<code>
+@prefix conversion: <http://purl.org/twc/vocab/conversion/> .
+@prefix :           <http://logd.tw.rpi.edu/source/data-gov/dataset/1554/version/2010-Feb-13/params/enhancement/1/> .
 
- @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
- @prefix :           <http://logd.tw.rpi.edu/source/data-gov/dataset/1554/version/2010-Feb-13/params/enhancement/1/> .
- 
- :dataset a void:Dataset;
-   conversion:<font color="#FF0000">base_uri</font>            "<font color="#FF0000"><nowiki>http://</nowiki>logd.tw.rpi.edu"^^xsd:anyURI</font>;
-   conversion:source_identifier   "data-gov";
-   conversion:dataset_identifier  "1554";
-   conversion:dataset_version     "2010-Feb-13";
- .
+:dataset a void:Dataset;
+  conversion:<font color="#FF0000">base_uri</font>            "<font color="#FF0000"><nowiki>http://</nowiki>logd.tw.rpi.edu"^^xsd:anyURI</font>;
+  conversion:source_identifier   "data-gov";
+  conversion:dataset_identifier  "1554";
+  conversion:dataset_version     "2010-Feb-13";
+.</code>
 
 ==== Data source identifier ====
 e.g. data-gov, or recovery-gov
