@@ -11,6 +11,7 @@ Most dependencies are included, but some are not:
 * RDF::Trine, see [[How csv2rdf4lod uses RDF::Trine]]
 
 FYI, some dependencies that we include are:
+
 * lod-materialize (though you'll need to 'make')
 * saxon
 * sesame
