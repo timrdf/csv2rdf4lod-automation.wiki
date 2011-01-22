@@ -1,5 +1,5 @@
-dg-create-dataset-dir.sh
-### 
+### dg-create-dataset-dir.sh
+
 
 * Sets up the directory structure,
 * queries data.gov for formats,
@@ -8,12 +8,12 @@ dg-create-dataset-dir.sh
 * sets up the convert script.
 * Uncommenting one line in bin/dg-create-dataset-dir.sh  will also run the raw conversion. (search for "NOTE" and follow the instructions)
 
-cr-create-convert-sh.sh
-###
+### cr-create-convert-sh.sh
+
 
 * You will only need to use this manually if data.gov does not return *.csv files
 
-dg-get-mod-date.sh
-###
+### dg-get-mod-date.sh
+
 
 * You will rarely need this to convert csv data. Run with a data.gov datasetID to get the web server modificationd date.
