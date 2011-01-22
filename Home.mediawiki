@@ -1,4 +1,4 @@
-In its simplest form, csv2rdf4lod is a quick and easy way to produce an RDF encoding of data available in Comma-Separated-Values (CSV) form. 
+In its simplest form, csv2rdf4lod is a '''quick and easy''' way to produce an RDF encoding of data available in Comma-Separated-Values (CSV) form. 
 
 In its more advanced form, csv2rdf4lod is a custom reasoner designed for some heavy-duty data integration. Although csv2rdf4lod can handle tabular data from well-structured RDBMS dumps, its ''forte'' is in handling "messier" tabular data created manually or using less rigorous information modeling strategies -- perfect for handling data that developed "in the wild".
 
