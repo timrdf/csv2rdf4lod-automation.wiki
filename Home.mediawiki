@@ -1,3 +1,3 @@
 In it's simplest form, csv2rdf4lod is a quick and easy way to produce an RDF encoding of data available in Comma-Separated-Values (CSV) form. In it's more advanced form, csv2rdf4lod is a custom reasoner designed for some heavy-duty data integration. Although csv2rdf4lod can handle tabular data from well-structured RDBMS dumps, it's forte is in handling "messier" tabular data created manually or using less rigorous information modeling techniques -- perfect for handling data that developed "in the wild".
 
-For more, see [https://github.com/timrdf/csv2rdf4lod-automation/wiki/_pages the list of wiki pages on github].
+For more, see the list of [https://github.com/timrdf/csv2rdf4lod-automation/wiki/_pages wiki pages on github].
