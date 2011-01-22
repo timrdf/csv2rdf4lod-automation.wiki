@@ -1,0 +1,18 @@
+From http://logd.tw.rpi.edu/technology/csv2rdf4lod:
+
+
+http://logd.tw.rpi.edu/tools
+
+Currently, we have a Java tool that converts CSV to RDF according to these parameters. A set of shell scripts has also been created to support automation of its use and application to data.gov datasets. This includes automatically retrieving the source data.gov csv files. Although this page describes how to use the automation provided by the shell scripts, it includes a section for how to use csv2rdf4lod.jar by itself.
+
+See Triplify challenge 2010 - lebo and williams for a description of our submission or <a href="http://logd.tw.rpi.edu/tutorial/getting_started_csv2rdf4lod_create_verbatim_rdf_conversions_tabular_data">http://logd.tw.rpi.edu/tutorial/getting_started_csv2rdf4lod_create_verbatim_rdf_conversions_tabular_data</a> for a tutorial for how to use it.
+
+Correspondence regarding this tool may be directed to lebot at rpi edu. 
+
+<a href="http://logd.tw.rpi.edu/technology/rdf_extension_google_refine">rdf_extension_google_refine</a> discusses using Google Refine with DERI's RDF Extension to produce lod-link files for csv2rdf4lod.
+
+<a href="http://www.opendataday.org/wiki/Tools">http://www.opendataday.org/wiki/Tools</a> lists some other tools.
+
+<a href="https://github.com/timrdf/csv2rdf4lod-automation">GitHub repository</a>
+
+<a href="https://github.com/timrdf/csv2rdf4lod-automation/wiki"><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki" alt="qrcode linking to csv2rdf4lod's github"/></a>
