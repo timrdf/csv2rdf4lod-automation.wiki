@@ -1,5 +1,6 @@
 From http://logd.tw.rpi.edu/technology/csv2rdf4lod:
 
+csv2rdf4lod is any tool that transforms CSV and other tabular data to Linked Data-friendly RDF according to the conversion parameters specified by URI design for RDF conversion of CSV-based data.
 
 http://logd.tw.rpi.edu/tools
 
