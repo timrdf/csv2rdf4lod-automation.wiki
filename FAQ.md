@@ -11,4 +11,6 @@ Q: ''[[Is pcurl.sh hanging?]]''
 
 Q: ''Who is using csv2rdf4lod?''
 
-* Well, I guess just Tetherless World. :-( See [[List of SPARQL endpoints containing datasets produced by csv2rdf4lod]]
+* Well, I guess just Tetherless World :-/ 
+* Please let us know if you know of any other adoptions.
+* See [[List of SPARQL endpoints containing datasets produced by csv2rdf4lod]]
