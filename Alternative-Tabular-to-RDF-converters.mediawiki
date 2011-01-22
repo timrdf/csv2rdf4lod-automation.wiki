@@ -1,10 +1,16 @@
 Toolsets that produce RDF from tabular data abound. Each has a different set of features and can be better suited for different situations. Below is the start of a list with some points highlighting advantages and disadvantages. (Special thanks to Paula, Li, and Greg for their help in developing this list)
 
-Google Refine
+== Google Refine ==
+* Browser based
+* Faceted browsing
+* Concurrent editing for efficient manual data cleaning
+* Reconciliation with Freebase
+* RDF export module can be added; 
 
-UMBC MS thesis
+=== UMBC MS thesis ===
+* Arbitrary target structures
 
-OWL spreadsheets
+=== OWL spreadsheets ===
 
 Spain I-SEM submission
 
