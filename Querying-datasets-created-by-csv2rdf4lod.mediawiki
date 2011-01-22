@@ -1,0 +1,5 @@
+http://tw.rpi.edu/wiki/tw:17_Sept_2010_SWC_LOG_notes
+
+http://logd.tw.rpi.edu/tutorial/exploring_logd_metadata_with_sparql
+
+(a few more sprinkled around)
