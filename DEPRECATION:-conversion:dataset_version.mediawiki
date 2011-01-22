@@ -1,0 +1,6 @@
+PREFER: conversion:version_identifier
+
+Why? consistency with source_identifier and dataset_identifier
+
+
+http://code.google.com/p/data-gov-wiki/issues/detail?id=49
