@@ -3,3 +3,5 @@ In its simplest form, csv2rdf4lod is a '''quick and easy''' way to produce an RD
 In its advanced form, csv2rdf4lod is a custom reasoner tailored for some heavy-duty data integration. Although csv2rdf4lod can handle tabular data from well-structured RDBMS dumps, its ''forte'' is in handling "messier" tabular data created manually or using less rigorous information modeling strategies -- perfect for handling real data that was developed ''in the wild''.
 
 For more, see the list of [https://github.com/timrdf/csv2rdf4lod-automation/wiki/_pages wiki pages] on github.
+
+[[Enhancement Parameters Reference]] is the most frequently used page for those up and running with csv2rdf4lod.
