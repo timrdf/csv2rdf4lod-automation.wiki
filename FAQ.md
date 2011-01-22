@@ -1,4 +1,4 @@
-Q: ''How do I install csv2rdf4lod-automation?''
+Q: *How do I install csv2rdf4lod-automation?*
 
 * see [[Installing csv2rdf4lod automation]]
 
