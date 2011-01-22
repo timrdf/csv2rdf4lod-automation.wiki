@@ -5,6 +5,7 @@ __Q__: *How do I install csv2rdf4lod-automation?*
 __Q__: *What dependencies does csv2rdf4lod-automation have?*
 
 Most dependencies are included, but some are not:
+
 * tidy - http://tidy.sourceforge.net/
 * rapper
 * [[How csv2rdf4lod uses RDF::Trine]]
