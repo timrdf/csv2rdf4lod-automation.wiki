@@ -12,7 +12,7 @@ Most dependencies are included, but some are not:
 
 FYI, some dependencies that we include are:
 
-* lod-materialize (though you'll need to 'make')
+* lod-materialize (though you'll need to 'make' to compile the fast C-based version)
 * saxon
 * sesame
 
