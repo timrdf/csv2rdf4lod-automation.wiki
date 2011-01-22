@@ -11,7 +11,7 @@ Is there a way to know which datasets are fully loaded in the sparql endpoint?
 was there any update on this question? Is running the sparql query as below at http://logd.tw.rpi.edu/sparql return the complete list of loaded datasets?
 
 
-<code>PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
 SELECT ?g sum( ?triples ) as ?estimated_triples
 WHERE {
   GRAPH ?g  {
@@ -20,4 +20,4 @@ WHERE {
 filter regex(?g, "data-gov")
   }
 } 
-GROUP BY ?g<code>
+GROUP BY ?g
