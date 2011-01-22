@@ -1,9 +1,9 @@
-== Parameters ==
-
-=== Essential parameters ===
+Essential parameters
+===
 The four essential parameters are used to establish the namespace for the entities named during conversion. All four are required even for the most basic conversion. For a discussion of the "3-part" naming scheme used, see [[csv2rdf4lod's 3 Part Paradigm for Naming Datasets: source, dataset, and version]].
 
-==== Data collection's base URI ====
+Data collection's base URI
+====
 e.g. http://logd.tw.rpi.edu
 <pre>
 @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
