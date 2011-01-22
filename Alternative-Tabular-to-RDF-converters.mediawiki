@@ -7,10 +7,10 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * Reconciliation with Freebase
 * RDF export module can be added; 
 
-=== UMBC MS thesis ===
+== UMBC MS thesis ==
 * Arbitrary target structures
 
-=== OWL spreadsheets ===
+== OWL spreadsheets ==
 
 Spain I-SEM submission
 
