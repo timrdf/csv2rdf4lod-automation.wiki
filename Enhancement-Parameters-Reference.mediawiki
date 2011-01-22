@@ -4,7 +4,7 @@
 
 ==== Data collection's base URI ====
 e.g. http://logd.tw.rpi.edu
-<code>
+<codeblock>
 @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
 @prefix :           <http://logd.tw.rpi.edu/source/data-gov/dataset/1554/version/2010-Feb-13/params/enhancement/1/> .
 
@@ -13,7 +13,7 @@ e.g. http://logd.tw.rpi.edu
   conversion:source_identifier   "data-gov";
   conversion:dataset_identifier  "1554";
   conversion:dataset_version     "2010-Feb-13";
-.</code>
+.</codeblock>
 
 ==== Data source identifier ====
 e.g. data-gov, or recovery-gov
