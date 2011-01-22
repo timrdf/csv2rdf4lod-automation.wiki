@@ -1,0 +1,3 @@
+What dependencies does csv2rdf4lod-automation have?
+
+* [[How csv2rdf4lod uses RDF::Trine]]
