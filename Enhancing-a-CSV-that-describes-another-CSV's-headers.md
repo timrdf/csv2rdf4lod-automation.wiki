@@ -24,6 +24,13 @@ Renames the subjects in the **metadata** CSV conversion to:
 
     http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/ID_No
 
+The only mismatch is the case, so we can use the Codebook Enhancement to make the input look different:
+
+    conversion:interpret [
+       conversion:symbol         "ID No.";
+       conversion:interpretation "id_no";
+    ];
+
 ### Addition uses of this pattern
 
 This pattern can also be used to describe datasets, as can be seen when enhancing data.gov's Dataset 92 (their data catalog for all other datasets).
