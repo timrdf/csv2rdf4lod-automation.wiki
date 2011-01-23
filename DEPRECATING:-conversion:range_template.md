@@ -1,0 +1,1 @@
+Same reason as [[DEPRECATING: conversion:domain_template]]; see discussion there.
