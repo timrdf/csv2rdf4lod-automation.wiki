@@ -8,5 +8,6 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 * `conversion:domain_name` - names the rdfs:label of the rdf:type of the subject; the class URI is constructed from this label.
 * `conversion:label` - will become the rdfs:label of the predicate created for the triples instantiated by the current column.
 * `conversion:comment` - will become the rdfs:comment of the predicate created for the triples instantiated by the current column.
+* `conversion:subproperty_of` - identities additional predicates to use for the triples instantiated by the current column.
 * `conversion:range_template` - changes the name of the object.
 * `conversion:range_name` - names the rdfs:label of the rdf:type of the object; the class URI is constructed from this label.
