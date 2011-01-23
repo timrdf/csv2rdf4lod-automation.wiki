@@ -22,7 +22,7 @@ The objective is to name the subjects of the **metadata** CSV rows to match the 
 
 Renames the subjects in the **metadata** CSV conversion to:
 
-    http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/enhancement/vocab/1/ID_No
+    http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/ID_No
 
 ### Addition uses of this pattern
 
