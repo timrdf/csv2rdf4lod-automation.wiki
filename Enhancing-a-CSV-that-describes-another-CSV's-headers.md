@@ -28,7 +28,6 @@ The only mismatch is the case, so we can use the Codebook Enhancement to make th
 
     conversion:enhance [
        ov:csvCol         1;
-    
        conversion:interpret [
           conversion:symbol         "ID No.";
           conversion:interpretation "id_no";
