@@ -15,7 +15,7 @@ query for datasets that use it and show them here (any literal in the conversion
       graph <http://purl.org/twc/vocab/conversion/ConversionProcess>  {
        ?s ov:csvCol ?col; ?p ?o .
        filter regex(?p, "^http://purl.org/twc/vocab/conversion/.*")
-       filter regex(?o, ".*\\[.*\\]") 
+       filter regex(?o, ".*\\[.*\\]") # NOTE: markdown is now showing this string correctly.
       }
     } group by ?o order by desc(?count)
 
