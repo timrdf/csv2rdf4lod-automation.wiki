@@ -4,4 +4,6 @@ Codebook enhancements effectively replace values found in cells of CSVs with a p
 
 `edu.rpi.tw.data.csv.querylets.column.CodebookQuerylet` is used to obtain any codes that should be applied according to the input parameters (it returns a hashmap of java:String to sesame:Value).
 
+`edu.rpi.tw.data.csv.impl.ValueHandlerFactory` uses `CodebookQuerylet` to obtain the codes and pass them when instantiating the `ValueHandler` for a column.
+
 `edu.rpi.tw.data.csv.CSVtoRDF#visit` passes the `ValueHandler` the value of the CSV cell (after an optional conversion:delimit_object)
