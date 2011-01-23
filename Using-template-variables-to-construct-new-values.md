@@ -6,19 +6,19 @@ http://code.google.com/p/data-gov-wiki/issues/detail?id=25
 
 query for datasets that use it and show them here (any literal in the conversion parameters named graph that contains a "[").
 
-<code>
-prefix conversion: <http://purl.org/twc/vocab/conversion/>
-prefix ov:         <http://open.vocab.org/terms/>
 
-select ?o count(?o) as ?count
-where {
-  graph <http://purl.org/twc/vocab/conversion/ConversionProcess>  {
-   ?s ov:csvCol ?col; ?p ?o .
-   filter regex(?p, "^http://purl.org/twc/vocab/conversion/.*")
-   filter regex(?o, ".*\\[.*\\]") 
-  }
-} group by ?o order by desc(?count)
-</code>
+    prefix conversion: <http://purl.org/twc/vocab/conversion/>
+    prefix ov:         <http://open.vocab.org/terms/>
+    
+    select ?o count(?o) as ?count
+    where {
+      graph <http://purl.org/twc/vocab/conversion/ConversionProcess>  {
+       ?s ov:csvCol ?col; ?p ?o .
+       filter regex(?p, "^http://purl.org/twc/vocab/conversion/.*")
+       filter regex(?o, ".*\\[.*\\]") 
+      }
+    } group by ?o order by desc(?count)
+
 ### conversion: predicates that accept templates
 
 * conversion:domain_template
