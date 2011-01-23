@@ -12,9 +12,11 @@ and `manual/definitions-of-fields.csv`:
 
 The first column of the **data** CSV is named:
 
-http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/id_no
+    http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/id_no
 
-The objective is to name the subjects of the **metadata** CSV rows to match the predicates created during conversion of the **data** CSV, which can be done with the following enhancement:
+While the first row of the **metadata** CSV is referring to the header (and resulting predicate) of the **data** csv.
+
+The objective is to name the subjects of the **metadata** CSV rows to match the predicates created during conversion of the **data** CSV, which can be done with the following enhancement (which uses [[Using template variables to construct new values|template variables]]:
 
     conversion:domain_template "[/sd]enhancement/[e]/[#1]";
 
