@@ -10,11 +10,11 @@ and `manual/definitions-of-fields.csv`:
     Column Heading,Definition
     ID No.,A unique reference number to facilitate the identification of resources.
 
-The first column of the **data** CSV is named:
+The first column of the **data** CSV is named
 
     http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/id_no
 
-While the first row of the **metadata** CSV is referring to the header (and resulting predicate) of the **data** csv.
+while the first row of the **metadata** CSV is referring to the header (and resulting predicate) of the **data** csv.
 
 The objective is to name the subjects of the **metadata** CSV rows to match the predicates created during conversion of the **data** CSV, which can be done with the following enhancement (see [[Using template variables to construct new values]]):
 
