@@ -24,3 +24,8 @@
 
 * When in a version directory, use the "essential parameters" embedded in the directory structure to output the attributes for the Abstract Dataset and the Versioned Dataset.
 * Include a parameter for the dump file of the dataset, and get an extra triple describing the dcterms:modified of the Versioned Dataset. 
+
+### cr-publish-params-to-endpoint.sh
+
+* find all //manual/*.params.ttl, aggregate into a single file, and load into a named graph on the SPARQL endpoint.
+* Defaults to named graph http://purl.org/twc/vocab/conversion/ConversionProcess
