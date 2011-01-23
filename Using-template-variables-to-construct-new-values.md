@@ -1,6 +1,6 @@
 http://code.google.com/p/data-gov-wiki/issues/detail?id=25
 
-query for datasets that use it and show them here.
+query for datasets that use it and show them here (any literal in the conversion parameters named graph that contains a "[").
 
 ### conversion: predicates that accept templates
 
