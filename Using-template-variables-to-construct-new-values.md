@@ -1,6 +1,6 @@
 See [[Patterns versus Templates]].
 
-The comments on edu.rpi.tw.data.csv.impl.CSVRecordTemplateFiller list the template variables and their behavior.
+The comments on `edu.rpi.tw.data.csv.impl.CSVRecordTemplateFiller` list the template variables and their behavior.
 
 http://code.google.com/p/data-gov-wiki/issues/detail?id=25
 
@@ -27,4 +27,4 @@ query for datasets that use it and show them here (any literal in the conversion
 
 The following methods implement the template filling:
 
-edu.rpi.tw.data.csv.impl.DefaultEnrichmentParameters#fillTemplate
+`edu.rpi.tw.data.csv.impl.DefaultEnrichmentParameters#fillTemplate`
