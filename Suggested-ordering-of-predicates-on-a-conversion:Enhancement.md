@@ -12,3 +12,4 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 * `conversion:delimits_object` - specifies a delimiter regex to parse the input value into multiple objects.
 * `conversion:range_template` - changes the name of the object.
 * `conversion:range_name` - names the rdfs:label of the rdf:type of the object; the class URI is constructed from this label.
+* `conversion:range` - {rdfs:Literal, rdfs:Resource, xsd:integer, xsd:decimal}
