@@ -26,10 +26,13 @@ Renames the subjects in the **metadata** CSV conversion to:
 
 The only mismatch is the case, so we can use the Codebook Enhancement to make the input look different:
 
-    conversion:interpret [
-       conversion:symbol         "ID No.";
-       conversion:interpretation "id_no";
-    ];
+    conversion:enhance [
+       ov:csvCol         1;
+    
+       conversion:interpret [
+          conversion:symbol         "ID No.";
+          conversion:interpretation "id_no";
+       ];
 
 ### Addition uses of this pattern
 
