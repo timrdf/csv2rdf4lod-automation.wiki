@@ -7,3 +7,5 @@ conversion: predicates that use Patterns:
 conversion: predicates that use Templates:
 
 * `conversion:domain_template`
+
+See [[Using template variables to construct new values]].
