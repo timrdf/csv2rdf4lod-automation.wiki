@@ -24,7 +24,7 @@ Renames the subjects in the **metadata** CSV conversion to:
 
     http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/ID_No
 
-The only mismatch is the case, so we can use the Codebook Enhancement to make the input look different:
+The only mismatch is the case of the characters, so we can use the Codebook Enhancement to make the input look different:
 
     conversion:enhance [
        ov:csvCol         1;
