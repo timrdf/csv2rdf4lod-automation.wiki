@@ -20,3 +20,6 @@ The objective is to name the subjects of the **metadata** CSV rows to match the 
 
     conversion:domain_template "[/sd]enhancement/[e]/[#1]";
 
+### Addition uses of this pattern
+
+This pattern can also be used to describe datasets, as can be seen when enhancing data.gov's Dataset 92 (their data catalog for all other datasets).
