@@ -2,7 +2,9 @@ Codebook enhancements effectively replace values found in cells of CSVs with a p
 
 ### Java implementation
 
-`edu.rpi.tw.data.csv.querylets.column.CodebookQuerylet` is used to obtain any codes that should be applied according to the input parameters (it returns a hashmap of java:String to sesame:Value).
+`edu.rpi.tw.data.csv.querylets.column.CodebookQuerylet` is used to obtain any codes that should be applied according to the input parameters (it returns a hashmap of java:String to sesame:Value). When processing bindings, the `CodebookQuerylet` prints something similar to stderr:
+
+    CodebookQuerylet(1) .ID No.. -> ."id_no".
 
 `edu.rpi.tw.data.csv.impl.ValueHandlerFactory` uses `CodebookQuerylet` to obtain the codes and pass them when instantiating the `ValueHandler` for a column.
 
