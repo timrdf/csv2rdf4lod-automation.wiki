@@ -18,7 +18,7 @@ while the first row of the **metadata** CSV is referring to the header (and resu
 
 The objective is to name the subjects of the **metadata** CSV rows to match the predicates created during conversion of the **data** CSV, which can be done with the following enhancement (see [[Using template variables to construct new values]]):
 
-    conversion:domain_template "[/sd]enhancement/vocab/[e]/[#1]";
+    conversion:domain_template "[/sd]vocab/enhancement/[e]/[#1]";
 
 Renames the subjects in the **metadata** CSV conversion to:
 
