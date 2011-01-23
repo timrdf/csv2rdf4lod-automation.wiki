@@ -19,3 +19,8 @@
 * You will rarely need this to convert csv data. Run with a data.gov datasetID to get the web server modificationd date.
 
 ### bin/util/symbol-interpretation.awk
+
+### rr-create-void.sh
+
+* When in a version directory, use the "essential parameters" embedded in the directory structure to output the attributes for the Abstract Dataset and the Versioned Dataset.
+* Include a parameter for the dump file of the dataset, and get an extra triple describing the dcterms:modified of the Versioned Dataset. 
