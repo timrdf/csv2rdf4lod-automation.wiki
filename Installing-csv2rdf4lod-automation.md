@@ -28,7 +28,6 @@ You can use git to get the code, or you can just grab the [tarball](https://gith
         sourcing source-me.sh must be done each time you log in, so consider adding it to your .login/.bashrc.
     
     bash-3.2$ source source-me.sh
-    
     --
     CSV2RDF4LOD_HOME                                         /Users/timrdf/Desktop/csv2rdf4lod-automation
     CSV2RDF4LOD_BASE_URI                                     http://logd.tw.rpi.edu
