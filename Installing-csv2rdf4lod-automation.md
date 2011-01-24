@@ -35,6 +35,13 @@ You can use `git` to get the code, or you can grab the [tarball](https://github.
     ...
 
     use cr-vars.sh to see the environment variables that CSV2RDF4LOD uses to control execution flow.
+
+As you're starting, you **only** need to worry about two of the environment variables: `CSV2RDF4LOD_HOME` and `CSV2RDF4LOD_BASE_URI`. You only need to change the latter to the base URI that you plan to deploy your data to:
+
+    bash-3.2$ vi source-me.sh
+    export CSV2RDF4LOD_BASE_URI="http://your.org"
+    :wq
+
 ### Dependencies
 
 The following are already included:
