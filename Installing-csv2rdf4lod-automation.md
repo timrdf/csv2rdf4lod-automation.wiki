@@ -42,7 +42,7 @@ lod-materialize has perl and C implementations; you want the C version:
 
 You don't need to do anything to set up Saxon and Sesame; they should be added to your path by install.sh.
 
-But these are not:
+The following dependencies are not included
 
 * Java 6 JVM
 * curl
