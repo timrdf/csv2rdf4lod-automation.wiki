@@ -16,6 +16,8 @@ You can use `git` to get the code, or you can grab the [tarball](https://github.
 
 ### Install
 
+(NOTE: csv2rdf4lod-automation currently provides environment variables in bash; if you'd like support for another shell, vote for the [issue on github](https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/23))
+
     bash-3.2$ cd csv2rdf4lod-automation/
     
     bash-3.2$ ./install.sh 
@@ -43,8 +45,6 @@ As you're starting, you **only** need to worry about the environment variable `C
     :wq
 
 `install.sh` set `CSV2RDF4LOD_HOME` for you. The rest of the environment variables are good defaults and can be tweaked as you get more comfortable with converting and publishing.
-
-(NOTE: csv2rdf4lod-automation currently provides environment variables in bash; if you'd like support for another shell, vote for the [issue on github](https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/23))
 
 ### Dependencies
 
