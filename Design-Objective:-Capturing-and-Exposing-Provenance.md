@@ -4,16 +4,6 @@ Some links to previous material:
 * http://data-gov.tw.rpi.edu/wiki/Provenance_of_datafile_conversions
 * http://logd.tw.rpi.edu/tutorial/look_how_csv2rdf4lod_incorporates_provenance_its_tabular_conversions
 
-Prerequisites
-==
-
-The following will be helpful in completing this tutorial.
-
-----
-
-[Tutorials](../tutorials)
-
-* [Getting started with csv2rdf4lod to create verbatim RDF conversions of tabular data](getting_started_csv2rdf4lod_create_verbatim_rdf_conversions_tabular_data "Getting started with csv2rdf4lod to create verbatim RDF conversions of tabular data"), which gets csv2rdf4lod installed and a verbatim layer created.
 
 Introduction 
 ==
