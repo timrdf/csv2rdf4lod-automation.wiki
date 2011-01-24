@@ -27,6 +27,8 @@ lod-materialize has perl and C implementations; you want the C version:
     cd csv2rdf4lod-automation/bin/lod-materialize/c/
     make
 
+You don't need to do anything to set up Saxon and Sesame; they should be added to your path by install.sh.
+
 But these are not:
 
 * Java 6 JVM
