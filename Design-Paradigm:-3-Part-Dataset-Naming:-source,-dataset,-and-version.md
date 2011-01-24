@@ -4,4 +4,4 @@ dataset
 
 version
 
-This design paradigm is used in [[Directory Convention]]
+This design paradigm is used in [[Directory Conventions]]
