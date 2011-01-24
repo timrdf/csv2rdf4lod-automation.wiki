@@ -6,7 +6,7 @@ Listed at [[FAQ]]
 
 ### Get the code
 
-You can use git to get the code, or you can just grab the [tarball](https://github.com/timrdf/csv2rdf4lod-automation/tarball/master) or [zip](https://github.com/timrdf/csv2rdf4lod-automation/zip/master).
+You can use git to get the code, or you can just grab the [tarball](https://github.com/timrdf/csv2rdf4lod-automation/tarball/master) or [zip](https://github.com/timrdf/csv2rdf4lod-automation/zip/master). We recommend you use git, since it handles updating a lot more cleanly. The tarball and zip have a crude self-update mechanism, but it is not as eloquent.
 
     bash-3.2$ cd ~/Desktop
 
