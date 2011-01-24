@@ -14,6 +14,19 @@ You can use git to get the code, or you can just grab the [tarball](https://gith
     Receiving objects: 100% (420/420), 4.57 MiB | 1.01 MiB/s, done.
     Resolving deltas: 100% (223/223), done.
 
+### Install
+
+    cd csv2rdf4lod-automation/
+    bash-3.2$ ./install.sh 
+    install.sh:
+       has set $CSV2RDF4LOD_HOME to /Users/lebot/afrl/information_management/m4rker/domain_instances/tw-data-gov/csv2rdf4lod in source-me.sh
+       created source-me.sh.
+
+    What to do next:
+       'source source-me.sh' to set environment variables.
+        sourcing source-me.sh must be done each time you log in, so consider adding it to your .login/.bashrc.
+
+    use cr-vars.sh to see the environment variables that CSV2RDF4LOD uses to control execution flow.
 ### Dependencies
 
 The following are already included:
