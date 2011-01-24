@@ -2,7 +2,7 @@ I'm in the process of writing this from scratch again now that we are on github,
 
 ### Get the code
 
-You can use git to get the code, or you can grab the [tarball](https://github.com/timrdf/csv2rdf4lod-automation/tarball/master) or [zip](https://github.com/timrdf/csv2rdf4lod-automation/zip/master). We recommend you use git, since it more cleanly handles updating (and un-updating). The tarball and zip do provide a crude self-update mechanism (update-csv2rdf4lod-bin.sh), but it is not as eloquent. If you're worried about not knowing git, **don't worry** -- you only need to know two of its commands.
+You can use git to get the code, or you can grab the [tarball](https://github.com/timrdf/csv2rdf4lod-automation/tarball/master) or [zip](https://github.com/timrdf/csv2rdf4lod-automation/zip/master). We recommend using git, since it more cleanly handles updating (and un-updating). The tarball and zip do provide a crude self-update mechanism (update-csv2rdf4lod-bin.sh), but it is not as eloquent. If you're worried about not knowing git, **don't worry** -- you only need to know two of its commands.
 
     bash-3.2$ cd ~/Desktop
 
