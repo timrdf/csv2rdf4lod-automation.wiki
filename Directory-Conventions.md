@@ -13,7 +13,7 @@ Data directories are rooted with the directory `source/`. The directories in `so
 
     bash-3.2$ cd ~/Desktop/
     
-    bash-3.2$ mkdir source/
+    bash-3.2$ mkdir source
 
 ### What's next?
 
