@@ -15,7 +15,7 @@ Most dependencies are included, but some are not:
 FYI, some dependencies that we include are:
 
 * [lod-materialize](https://github.com/kasei/lod-materialize) (though you'll need to *make* to compile the fast C-based version)
-* saxonb9-1-0-8j (The last version before Michael Kay removed Java extension support)
+* [saxonb9-1-0-8j](http://saxon.sourceforge.net/) (The last version before Michael Kay removed Java extension support)
 * [Sesame 2.3.1](http://www.openrdf.org/index.jsp) (and slf4j 1.5.6)
 
 __Q__: *[[Is pcurl.sh hanging?]]*
