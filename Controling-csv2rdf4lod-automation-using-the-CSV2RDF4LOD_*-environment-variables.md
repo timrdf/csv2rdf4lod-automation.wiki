@@ -1,0 +1,1 @@
+`csv2rdf4lod-automation/bin/setup.sh` has comments before each variable.
