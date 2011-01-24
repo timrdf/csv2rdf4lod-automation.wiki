@@ -6,7 +6,7 @@ Listed at [[FAQ]]
 
 ### Get the code
 
-You can use git to get the code, or you can just grab the tarball.
+You can use git to get the code, or you can just grab the [tarball](https://github.com/timrdf/csv2rdf4lod-automation/tarball/master) or [zip](https://github.com/timrdf/csv2rdf4lod-automation/zip/master).
 
     bash-3.2$ cd ~/Desktop
 
