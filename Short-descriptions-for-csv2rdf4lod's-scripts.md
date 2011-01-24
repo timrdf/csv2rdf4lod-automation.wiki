@@ -29,3 +29,5 @@
 
 * find all //manual/*.params.ttl, aggregate into a single file, and load into a named graph on the SPARQL endpoint.
 * Defaults to named graph http://purl.org/twc/vocab/conversion/ConversionProcess
+
+### cr-publish-void-to-endpoint.sh
