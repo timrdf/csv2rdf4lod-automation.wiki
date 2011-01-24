@@ -16,9 +16,18 @@ You can use git to get the code, or you can just grab the [tarball](https://gith
 
 ### Dependencies
 
-Listed at [[FAQ]]
+The following are already included:
 
-Most dependencies are included, but some are not:
+* [lod-materialize](https://github.com/kasei/lod-materialize) (though you'll need to `make` to compile the fast C-based version)
+* [saxonb9-1-0-8j](http://saxon.sourceforge.net/) (The last version before Michael Kay removed Java extension support)
+* [Sesame 2.3.1](http://www.openrdf.org/index.jsp) (and slf4j 1.5.6)
+
+lod-materialize has perl and C implementations; you want the C version:
+
+    cd csv2rdf4lod-automation/bin/lod-materialize/c/
+    make
+
+But these are not:
 
 * Java 6 JVM
 * curl
@@ -26,8 +35,4 @@ Most dependencies are included, but some are not:
 * rapper - http://download.librdf.org/source/ (grab a tarball, read README to ./configure; make; make install)
 * RDF::Trine, see [[How csv2rdf4lod uses RDF::Trine]]
 
-FYI, some dependencies that we include are:
 
-* [lod-materialize](https://github.com/kasei/lod-materialize) (though you'll need to `make` to compile the fast C-based version)
-* [saxonb9-1-0-8j](http://saxon.sourceforge.net/) (The last version before Michael Kay removed Java extension support)
-* [Sesame 2.3.1](http://www.openrdf.org/index.jsp) (and slf4j 1.5.6)
