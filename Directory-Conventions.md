@@ -5,7 +5,7 @@
 
 ### Directory structure
 
-`csv2rdf4lod-automation` provides a set of command line tools to facilitate the invocation of the csv2rdf4lod converter (the converter itself is a Java jar). Although one could "just toss" a CSV at the converter, things will become disorganized rather quickly. And since, as described in [[Design Objective: Capturing and Exposing Provenance]], it is important to stay organized, the command line tools assume (i.e., *require*) a particular directory structure.
+`csv2rdf4lod-automation` provides a set of command line tools to facilitate the invocation of the csv2rdf4lod converter (the converter itself is a Java jar). Although one could "just toss" a CSV at the converter, things will become disorganized rather quickly. And since, as described in [[Design Objective: Capturing and Exposing Provenance]], it is important to stay organized, the command line tools assume (i.e., *require*) a particular directory structure. We think that this extra effort up front will make us a better steward of the data we accumulate and share with the world.
 
 First, there is **NO** required relation between where you install `csv2rdf4lod-automation` and where you maintain your data. As long as the scripts in `csv2rdf4lod-automation` are on your path, you can perform operations on your data.
 
