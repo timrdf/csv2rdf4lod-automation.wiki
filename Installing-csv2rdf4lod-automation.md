@@ -63,10 +63,12 @@ You don't need to do anything to set up Saxon and Sesame; they were added to you
 
 **The following dependencies are not included:**
 
-* Java 6 JVM
-* curl
+Not having the following available will cause varying degrees of failure for csv2rdf4lod-automation.
+
+* Java 6 JVM - needed to invoke the converter (so relatively essential).
+* curl - used to fetch URLs in `pcurl.sh` and `dg-create-dataset-dir.sh`, e.g.
 * tidy - http://tidy.sourceforge.net
 * rapper - http://download.librdf.org/source/ (grab a tarball, read README to ./configure; make; make install)
-* RDF::Trine, see [[How csv2rdf4lod uses RDF::Trine]]
+* RDF::Trine - [[How csv2rdf4lod uses RDF::Trine]]
 
 
