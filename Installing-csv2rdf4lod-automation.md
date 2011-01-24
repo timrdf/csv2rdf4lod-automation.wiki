@@ -1,4 +1,4 @@
-I'm in the process of writing this from scratch again now that we are on github, but in the mean time, check out existing [[csv2rdf4lod Tutorials]].
+(to see alternative descriptions, see [[csv2rdf4lod Tutorials]])
 
 ### Get the code
 
