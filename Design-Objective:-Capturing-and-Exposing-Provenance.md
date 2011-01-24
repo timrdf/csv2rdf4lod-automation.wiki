@@ -56,14 +56,14 @@ The following commands illustrate how to use <code>pcurl.sh</code> to capture th
 
 ----  
 
-<code>
+<codeblock>
    $ mkdir -p /source/whitehouse-gov/visitor-records/version/0910/source
    $ cd /source/whitehouse-gov/visitor-records/version/0910/source
    $ pcurl.sh http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0910.csv
    $ ls
      > WhiteHouse-WAVES-Released-0910.csv
      > WhiteHouse-WAVES-Released-0910.csv.pml.ttl
-</code>
+</codeblock>
 
 ----  
 
