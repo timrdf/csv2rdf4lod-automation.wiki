@@ -1,1 +1,1 @@
-`csv2rdf4lod-automation/bin/setup.sh` has comments before each variable.
+[csv2rdf4lod-automation/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh) has comments before each variable.
