@@ -42,7 +42,7 @@ As you're starting, you **only** need to worry about the environment variable `C
     export CSV2RDF4LOD_BASE_URI="http://your.org"
     :wq
 
-`install.sh` set `CSV2RDF4LOD_HOME` for you. The rest are good defaults and can be tweaked as you get more comfortable with converting and publishing.
+`install.sh` set `CSV2RDF4LOD_HOME` for you. The rest of the environment variables are good defaults and can be tweaked as you get more comfortable with converting and publishing.
 
 ### Dependencies
 
