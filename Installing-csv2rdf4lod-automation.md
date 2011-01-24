@@ -6,7 +6,7 @@ Listed at [[FAQ]]
 
 ### Get the code
 
-<code>
+<codeblock>
 bash-3.2$ git clone git://github.com/timrdf/csv2rdf4lod-automation.git
 Cloning into csv2rdf4lod-automation...
 remote: Counting objects: 420, done.
@@ -14,4 +14,4 @@ remote: Compressing objects: 100% (246/246), done.
 remote: Total 420 (delta 223), reused 300 (delta 159)
 Receiving objects: 100% (420/420), 4.57 MiB | 1.01 MiB/s, done.
 Resolving deltas: 100% (223/223), done.
-</code>
+</codeblock>
