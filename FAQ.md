@@ -6,8 +6,10 @@ __Q__: *What dependencies does csv2rdf4lod-automation have?*
 
 Most dependencies are included, but some are not:
 
+* Java 6 JVM
+* curl
 * tidy - http://tidy.sourceforge.net
-* rapper
+* rapper - http://download.librdf.org/source/ (grab a tarball, read README to ./configure; make; make install)
 * RDF::Trine, see [[How csv2rdf4lod uses RDF::Trine]]
 
 FYI, some dependencies that we include are:
