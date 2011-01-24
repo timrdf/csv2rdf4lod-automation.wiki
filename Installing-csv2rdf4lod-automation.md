@@ -46,6 +46,8 @@ As you're starting, you **only** need to worry about the environment variable `C
 
 After setting `CSV2RDF4LOD_BASE_URI` in `source-me.sh`, you don't need to change any more, since `install.sh` set `CSV2RDF4LOD_HOME` for you and the rest have good defaults and can be tweaked later as you get more comfortable with converting and publishing.
 
+**Make sure you source csv2rdf4lod-automation/source-me.sh in any shell invocation that you try to use csv2rdf4lod-automation -- the environment variables need to be set up.**
+
 ### Dependencies
 
 The following dependencies are included in the distribution:
