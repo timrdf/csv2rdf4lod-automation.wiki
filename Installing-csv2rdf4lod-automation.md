@@ -48,7 +48,7 @@ As you're starting, you **only** need to worry about the environment variable `C
 
 ### Dependencies
 
-The following are already included:
+The following dependencies are included in the distribution:
 
 * [lod-materialize](https://github.com/kasei/lod-materialize) (though you'll need to `make` to compile the fast C-based version)
 * [saxonb9-1-0-8j](http://saxon.sourceforge.net/) (The last version before Michael Kay removed Java extension support)
@@ -59,7 +59,7 @@ lod-materialize has perl and C implementations; you want the C version:
     cd csv2rdf4lod-automation/bin/lod-materialize/c/
     make
 
-You don't need to do anything to set up Saxon and Sesame; they should be added to your path by install.sh.
+You don't need to do anything to set up Saxon and Sesame; they were added to your path by `install.sh`.
 
 **The following dependencies are not included:**
 
