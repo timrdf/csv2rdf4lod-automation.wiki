@@ -30,7 +30,7 @@ You can use git to get the code, or you can just grab the [tarball](https://gith
     bash-3.2$ source source-me.sh
     
     --
-    CSV2RDF4LOD_HOME                                         /Users/lebot/Desktop/csv2rdf4lod-automation
+    CSV2RDF4LOD_HOME                                         /Users/timrdf/Desktop/csv2rdf4lod-automation
     CSV2RDF4LOD_BASE_URI                                     http://logd.tw.rpi.edu
     CSV2RDF4LOD_BASE_URI_OVERRIDE                            (not required, $CSV2RDF4LOD_BASE_URI will be used.)
     ...
