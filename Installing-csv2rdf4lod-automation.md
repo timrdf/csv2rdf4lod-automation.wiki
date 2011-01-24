@@ -19,7 +19,7 @@ You can use git to get the code, or you can just grab the [tarball](https://gith
     cd csv2rdf4lod-automation/
     bash-3.2$ ./install.sh 
     install.sh:
-       has set $CSV2RDF4LOD_HOME to /Users/lebot/afrl/information_management/m4rker/domain_instances/tw-data-gov/csv2rdf4lod in source-me.sh
+       has set $CSV2RDF4LOD_HOME to /Users/timrf/Desktop/csv2rdf4lod-automation in source-me.sh
        created source-me.sh.
 
     What to do next:
