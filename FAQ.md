@@ -15,8 +15,8 @@ Most dependencies are included, but some are not:
 FYI, some dependencies that we include are:
 
 * lod-materialize (though you'll need to *make* to compile the fast C-based version)
-* saxon
-* sesame
+* saxonb9-1-0-8j (The last version before Michael Kay removed Java extension support)
+* Sesame 2.3.1 (and slf4j 1.5.6) - http://www.openrdf.org/index.jsp
 
 __Q__: *[[Is pcurl.sh hanging?]]*
 
