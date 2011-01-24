@@ -4,19 +4,7 @@ __Q__: *How do I install csv2rdf4lod-automation?*
 
 __Q__: *What dependencies does csv2rdf4lod-automation have?*
 
-Most dependencies are included, but some are not:
-
-* Java 6 JVM
-* curl
-* tidy - http://tidy.sourceforge.net
-* rapper - http://download.librdf.org/source/ (grab a tarball, read README to ./configure; make; make install)
-* RDF::Trine, see [[How csv2rdf4lod uses RDF::Trine]]
-
-FYI, some dependencies that we include are:
-
-* [lod-materialize](https://github.com/kasei/lod-materialize) (though you'll need to `make` to compile the fast C-based version)
-* [saxonb9-1-0-8j](http://saxon.sourceforge.net/) (The last version before Michael Kay removed Java extension support)
-* [Sesame 2.3.1](http://www.openrdf.org/index.jsp) (and slf4j 1.5.6)
+* Dependencies are listed in [[Installing csv2rdf4lod automation]]
 
 __Q__: *[[Is pcurl.sh hanging?]]*
 
