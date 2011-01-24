@@ -1,9 +1,5 @@
 I'm in the process of writing this from scratch again now that we are on github, but in the mean time, check out existing [[csv2rdf4lod Tutorials]].
 
-### Dependencies
-
-Listed at [[FAQ]]
-
 ### Get the code
 
 You can use git to get the code, or you can just grab the [tarball](https://github.com/timrdf/csv2rdf4lod-automation/tarball/master) or [zip](https://github.com/timrdf/csv2rdf4lod-automation/zip/master). We recommend you use git, since it handles updating a lot more cleanly. The tarball and zip have a crude self-update mechanism, but it is not as eloquent.
@@ -17,3 +13,21 @@ You can use git to get the code, or you can just grab the [tarball](https://gith
     remote: Total 420 (delta 223), reused 300 (delta 159)
     Receiving objects: 100% (420/420), 4.57 MiB | 1.01 MiB/s, done.
     Resolving deltas: 100% (223/223), done.
+
+### Dependencies
+
+Listed at [[FAQ]]
+
+Most dependencies are included, but some are not:
+
+* Java 6 JVM
+* curl
+* tidy - http://tidy.sourceforge.net
+* rapper - http://download.librdf.org/source/ (grab a tarball, read README to ./configure; make; make install)
+* RDF::Trine, see [[How csv2rdf4lod uses RDF::Trine]]
+
+FYI, some dependencies that we include are:
+
+* [lod-materialize](https://github.com/kasei/lod-materialize) (though you'll need to `make` to compile the fast C-based version)
+* [saxonb9-1-0-8j](http://saxon.sourceforge.net/) (The last version before Michael Kay removed Java extension support)
+* [Sesame 2.3.1](http://www.openrdf.org/index.jsp) (and slf4j 1.5.6)
