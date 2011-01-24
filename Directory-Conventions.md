@@ -5,6 +5,8 @@
 
 ### Directory structure
 
+`csv2rdf4lod-automation` provides a set of command line tools to facilitate the invocation of the csv2rdf4lod converter (the converter itself a Java jar). Although one could "just toss" a CSV at the converter, things will become disorganized rather quickly.
+
 ### What's next?
 
 Now that you're familiar with the directory conventions, you can start [[A quick and easy conversion]] to follow a concrete example (and check that you csv2rdf4lod installation is correctly set up).
