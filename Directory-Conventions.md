@@ -5,7 +5,7 @@
 
 ### Directory structure
 
-`csv2rdf4lod-automation` provides a set of command line tools to facilitate the invocation of the csv2rdf4lod converter (the converter itself a Java jar). Although one could "just toss" a CSV at the converter, things will become disorganized rather quickly.
+`csv2rdf4lod-automation` provides a set of command line tools to facilitate the invocation of the csv2rdf4lod converter (the converter itself is a Java jar). Although one could "just toss" a CSV at the converter, things will become disorganized rather quickly.
 
 ### What's next?
 
