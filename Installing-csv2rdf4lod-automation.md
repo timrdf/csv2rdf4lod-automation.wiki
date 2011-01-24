@@ -63,7 +63,7 @@ You don't need to do anything to set up Saxon and Sesame; they were added to you
 
 **The following dependencies are NOT included:**
 
-Not having the following available will cause varying degrees of failure for csv2rdf4lod-automation.
+Not having the following dependencies available will cause varying degrees of failure for csv2rdf4lod-automation.
 
 * Java 6 JVM - needed to invoke the converter (so, relatively essential).
 * curl - used to fetch URLs. (Used in at least `pcurl.sh` and `dg-create-dataset-dir.sh`)
