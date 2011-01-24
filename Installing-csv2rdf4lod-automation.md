@@ -61,7 +61,7 @@ lod-materialize has perl and C implementations; you want the C version:
 
 You don't need to do anything to set up Saxon and Sesame; they were added to your classpath by `install.sh`.
 
-**The following dependencies are not included:**
+**The following dependencies are NOT included:**
 
 Not having the following available will cause varying degrees of failure for csv2rdf4lod-automation.
 
