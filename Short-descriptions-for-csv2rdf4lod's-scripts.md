@@ -31,3 +31,5 @@
 * Defaults to named graph http://purl.org/twc/vocab/conversion/ConversionProcess
 
 ### cr-publish-void-to-endpoint.sh
+
+### update-csv2rdf4lod-bin.sh
