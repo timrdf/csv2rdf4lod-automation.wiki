@@ -17,6 +17,7 @@ You can use git to get the code, or you can just grab the [tarball](https://gith
 ### Install
 
     bash-3.2$ cd csv2rdf4lod-automation/
+    
     bash-3.2$ ./install.sh 
     install.sh:
        has set $CSV2RDF4LOD_HOME to /Users/timrdf/Desktop/csv2rdf4lod-automation in source-me.sh
@@ -25,6 +26,8 @@ You can use git to get the code, or you can just grab the [tarball](https://gith
     What to do next:
        'source source-me.sh' to set environment variables.
         sourcing source-me.sh must be done each time you log in, so consider adding it to your .login/.bashrc.
+    
+    bash-3.2$ source source-me.sh
 
     use cr-vars.sh to see the environment variables that CSV2RDF4LOD uses to control execution flow.
 ### Dependencies
