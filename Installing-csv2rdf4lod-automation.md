@@ -68,7 +68,7 @@ Not having the following available will cause varying degrees of failure for csv
 * Java 6 JVM - needed to invoke the converter (so relatively essential).
 * curl - used to fetch URLs. (Used in at least `pcurl.sh` and `dg-create-dataset-dir.sh`)
 * [tidy](http://tidy.sourceforge.net) - used when scraping HTML. (Used to parse data.gov info pages in `dg-create-dataset-dir.sh`)
-* rapper - http://download.librdf.org/source/ (grab a tarball, read README to ./configure; make; make install)
+* [rapper](http://download.librdf.org/source/) - a must-have for any semantic web practitioner. Changes among different RDF serializations. (grab a tarball, read README)
 * RDF::Trine - [[How csv2rdf4lod uses RDF::Trine]]
 
 
