@@ -73,4 +73,6 @@ Not having the following dependencies available will cause varying degrees of fa
 * [rapper](http://download.librdf.org/source/) - a must-have for any semantic web practitioner; changes among different RDF serializations. (grab a tarball, read README)
 * RDF::Trine - used by lod-materialize when publishing lod materializations; see [[How csv2rdf4lod uses RDF::Trine]].
 
+### What's next?
 
+After understanding csv2rdf4lod's [[Directory Conventions]], you can follow through [[A quick and easy conversion]].
