@@ -6,6 +6,8 @@ Listed at [[FAQ]]
 
 ### Get the code
 
+You can use git to get the code, or you can just grab the tarball.
+
     bash-3.2$ cd ~/Desktop
 
     bash-3.2$ git clone git://github.com/timrdf/csv2rdf4lod-automation.git
