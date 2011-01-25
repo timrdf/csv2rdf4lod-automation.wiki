@@ -25,55 +25,19 @@ Let's say we are interested in some oil well data shown at [ScraperWiki](http://
        scraperwiki-com
           uk-offshore-oil-wells
              2011-Jan-24
-    
-    ---------------------------------- pcurl ---------------------------------------
-    getting last mod xsddatetime
-      % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                     Dload  Upload   Total   Spent    Left  Speed
-      0     1    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-    getting redirect name
-    200 OK (location: https://github.com/timrdf/csv2rdf4lo...ls-2011-Jan-24.xhtml)
-      % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                     Dload  Upload   Total   Spent    Left  Speed
-      0     1    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-    getting last mod
-    version: undated
-    https://github.com/timrdf/csv2rdf4lod-automation/raw/ma...iki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml (mod --T)
-      % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                     Dload  Upload   Total   Spent    Left  Speed
-    101  1928  101  1928    0     0   3305      0 --:--:-- --:--:-- --:--:-- 16338
-    
-    --------------------------------------------------------------------------------
-                http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/
-    
-    ---------------------------------- pcurl ---------------------------------------
-    getting last mod xsddatetime
-      % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                     Dload  Upload   Total   Spent    Left  Speed
-      0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-    getting redirect name
-    200 OK (location: http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/)
-      % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                     Dload  Upload   Total   Spent    Left  Speed
-      0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
-    getting last mod
-    version: undated
-    http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/ (mod --T)
-    http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/ (mod --T) to uk-offshore-oil-wells
-      % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                     Dload  Upload   Total   Spent    Left  Speed
-    100 3407k    0 3407k    0     0   103k      0 --:--:--  0:00:33 --:--:--  407k
-    
-    --------------------------------------------------------------------------------
-
 
     bash-3.2$ ls -lt scraperwiki-com/uk-offshore-oil-wells/2011-Jan-24/source/
-
+    
     total 6856
     -rw-r--r--  1 lebot  staff  3489521 Jan 24 20:54 uk-offshore-oil-wells
     -rw-r--r--  1 lebot  staff     3441 Jan 24 20:54 uk-offshore-oil-wells.pml.ttl
     -rw-r--r--  1 lebot  staff     1928 Jan 24 20:54 scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml
     -rw-r--r--  1 lebot  staff     4278 Jan 24 20:54 scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml.pml.ttl
+
+    bash-3.2$ cd scraperwiki-com/uk-offshore-oil-wells/2011-Jan-24/
+    bash-3.2$ cr-create-convert-sh.sh -w source/uk-offshore-oil-wells
+    bash-3.2$ ./convert-scraperwiki-com.sh
+    bash-3.2$ vi automatic/uk-offshore-oil-wells.raw.ttl
 
 ### What's next?
 
