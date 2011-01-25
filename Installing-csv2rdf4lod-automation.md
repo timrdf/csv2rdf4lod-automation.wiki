@@ -130,6 +130,14 @@ Not having the following dependencies available will cause varying degrees of fa
     
     --------------------------------------------------------------------------------
 
+    bash-3.2$ ls -lt scraperwiki-com/uk-offshore-oil-wells/2011-Jan-24/source/
+
+    total 6856
+    -rw-r--r--  1 lebot  staff  3489521 Jan 24 20:54 uk-offshore-oil-wells
+    -rw-r--r--  1 lebot  staff     3441 Jan 24 20:54 uk-offshore-oil-wells.pml.ttl
+    -rw-r--r--  1 lebot  staff     1928 Jan 24 20:54 scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml
+    -rw-r--r--  1 lebot  staff     4278 Jan 24 20:54 scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml.pml.ttl
+
 ### What's next?
 
 After understanding csv2rdf4lod's [[Directory Conventions]], you can follow through [[A quick and easy conversion]].
