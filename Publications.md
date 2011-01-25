@@ -1,4 +1,4 @@
-[[Publications]] and [[Presentations]]
+Publications and [[Presentations]]
 
 ### TMO
 
