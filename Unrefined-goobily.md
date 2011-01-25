@@ -19,3 +19,12 @@ Correspondence regarding this tool may be directed to lebot at rpi edu.
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/wiki"><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki" alt="qrcode linking to csv2rdf4lod's github"/></a>
 
 http://data-gov.tw.rpi.edu/wiki/Triplify_challenge_2010_-_lebo_and_williams
+
+http://logd.tw.rpi.edu/vocab/Dataset
+
+^^^ void is loaded into this
+
+
+http://purl.org/twc/vocab/conversion/MetaDataset
+
+^^^^ 92 and others are loaded into this.
