@@ -1,6 +1,10 @@
+### What's first?
+
 ### An example
 
 Let's say we are interested in some oil well data shown at [ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a URL for the CSV: [http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/](http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/). As data curators, we'll need to choose identifiers for our `source`, `dataset`, and `version`, so we choose `scraperwiki-com`, `uk-offshore-oil-wells`, and `2011-Jan-24`, respectively. Knowing these values, we can make the directory:
 
     bash-3.2$ cd ~/Desktop/source
     bash-3.2$ mkdir -p scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
+
+### What's next?
