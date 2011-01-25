@@ -1,6 +1,7 @@
 ### What's first?
 
-* Well, you should have already gone through [[Installing csv2rdf4lod automation]]
+* Well, you should have already gone through [[Installing csv2rdf4lod automation]].
+* You should be familiar with the [[Directory Conventions]] so you put things in the right places.
 
 ### An example
 
