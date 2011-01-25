@@ -19,7 +19,7 @@ Once you start your data directory, you can **always** feel free to drag that `s
 
 ### An example
 
-Let's say we are interested in some oil well data shown at [ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a URL for the CSV: [http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/](http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/)
+Let's say we are interested in some oil well data shown at [ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a URL for the CSV: [http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/](http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/). As data curators, we've already chosen our `source`, `dataset`, and `version` identifiers to be `scraperwiki-org`, `uk-offshore-oil-wells`, and `2011-Jan-24`, respectively.
 
 ### What's next?
 
