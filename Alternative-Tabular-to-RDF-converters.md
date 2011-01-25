@@ -26,3 +26,4 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 ### Others
 * [http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf](http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf)
 * [http://rdf123.umbc.edu/](http://rdf123.umbc.edu/)
+* [http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf)
