@@ -17,7 +17,7 @@ Data directories are rooted with the directory `source/`. The directories in `so
 
 Once you start your data directory, you can **always** feel free to drag that `source/` directory anywhere on your disk and you won't break anything -- everything is rooted at that `source/` directory.
 
-Let's say we are interested in some oil well data shown at [on ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a URL for the CSV: [http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/](http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/)
+Let's say we are interested in some oil well data shown at [ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a URL for the CSV: [http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/](http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/)
 
 ### What's next?
 
