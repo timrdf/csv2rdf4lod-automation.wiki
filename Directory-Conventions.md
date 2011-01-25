@@ -45,6 +45,11 @@ You now have a home for the data file I sent you:
 
 While explaining this to folks, I have found it useful to refer to this type of directory the `conversion cockpit`, because it is **THE** place to go when you want to convert data and it is **THE** place you stay throughout the conversion process. If you have an eye for symmetry and consistency, you might notice that `source/rpi-edu-lebot` and `version/2011-Jan-24` are part of the path, but `dataset/` is missing in `exercise-running-statistics`. If this bothers you, please take solace in that it bothers us, too. If it *really* bothers you, please vote for the [issue](https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/3) and we'll see what we can do.
 
+### Setting up the `conversion cockpit`
+
 ### What's next?
+
+    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics/version/2011-Jan-24
+    bash-3-2$ mkdir source manual
 
 Now that you're familiar with the directory conventions, you can start [[A quick and easy conversion]] to follow a concrete example (and check that your csv2rdf4lod installation is correctly set up).
