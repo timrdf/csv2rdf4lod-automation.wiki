@@ -17,6 +17,8 @@ Data directories are rooted with the directory `source/`. The directories in `so
 
 Once you start your data directory, you can **always** feel free to drag that `source/` directory anywhere on your disk and you won't break anything -- everything is rooted at that `source/` directory. This naturally lends itself to your favorite version control system.
 
+### "Please find attached my running stats..."
+
 Let's say I emailed you a data file. That makes me a `source`, so you choose an identifier for me and make a place for everything I send you:
 
     bash-3.2$ cd ~/Desktop/source
