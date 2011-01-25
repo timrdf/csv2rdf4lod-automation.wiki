@@ -9,7 +9,7 @@
 
 First, there is **NO** required relation between where you install `csv2rdf4lod-automation` and where you maintain your data. As long as the scripts in `csv2rdf4lod-automation` are on your path, you can perform operations on your data. A consequence of this design is that you can maintain *multiple* data directories.
 
-Data directories are rooted with the directory `source/`. The directories in `source/` are named after the organizations/people/agents from which you obtained your data. For example, `census-gov`, `edu-rpi-lebot`, and `wind-vane-23` could identify a source of data. So, lets start a data directory:
+Data directories are rooted with the directory `source/`. The directories in `source/` are named after the organizations/people/agents from which you obtained your data. For example, `census-gov`, `edu-rpi-lebot`, and `wind-vane-23` could identify a source of data. These directories, in turn, hold directories named after the source's name for the `dataset` that they provide. For example, `census-2011`, `exercise-running-statistics`, and `datafeed` could identify a dataset. So, lets start a data directory:
 
     bash-3.2$ cd ~/Desktop/
     
