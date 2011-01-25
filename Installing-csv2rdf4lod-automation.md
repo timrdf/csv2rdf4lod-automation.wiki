@@ -78,6 +78,7 @@ Not having the following dependencies available will cause varying degrees of fa
 
     bash-3.2$ cd ~Desktop/source
     bash-3.2$ cr-create-dataset-dir.sh https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml
+
     rapper: Parsing URI https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml with parser guess
     rapper: Serializing with serializer ntriples
     rapper: Guessed parser name 'rdfa'
