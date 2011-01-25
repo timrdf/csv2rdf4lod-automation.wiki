@@ -12,4 +12,4 @@ Let's say we are interested in some oil well data shown at [ScraperWiki](http://
 
 ### What's next?
 
-* You could read about how csv2rdf4lod has been used in [[Real world examples]].
+* You could read about how csv2rdf4lod has been used to address [[Real world examples]].
