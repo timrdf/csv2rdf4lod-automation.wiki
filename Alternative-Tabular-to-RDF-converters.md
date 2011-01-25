@@ -22,3 +22,7 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 
 ### Other listings
 * [http://esw.w3.org/ConverterToRdf](http://esw.w3.org/ConverterToRdf)
+
+### Others
+* http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf
+* http://rdf123.umbc.edu/
