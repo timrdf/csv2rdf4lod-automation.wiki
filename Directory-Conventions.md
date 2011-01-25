@@ -35,6 +35,14 @@ The final thing to consider before finishing up the directory structure: `versio
     
     bash-3.2$ mkdir 2011-Jan-24
 
+You now have a home for the data file I sent you:
+
+    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics/2011-Jan-24
+
+I have found it useful to refer to this type of directory the `conversion cockpit`, because it is **THE** place to go when you want to convert data and it is **THE** place you stay throughout the conversion process.
+
+
+
 ### An example
 
 Let's say we are interested in some oil well data shown at [ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a URL for the CSV: [http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/](http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/). As data curators, we'll need to choose identifiers for our `source`, `dataset`, and `version`, so we choose `scraperwiki-com`, `uk-offshore-oil-wells`, and `2011-Jan-24`, respectively. Knowing these values, we can make the directory:
