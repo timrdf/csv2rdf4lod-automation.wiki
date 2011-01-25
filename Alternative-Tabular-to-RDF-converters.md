@@ -11,6 +11,7 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 
 ### UMBC MS thesis
 * Arbitrary target structures
+* [http://ebiquity.umbc.edu/paper/html/id/480/T2LD-An-automatic-framework-for-extracting-interpreting-and-representing-tables-as-Linked-Data](http://ebiquity.umbc.edu/paper/html/id/480/T2LD-An-automatic-framework-for-extracting-interpreting-and-representing-tables-as-Linked-Data)
 
 ### OWL spreadsheets
 
