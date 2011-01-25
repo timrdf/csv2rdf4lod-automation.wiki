@@ -15,19 +15,7 @@ Let's say we are interested in some oil well data shown at [ScraperWiki](http://
     bash-3.2$ cd ~Desktop/source
     bash-3.2$ cr-create-dataset-dir.sh \
     https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml
-
-    rapper: Parsing URI https://github.com/...scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml ...
-    rapper: Serializing with serializer ntriples
-    rapper: Guessed parser name 'rdfa'
-    rapper: Parsing returned 7 triples
-    _cr-create-dataset-dir.sh1295920437_33680.tmp does not exist; no justifications asserted.
-    ...
-       scraperwiki-com
-          uk-offshore-oil-wells
-             2011-Jan-24
-
     bash-3.2$ ls -lt scraperwiki-com/uk-offshore-oil-wells/2011-Jan-24/source/
-    
     total 6856
     -rw-r--r--  1 lebot  staff  3489521 Jan 24 20:54 uk-offshore-oil-wells
     -rw-r--r--  1 lebot  staff     3441 Jan 24 20:54 uk-offshore-oil-wells.pml.ttl
