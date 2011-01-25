@@ -51,6 +51,11 @@ While explaining this to folks, I have found it useful to refer to this type of 
     bash-3-2$ mkdir source
     bash-3-2$ mkdir manual
 
+### `conversion cockpit`: what goes in `source/`?
+
+
+### `conversion cockpit`: what goes in `manual/`?
+
 ### What's next?
 
 Now that you're familiar with the directory conventions, you can start [[A quick and easy conversion]] to follow a concrete example (and check that your csv2rdf4lod installation is correctly set up).
