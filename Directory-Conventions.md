@@ -17,7 +17,7 @@ Data directories are rooted with the directory `source/`. The directories in `so
 
 Once you start your data directory, you can **always** feel free to drag that `source/` directory anywhere on your disk and you won't break anything -- everything is rooted at that `source/` directory.
 
-Let's say we are interested in the data shown at http://scraperwiki.com/scrapers/uk-offshore-oil-wells/, which offers a URL for the CSV: http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/
+Let's say we are interested in the data shown at http://scraperwiki.com/scrapers/uk-offshore-oil-wells/, which offers a URL for the CSV: (http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/)
 ### What's next?
 
 Now that you're familiar with the directory conventions, you can start [[A quick and easy conversion]] to follow a concrete example (and check that you csv2rdf4lod installation is correctly set up).
