@@ -47,9 +47,10 @@ While explaining this to folks, I have found it useful to refer to this type of 
 
 ### Setting up the `conversion cockpit`
 
-### What's next?
-
     bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics/version/2011-Jan-24
-    bash-3-2$ mkdir source manual
+    bash-3-2$ mkdir source
+    bash-3-2$ mkdir manual
+
+### What's next?
 
 Now that you're familiar with the directory conventions, you can start [[A quick and easy conversion]] to follow a concrete example (and check that your csv2rdf4lod installation is correctly set up).
