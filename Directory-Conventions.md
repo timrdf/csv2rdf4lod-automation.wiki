@@ -15,7 +15,7 @@ Data directories are rooted with the directory `source/`. The directories in `so
     
     bash-3.2$ mkdir source
 
-Once you start your data directory, you can **always** feel free to drag that `source/` directory anywhere on your disk and you won't break anything -- everything is rooted at that `source/` directory. This property also lends itself to version control using, e.g., svn or git.
+Once you start your data directory, you can **always** feel free to drag that `source/` directory anywhere on your disk and you won't break anything -- everything is rooted at that `source/` directory. This naturally lends itself to your favorite version control system.
 
 Let's say I emailed you a data file. That makes me a `source`, so you choose an identifier for me and make a place for everything I send you:
 
