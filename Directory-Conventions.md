@@ -17,6 +17,12 @@ Data directories are rooted with the directory `source/`. The directories in `so
 
 Once you start your data directory, you can **always** feel free to drag that `source/` directory anywhere on your disk and you won't break anything -- everything is rooted at that `source/` directory.
 
+Let's say I emailed you a data file. That makes me a `source`, so you choose an identifier for me:
+
+    bash-3.2$ cd ~/Desktop/source
+    
+    bash-3.2$ mkdir rpi-edu-lebot
+
 ### An example
 
 Let's say we are interested in some oil well data shown at [ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a URL for the CSV: [http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/](http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/). As data curators, we'll need to choose identifiers for our `source`, `dataset`, and `version`, so we choose `scraperwiki-com`, `uk-offshore-oil-wells`, and `2011-Jan-24`, respectively. Knowing these values, we can make the directory:
