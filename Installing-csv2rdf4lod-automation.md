@@ -55,6 +55,7 @@ The following dependencies are included in the distribution:
 * [lod-materialize](https://github.com/kasei/lod-materialize) (though you'll need to `make` to compile the fast C-based version)
 * [saxonb9-1-0-8j](http://saxon.sourceforge.net/) (The last version before Michael Kay removed Java extension support)
 * [Sesame 2.3.1](http://www.openrdf.org/index.jsp) (and slf4j 1.5.6)
+* [javacsv2.0](http://sourceforge.net/projects/javacsv/)
 
 lod-materialize has perl and C implementations; you want the C version:
 
