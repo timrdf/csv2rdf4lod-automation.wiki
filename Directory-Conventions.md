@@ -39,7 +39,7 @@ You now have a home for the data file I sent you:
 
     bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics/2011-Jan-24
 
-I have found it useful to refer to this type of directory the `conversion cockpit`, because it is **THE** place to go when you want to convert data and it is **THE** place you stay throughout the conversion process.
+While explaining this to folks, I have found it useful to refer to this type of directory the `conversion cockpit`, because it is **THE** place to go when you want to convert data and it is **THE** place you stay throughout the conversion process.
 
 
 
