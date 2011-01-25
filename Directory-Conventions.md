@@ -23,6 +23,12 @@ Let's say I emailed you a data file. That makes me a `source`, so you choose an 
     
     bash-3.2$ mkdir rpi-edu-lebot
 
+Let's say I emailed you a CSV file, saying "here's my running stats from last week." As a data curator, you need to choose an identifier that you think reflects the dataset and make a place for any updates that might happen:
+
+    bash-3.2$ cd ~/Desktop/source/rpi-edu-lebot
+    
+    bash-3.2$ mkdir exercise-running-statistics
+
 ### An example
 
 Let's say we are interested in some oil well data shown at [ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a URL for the CSV: [http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/](http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/). As data curators, we'll need to choose identifiers for our `source`, `dataset`, and `version`, so we choose `scraperwiki-com`, `uk-offshore-oil-wells`, and `2011-Jan-24`, respectively. Knowing these values, we can make the directory:
