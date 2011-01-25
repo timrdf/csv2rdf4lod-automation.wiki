@@ -8,12 +8,12 @@
     bash-3.2$ cd ~Desktop/source
     bash-3.2$ cr-create-dataset-dir.sh https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml
 
-    rapper: Parsing URI https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml with parser guess
+    rapper: Parsing URI https://github.com/...scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml ...
     rapper: Serializing with serializer ntriples
     rapper: Guessed parser name 'rdfa'
     rapper: Parsing returned 7 triples
     _cr-create-dataset-dir.sh1295920437_33680.tmp does not exist; no justifications asserted.
-    <https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml#dataset>
+    ...
        scraperwiki-com
           uk-offshore-oil-wells
              2011-Jan-24
@@ -24,14 +24,13 @@
                                      Dload  Upload   Total   Spent    Left  Speed
       0     1    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
     getting redirect name
-    200 OK (location: https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml)
+    200 OK (location: https://github.com/timrdf/csv2rdf4lo...ls-2011-Jan-24.xhtml)
       % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                      Dload  Upload   Total   Spent    Left  Speed
       0     1    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
     getting last mod
     version: undated
-    https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml (mod --T)
-    https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml (mod --T) to scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml (@ 2011-01-24T20:54:07-05:00)
+    https://github.com/timrdf/csv2rdf4lod-automation/raw/ma...iki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml (mod --T)
       % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                      Dload  Upload   Total   Spent    Left  Speed
     101  1928  101  1928    0     0   3305      0 --:--:-- --:--:-- --:--:-- 16338
@@ -52,7 +51,7 @@
     getting last mod
     version: undated
     http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/ (mod --T)
-    http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/ (mod --T) to uk-offshore-oil-wells (@ 2011-01-24T20:54:11-05:00)
+    http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/ (mod --T) to uk-offshore-oil-wells
       % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                      Dload  Upload   Total   Spent    Left  Speed
     100 3407k    0 3407k    0     0   103k      0 --:--:--  0:00:33 --:--:--  407k
