@@ -45,15 +45,6 @@ You now have a home for the data file I sent you:
 
 While explaining this to folks, I have found it useful to refer to this type of directory the `conversion cockpit`, because it is **THE** place to go when you want to convert data and it is **THE** place you stay throughout the conversion process. If you have an eye for symmetry and consistency, you might notice that `source/rpi-edu-lebot` and `version/2011-Jan-24` are part of the path, but `dataset/` is missing in `exercise-running-statistics`. If this bothers you, please take solace in that it bothers us, too. If it *really* bothers you, please vote for the [issue](https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/3).
 
-
-
-### An example
-
-Let's say we are interested in some oil well data shown at [ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a URL for the CSV: [http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/](http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells/). As data curators, we'll need to choose identifiers for our `source`, `dataset`, and `version`, so we choose `scraperwiki-com`, `uk-offshore-oil-wells`, and `2011-Jan-24`, respectively. Knowing these values, we can make the directory:
-
-    bash-3.2$ cd ~/Desktop/source
-    bash-3.2$ mkdir -p scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
-
 ### What's next?
 
 Now that you're familiar with the directory conventions, you can start [[A quick and easy conversion]] to follow a concrete example (and check that you csv2rdf4lod installation is correctly set up).
