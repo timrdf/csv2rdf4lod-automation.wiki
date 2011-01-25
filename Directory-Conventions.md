@@ -27,7 +27,7 @@ Let's say I emailed you a data file. That makes me a `source`, so you choose an 
     
     bash-3.2$ mkdir rpi-edu-lebot
 
-Let's say I emailed you a CSV file, saying "here's my running stats from last week." As a data curator, you need to choose an identifier that you think reflects the dataset and make a place for any updates that might happen:
+Let's say I emailed you a CSV file, saying "here's my running stats from last week." As a data curator, you need to choose an identifier that you think reflects my (implicit) dataset and make a place for any updates that might happen:
 
     bash-3.2$ cd ~/Desktop/source/rpi-edu-lebot
     
