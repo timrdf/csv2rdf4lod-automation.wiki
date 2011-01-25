@@ -7,7 +7,7 @@
 
     bash-3.2$ cd ~Desktop/source
     bash-3.2$ cr-create-dataset-dir.sh \
-https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml
+    https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml
 
     rapper: Parsing URI https://github.com/...scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml ...
     rapper: Serializing with serializer ntriples
