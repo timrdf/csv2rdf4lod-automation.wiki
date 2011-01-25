@@ -33,7 +33,7 @@ Let's say I emailed you a CSV file, saying "here's my running stats from last we
     
     bash-3.2$ mkdir exercise-running-statistics
 
-The final thing to consider before finishing up the directory structure: `version`. It seems like I might send you weekly updates of my running stats, so you could choose `week-of-2011-Jan-16`, but you aren't sure so you just stick with the date that I send it to you (`2011-Jan-24`).
+The final thing to consider before finishing up the directory structure: `version`. It seems like I might send you weekly updates of my running stats, so you could choose `week-of-2011-Jan-16`, but you aren't sure so you just stick with the date that I sent it to you (`2011-Jan-24`).
 
     bash-3.2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics
     
