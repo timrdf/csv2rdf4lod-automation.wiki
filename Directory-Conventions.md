@@ -56,6 +56,16 @@ While explaining this to folks, I have found it useful to refer to this type of 
 
 ### `conversion cockpit`: what goes in `manual/`?
 
+### `conversion cockpit`: what goes in `automatic/`?
+
+(Note that you do not need to explicitly create `automatic/`, as the conversion automation will do it for you)
+
+### `conversion cockpit`: what goes in `publish/`?
+
+(Note that you do not need to explicitly create `publish/`, as the conversion automation will do it for you)
+
+`publish/bin`
+
 ### What's next?
 
 Now that you're familiar with the directory conventions, you can start [[A quick and easy conversion]] to follow a concrete example (and check that your csv2rdf4lod installation is correctly set up).
