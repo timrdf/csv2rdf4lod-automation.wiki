@@ -11,3 +11,5 @@ Let's say we are interested in some oil well data shown at [ScraperWiki](http://
     bash-3.2$ mkdir -p scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
 
 ### What's next?
+
+* You could read about how csv2rdf4lod has been used in [[Real world examples]].
