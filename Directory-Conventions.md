@@ -3,7 +3,7 @@
 * If you haven't followed [[Installing csv2rdf4lod automation]], you might want to check that out.
 * Since this convention follows [[Design Paradigm: 3 Part Dataset Naming: source, dataset, and version]], you might want to check that out, too.
 
-### Directory structure
+### Starting a Data Directory
 
 `csv2rdf4lod-automation` provides a set of command line tools to facilitate the invocation of the csv2rdf4lod converter (the converter itself is a Java jar). Although one could "just toss" a CSV at the converter, things will become disorganized rather quickly. And since, as described in [[Design Objective: Capturing and Exposing Provenance]], it is important to stay organized, the command line tools assume (i.e., *require*) a particular directory structure. We think that this extra effort up front will make us a better steward of the data we accumulate and share with the world.
 
