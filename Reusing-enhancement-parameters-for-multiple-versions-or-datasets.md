@@ -1,4 +1,4 @@
-(paths are relative to the "conversion cockpit"; see [[b]])
+(paths are relative to the "conversion cockpit"; see [[Directory Conventions]])
 
 When attempting to convert `source/foo.csv`, the `csv2rdf4lod-automation` looks for:
 
