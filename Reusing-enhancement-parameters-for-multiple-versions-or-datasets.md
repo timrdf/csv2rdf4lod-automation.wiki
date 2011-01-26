@@ -1,3 +1,5 @@
+(paths are relative to the "conversion cockpit"; see [[b]])
+
 When attempting to convert `source/foo.csv`, the `csv2rdf4lod-automation` looks for:
 
 `manual/foo.csv.e1.params.ttl`
