@@ -1,6 +1,12 @@
-### doc/log
+### doc/logs/.txt
+
+`$CSV2RDF4LOD_HOME/bin/convert.sh` and `$CSV2RDF4LOD_HOME/bin/convert-aggregate.sh` always log messages to:
+
+    CSV2RDF4LOD_LOG="doc/logs/csv2rdf4lod_log_e${eID}_`date +%Y-%m-%dT%H_%M_%S`.txt"
 
 ### Turning on the converter's logging
+
+In debugging situations, I might have you turn this on.
 
 The Java implementation uses `java.util.logging` to log.
 
