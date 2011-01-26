@@ -32,4 +32,7 @@
 
 ### cr-publish-void-to-endpoint.sh
 
+
+### cr-publish-sameas-to-endpoint.sh
+
 ### update-csv2rdf4lod-bin.sh
