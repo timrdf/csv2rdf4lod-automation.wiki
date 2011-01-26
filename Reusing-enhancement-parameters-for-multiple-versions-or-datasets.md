@@ -1,4 +1,4 @@
-When attempting to convert `source/foo.csv`, the `csv2rdf4lod-automation` looks for [1]:
+When attempting to convert `source/foo.csv`, the `csv2rdf4lod-automation` looks for [1]
 
 `manual/foo.csv.e1.params.ttl`
 
