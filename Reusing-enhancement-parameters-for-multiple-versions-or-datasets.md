@@ -1,10 +1,8 @@
-`source/foo.csv`
-
-looks for
+When attempting to convert `source/foo.csv`, the `csv2rdf4lod-automation` looks for:
 
 `manual/foo.csv.e1.params.ttl`
 
-if not there, looks for 
+if not there, it looks for 
 
 `../foo.csv.e1.params.ttl`
 
