@@ -1,3 +1,5 @@
+Two types of logging. The first one always happens, the second should rarely happen.
+
 ### doc/logs/.txt
 
 `$CSV2RDF4LOD_HOME/bin/convert.sh` and `$CSV2RDF4LOD_HOME/bin/convert-aggregate.sh` always log messages to:
