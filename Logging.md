@@ -2,7 +2,7 @@
 
 ### Turning on the converter's logging
 
-The Java implementation uses java.util.logging to log.
+The Java implementation uses `java.util.logging` to log.
 
 Turning logging on is not parameterized by an environment variable (yet?), but it can be turned on by toggling a comment in `$CSV2RDF4LOD_HOME/bin/convert.sh`:
 
