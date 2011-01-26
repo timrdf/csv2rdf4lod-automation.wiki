@@ -1,4 +1,4 @@
-When attempting to convert `source/foo.csv`, the `csv2rdf4lod-automation` looks for [1]
+When attempting to convert `source/foo.csv`, the `csv2rdf4lod-automation` looks for [myfootnote]
 
 `manual/foo.csv.e1.params.ttl`
 
@@ -8,4 +8,4 @@ if not there, it looks for
 
 (for the actual implementation, see `$CSV2RDF4LOD_HOME/bin/convert.sh`)
 
-[1]: paths are relative to the "conversion cockpit"; see [[Directory Conventions]]
+[myfootnote]: paths are relative to the "conversion cockpit"; see [[Directory Conventions]]
