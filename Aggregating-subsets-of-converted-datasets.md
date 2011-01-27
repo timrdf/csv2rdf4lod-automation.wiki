@@ -1,1 +1,9 @@
 metadata loaded into <http://logd.tw.rpi.edu/vocab/Dataset>
+
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?p
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
+<http://logd.tw.rpi.edu/source/nitrd-gov/dataset/nsf_awards/version/2011-Jan-27> ?p ?o
+  }
+} order by ?p
