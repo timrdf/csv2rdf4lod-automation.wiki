@@ -30,3 +30,5 @@ http://purl.org/twc/vocab/conversion/MetaDataset
     cd source/epa-gov-mcmahon-ethan
     rsync -auvz ./ logd.tw.rpi.edu:/work/data-gov/v2010/csv2rdf4lod/data/source/epa-gov-mcmahon-ethan/ --exclude .DS_Store [-n]
     try --delete
+
+http://data-gov.tw.rpi.edu/wiki/Provenance_of_datafile_conversions
