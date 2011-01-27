@@ -32,3 +32,43 @@ http://purl.org/twc/vocab/conversion/MetaDataset
     try --delete
 
 http://data-gov.tw.rpi.edu/wiki/Provenance_of_datafile_conversions
+
+
+[[status::draft]] by [[dc:creator::Tim Lebo]].
+
+While [http://logd.tw.rpi.edu/How_to_use_csv2rdf4lod_to_convert_CSV_to_RDF converting CSV data to RDF], some provenance can be captured to allow traceability from semantic web data to its pre-semweb location. (http://data-gov.tw.rpi.edu/wiki/Provenance_of_datafile_conversions)
+
+[[File:Third-party third-party third-party.png|1000px]]
+
+== Types of captured provenance ==
+
+header crawl
+* do-craw.sh
+
+pcurl.sh
+* dump file "next to" downloaded file.
+* captures header information and transitive redirects.
+* direct download
+* redirected download
+
+punzip.sh
+* dump file "next to" each extracted file.
+
+justify.sh
+* source/a.xls manual/a.xls.csv
+
+conversion invocation provenance
+* justifies several output files with the jar invocation and its CSV and enhancement param files
+* jar md5 names jar, rdf:type csv2rdf4lod (a set of converters)
+* instances as linked data
+* part of dump file in data-set.void (shares this with VoID)
+
+row/col fragment provenance
+* provenance fragments loaded into triple store with data
+* ?s ?p bundled into UI
+* UI events recover ?s ?p, construct describe query
+* custom jena describe handler
+* full PML realized on-the-fly when describing ?s ?p
+* custom PML rendering showing source government spreadsheet and row/col value came from (before multiplication)
+* http://www.rpi.edu/~lebot/us-uk/Behind-the-Data-Earning-Trust-with-Provenance-12-aug-2010.pdf
+* http://www.rpi.edu/~lebot/us-uk/us-uk.html
