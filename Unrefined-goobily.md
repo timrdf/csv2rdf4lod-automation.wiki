@@ -28,3 +28,7 @@ http://logd.tw.rpi.edu/vocab/Dataset
 http://purl.org/twc/vocab/conversion/MetaDataset
 
 ^^^^ 92 and others are loaded into this.
+
+    source/epa-gov-mcmahon-ethan
+    rsync -auvz ./ logd.tw.rpi.edu:/work/data-gov/v2010/csv2rdf4lod/data/source/epa-gov-mcmahon-ethan/
+    try --delete
