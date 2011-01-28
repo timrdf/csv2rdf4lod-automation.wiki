@@ -24,3 +24,4 @@ loaded into `CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH` (e.g. <http://purl.o
 
 ### Conversion parameters
 
+loaded into `$CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH` (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>)
