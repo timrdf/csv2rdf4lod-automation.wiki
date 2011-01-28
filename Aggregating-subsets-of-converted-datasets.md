@@ -49,7 +49,7 @@ loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH` (e.g. <http://purl.
       filter(regex(str(?o),"^http://www.rdfabout.com/rdf/usgov*"))
     }
 
-Queries about links to other bubbles in the LOD cloud can be done using the query above and changing the regex:
+Queries about links to other bubbles in the [LOD cloud](http://richard.cyganiak.de/2007/10/lod/) can be done using the query above and changing the regex:
 
 <http://logd.tw.rpi.edu/query/logd-stat-num-outlinks-geonames.sparql>: `filter(regex(str(?o),"^http://sws.geonames.org*"))`
 
