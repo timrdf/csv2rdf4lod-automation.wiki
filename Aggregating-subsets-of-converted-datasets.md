@@ -56,7 +56,7 @@ Queries about links to other bubbles in the [LOD cloud](http://richard.cyganiak.
 <http://logd.tw.rpi.edu/query/logd-stat-num-outlinks-dbpedia.sparql>: `filter(regex(str(?o),"^http://dbpedia.org/resource*"))
 `
 
-
+TODO: links among VersionedDataset URIs vs. links between VersionedDataset URIs (b/c of owl:sameAs between layers).
 
 ### Conversion Parameters
 
