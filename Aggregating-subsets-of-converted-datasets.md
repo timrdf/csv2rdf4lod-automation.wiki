@@ -74,3 +74,20 @@ Datasets that promote their properties to [geonames](http://www.geonames.org/ont
     }
     group by ?dataset ?e
     order by ?count
+
+Superproperties referenced:
+    prefix geonames:   <http://www.geonames.org/ontology#>
+    prefix conversion: <http://purl.org/twc/vocab/conversion/>
+    
+    select distinct ?superproperty
+    where {
+      graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+        ?dataset conversion:conversion_process [
+          conversion:enhancement_identifier ?e;
+          conversion:enhance [ 
+            conversion:subproperty_of ?superproperty
+          ]
+        ] 
+      }
+    }
+    order by ?superproperty
