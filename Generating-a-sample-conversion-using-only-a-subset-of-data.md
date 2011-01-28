@@ -37,5 +37,11 @@ Only the sample will be produced:
     -rw-r--r--  1 lebot  staff  158321259 Dec 16 17:33 automatic/avian.txt.csv.raw.ttl
     -rw-r--r--  1 lebot  staff      44692 Dec 16 17:32 automatic/avian.txt.csv.raw.sample.ttl
 
+### Changing the number of samples
+
+As shown by `cr-vars.sh` above, only two samples are created by default. This can be changed by `CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS`:
+
+    export CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS="10"
+
 
 For a description of the difference among samples and examples, see [[Examples versus Samples]].
