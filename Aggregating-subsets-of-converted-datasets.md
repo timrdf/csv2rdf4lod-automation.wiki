@@ -33,6 +33,18 @@ loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH` (e.g. <http://logd.tw
       )
     }
 
+<http://logd.tw.rpi.edu/query/logd-stat-num-outlinks-govtrack.sparql>:
+    prefix owl: <http://www.w3.org/2002/07/owl#>
+    
+    SELECT count(*) as ?count
+    WHERE {
+      graph <http://purl.org/twc/vocab/conversion/SameAsDataset> {
+        ?s owl:sameAs ?o
+      }
+      filter(regex(str(?o),"^http://www.rdfabout.com/rdf/usgov*"))
+    }
+
+
 
 loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH` (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>)
 
