@@ -26,10 +26,12 @@ Then turn on the "subset only" feature:
 
 When running the enhancement:
 
+    ~/Desktop/source/fludb-org/animal-surveillance/version/2010-Nov-30
     bash-3.2$ ./convert-animal-surveillance.sh
 
 Only the sample will be produced:
 
+    ~/Desktop/source/fludb-org/animal-surveillance/version/2010-Nov-30
     bash-3.2$ l automatic/a*
     -rw-r--r--  1 lebot  staff      77646 Jan 28 08:27 automatic/avian.txt.csv.e1.sample.ttl   <- Only the sample is produced.
     -rw-r--r--  1 lebot  staff        776 Jan 28 08:27 automatic/avian.txt.csv.raw.params.ttl
