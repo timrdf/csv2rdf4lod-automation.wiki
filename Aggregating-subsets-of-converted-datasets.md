@@ -17,3 +17,7 @@ loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH` (e.g. <http://logd.tw
         ?s ?p ?o
       }
     } order by ?p
+
+### owl:sameAs links
+
+<http://purl.org/twc/vocab/conversion/SameAsDataset>
