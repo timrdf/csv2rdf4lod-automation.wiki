@@ -20,4 +20,4 @@ loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH` (e.g. <http://logd.tw
 
 ### owl:sameAs links
 
-<http://purl.org/twc/vocab/conversion/SameAsDataset>
+loaded into `CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH` (e.g. http://purl.org/twc/vocab/conversion/SameAsDataset)
