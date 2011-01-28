@@ -1,5 +1,6 @@
 When developing enhancement parameters, it is helpful to see the results as they are added. This iterative process can be sped up by only converting a portion of a large CSV. Since a sample subset is already created as part of the conversion, 
 
+    ~/Desktop/source/fludb-org/animal-surveillance/version/2010-Nov-30
     bash-3.2$ l automatic/a*
     -rw-r--r--  1 lebot  staff      18904 Dec 16 17:33 automatic/avian.txt.csv.raw.void.ttl
     -rw-r--r--  1 lebot  staff  158321259 Dec 16 17:33 automatic/avian.txt.csv.raw.ttl
