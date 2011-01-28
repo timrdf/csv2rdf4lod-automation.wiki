@@ -2,6 +2,8 @@ The website [fludb.org](http://fludb.org) offers data about animal surveillance 
 
 Although the search user interface allows some filtering of data stored in an Oracle RDBMS, it does not allow for programmatic access. The site does offer search results as a tab-delimited file that a human can manually download, but the references within this "export" are limited in scope to their own dataset and isolated from others. This prevents more elaborate search and analysis of the data provided.
 
+One of the challenges of working with this data is the steep learning curve on what some of the references and identifiers mean. Without domain expertise or familiarity with the data, a novice is hard pressed to find use of the available data.
+
 [[conversion:links_via]] describes the conversion enhancement used to assert owl:sameAs links from the states named within the animal surveillance dataset to states named in DBPedia, GeoNames, and GovTrack.
 
 [[Aggregating subsets of converted datasets]] shows how to query for other datasets containing geonames:parentFeature.
