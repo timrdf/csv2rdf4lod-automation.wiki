@@ -24,6 +24,18 @@ Then turn on the "subset only" feature:
 
     bash-3.2$ export CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY="true"
 
-.sample.ttl
+When running the enhancement:
+
+    bash-3.2$ ./convert-animal-surveillance.sh
+
+Only the sample will be produced:
+
+    bash-3.2$ l automatic/a*
+    -rw-r--r--  1 lebot  staff      77646 Jan 28 08:27 **automatic/avian.txt.csv.e1.sample.ttl**
+    -rw-r--r--  1 lebot  staff        776 Jan 28 08:27 automatic/avian.txt.csv.raw.params.ttl
+    -rw-r--r--  1 lebot  staff      18904 Dec 16 17:33 automatic/avian.txt.csv.raw.void.ttl
+    -rw-r--r--  1 lebot  staff  158321259 Dec 16 17:33 automatic/avian.txt.csv.raw.ttl
+    -rw-r--r--  1 lebot  staff      44692 Dec 16 17:32 automatic/avian.txt.csv.raw.sample.ttl
+
 
 For a description of the difference among samples and examples, see [[Examples versus Samples]].
