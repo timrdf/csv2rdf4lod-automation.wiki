@@ -1,4 +1,12 @@
-When developing enhancement parameters, it is helpful to see the results as they are added. This iterative process can be sped up by only converting a portion of a large CSV. Since a sample subset is already created as part of the conversion, all that we need to do is turn off the "full" conversion using the `CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY` environment variable.
+When developing enhancement parameters, it is helpful to see the results as they are added. This iterative process can be sped up by only converting a portion of a large CSV. Since a sample subset is already created as part of the conversion, 
+
+    bash-3.2$ l automatic/a*
+    -rw-r--r--  1 lebot  staff      18904 Dec 16 17:33 automatic/avian.txt.csv.raw.void.ttl
+    -rw-r--r--  1 lebot  staff  158321259 Dec 16 17:33 automatic/avian.txt.csv.raw.ttl
+    -rw-r--r--  1 lebot  staff      44692 Dec 16 17:32 **automatic/avian.txt.csv.raw.sample.ttl**
+    -rw-r--r--  1 lebot  staff        776 Dec 16 17:31 automatic/avian.txt.csv.raw.params.ttl
+
+all that we need to do is turn off the "full" conversion using the `CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY` environment variable.
 
 First, check to see what its current value is:
 
