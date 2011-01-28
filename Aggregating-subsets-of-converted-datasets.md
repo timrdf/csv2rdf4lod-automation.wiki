@@ -1,17 +1,21 @@
-metadata loaded into <http://logd.tw.rpi.edu/vocab/Dataset>
+### Conversion metadata
 
-PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-SELECT distinct ?p
-WHERE {
-  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
-<http://logd.tw.rpi.edu/source/nitrd-gov/dataset/nsf_awards/version/2011-Jan-27> ?p ?o
-  }
-} order by ?p
+loaded into `CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH`
 
-PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-SELECT distinct ?p
-WHERE {
-  GRAPH <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/nsf_awards/version/2011-Jan-27>  {
-?s ?p ?o
-  }
-} order by ?p
+    <http://logd.tw.rpi.edu/vocab/Dataset>
+
+    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+    SELECT distinct ?p
+    WHERE {
+      GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
+    <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/nsf_awards/version/2011-Jan-27> ?p ?o
+      }
+    } order by ?p
+
+    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+    SELECT distinct ?p
+    WHERE {
+      GRAPH <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/nsf_awards/version/2011-Jan-27>  {
+        ?s ?p ?o
+      }
+    } order by ?p
