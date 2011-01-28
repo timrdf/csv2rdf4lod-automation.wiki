@@ -6,6 +6,6 @@ One of the challenges of working with their data in its original form is the ste
 
 Although the site maintainers are not focusing on developing a web API, we can help them by doing one better and exposing their data on the semantic web as RDF so that others may access it however they wish (in its original tab-delimited form, as an RDF dump file, via query to a SPARQL endpoint, or as dereferenceable [linked data](http://linkeddata.org/)).
 
-Besides the typical restructuring (normalization) of the tabular data, casting values to datatypes, and promoting values to URIs, the [[conversion:links_via]] enhancement is used to assert owl:sameAs links from the states named within the animal surveillance dataset to states named in DBPedia, GeoNames, and GovTrack.
+Besides the typical restructuring (normalization) of the tabular data, casting values to datatypes, and promoting values to URIs, the [[conversion:links_via]] enhancement is used to assert owl:sameAs links from the states named within the animal surveillance dataset to states named in DBPedia, GeoNames, and GovTrack. Because other datasets reference these same popular URIs, the RDF version of the animal surveillance dataset now connects to a wealth of other datasets.
 
 [[Aggregating subsets of converted datasets]] shows how to query for other datasets containing geonames:parentFeature.
