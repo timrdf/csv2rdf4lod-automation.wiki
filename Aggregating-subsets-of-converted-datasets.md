@@ -56,3 +56,20 @@ loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH` (e.g. <http://purl.
 ### Conversion Parameters
 
 loaded into `$CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH` (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>)
+
+    prefix geonames:   <http://www.geonames.org/ontology#>
+    prefix conversion: <http://purl.org/twc/vocab/conversion/>
+    
+    select ?dataset count(*) as ?count
+    where {
+      graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+        ?dataset conversion:conversion_process [
+          conversion:enhancement_identifier ?e;
+          conversion:enhance [ 
+            conversion:subproperty_of geonames:parentFeature
+          ]
+        ] 
+      }
+    }
+    group by ?dataset ?e
+    order by ?count
