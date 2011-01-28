@@ -22,6 +22,6 @@ loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH` (e.g. <http://logd.tw
 
 loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH` (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>)
 
-### Conversion parameters
+### Conversion Parameters
 
 loaded into `$CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH` (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>)
