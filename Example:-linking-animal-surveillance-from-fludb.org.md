@@ -4,7 +4,7 @@ Although the search user interface allows some filtering of data stored in an Or
 
 One of the challenges of working with their data in its original form is the steep learning curve for some of the references and identifiers given. Without domain expertise or familiarity with the data, a curious novice is hard pressed to find it useful.
 
-Although the site maintainers are not focusing on developing a web API, we can help them by doing one better and exposing their data on the semantic web as RDF so that others may access it however they wish (in its original tab-delimited form, as an RDF dump file, via query to a SPARQL endpoint, or as dereferenceable linked data).
+Although the site maintainers are not focusing on developing a web API, we can help them by doing one better and exposing their data on the semantic web as RDF so that others may access it however they wish (in its original tab-delimited form, as an RDF dump file, via query to a SPARQL endpoint, or as dereferenceable [linked data](http://linkeddata.org/)).
 
 Besides the typical restructuring (normalization) of the tabular data, casting values to datatypes, and promoting values to URIs, the [[conversion:links_via]] enhancement is used to assert owl:sameAs links from the states named within the animal surveillance dataset to states named in DBPedia, GeoNames, and GovTrack.
 
