@@ -2,7 +2,7 @@ The website [fludb.org](http://fludb.org) offers data about animal surveillance 
 
 Although the search user interface allows some filtering of data stored in an Oracle RDBMS, it does not allow for programmatic access. The site does offer search results as a tab-delimited file that a human can manually download, but the references within this "export" are limited in scope to their own dataset and isolated from others. This prevents more elaborate search and analysis of the data provided.
 
-One of the challenges of working with their data in its original form is the steep learning curve on what some of the references and identifiers mean. Without domain expertise or familiarity with the data, a novice is hard pressed to find use of the available data.
+One of the challenges of working with their data in its original form is the steep learning curve on what some of the references and identifiers mean. Without domain expertise or familiarity with the data, a curious novice is hard pressed to find use of the available data.
 
 Although the site maintainers are not focusing on developing a web API, we can help them by doing one better and exposing their data on the semantic web as RDF so that others may access it however they wish (in its original tab-delimited form, as an RDF dump file, via query in a SPARQL endpoint, or as dereferenceable linked data).
 
