@@ -57,7 +57,7 @@ loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH` (e.g. <http://purl.
 
 loaded into `$CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH` (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>)
 
-Datasets that promote their properties to geonames:parentFeature
+Datasets that promote their properties to [geonames](http://www.geonames.org/ontology/documentation.html):parentFeature:
     prefix geonames:   <http://www.geonames.org/ontology#>
     prefix conversion: <http://purl.org/twc/vocab/conversion/>
     
