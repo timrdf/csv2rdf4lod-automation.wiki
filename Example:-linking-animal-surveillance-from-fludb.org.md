@@ -1,4 +1,4 @@
-[http://www.fludb.org/brc/influenza_surveillanceRecord_search.do?method=ShowCleanSearch&decorator=influenza](http://www.fludb.org/brc/influenza_surveillanceRecord_search.do?method=ShowCleanSearch&decorator=influenza)
+The website fludb.org offers data about animal surveillance via [user's search interface](http://www.fludb.org/brc/influenza_surveillanceRecord_search.do?method=ShowCleanSearch&decorator=influenza)
 
 provides a user's search interface to an Oracle RDBMS, but it does not allow for programmatic access. Although they allow manual download of the data, the references are limited in scope to their own dataset. This prevents more elaborate search and analysis of the data provided.
 
