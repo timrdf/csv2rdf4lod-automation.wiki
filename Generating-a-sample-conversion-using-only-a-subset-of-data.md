@@ -31,7 +31,7 @@ When running the enhancement:
 Only the sample will be produced:
 
     bash-3.2$ l automatic/a*
-    -rw-r--r--  1 lebot  staff      77646 Jan 28 08:27 **automatic/avian.txt.csv.e1.sample.ttl**
+    -rw-r--r--  1 lebot  staff      77646 Jan 28 08:27 automatic/avian.txt.csv.e1.sample.ttl   <- Only the sample is created.
     -rw-r--r--  1 lebot  staff        776 Jan 28 08:27 automatic/avian.txt.csv.raw.params.ttl
     -rw-r--r--  1 lebot  staff      18904 Dec 16 17:33 automatic/avian.txt.csv.raw.void.ttl
     -rw-r--r--  1 lebot  staff  158321259 Dec 16 17:33 automatic/avian.txt.csv.raw.ttl
