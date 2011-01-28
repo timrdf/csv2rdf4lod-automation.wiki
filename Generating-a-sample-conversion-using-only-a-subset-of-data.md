@@ -45,3 +45,5 @@ As shown by `cr-vars.sh` above, only two samples are created by default. This ca
 
 
 For a description of the difference among samples and examples, see [[Examples versus Samples]].
+
+(NOTE: EXAMPLE here is misleading and should be changed to SAMPLE)
