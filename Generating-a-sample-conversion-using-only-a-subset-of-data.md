@@ -26,4 +26,4 @@ Then turn on the "subset only" feature:
 
 .sample.ttl
 
-TODO: example vs sample. one is explicitly annotated in the enhancement params, the other is just the first N rows. Is it being consistent? Look at java params, conversion: params, and env vars.
+For a description of the difference among samples and examples, see [[Examples versus Samples]].
