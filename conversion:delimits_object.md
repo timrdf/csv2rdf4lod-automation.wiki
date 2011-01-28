@@ -24,8 +24,10 @@
           conversion:range  rdfs:Literal;
        ];
 
+data:
 
-     @prefix environmental-reports-enviro-reports-and-indicators: <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/enviro-reports-and-indicators/version/2011-Jan-12/> .
+     @prefix environmental-reports-enviro-reports-and-indicators: 
+    <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/enviro-reports-and-indicators/version/2011-Jan-12/> .
      @prefix raw: <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/raw/> .
      @prefix e1:  <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/> .
      
@@ -35,7 +37,7 @@
        a environmental-reports_vocab:Report , foaf:Document ;
        <font color="#FF0000">raw</font>:environmental_indicator_scale <font color="#FF0000">"Municipality, County, State, Regional, Watershed"</font> ;
       
-     '''becomes'''
+'''becomes'''
  
     environmental-reports-enviro-reports-and-indicators:report_206 
        dcterms:identifier "report_206" ;
