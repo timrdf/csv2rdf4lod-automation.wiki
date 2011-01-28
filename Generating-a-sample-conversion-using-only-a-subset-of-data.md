@@ -11,11 +11,9 @@ First, check to see what its current value is:
     CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS                  (will default to: 2)
     CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY                  false
 
-How? 
+Then turn on the "subset only" feature:
 
-Set:
-
-    CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY="yes"
+    bash-3.2$ export CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY="true"
 
 .sample.ttl
 
