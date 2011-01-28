@@ -3,5 +3,7 @@ Where three of us grad student types helped two dozen federal government types g
 
 ### FLU ontology fludb.org finding by hierarchical geography
 
+[[Example: Linking animal surveillance from fludb.org]]
+
 ### EPA trying to index third party environmental reports. 
 
