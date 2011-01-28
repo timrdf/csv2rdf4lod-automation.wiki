@@ -1,4 +1,4 @@
-When developing enhancement parameters, it is helpful to see the results as they are added. This iterative process can be sped up by only converting a portion of a large CSV. Since a sample subset is already created as part of the conversion, 
+When developing enhancement parameters, it is helpful to see the results as they are added. This iterative process can be sped up by converting only a portion of a large CSV. Since a sample subset is already created as part of the conversion, 
 
     ~/Desktop/source/fludb-org/animal-surveillance/version/2010-Nov-30
     bash-3.2$ l automatic/a*
