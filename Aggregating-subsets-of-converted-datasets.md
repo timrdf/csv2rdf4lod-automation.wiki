@@ -1,8 +1,6 @@
 ### Conversion metadata
 
-loaded into `CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH`
-
-    <http://logd.tw.rpi.edu/vocab/Dataset>
+loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH` (e.g. <http://logd.tw.rpi.edu/vocab/Dataset>)
 
     PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
     SELECT distinct ?p
