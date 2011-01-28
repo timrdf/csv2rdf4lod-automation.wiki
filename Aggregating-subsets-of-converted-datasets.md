@@ -46,6 +46,10 @@ loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH` (e.g. <http://purl.
       filter(regex(str(?o),"^http://www.rdfabout.com/rdf/usgov*"))
     }
 
+<http://logd.tw.rpi.edu/query/logd-stat-num-outlinks-geonames.sparql>: `filter(regex(str(?o),"^http://sws.geonames.org*"))`
+
+<http://logd.tw.rpi.edu/query/logd-stat-num-outlinks-dbpedia.sparql>: `filter(regex(str(?o),"^http://dbpedia.org/resource*"))
+`
 
 
 
