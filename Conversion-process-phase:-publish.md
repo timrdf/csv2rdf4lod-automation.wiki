@@ -24,7 +24,7 @@ The following are the most frequently used:
 * `publish/bin/virtuoso-delete-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
 * `publish/bin/ln-to-www-root-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
 
-These are less used by still a primary focus:
+These are less used but still a primary focus:
 
 * `publish/bin/lod-materialize-nitrd-gov-federal_RD_budget_IT-2011-Jan-27-void.sh`
 * `publish/bin/lod-materialize-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
