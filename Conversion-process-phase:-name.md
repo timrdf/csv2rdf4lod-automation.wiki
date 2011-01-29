@@ -12,18 +12,20 @@ For all identifiers:
 
 * Use lower case
 * Replace spaces with underscores
+* Avoid acronyms; try to expand them
 
+Establishing identifiers for source, dataset, and version affects the naming of directories used to organize all of the aggregated data (see [[Directory Conventions]]), the [[Enhancement parameters]] given to the converter, the URI naming of the resulting RDF datasets, and the naming of instances within the RDF datasets. Therefor, **thought, care, and consideration** should be taken when establishing these identifiers.
 
 #### Step 1 of 3: Establish an identifier for the source
 
 
-conversion:source_identifier
+`conversion:source_identifier`
 
     * Reuse DNS name for the organization, ignoring all non-organization identifying fragments such as "www", "www2", etc.
 
 #### Step 2 of 3: Establish an identifier for the dataset
 
-conversion:dataset_identifier
+`conversion:dataset_identifier`
 
     * Reuse the source organization's identifier for the dataset whenever possible.
     * If none given, construct a clear descriptive name based on the web pages' descriptions of the dataset.
@@ -34,12 +36,9 @@ e.g. <http://www.uniprot.org/downloads> releases every four weeks.
 
 
 
-conversion:version_identifier
+`conversion:version_identifier`
 
-There are a lot of conversion:version_identifiers that look like 
-"2010-Dec-09" and dataset URIs that have "version/2010-Dec-09". What 
-does that date mean? Does it have to be a date? What methodology should a
- curator use to name the Version?
+There are a lot of conversion:version_identifiers that look like `2010-Dec-09` and dataset URIs that have `version/2010-Dec-09`. What does that date mean? Does it have to be a date? What methodology should a curator use to name the Version?
 
 
 
@@ -48,7 +47,7 @@ does that date mean? Does it have to be a date? What methodology should a
 * Finally, today's date (i.e., date of retrieval) can be used.
 * Optionally, a curator's tag could be used (e.g., we used "mashathon" during a mashathon)
 
-When using a date, use the form "2010-Dec-31" in "year-mon-day" form. This follows the "larger to smaller" convention of the URI decomposition. Also, "Dec" instead of "12" aids reading identifiers -- THEY ARE NOT INTENDED FOR PARSING, ONLY AS HUMAN AIDS. If date modeling is required, do so with appropriate RDF vocabularies and xsd:date formats elsewhere. 
+When using a date, use the form `2010-Dec-31` in "year-mon-day" form. This follows the "larger to smaller" convention of the URI decomposition. Also, "Dec" instead of "12" aids reading identifiers -- **THEY ARE NOT INTENDED FOR PARSING**, ONLY AS HUMAN AIDS. If date modeling is required, do so with appropriate RDF vocabularies and `xsd:date` formats elsewhere. 
 
 
 
@@ -57,10 +56,6 @@ This page aggregates and replaces:
 * <http://logd.tw.rpi.edu/node/4144>
 
 
-
-
-
-This design paradigm is used in [[Directory Conventions]]
 
 ### What's next?
 
