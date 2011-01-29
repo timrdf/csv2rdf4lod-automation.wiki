@@ -72,5 +72,5 @@ Alvaro is using this query http://logd.tw.rpi.edu/query/logd-data-list-latest-du
        }
       }
      }
-   }
-   ORDER BY DESC(?creationtime)
+    }
+    ORDER BY DESC(?creationtime)
