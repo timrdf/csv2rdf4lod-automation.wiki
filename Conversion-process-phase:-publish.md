@@ -29,7 +29,7 @@ These are less used but still a primary focus:
 * `publish/bin/lod-materialize-nitrd-gov-federal_RD_budget_IT-2011-Jan-27-void.sh`
 * `publish/bin/lod-materialize-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
 
-These haven't been used in a while:
+These haven't been used in a while (we use a Virtuoso endpoint):
 
 * `publish/bin/tdbloader-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
 * `publish/bin/joseki-config-anterior-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.ttl`
