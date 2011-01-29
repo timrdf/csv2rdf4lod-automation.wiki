@@ -10,7 +10,7 @@ Fortunately, csv2rdf4lod takes care of all of this.
 * [[DEPRECATING: conversion:dataset_version]]
 * [[DEPRECATING: conversion:domain_template]]
 * [[DEPRECATING: conversion:range_template]]
-* [[Enhancement Parameters Reference]]
+* [[Enhancement Parameters Reference]] - originated at RPI's original [data-gov wiki](http://data-gov.tw.rpi.edu/wiki/URI_design_for_RDF_conversion_of_CSV-based_data) and grew a bit too large. Github's mediawiki syntax interpreter isn't up to snuff, so it'll take a bit of remunging to get it into a nice reference again.
 * [[Enhancement pattern: dcterms:spatial and geonames:parentFeature]]
 * [[Enhancement pattern: dcterms:temporal]]
 * [[Enhancing a CSV that describes another CSV's headers]]
