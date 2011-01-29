@@ -13,21 +13,21 @@ For all identifiers:
 * Replace spaces with underscores
 
 
-#### Establish an identifier for the source
+#### Step 1 of 3: Establish an identifier for the source
 
 
 conversion:source_identifier
 
     * Reuse DNS name for the organization, ignoring all non-organization identifying fragments such as "www", "www2", etc.
 
-#### Establish an identifier for the dataset
+#### Step 2 of 3: Establish an identifier for the dataset
 
 conversion:dataset_identifier
 
     * Reuse the source organization's identifier for the dataset whenever possible.
     * If none given, construct a clear descriptive name based on the web pages' descriptions of the dataset.
 
-#### Establish an identifier for the version
+#### Step 3 of 3: Establish an identifier for the version
 
 e.g. <http://www.uniprot.org/downloads> releases every four weeks.
 
