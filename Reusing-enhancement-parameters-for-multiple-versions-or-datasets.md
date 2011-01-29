@@ -14,3 +14,5 @@ if not there, it looks for:
 
 
 (for the actual implementation, see `$CSV2RDF4LOD_HOME/bin/convert.sh`)
+
+See also [[Generating enhancement parameters]].
