@@ -2,7 +2,7 @@
 
 ### Authorship of enhancement parameters
 
-When the default enhancement parameters are created, the [environment variables](Controlling automation using CSV2RDF4LOD_ environment variables) `CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_MACHINE_URI` are used to capture information about the person responsible. This can then be used to acknowledge the person's effort and calculate the impact their data curation has on subsequent data products and demonstrations.
+When the default enhancement parameters are created, the [environment variables](Controlling automation using CSV2RDF4LOD_ environment variables) `CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_PERSON_URI` are used to capture information about the person responsible. This can then be used to acknowledge the person's effort and calculate the impact their data curation has on subsequent data products and demonstrations. The unix command `whoami` is also used to describe the creatorship.
 
     <http://tw.rpi.edu/instances/TimLebo> foaf:holdsAccount <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot> .
     <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>
