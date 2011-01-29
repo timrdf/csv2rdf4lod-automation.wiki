@@ -36,6 +36,18 @@ These haven't been used in a while (we use a Virtuoso endpoint):
 * `publish/bin/4store-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
 * `publish/bin/lod-materialize-apache-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
 
+#### Avoiding this dataset from being listed
+
+We've run into a few situations where some third parties are OK with us having the data and hosting it, but not having it listed in our data catalog (security through obscurity).
+
+To do avoid having the dataset listed in the metadata named graph, invoke:
+
+    mv publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl.DO_NOT_LIST
+
+Next time `$CSV2RDF4LOD_HOME/bin/convert-aggregate.sh` reproduces the VoID file, it will see that the `.DO_NOT_LIST` is present and will rename the new file to `.DO_NOT_LIST`.
+
+    mv publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl.DO_NOT_LIST publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl
+
 ### What's next?
 
 Use it!
