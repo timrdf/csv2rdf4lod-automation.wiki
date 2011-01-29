@@ -1,3 +1,9 @@
+### What's first?
+
+[[Generating enhancement parameters]]
+
+### Reusing
+
 (Paths are relative to the "conversion cockpit"; see [[Directory Conventions]])
 
 When attempting to convert `source/foo.csv`, `csv2rdf4lod-automation` looks for:
@@ -15,4 +21,3 @@ if not there, it looks for:
 
 (for the actual implementation, see `$CSV2RDF4LOD_HOME/bin/convert.sh`)
 
-See also [[Generating enhancement parameters]].
