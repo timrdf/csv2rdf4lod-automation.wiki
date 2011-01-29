@@ -11,6 +11,8 @@
 
 ### What's next?
 
+Use it!
+
 * Follow linked data
 * Grab a dump file off of the web
 * Query your SPARQL endpoint
