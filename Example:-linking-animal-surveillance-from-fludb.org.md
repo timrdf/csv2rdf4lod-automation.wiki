@@ -12,6 +12,8 @@ Besides the typical restructuring (normalization) of the tabular data, casting v
 
 http://logd.tw.rpi.edu/source/fludb-org/dataset/animal-surveillance/version/2011-Jan-28 identifies 675 surveillance events whose State/Province do not match the location field in the Strain Name.
 
+More than 235,000 geonames:parentFeatures relations within the existing datasets:
+
     prefix geonames:   <http://www.geonames.org/ontology#>
     prefix conversion: <http://purl.org/twc/vocab/conversion/>
     
