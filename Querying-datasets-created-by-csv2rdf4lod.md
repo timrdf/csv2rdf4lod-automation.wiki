@@ -39,7 +39,7 @@ bad sources:
 
 
 ### latest dump file
-Alvaro is using this query http://logd.tw.rpi.edu/query/logd-data-list-latest-dump-file-for-dataset.sql to obtain the latest dump for a dataset. However they appear only for some datasets (see http://logd.tw.rpi.edu/datasets)
+Alvaro is using this query <http://logd.tw.rpi.edu/query/logd-data-list-latest-dump-file-for-dataset.sql> to obtain the latest dump for a dataset. However they appear only for some datasets (see <http://logd.tw.rpi.edu/datasets>)
 
     PREFIX foaf:       <http://xmlns.com/foaf/0.1/>
     PREFIX dcterms:    <http://purl.org/dc/terms/>
