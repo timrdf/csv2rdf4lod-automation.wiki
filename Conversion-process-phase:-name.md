@@ -47,7 +47,7 @@ There are a lot of conversion:version_identifiers that look like `2010-Dec-09` a
 * Finally, today's date (i.e., date of retrieval) can be used.
 * Optionally, a curator's tag could be used (e.g., we used "mashathon" during a mashathon)
 
-When using a date, use the form `2010-Dec-31` in "year-mon-day" form. This follows the "larger to smaller" convention of the URI decomposition. Also, "Dec" instead of "12" aids reading identifiers -- **THEY ARE NOT INTENDED FOR PARSING**, ONLY AS HUMAN AIDS. If date modeling is required, do so with appropriate RDF vocabularies and `xsd:date` formats elsewhere. 
+When using a date, use the form `2010-Dec-31` in "year-mon-day" form. This follows the "larger to smaller" convention of the URI decomposition. Also, `Dec` instead of `12` avoids confusion for less technical folks and for those used to international conventions -- **THEY ARE NOT INTENDED FOR PARSING**, ONLY AS HUMAN AIDS. If date modeling is required, do so with appropriate RDF vocabularies and `xsd:date` formats elsewhere. 
 
 ### Historical note
 
