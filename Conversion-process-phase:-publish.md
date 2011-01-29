@@ -9,6 +9,10 @@
 * [[Conversion process phase: pull conversion trigger]]
 * [[Conversion process phase: tweak enhancement parameters]]
 
+### How do I publish my converted data?
+
+You might have already published it, depending on the state of the [CSV2RDF4LOD_ environment variables](Controlling automation using CSV2RDF4LOD_ environment variables) when you pulled the [conversion trigger](Conversion process phase: create conversion trigger).
+
 ### What's next?
 
 Use it!
