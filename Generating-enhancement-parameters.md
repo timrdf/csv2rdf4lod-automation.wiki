@@ -15,7 +15,8 @@ Returns the values in the first row of a CSV file -- one per line. Other rows ca
     
     
     
-    
+    bash-3.2$ 
+
 The headers are actually on the fourth row of this CSV:
 
     bash-3.2$ java edu.rpi.tw.data.csv.impl.CSVHeaders manual/FY99_Supp_CIC_R\&D_Budget_Cross_Cut.csv 4
