@@ -21,13 +21,13 @@ Establishing identifiers for source, dataset, and version affects the naming of 
 
 `conversion:source_identifier`
 
-    * Reuse DNS name for the organization, ignoring all non-organization identifying fragments such as "www", "www2", etc.
+* Reuse DNS name for the organization, ignoring all non-organization identifying fragments such as "www", "www2", etc.
 
 #### Step 2 of 3: Establish an identifier for the dataset
 
 `conversion:dataset_identifier`
 
-    * Reuse the source organization's identifier for the dataset whenever possible.
+* Reuse the source organization's identifier for the dataset whenever possible.
     * If none given, construct a clear descriptive name based on the web pages' descriptions of the dataset.
 
 #### Step 3 of 3: Establish an identifier for the version
