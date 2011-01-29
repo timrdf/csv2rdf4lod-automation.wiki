@@ -35,4 +35,4 @@ http://logd.tw.rpi.edu/source/fludb-org/dataset/animal-surveillance/version/2011
         ?region2 owl:sameAs ?link .
       }
       FILTER(?region != ?region2)
-    } ORDER BY DESC(?dataset)
+    }
