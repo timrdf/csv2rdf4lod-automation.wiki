@@ -29,6 +29,7 @@ The headers are actually on the fourth row of this CSV:
     Human Centered Systems
     Education, Training, & Human Resources
     TOTAL
+    bash-3.2$ 
 
 ### What's next?
 
