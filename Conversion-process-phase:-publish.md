@@ -10,3 +10,7 @@
 * [[Conversion process phase: tweak enhancement parameters]]
 
 ### What's next?
+
+* Follow linked data
+* Grab a dump file off of the web
+* Query your SPARQL endpoint
