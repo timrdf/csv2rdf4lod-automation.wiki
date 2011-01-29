@@ -2,7 +2,7 @@
 
 ### Authorship of enhancement parameters
 
-When the default enhancement parameters are created, the [environment variables](Controlling automation using CSV2RDF4LOD_ environment variables) `CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_MACHINE_URI` are used to capture information about the person responsible. This can then be used to acknowledge the person's effort.
+When the default enhancement parameters are created, the [environment variables](Controlling automation using CSV2RDF4LOD_ environment variables) `CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_MACHINE_URI` are used to capture information about the person responsible. This can then be used to acknowledge the person's effort and calculate the impact their data curation has on subsequent data products and demonstrations.
 
 ### Implementation
 
