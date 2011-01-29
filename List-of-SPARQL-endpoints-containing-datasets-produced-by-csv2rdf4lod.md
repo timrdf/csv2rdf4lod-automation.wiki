@@ -1,1 +1,1 @@
-http://logd.tw.rpi.edu/sparql
+* <http://logd.tw.rpi.edu/sparql>
