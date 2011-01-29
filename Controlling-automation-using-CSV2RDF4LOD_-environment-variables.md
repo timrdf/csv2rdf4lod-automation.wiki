@@ -8,7 +8,7 @@ You edit `source-me.sh`. documentation is in `setup.sh`
 
 Invoking `cr-vars.sh` will show all variables and either their current value or a comment about what the value will default:
 
-    bash-3.2$ cr-vars.sh  | awk '{print "    "$0}'
+    bash-3.2$ cr-vars.sh
     --
     CSV2RDF4LOD_HOME                                         /Users/timrdf/Desktop/csv2rdf4lod-automation
     CSV2RDF4LOD_BASE_URI                                     http://logd.tw.rpi.edu
