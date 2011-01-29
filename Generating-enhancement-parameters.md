@@ -1,4 +1,4 @@
-Enhancement parameters are automatically generated and placed in `manual/` when the initial raw conversion is performed. As described in [[Directory Conventions]], the purpose of the `manual/` directory is to hold all files that involved a human touch. Although the enhancement parameters are automatically generated, someone needs to tweak them by asserting more than just the `[ conversion:range todo:Literal; ]` that is provided by default.
+[[Enhancement parameters]] are automatically generated and placed in `manual/` when the initial raw conversion is performed. As described in [[Directory Conventions]], the purpose of the `manual/` directory is to hold all files that involved a human touch. Although the enhancement parameters are automatically generated, someone needs to tweak them by asserting more than just the `[ conversion:range todo:Literal; ]` that is provided by default.
 
 ### Implementation
 
