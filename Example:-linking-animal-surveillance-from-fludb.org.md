@@ -10,4 +10,4 @@ Besides the typical restructuring (normalization) of the tabular data, casting v
 
 [[Aggregating subsets of converted datasets]] shows how to query for other datasets containing geonames:parentFeature.
 
-http://logd.tw.rpi.edu/source/fludb-org/dataset/animal-surveillance/version/2011-Jan-28 identifies 675 surveillances whose State/Province do not match the location field in the Strain Name.
+http://logd.tw.rpi.edu/source/fludb-org/dataset/animal-surveillance/version/2011-Jan-28 identifies 675 surveillance events whose State/Province do not match the location field in the Strain Name.
