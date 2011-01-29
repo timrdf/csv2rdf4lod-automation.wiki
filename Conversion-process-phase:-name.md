@@ -14,7 +14,7 @@ For all identifiers:
 * Replace spaces with underscores
 * Avoid acronyms; try to expand them
 
-Establishing identifiers for source, dataset, and version affects the naming of directories used to organize all of the aggregated data (see [[Directory Conventions]]), the [[Enhancement parameters]] given to the converter, the URI naming of the resulting RDF datasets, and the naming of instances within the RDF datasets. Therefor, **thought, care, and consideration** should be taken when establishing these identifiers.
+Establishing identifiers for source, dataset, and version affects the naming of directories used to organize all of the aggregated data (see [[Directory Conventions]]), the [[Enhancement parameters]] given to the converter, the URI naming of the resulting RDF datasets, and the naming of instances within the RDF datasets. Therefore, **thought, care, and consideration** should be taken when establishing these identifiers.
 
 #### Step 1 of 3: Establish an identifier for the source
 
