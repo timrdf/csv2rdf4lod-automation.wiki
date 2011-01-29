@@ -96,3 +96,5 @@ Superproperties referenced:
       }
     }
     order by ?superproperty
+
+Queries using non-subsets of data are at [[Querying datasets created by csv2rdf4lod]].
