@@ -26,6 +26,7 @@ Here, `source` indicates a person, organization, or other agent providing you th
     Directory holding all datasets from this source will be:
     URI of source will become:
     The source identifier will be encoded in the conversion parameter: `conversion:source_identifier`
+    The web page describing the source identified will be:
 
 * Reuse DNS name for the organization, ignoring all non-organization identifying fragments such as "www", "www2", etc.
 
