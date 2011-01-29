@@ -40,7 +40,7 @@ These haven't been used in a while (we use a Virtuoso endpoint):
 
 We've run into a few situations where some third parties are OK with us having the data and hosting it, but not having it listed in our data catalog (*security through obscurity*).
 
-To prevent having the dataset's metadata included in metadata named graph (from which the dataset catalog is created), invoke:
+To prevent having the dataset's metadata included in the metadata named graph (from which the dataset catalog is created), invoke:
 
     mv publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl.DO_NOT_LIST
 
