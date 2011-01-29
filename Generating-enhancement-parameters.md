@@ -32,6 +32,45 @@ The headers are actually on the fourth row of this CSV:
 
 The script `$CSV2RDF4LOD_HOME/bin/util/header2params2.awk` can accept these headers and produce Turtle RDF file template for the enhancement parameters. `$CSV2RDF4LOD_HOME/bin/util/header2params2.awk` takes a handful of parameters for the source_identifier, dataset_identifier, etc. -- see the script for details.
 
+    ....
+    @prefix ov:         <http://open.vocab.org/terms/> .
+    @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
+    ....
+    
+    :dataset a void:Dataset;
+       conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+       conversion:source_identifier  "nitrd-gov";
+       conversion:dataset_identifier "federal_research_and_development_budget_for_networking_and_information_technology";
+       conversion:dataset_version    "2011-Jan-27";
+       conversion:conversion_process [
+          a conversion:RawConversionProcess;
+          conversion:enhancement_identifier "1";
+          conversion:subject_discriminator  "fy99_supp_cic_r&d_budget_cross_cut";
+          conversion:enhance [      
+             ov:csvRow 4;
+             a conversion:HeaderRow;
+          ];                        
+          conversion:enhance [
+             ov:csvCol         1;
+             ov:csvHeader     "Agency";
+             conversion:label "Agency";
+             conversion:comment "";
+             conversion:range  todo:Literal;
+          ];
+          conversion:enhance [
+             ov:csvCol         2;
+             ov:csvHeader     "";
+             conversion:label "";
+             conversion:comment "";
+             conversion:range  todo:Literal;
+          ];
+          conversion:enhance [
+             ov:csvCol         3;
+             ov:csvHeader     "High End Computing and Computation";
+             conversion:label "High End Computing and Computation";
+             conversion:comment "";
+             conversion:range  todo:Literal;
+          ];
 ### What's next?
 
 [[Reusing enhancement parameters for multiple versions or datasets]]
