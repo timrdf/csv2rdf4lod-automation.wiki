@@ -6,7 +6,60 @@ NOTE: the values in `setup.sh` DO NOT INFLUENCE the automation -- those in `sour
 
 You edit `source-me.sh`. documentation is in `setup.sh`
 
-`cr-vars.sh`
+Invoking `cr-vars.sh` will show all variables and either their current value or a comment about what the value will default:
+
+    bash-3.2$ cr-vars.sh  | awk '{print "    "$0}'
+    --
+    CSV2RDF4LOD_HOME                                         /Users/lebot/afrl/information_management/m4rker/domain_instances/tw-data-gov/csv2rdf4lod
+    CSV2RDF4LOD_BASE_URI                                     http://logd.tw.rpi.edu
+    CSV2RDF4LOD_BASE_URI_OVERRIDE                            (not required, $CSV2RDF4LOD_BASE_URI will be used.)
+    --
+    CSV2RDF4LOD_CONVERT_MACHINE_URI                          http://tw.rpi.edu/web/inside/machine/lebot_macbook#
+    CSV2RDF4LOD_CONVERT_PERSON_URI                           http://tw.rpi.edu/instances/TimLebo
+    --
+    CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS                  (will default to: 2)
+    CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY                  false
+    CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS                 ttl.tgz,nt
+    CSV2RDF4LOD_CONVERT_PROVENANCE_GRANULAR                  (will default to: false)
+    --
+    CSV2RDF4LOD_PUBLISH                                      (will default to: true)
+    CSV2RDF4LOD_PUBLISH_DELAY_UNTIL_ENHANCED                 true
+    CSV2RDF4LOD_PUBLISH_COMPRESS                             (will default to: false)
+    CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID                        (will not archive conversion metadata into versioned dataset.)
+    CSV2RDF4LOD_PUBLISH_OUR_DATASET_ID                       (will not archive conversion metadata into versioned dataset.)
+    CSV2RDF4LOD_PUBLISH_TTL                                  true
+    CSV2RDF4LOD_PUBLISH_TTL_LAYERS                           true
+    CSV2RDF4LOD_PUBLISH_NT                                   false
+    CSV2RDF4LOD_PUBLISH_RDFXML                               false
+    --
+    CSV2RDF4LOD_PUBLISH_SUBSET_VOID                          true
+    CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH              (will default to: auto)
+    CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS                        true
+    CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH            (will default to: auto)
+    CSV2RDF4LOD_PUBLISH_SUBSET_SAMPLES                       false
+    --
+    CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH        (will default to: auto)
+    --
+    CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION                  false
+    CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WWW_ROOT         (will default to: VVV/publish/lod-mat/)
+    CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WRITE_FREQUENCY  (will default to: 1,000,000)
+    CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_REPORT_FREQUENCY (will default to: 1,000)
+    CSV2RDF4LOD_CONCURRENCY                                  2
+    --
+    CSV2RDF4LOD_PUBLISH_TDB                                  false
+    CSV2RDF4LOD_PUBLISH_TDB_DIR                              (will default to: VVV/publish/tdb/)
+    CSV2RDF4LOD_PUBLISH_TDB_INDIV                            false
+    --
+    CSV2RDF4LOD_PUBLISH_4STORE                               false
+    CSV2RDF4LOD_PUBLISH_4STORE_KB                            (will default to: csv2rdf4lod -- leading to /var/lib/4store/csv2rdf4lod)
+    --
+    CSV2RDF4LOD_PUBLISH_VIRTUOSO                             (will default to: false)
+    --
+    CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT                      (will default to: none)
+    CSV2RDF4LOD_PUBLISH_SPARQL_RESULTS_DIRECTORY             (will default to: none)
+    --
+    see documentation for variables in:
+    /Users/timrdf/Desktop/csv2rdf4lod-automation/bin/setup.sh
 
 
 <http://code.google.com/p/data-gov-wiki/issues/detail?id=47>
