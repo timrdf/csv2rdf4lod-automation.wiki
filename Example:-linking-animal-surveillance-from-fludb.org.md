@@ -22,6 +22,8 @@ http://logd.tw.rpi.edu/source/fludb-org/dataset/animal-surveillance/version/2011
       }
     }
 
+The following query shows 61 datasets that link:
+
     PREFIX owl:        <http://www.w3.org/2002/07/owl#>
     PREFIX dct:        <http://purl.org/dc/terms/>
     PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
