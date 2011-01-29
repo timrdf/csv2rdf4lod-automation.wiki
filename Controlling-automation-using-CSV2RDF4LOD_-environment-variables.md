@@ -6,7 +6,7 @@ NOTE: the values in `setup.sh` DO NOT INFLUENCE the automation -- those in `sour
 
 You edit `source-me.sh`. documentation is in `setup.sh`
 
-Invoking `cr-vars.sh` will show all variables and either their current value or a comment about what the value will default:
+Invoking `cr-vars.sh` will show all variables and either their current value or a comment about what the value will default to:
 
     bash-3.2$ cr-vars.sh
     --
