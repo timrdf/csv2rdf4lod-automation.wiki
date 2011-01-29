@@ -2,7 +2,7 @@
 
 ### Authorship of enhancement parameters
 
-When the default enhancement parameters are created, `CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_MACHINE_URI` environment variables.
+When the default enhancement parameters are created, `CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_MACHINE_URI` [environment variables](Controlling automation using CSV2RDF4LOD_ environment variables).
 
 ### Implementation
 
