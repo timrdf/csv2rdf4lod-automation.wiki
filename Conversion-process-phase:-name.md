@@ -8,7 +8,7 @@
 ### How do I name?
 
 Consistent naming conventions makes working with our data easier.
-For all identifiers:
+For all identifiers, we highly recommend to:
 
 * Use lower case
 * Replace spaces with underscores
