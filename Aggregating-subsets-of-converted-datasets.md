@@ -97,4 +97,6 @@ Superproperties referenced:
     }
     order by ?superproperty
 
+TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
+
 Queries using non-subsets of data are at [[Querying datasets created by csv2rdf4lod]].
