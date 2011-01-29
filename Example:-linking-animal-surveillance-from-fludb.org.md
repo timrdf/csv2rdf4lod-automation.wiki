@@ -21,3 +21,18 @@ http://logd.tw.rpi.edu/source/fludb-org/dataset/animal-surveillance/version/2011
         ?some geonames:parentFeature ?link
       }
     }
+
+    PREFIX owl:        <http://www.w3.org/2002/07/owl#>
+    PREFIX dct:        <http://purl.org/dc/terms/>
+    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+    
+    SELECT distinct ?dataset ?link
+    WHERE {
+      GRAPH <http://logd.tw.rpi.edu/source/fludb-org/dataset/animal-surveillance/version/2010-Nov-30>  {
+        ?region owl:sameAs ?link .
+      }
+      GRAPH ?dataset  {
+        ?region2 owl:sameAs ?link .
+      }
+      FILTER(?region != ?region2)
+    } ORDER BY DESC(?dataset)
