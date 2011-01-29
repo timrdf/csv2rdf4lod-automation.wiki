@@ -48,6 +48,8 @@ Next time `$CSV2RDF4LOD_HOME/bin/convert-aggregate.sh` reproduces the VoID file,
 
 This works because `$CSV2RDF4LOD_HOME/bin/cr-publish-void-to-endpoint.sh` looks for files `*/version/*/publish -name "*void.ttl"`.
 
+To let the *metadata flow*, just move it back:
+
     mv publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl.DO_NOT_LIST publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl
 
 ### What's next?
