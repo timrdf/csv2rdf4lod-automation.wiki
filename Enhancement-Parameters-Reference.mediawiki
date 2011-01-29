@@ -1,3 +1,5 @@
+[[Enhancement parameters]]
+
 == Essential parameters ==
 
 The four essential parameters are used to establish the namespace for the entities named during conversion. All four are required even for the most basic conversion. For a discussion of the "3-part" naming scheme used, see [[csv2rdf4lod's 3 Part Paradigm for Naming Datasets: source, dataset, and version]].
