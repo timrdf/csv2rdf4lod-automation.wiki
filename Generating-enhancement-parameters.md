@@ -2,7 +2,29 @@ Enhancement parameters are generated automatically when running the initial raw 
 
 ### Implementation
 
-    java edu.rpi.tw.data.csv.impl.CSVHeaders
+    java edu.rpi.tw.data.csv.impl.CSVHeaders returns the value
+
+    bash-3.2$ java edu.rpi.tw.data.csv.impl.CSVHeaders manual/FY99_Supp_CIC_R\&D_Budget_Cross_Cut.csv
+    Reference:
+    FY 1999 Supplement to the President's Budget
+    
+    
+    
+    
+    
+    
+    
+    
+    bash-3.2$ java edu.rpi.tw.data.csv.impl.CSVHeaders manual/FY99_Supp_CIC_R\&D_Budget_Cross_Cut.csv 4
+    Agency
+    
+    High End Computing and Computation
+    Large Scale Networking
+    
+    High Confidence Systems
+    Human Centered Systems
+    Education, Training, & Human Resources
+    TOTAL
 
 ### What's next?
 
