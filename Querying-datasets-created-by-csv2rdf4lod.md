@@ -41,12 +41,12 @@ bad sources:
 ### latest dump file
 Alvaro is using this query http://logd.tw.rpi.edu/query/logd-data-list-latest-dump-file-for-dataset.sql to obtain the latest dump for a dataset. However they appear only for some datasets (see http://logd.tw.rpi.edu/datasets)
 
-   PREFIX foaf:       <http://xmlns.com/foaf/0.1/>
-   PREFIX dcterms:    <http://purl.org/dc/terms/>
-   prefix conversion: <http://purl.org/twc/vocab/conversion/>
+    PREFIX foaf:       <http://xmlns.com/foaf/0.1/>
+    PREFIX dcterms:    <http://purl.org/dc/terms/>
+    prefix conversion: <http://purl.org/twc/vocab/conversion/>
 
-   SELECT distinct ?dataset ?dump_file
-   WHERE {
+    SELECT distinct ?dataset ?dump_file
+    WHERE {
   
      graph <http://logd.tw.rpi.edu/vocab/Dataset> {
            ?dataset
