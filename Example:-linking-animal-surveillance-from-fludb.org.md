@@ -38,3 +38,22 @@ The following query shows 61 datasets that link:
       }
       FILTER(?region != ?region2)
     }
+
+Determining 6 unique geographic parent features through 10 datasets:
+
+    PREFIX geonames:   <http://www.geonames.org/ontology#>
+    PREFIX owl:        <http://www.w3.org/2002/07/owl#>
+    PREFIX dct:        <http://purl.org/dc/terms/>
+    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+    
+    SELECT distinct(?parent)
+    WHERE {
+      GRAPH <http://logd.tw.rpi.edu/source/fludb-org/dataset/animal-surveillance/version/2010-Nov-30>  {
+        ?region owl:sameAs ?link .
+      }
+      GRAPH ?dataset  {
+        ?region2 owl:sameAs ?link;
+                 geonames:parentFeature ?parent .
+      }
+      FILTER(?region != ?region2)
+    }
