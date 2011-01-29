@@ -6,36 +6,34 @@ Have csv2rdf4lod [installed](Installing csv2rdf4lod automation)!
 
 ### How do I name?
 
-#### Establish an identifier for the source
-
-#### Establish an identifier for the dataset
-
-#### Establish an identifier for the version
-
-e.g. <http://www.uniprot.org/downloads> releases every four weeks.
-
-http://logd.tw.rpi.edu/lab/faq/what_conventions_should_we_use_when_choosing_conversionsource_identifier_conversiondataset_identifier_and_conversionversion_identifier
-
-Consistent naming conventions makes working with our data easier.<br>
+Consistent naming conventions makes working with our data easier.
 For all identifiers:
 
-    * Use lower case
-    * Replace spaces with underscores
+* Use lower case
+* Replace spaces with underscores
+
+
+#### Establish an identifier for the source
+
 
 conversion:source_identifier
 
     * Reuse DNS name for the organization, ignoring all non-organization identifying fragments such as "www", "www2", etc.
+
+#### Establish an identifier for the dataset
 
 conversion:dataset_identifier
 
     * Reuse the source organization's identifier for the dataset whenever possible.
     * If none given, construct a clear descriptive name based on the web pages' descriptions of the dataset.
 
+#### Establish an identifier for the version
+
+e.g. <http://www.uniprot.org/downloads> releases every four weeks.
+
+
+
 conversion:version_identifier
-
-    * see http://logd.tw.rpi.edu/node/4144
-
-
 
 There are a lot of conversion:version_identifiers that look like 
 "2010-Dec-09" and dataset URIs that have "version/2010-Dec-09". What 
@@ -44,12 +42,22 @@ does that date mean? Does it have to be a date? What methodology should a
 
 
 
-    * It is highly recommended to REUSE the source organization's name for the version.
-    * Next, the Last Modified date as reported by the URLs should be used
-    * Finally, today's date (i.e., date of retrieval) can be used.
-    * Optionally, a curator's tag could be used (e.g., we used "mashathon" during a mashathon)
+* It is highly recommended to REUSE the source organization's name for the version.
+* Next, the Last Modified date as reported by the URLs should be used
+* Finally, today's date (i.e., date of retrieval) can be used.
+* Optionally, a curator's tag could be used (e.g., we used "mashathon" during a mashathon)
 
 When using a date, use the form "2010-Dec-31" in "year-mon-day" form. This follows the "larger to smaller" convention of the URI decomposition. Also, "Dec" instead of "12" aids reading identifiers -- THEY ARE NOT INTENDED FOR PARSING, ONLY AS HUMAN AIDS. If date modeling is required, do so with appropriate RDF vocabularies and xsd:date formats elsewhere. 
+
+
+
+This page aggregates and replaces:
+* <http://logd.tw.rpi.edu/lab/faq/what_conventions_should_we_use_when_choosing_conversionsource_identifier_conversiondataset_identifier_and_conversionversion_identifier>
+* <http://logd.tw.rpi.edu/node/4144>
+
+
+
+
 
 This design paradigm is used in [[Directory Conventions]]
 
