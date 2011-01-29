@@ -22,7 +22,7 @@ http://logd.tw.rpi.edu/source/fludb-org/dataset/animal-surveillance/version/2011
       }
     }
 
-The following query shows 61 datasets that link:
+The following query shows 61 datasets that reference the states within the animal surveillance dataset:
 
     PREFIX owl:        <http://www.w3.org/2002/07/owl#>
     PREFIX dct:        <http://purl.org/dc/terms/>
