@@ -30,6 +30,8 @@ The headers are actually on the fourth row of this CSV:
     Education, Training, & Human Resources
     TOTAL
 
+The script `$CSV2RDF4LOD_HOME/bin/util/header2params2.awk` can accept these headers and produce Turtle RDF file template for the enhancement parameters. `$CSV2RDF4LOD_HOME/bin/util/header2params2.awk` takes a handful of parameters for the source_identifier, dataset_identifier, etc. -- see the script for details.
+
 ### What's next?
 
 [[Reusing enhancement parameters for multiple versions or datasets]]
