@@ -4,13 +4,13 @@
 
 When the default enhancement parameters are created, the [environment variables](Controlling automation using CSV2RDF4LOD_ environment variables) `CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_MACHINE_URI` are used to capture information about the person responsible. This can then be used to acknowledge the person's effort and calculate the impact their data curation has on subsequent data products and demonstrations.
 
-<http://tw.rpi.edu/instances/TimLebo> foaf:holdsAccount <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot> .
-<http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>
-   a foaf:OnlineAccount;
-   foaf:accountName "lebot";
-   sioc:account_of <http://tw.rpi.edu/instances/TimLebo>;
-.
-
+ <http://tw.rpi.edu/instances/TimLebo> foaf:holdsAccount <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot> .
+ <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>
+    a foaf:OnlineAccount;
+    foaf:accountName "lebot";
+    sioc:account_of <http://tw.rpi.edu/instances/TimLebo>;
+ .
+ 
     :dataset a void:Dataset;
        conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
        conversion:source_identifier  "nitrd-gov";
