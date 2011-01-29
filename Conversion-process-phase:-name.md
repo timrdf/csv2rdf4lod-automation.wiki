@@ -6,11 +6,11 @@ Have csv2rdf4lod [installed](Installing csv2rdf4lod automation)!
 
 ### How do I name?
 
-#### source
+#### Establish an identifier for the source
 
-#### dataset
+#### Establish an identifier for the dataset
 
-#### version
+#### Establish an identifier for the version
 
 e.g. <http://www.uniprot.org/downloads> releases every four weeks.
 
