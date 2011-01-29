@@ -2,6 +2,8 @@ Enhancement parameters are generated automatically when running the initial raw 
 
 ### Implementation
 
+NOTE: These implementation details are not necessary to use csv2rdf4lod-automation to convert data; they are provided here for informational purposes only.
+
     java edu.rpi.tw.data.csv.impl.CSVHeaders <file> [headerLineNumber]
 
 Returns the values in the first row of a CSV file -- one per line. Other rows can be returned by indicating a row number.
