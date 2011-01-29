@@ -13,6 +13,27 @@
 
 You might have already published it, depending on the state of the [CSV2RDF4LOD_ environment variables](Controlling automation using CSV2RDF4LOD_ environment variables) when you pulled the [conversion trigger](Conversion process phase: create conversion trigger).
 
+Invoking `publish/bin/publish.sh` will perform the aggregation and publishing according to the current values of the [CSV2RDF4LOD_ environment variables](Controlling automation using CSV2RDF4LOD_ environment variables). Invoking the other scripts will bypass the state of the environment variables:
+
+The following are the most frequently used:
+
+* publish/bin/publish.sh
+* publish/bin/virtuoso-load-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh
+* publish/bin/virtuoso-delete-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh
+* publish/bin/ln-to-www-root-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh
+
+These are less used by still a primary focus:
+
+* publish/bin/lod-materialize-nitrd-gov-federal_RD_budget_IT-2011-Jan-27-void.sh
+* publish/bin/lod-materialize-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh
+
+These haven't been used in a while:
+
+* publish/bin/tdbloader-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh
+* publish/bin/joseki-config-anterior-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.ttl
+* publish/bin/4store-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh
+* publish/bin/lod-materialize-apache-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh
+
 ### What's next?
 
 Use it!
