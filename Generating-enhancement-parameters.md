@@ -1,5 +1,9 @@
 [[Enhancement parameters]] are automatically generated and placed in `manual/` when the initial raw conversion is performed. As described in [[Directory Conventions]], the purpose of the `manual/` directory is to hold all files that involved a human's touch. Although the enhancement parameters are automatically generated, someone needs to tweak them by asserting more than just the default `[ conversion:range todo:Literal; ]`.
 
+### Authorship of enhancement parameters
+
+When the default enhancement parameters are created, `CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_MACHINE_URI` environment variables.
+
 ### Implementation
 
 NOTE: These implementation details are not necessary to use csv2rdf4lod-automation to convert data; they are provided here for informational purposes only.
