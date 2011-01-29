@@ -18,7 +18,7 @@ Establishing identifiers for *source, dataset, and version* affects the naming o
 
 #### Step 1 of 3: Establish an identifier for the source
 
-Here, `source` indicates a person, organization, or other agent providing you the data that you want to convert. The intent here is a living or social entity and not something rote like a web service. If you grabbed the [White House visitors list](http://www.whitehouse.gov/briefing-room/disclosures/visitor-records), identify your source as `whitehouse-gov`. If you got the data from a new acquaintance, identify them as the source using `hotmail-com-joey`. 
+Here, `source` indicates a person, organization, or other agent providing you the data that you want to convert. The intent here is a living or social entity and not something rote like a web service. If you grabbed the [White House visitors list](http://www.whitehouse.gov/briefing-room/disclosures/visitor-records), identify your source as `whitehouse-gov`. If you got the data from a new acquaintance, identify them as the source using something like `hotmail-com-joey`. 
 
 `conversion:source_identifier`
 
