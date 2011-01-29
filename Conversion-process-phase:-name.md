@@ -28,7 +28,7 @@ Establishing identifiers for source, dataset, and version affects the naming of 
 `conversion:dataset_identifier`
 
 * Reuse the source organization's identifier for the dataset whenever possible.
-    * If none given, construct a clear descriptive name based on the web pages' descriptions of the dataset.
+* If none given, construct a clear descriptive name based on the web pages' descriptions of the dataset.
 
 #### Step 3 of 3: Establish an identifier for the version
 
