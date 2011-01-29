@@ -3,3 +3,7 @@ Enhancement parameters are generated automatically when running the initial raw 
 ### Implementation
 
     java edu.rpi.tw.data.csv.impl.CSVHeaders
+
+### What's next?
+
+[[Reusing enhancement parameters for multiple versions or datasets]]
