@@ -15,7 +15,7 @@ You might have already published it, depending on the state of the [CSV2RDF4LOD_
 
 Invoking `publish/bin/publish.sh` will perform the aggregation and publishing according to the current values of the [CSV2RDF4LOD_ environment variables](Controlling automation using CSV2RDF4LOD_ environment variables). 
 
-Invoking the other scripts will bypass the state of the environment variables and **just do it**.
+Invoking the other scripts will bypass the state of the environment variables and **just do it**. The naming of the scripts follows the pattern `action`-`source`-`dataset`-`version`.sh.
 
 The following are the most frequently used:
 
