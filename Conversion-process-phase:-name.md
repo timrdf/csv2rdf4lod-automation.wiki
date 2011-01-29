@@ -16,6 +16,9 @@ For all identifiers, we highly recommend that you:
 
 Establishing identifiers for *source, dataset, and version* affects the naming of directories used to organize all of the aggregated data (see [[Directory Conventions]]), the [[Enhancement parameters]] given to the converter, the URI naming of the resulting RDF datasets, and the URI naming of instances within the RDF datasets. Therefore, **thought, care, and consideration** should be taken when establishing these identifiers. Keep in mind that any single URI created could end up in someone else's hands in isolation and it is incredibly useful to humans if they have a good guess as to what it is *before* dereferencing it and starting to crawl it as linked data.
 
+
+#### Step 0 of 3: Establish your base URI
+
 #### Step 1 of 3: Establish an identifier for the source
 
 Here, `source` indicates a person, organization, or other agent providing you the data that you want to convert. The intent here is a living or social entity and not something rote like a web service or external hard drive. If you grabbed the [White House visitors list](http://www.whitehouse.gov/briefing-room/disclosures/visitor-records), identify your source as `whitehouse-gov`. If you got the data from a new acquaintance, identify them as the source using something like `hotmail-com-joey`. If you've got an inside scoop and someone from the White House handed you next week's visitors list on a thumb drive, identify them as the source using something like `whitehouse-gov-potus`. Make like an investigative reporter and **mind your source**.
