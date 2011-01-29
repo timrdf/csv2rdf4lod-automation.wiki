@@ -10,7 +10,7 @@ Invoking `cr-vars.sh` will show all variables and either their current value or 
 
     bash-3.2$ cr-vars.sh  | awk '{print "    "$0}'
     --
-    CSV2RDF4LOD_HOME                                         /Users/lebot/afrl/information_management/m4rker/domain_instances/tw-data-gov/csv2rdf4lod
+    CSV2RDF4LOD_HOME                                         /Users/timrdf/Desktop/csv2rdf4lod-automation
     CSV2RDF4LOD_BASE_URI                                     http://logd.tw.rpi.edu
     CSV2RDF4LOD_BASE_URI_OVERRIDE                            (not required, $CSV2RDF4LOD_BASE_URI will be used.)
     --
