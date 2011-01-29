@@ -2,7 +2,9 @@ Enhancement parameters are generated automatically when running the initial raw 
 
 ### Implementation
 
-    java edu.rpi.tw.data.csv.impl.CSVHeaders returns the value
+    java edu.rpi.tw.data.csv.impl.CSVHeaders <file> [headerLineNumber]
+
+Returns the values in the first row of a CSV file -- one per line. Other rows can returned by indicating a row number.
 
     bash-3.2$ java edu.rpi.tw.data.csv.impl.CSVHeaders manual/FY99_Supp_CIC_R\&D_Budget_Cross_Cut.csv
     Reference:
@@ -14,7 +16,8 @@ Enhancement parameters are generated automatically when running the initial raw 
     
     
     
-    
+The headers are actually on the fourth row of this CSV:
+
     bash-3.2$ java edu.rpi.tw.data.csv.impl.CSVHeaders manual/FY99_Supp_CIC_R\&D_Budget_Cross_Cut.csv 4
     Agency
     
