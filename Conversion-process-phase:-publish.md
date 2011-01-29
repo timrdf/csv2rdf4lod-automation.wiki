@@ -46,6 +46,8 @@ To prevent having the dataset's metadata included in the metadata named graph (f
 
 Next time `$CSV2RDF4LOD_HOME/bin/convert-aggregate.sh` reproduces the VoID file, it will see that the `.DO_NOT_LIST` is present and will rename the new file to `.DO_NOT_LIST`.
 
+This works because `$CSV2RDF4LOD_HOME/bin/cr-publish-void-to-endpoint.sh` looks for files `*/version/*/publish -name "*void.ttl"`.
+
     mv publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl.DO_NOT_LIST publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl
 
 ### What's next?
