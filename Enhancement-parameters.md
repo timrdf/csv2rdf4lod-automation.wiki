@@ -11,7 +11,7 @@ Fortunately, csv2rdf4lod takes care of all of this.
 * [[Generating enhancement parameters]]
 * [[Suggested ordering of predicates on a conversion:Enhancement]]
 * Detailed level:
- * [[conversion:delimits_object]]
+    * [[conversion:delimits_object]]
 ** [[conversion:interpret]]
 ** [[conversion:links_via]]
 ** [[conversion:subproperty_of]]
