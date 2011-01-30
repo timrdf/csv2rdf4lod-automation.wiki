@@ -14,6 +14,7 @@ Fortunately, csv2rdf4lod takes care of all of this.
 ** [[conversion:delimits_object]]
 ** [[conversion:interpret]]
 ** [[conversion:links_via]]
+** [[conversion:subproperty_of]]
 ** [[DEPRECATING: conversion:dataset_version]]
 ** [[DEPRECATING: conversion:domain_template]]
 ** [[DEPRECATING: conversion:range_template]]
