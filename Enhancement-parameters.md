@@ -18,7 +18,6 @@ Fortunately, csv2rdf4lod takes care of all of this.
     * [[DEPRECATING: conversion:dataset_version]]
     * [[DEPRECATING: conversion:domain_template]]
     * [[DEPRECATING: conversion:range_template]]
-
 * Intermediate level:
     * [[Codebook enhancements]]
     * [[Using template variables to construct new values]]
