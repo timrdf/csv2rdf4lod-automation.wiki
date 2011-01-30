@@ -30,7 +30,7 @@ Here, `source` indicates a person, organization, or other agent providing you th
 
 * Reuse DNS name for the organization, ignoring all non-organization identifying fragments such as "www", "www2", etc.
 
-(Note that this perspective of `source` does not align with [dcterms:source](http://dublincore.org/documents/dcmi-terms/#terms-source) because our dataset is not *derived from* the source that we are citing. Dublin Core's [dcterms:publisher](http://dublincore.org/documents/dcmi-terms/#terms-publisher) is closer to what we are referencing, though our `source` may be an intermediary that was not the original publisher.)
+(Note that this perspective of `source` does not align with [dcterms:source](http://dublincore.org/documents/dcmi-terms/#terms-source) because our dataset is not *derived from* the source that we are citing. Dublin Core's [dcterms:publisher](http://dublincore.org/documents/dcmi-terms/#terms-publisher) is closer to what we are referencing, though our `source` may be an intermediary that was not the original publisher -- as is the case in *hand-me down* data sharing.)
 
 #### Step 2 of 3: Establish an identifier for the dataset
 
