@@ -7,3 +7,5 @@
                 -o : the URL parameter value(s) to request.
         default -o : sparql xml
         default -q : *.sparql *.rq
+
+Generalized to handle LOGD's SparqlProxy and DBpedia (they use different att-vars to control output).
