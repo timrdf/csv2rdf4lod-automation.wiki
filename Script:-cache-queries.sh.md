@@ -1,0 +1,7 @@
+    usage: cache-queries.sh <endpoint> [-p {output,format}] [-o {sparql,gvds,xml,exhibit,csv}+] [-q a.sparql b.sparql ...]*
+        execute SPARQL queries against an endpoint requesting the given output formats
+                -p : the URL parameter name used to request a different output/format.
+        default -p : output
+                -o : the URL parameter value(s) to request.
+        default -o : sparql xml
+        default -q : *.sparql *.rq
