@@ -72,3 +72,10 @@ row/col fragment provenance
 * custom PML rendering showing source government spreadsheet and row/col value came from (before multiplication)
 * http://www.rpi.edu/~lebot/us-uk/Behind-the-Data-Earning-Trust-with-Provenance-12-aug-2010.pdf
 * http://www.rpi.edu/~lebot/us-uk/us-uk.html
+
+
+
+Thanks to Alvaro for helping with the .htaccess from rpi.edu/~lebot:
+
+    RewriteEngine on
+    RewriteRule csv2rdf4lod.tgz https://github.com/timrdf/csv2rdf4lod-automation/tarball/master [R=301,L]
