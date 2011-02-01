@@ -79,3 +79,11 @@ Thanks to Alvaro for helping with the .htaccess from rpi.edu/~lebot:
 
     RewriteEngine on
     RewriteRule csv2rdf4lod.tgz https://github.com/timrdf/csv2rdf4lod-automation/tarball/master [R=301,L]
+
+### URI construction for datasets with multiple (tabular) components.
+
+Why was the table tucked between `dataset/` and `version/`? 
+
+* The individual tables are also more of a part of the dataset than a part of the version.
+* We assume that the tables (i.e., the individual csv files) will persist across multiple versions. 
+* This design was guided by logical organization and NOT physical organization of the data.
