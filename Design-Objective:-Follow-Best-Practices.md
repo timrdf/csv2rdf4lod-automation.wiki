@@ -2,3 +2,4 @@
 * [http://www.w3.org/2001/tag/doc/httpRange-14/2007-05-31/HttpRange-14](http://www.w3.org/2001/tag/doc/httpRange-14/2007-05-31/HttpRange-14)
 * [http://www4.wiwiss.fu-berlin.de/bizer/pub/LinkedDataTutorial/20070727/](http://www4.wiwiss.fu-berlin.de/bizer/pub/LinkedDataTutorial/20070727/)
 * [http://ontologydesignpatterns.org/wiki/Main_Page](http://ontologydesignpatterns.org/wiki/Main_Page)
+* <http://www.opendatacookbook.net/>
