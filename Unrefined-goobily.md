@@ -40,7 +40,7 @@ While [http://logd.tw.rpi.edu/How_to_use_csv2rdf4lod_to_convert_CSV_to_RDF conve
 
 [[File:Third-party third-party third-party.png|1000px]]
 
-== Types of captured provenance ==
+### Types of captured provenance
 
 header crawl
 * do-craw.sh
