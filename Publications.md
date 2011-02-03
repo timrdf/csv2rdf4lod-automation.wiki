@@ -2,7 +2,7 @@ Publications and [[Presentations]]
 
 ### FLU
 
-accepted
+* Poster accepted to [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/TBI/overview).
 
 ### ISWC 2010 challenge
 
