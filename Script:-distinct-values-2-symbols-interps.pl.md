@@ -1,6 +1,6 @@
 Distinct-values-2-symbol-interps.pl queries a [[SPARQL]] endpoint for all distinct values of a predicate within a certain named graph and creates a fragment of the enhancement parameters needed to use [[csv2rdf4lod]]'s [[URI_design_for_RDF_conversion_of_CSV-based_data#Codebook_Resource_Promotion_parameter| codebook enhancement]].
 
- $ distinct-values-2-symbol-interps.pl \
+    $ distinct-values-2-symbol-interps.pl \
      --endpoint  http://localhost:2020/sparql \
      --graph     http://tw2.tw.rpi.edu/source/cordad-at-rpi-edu/dataset/eia/version/2010-Jul-14 \
      --predicate http://tw2.tw.rpi.edu/source/cordad-at-rpi-edu/dataset/eia/vocab/enhancement/1/primemover
