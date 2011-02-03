@@ -5,4 +5,4 @@ The default interpretation is **row-based**, where a URI is minted from each row
 The default interpretation just described creates **binary relations** from the row to the cell value, but some tabular structures are used to express **n-ary** relations where **n** is more than two. To interpret these correctly, we can switch from a **row-based** interpretation to a **cell-based** interpretation. To summarize:
 
     Row-based interpretation: table is expressing binary relations
-    Cell-based interpretation: table is expressing n-ary relations
+    Cell-based interpretation: table is expressing n-ary relations (n bigger than two)
