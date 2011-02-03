@@ -3,3 +3,4 @@
 * [http://www4.wiwiss.fu-berlin.de/bizer/pub/LinkedDataTutorial/20070727/](http://www4.wiwiss.fu-berlin.de/bizer/pub/LinkedDataTutorial/20070727/)
 * [http://ontologydesignpatterns.org/wiki/Main_Page](http://ontologydesignpatterns.org/wiki/Main_Page)
 * <http://www.opendatacookbook.net/>
+* <http://opendatamanual.org/>  sponsored by the open knowledge foundation.
