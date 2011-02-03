@@ -8,7 +8,7 @@
 
 Once we've [[Conversion process phase: name]]d a dataset version and have its [[conversion cockpit]] directory, we can hop in and set up shop:
 
-(this is described in [[Directory Conventions]])
+(this is described in [[Directory Conventions]] - need to reconcile...)
 
 * `source/`
 * `manual/`
