@@ -30,7 +30,7 @@ Fortunately, csv2rdf4lod takes care of all of this.
     * [[Enhancement pattern: dcterms:spatial and geonames:parentFeature]]
     * [[Enhancement pattern: dcterms:temporal]]
     * [[Enhancing a CSV that describes another CSV's headers]]
+    * [[Cell based conversion]]
 
 [[Reusing enhancement parameters for multiple versions or datasets]]
 
-[[Cell based conversion]]
