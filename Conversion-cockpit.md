@@ -12,3 +12,11 @@ They also contain the script that could be considered the **conversion trigger**
 * `convert-*.sh`
 
 The `bin/publish/*.sh` scripts should be run from conversion cockpit directories.
+
+Conversion cockpit directories are situated within the `source/`, `dataset/`, `version/` hierarchy that corresponds to how datasets are named. For more information, see [[conversion process phase: name]]. Example conversion cockpit directories include:
+
+    /source/epa-gov/dataset/air-quality-system/version/2011-Jan-31/
+    /Users/timrdf/Desktop/source/epa-gov/dataset/air-quality-system/version/2011-Jan-31/
+    
+    /source/census-gov/dataset/census-2011/version/2011-Jan-31/
+    /Users/timrdf/Desktop/source/census-gov/dataset/census-2011/version/2011-Jan-31/
