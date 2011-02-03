@@ -6,3 +6,5 @@ The default interpretation just described creates **binary relations** from the 
 
     Row-based interpretation: table is expressing binary relations
     Cell-based interpretation: table is expressing n-ary relations (n bigger than two)
+
+(Note, this topic was previously discussed at <http://data-gov.tw.rpi.edu/wiki/Row-based_vs_Cell-based_csv2rdf4lod_conversions>.)
