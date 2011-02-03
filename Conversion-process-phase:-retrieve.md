@@ -4,6 +4,15 @@
 
 [[Conversion process phase: name]]
 
+### How do I retrieve data?
+
+Once we've [[Conversion process phase: name]]d a dataset version and have its [[conversion cockpit]] directory, we can hop in and set up shop:
+
+* `source/`
+* `manual/`
+* `automatic/`
+* `publish/`
+
 
 
 ### What's next?
