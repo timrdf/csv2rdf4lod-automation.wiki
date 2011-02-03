@@ -11,7 +11,7 @@ Fortunately, csv2rdf4lod takes care of all of this.
 * [[Generating enhancement parameters]]
 * [[Suggested ordering of predicates on a conversion:Enhancement]]
 
-Detailed level:
+* Detailed level:
     * [[conversion:delimits_object]]
     * [[conversion:interpret]]
     * [[conversion:links_via]]
@@ -20,15 +20,17 @@ Detailed level:
     * [[DEPRECATING: conversion:domain_template]]
     * [[DEPRECATING: conversion:range_template]]
 
-Intermediate level:
+* Intermediate level:
     * [[Codebook enhancements]]
     * [[Using template variables to construct new values]]
 
 [[Enhancement Parameters Reference]] - originated at RPI's original [data-gov wiki](http://data-gov.tw.rpi.edu/wiki/URI_design_for_RDF_conversion_of_CSV-based_data) and grew a bit too large. Github's mediawiki syntax interpreter isn't up to snuff, so it'll take a bit of remunging to get it into a nice reference again.
 
-Patterns
+* Patterns
     * [[Enhancement pattern: dcterms:spatial and geonames:parentFeature]]
     * [[Enhancement pattern: dcterms:temporal]]
     * [[Enhancing a CSV that describes another CSV's headers]]
 
 [[Reusing enhancement parameters for multiple versions or datasets]]
+
+[[Cell based conversion]]
