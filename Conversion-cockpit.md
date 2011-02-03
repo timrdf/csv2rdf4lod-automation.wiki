@@ -22,3 +22,5 @@ Conversion cockpit directories are situated within the `source/`, `dataset/`, `v
     /Users/timrdf/Desktop/source/census-gov/dataset/census-2011/version/2011-Jan-31/
 
 The goofy `/Users/timrdf/Desktop` examples are used to demonstrate that the stuff before `source/` **does not matter**. You get to put it where you want, and you can have multiples hanging around different places.
+
+See also [[Directory Conventions]].
