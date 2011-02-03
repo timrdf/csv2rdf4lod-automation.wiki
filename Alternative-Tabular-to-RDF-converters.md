@@ -32,4 +32,4 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * [http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf](http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf)
 * [http://rdf123.umbc.edu/](http://rdf123.umbc.edu/)
 * [http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf)
-* "A Direct Mapping of Relational Data to RDF" as a First Public Working Draft. http://www.w3.org/TR/rdb-direct-mapping/
+* "A Direct Mapping of Relational Data to RDF" as a First Public Working Draft. <http://www.w3.org/TR/rdb-direct-mapping/>
