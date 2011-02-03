@@ -61,3 +61,5 @@ Distinct-values-2-symbol-interps.pl queries a [[SPARQL]] endpoint for all distin
             conv:symbol         "BT";
             conv:interpretation "BT";
          ];
+
+(This topic was previously described at <http://data-gov.tw.rpi.edu/wiki/Distinct-values-2-symbol-interps.pl>)
