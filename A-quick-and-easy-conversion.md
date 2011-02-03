@@ -21,6 +21,14 @@ Hop into `source/` and grab the data and get back into our [[conversion cockpit]
     bash-3.2$ pcurl.sh http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells
     bash-3.2$ cd ..
 
+Make the conversion trigger, pull it, and see what it did:
+
+    bash-3.2$ cr-create-convert-sh.sh -w source/uk-offshore-oil-wells
+
+    bash-3.2$ ./convert-scraperwiki-com.sh
+
+    bash-3.2$ vi automatic/uk-offshore-oil-wells.raw.ttl
+
 
 ### Letting RDFa drive
 
