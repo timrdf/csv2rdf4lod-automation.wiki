@@ -1,2 +1,2 @@
-* http://www.w3.org/2004/02/03-rdal/ - RDAL annotates the RelaxNG schema for some XML to specify how its instances should be cast to RDF
+* <http://www.w3.org/2004/02/03-rdal/> - RDAL annotates the RelaxNG schema for some XML to specify how its instances should be cast to RDF
 * [Krextor](http://kwarc.info/projects/krextor/) - First time I looked at this page, I skipped passed it. After discussing it with Christoph, I've decided I really should check it out.
