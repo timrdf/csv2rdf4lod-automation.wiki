@@ -19,6 +19,7 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 ### OWL spreadsheets
 
 ### Spain I-SEM submission
+* <http://portal.acm.org/citation.cfm?id=1839753>
 
 ### Tetherless World's data-gov converter
 * <http://code.google.com/p/data-gov-wiki/source/browse/#svn>
