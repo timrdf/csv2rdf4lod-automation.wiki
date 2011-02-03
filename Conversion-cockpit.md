@@ -7,7 +7,7 @@ Conversion cockpit directories contain the following directories:
 * `automatic/`
 * `publish/`
 
-They also contain the script:
+They also contain the script that could be considered the *conversion trigger*:
 
 * `convert-*.sh`
 
