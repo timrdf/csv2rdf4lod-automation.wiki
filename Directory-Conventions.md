@@ -55,18 +55,18 @@ While explaining this to folks, I have found it useful to refer to this type of 
 
 You should **NEVER** delete anything in the `source/` directory.
 
-### `conversion cockpit`: what goes in `manual/`?
+### [[conversion cockpit]]: what goes in `manual/`?
 
 You should **NEVER** delete anything in the `manual/` directory.
 
-### `conversion cockpit`: what goes in `automatic/`?
+### [[conversion cockpit]]: what goes in `automatic/`?
 
 (Note that you do not need to explicitly create `automatic/`, as the conversion automation will do it for you)
 
 
 You can **ALWAYS** delete the `automatic/` directory without fear of permanently losing work.
 
-### `conversion cockpit`: what goes in `publish/`?
+### [[conversion cockpit]]: what goes in `publish/`?
 
 (Note that you do not need to explicitly create `publish/`, as the conversion automation will do it for you)
 
