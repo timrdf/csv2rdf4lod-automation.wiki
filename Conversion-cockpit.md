@@ -10,3 +10,5 @@ Conversion cockpit directories contain the following directories:
 They also contain the script:
 
 * `convert-*.sh`
+
+The `bin/publish/*.sh` scripts should be run from conversion cockpit directories.
