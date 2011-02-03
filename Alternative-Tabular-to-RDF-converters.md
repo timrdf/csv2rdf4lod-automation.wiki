@@ -29,6 +29,9 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * [http://esw.w3.org/ConverterToRdf](http://esw.w3.org/ConverterToRdf)
 * [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
 
+### RDFtoOnto
+* <http://www.tao-project.eu/researchanddevelopment/demosanddownloads/RDBToOnto.html>
+
 ### Others
 * [http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf](http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf)
 * [http://rdf123.umbc.edu/](http://rdf123.umbc.edu/)
