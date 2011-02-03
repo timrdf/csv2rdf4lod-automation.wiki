@@ -51,7 +51,7 @@ While explaining this to folks, I have found it useful to refer to this type of 
     bash-3-2$ mkdir source
     bash-3-2$ mkdir manual
 
-### `conversion cockpit`: what goes in `source/`?
+### [[conversion cockpit]]: what goes in `source/`?
 
 You should **NEVER** delete anything in the `source/` directory.
 
