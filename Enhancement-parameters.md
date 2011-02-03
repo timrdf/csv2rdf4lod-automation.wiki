@@ -9,7 +9,7 @@ Enhancement parameters constitute 80% of why csv2rdf4lod exists.
 Fortunately, csv2rdf4lod takes care of all of this.
 
 * [[Generating enhancement parameters]]
-* [[Suggested ordering of predicates on a conversion:Enhancement]]
+* [[Suggested ordering of predicates on a conversion:Enhancement]] (style note)
 
 * Detailed level:
     * [[conversion:delimits_object]]
