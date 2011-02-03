@@ -10,7 +10,18 @@ Let's say we are interested in some oil well data shown at [ScraperWiki](http://
     bash-3.2$ cd ~/Desktop/source
     bash-3.2$ mkdir -p scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
 
-### A "Hello World" conversion.
+Next, we'll hop into our [[conversion cockpit]] and *set up shop*:
+
+    bash-3.2$ cd scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
+    bash-3.2$ mkdir source
+    bash-3.2$ mkdir manual
+
+Hop into `source/` and grab the data:
+
+    bash
+
+
+### Letting RDFa drive
 
     bash-3.2$ cd ~Desktop/source
 
