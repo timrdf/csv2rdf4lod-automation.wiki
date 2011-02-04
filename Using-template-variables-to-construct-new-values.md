@@ -23,7 +23,8 @@ query for datasets that use it and show them here (any literal in the conversion
 
 ### conversion: predicates that accept templates
 
-* [[conversion:domain_template]]
+* [[conversion:domain_template]] (will become [[conversion:subject_template]])
+* [[conversion:range_template]] (will become [[conversion:object_template]])
 
 ### Java implementation
 
