@@ -1,4 +1,4 @@
-The structure and ordering of the RDF output has been carefully designed to maximize readability for those who are interested in reading the output directly. Of course, navigation tools are useful, but they aren't what they need to be yet. Until then, we make it as easy your eyes if you're developing this stuff.
+The structure and ordering of the RDF output has been carefully designed to maximize readability for those who are interested in reading the output directly. Of course, navigation tools are useful, but they aren't what they need to be yet. Until then, we make it as easy on your eyes as possible if you're developing this stuff.
 
 ### Prefixes
 
