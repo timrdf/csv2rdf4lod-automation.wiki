@@ -2540,13 +2540,8 @@ e.g. [[Dataset 1612]]
 
 === Enhancements to consider adding ===
 * type the promoted resource of column 1 to the local name mentioned in column 2.
-* omit a column entirely (Dataset 1612 column 1)
 
-      conversion:enhance [
-         ov:csvCol        1;
-         conversion:range rdfs:Literal;
-         <font color="#FF0000">a conversion:Omitted;</font>
-      ];
+[[conversion:Omitted]]
 
 * column-specific interpretations:
 (is this already handled?)
