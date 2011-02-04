@@ -1,3 +1,7 @@
+### Decipher codes
+
+todo: P, S, H -> president, senate, house example.
+
 ### Cleaning up some values
 
       conversion:enhance [
