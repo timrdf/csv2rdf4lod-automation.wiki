@@ -1,3 +1,5 @@
 In January 2011, we spent a day showing NITRD how to promote some of their data to RDF using csv2rdf4lod so we could integrate it with other existing datasets. During their visit, we worked with some row-based data from NSF, but the other dataset that they were interested in is available at <http://nitrd.gov/open/>, which requires [[cell-based conversion]] because it represents 3-ary statistical data.
 
 I'm pretty excited about this dataset because it cites fiscal years, which is a common subject in government data and a good use case to demonstrate how RDF enhanced by csv2rdf4lod can be explicitly linked after only a little thought and care. That little bit of thought and care adds up each time, making problems like "**What other data would this connect to**?" trivial to answer.
+
+Poking into the <http://nitrd.gov/open/> dataset, we see the total R&D budgets for a variety of agencies over the past twenty years. Since I've been staring at data.gov for a while, I know that US AID gives reports foreign aid to a variety of countries for a variety of reasons. The connection: Fiscal Year. I know that, but how would *you*? Or even worse, how would *your computer*?
