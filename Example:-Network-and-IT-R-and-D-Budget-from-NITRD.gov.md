@@ -10,6 +10,6 @@ After [pcurl'ing](Script: pcurl.sh) the data files into the `source/` directory 
 
 Second hiccup: NITRD encoded two statistical dimensions into the same cell: `FY 2010 Estimate` for one row and `FY 2010 Request` in an accompanying row. This required a tweak within `manual/` for each csv using a few `sed` commands and a few more minutes to verify the changes. The extra tweaking was captured using [justify.sh](Script: justify.sh) again using the `field_parse` inference rule.
 
-(decide: remove sub_discriminator?)
+(decide: remove [[conversion:subject_discriminator]]?)
 
 [Omitted](conversion:Omitted) columns 13-16 because they do not contain data.
