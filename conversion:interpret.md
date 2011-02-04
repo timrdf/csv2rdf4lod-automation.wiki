@@ -4,6 +4,8 @@ todo: P, S, H -> president, senate, house example.
 
 ### Cleaning up some values
 
+NITRD added some footnotes when mentioning some agencies. We can tidy them up. This obviously only makes sense for a small number of values.
+
       conversion:enhance [
          ov:csvCol         1;
          conversion:interpret [
