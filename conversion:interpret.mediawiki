@@ -1,3 +1,19 @@
+### Cleaning up some values
+
+      conversion:enhance [
+         ov:csvCol         1;
+         conversion:interpret [
+            conversion:symbol "NIH 2";
+            conversion:interpretation "NIH";
+         ];
+         conversion:interpret [
+            conversion:symbol "DOE 2";
+            conversion:interpretation "DOE";
+         ];
+
+
+### Interpret as null
+
 Certain values are used to express that there is no value for a relationship. These can be ignored by setting the "interpret as null" enhancement parameter, so that the null values do not interfere with the actual values. Triples are not asserted for values that should be interpreted as null. The null value can be interpreted for all columns or for a specific column.
 
 Note, this structure is also used in [[#Codebook Resource Promotion parameter]], but is used by an enhancement not by the conversion process.
