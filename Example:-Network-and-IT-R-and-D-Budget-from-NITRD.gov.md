@@ -6,4 +6,4 @@ Poking into the <http://nitrd.gov/open/> dataset, we see the total R&D budgets f
 
 The first hiccup in grabbing <http://nitrd.gov/open/> was the manual work to obtain the data files. 20 combo-box pull downs and a save-as for the spreadsheet, a csv, and a pdf (that's 60; don't miss one!). Or you could dig up the `man` page for `wget` to crawl a depth of `2`. I ended up `grep`ing through a `tidy`'d version of the html source. Encoding a quick description of the files in that page using RDFa would have helped find and access the data files more quickly. Alvaro helped me mock up the RDFa and we'll be forwarding it along when we send them the results of the raw conversion, initial enhancement, and cell-based enhancement so they can host it at <http://nitrd.gov/open/>.
 
-After [pcurl'ing](Script: pcurl.sh) the data files into the `source/` directory of my [[conversion cockpit]] and creating my [[conversion trigger]],
+After [pcurl'ing](Script: pcurl.sh) the data files into the `source/` directory of my [[conversion cockpit]], exporting the xls to csv into `manual/`, and creating my [[conversion trigger]], I'm ready to pull it to produce the initial raw conversion.
