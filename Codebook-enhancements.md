@@ -1,5 +1,7 @@
 Codebook enhancements effectively replace values found in cells of CSVs with a predefined value. This is done to avoid modifying the input file. Often, codes are used to abbreviate longer, more meaningful, values. Codebook enhancements are shown in [[Enhancement Parameters Reference]].
 
+[[conversion:interpret]]
+
 ### Java implementation
 
 `edu.rpi.tw.data.csv.querylets.column.CodebookQuerylet` is used to obtain any codes that should be applied according to the input parameters (it returns a hashmap of java:String to sesame:Value). When processing bindings, the `CodebookQuerylet` prints something similar to stderr (using the example at [[Enhancing a CSV that describes another CSV's headers]]):
