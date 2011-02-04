@@ -5,3 +5,4 @@
 * foaf
 * scovo
 * pml
+* sioc
