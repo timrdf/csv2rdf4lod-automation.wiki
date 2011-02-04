@@ -18,7 +18,7 @@ NITRD added some footnotes when mentioning some agencies. We can tidy them up. T
          ];
 
 
-### Interpret as null
+### Interpret as null (global)
 
 Certain values are used to express that there is no value for a relationship. These can be ignored by setting the "interpret as null" enhancement parameter, so that the null values do not interfere with the actual values. Triples are not asserted for values that should be interpreted as null. The null value can be interpreted for all columns or for a specific column.
 
@@ -52,7 +52,8 @@ Other datasets that benefit from this enhancement include [[Health Information N
 
 An interesting extension to this enhancement would be to add a pattern for what to interpret as null.
 
-====== Column-specific null interpretations ======
+### Interpret as null (column-specific)
+
 The above example showed how to interpret a symbol as null for all columns. This behavior can be set for a specific column by moving the interpretation to a single enhancement.
 
  :dataset a void:Dataset;
