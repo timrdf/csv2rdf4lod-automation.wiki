@@ -12,4 +12,4 @@ Second hiccup: NITRD encoded two statistical dimensions into the same cell: `FY 
 
 (decide: remove [[conversion:subject_discriminator]]?)
 
-[Omitted](conversion:Omitted) columns 13-16 because they do not contain data, set column 2 to be a [[conversion:Only_if_column]] to skip the non-data in the row after the budget types (it contains their acronyms). Added [[conversion:multiplier]] of 1,000,000. Promoted Fiscal Year to a [typed resource](conversion:range_name), [templated](conversion:object_template) to our instance-hub.
+[Omitted](conversion:Omitted) columns 13-16 because they do not contain data, set column 2 to be a [[conversion:Only_if_column]] to skip the non-data in the row after the budget types (it contains their acronyms). Added [[conversion:multiplier]] of 1,000,000. Promoted Fiscal Year to a [typed resource](conversion:range_name), [templating](conversion:object_template) its URI to our instance-hub.
