@@ -1,0 +1,7 @@
+* omit a column entirely (Dataset 1612 column 1)
+
+      conversion:enhance [
+         ov:csvCol        1;
+         conversion:range rdfs:Literal;
+         a conversion:Omitted;
+      ];
