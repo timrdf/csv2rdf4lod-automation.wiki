@@ -14,7 +14,7 @@ In debugging situations, I might have you turn this on.
 
 The Java implementation uses `java.util.logging` to log.
 
-Turning logging on is not parameterized by an environment variable (yet?), but it can be turned on by toggling a comment in `$CSV2RDF4LOD_HOME/bin/convert.sh`:
+Turning logging on is parameterized by the [[CSV2RDF4LOD_CONVERT_DEBUG_LEVEL]] environment variable and takes affect within `$CSV2RDF4LOD_HOME/bin/convert.sh`:
 
     javaprops="-Djava.util.logging.config.file=$CSV2RDF4LOD_HOME/bin/logging/finest.properties"
     #javaprops=""
