@@ -1,1 +1,10 @@
-    conversion:includes <agency-footnote-symbol-interpretations.params.ttl>;
+      conversion:enhance [
+         ov:csvCol         1;
+         ov:csvHeader     "Agency";
+         conversion:includes <agency-footnote-symbol-interpretations.params.ttl>;
+         conversion:domain_name "AgencyBudgetDistribution";
+         conversion:label "Agency";
+         conversion:comment "";
+         conversion:range  rdfs:Resource;
+         conversion:range_name "Agency";
+      ];
