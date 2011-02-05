@@ -1,6 +1,6 @@
 (todo :-)
 
-* Provenance-inspired naming
+* Provenance-inspired naming of datasets and the entities they describe.
 * Minimal effort to obtain initial RDF
 * Layered predicate design provides backwards-compatible enhancements to initial RDF
 * Parameters control interpretation of RDF from tabular structure
