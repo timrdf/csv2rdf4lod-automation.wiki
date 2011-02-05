@@ -5,4 +5,4 @@ implicit bundle is explicitly typed and has property_name and type_name. implici
 explicit bundle has an ov:csvCol .
 
 
-Currently still being described at [[Enhancement Parameters Reference]].
+Currently still being described at [[Enhancement Parameters Reference]]; will transition to here.
