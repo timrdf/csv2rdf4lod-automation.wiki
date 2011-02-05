@@ -73,3 +73,11 @@ The above example showed how to interpret a symbol as null for all columns. This
  .
 
 Other datasets that benefit from this enhancement includes [[Dataset 1491]].
+
+### Why does the output RDF have conversion:symbol and conversion:interpretation?
+
+   typed_agency:NIH 
+      dcterms:identifier "NIH 2" ;
+      a federal_research_and_development_budget_for_networking_and_information_technology_vocab:Agency ;
+      conversion:symbol "NIH 2" ;
+      conversion:interpretation "NIH" ;
