@@ -1,4 +1,4 @@
-[[conversion:Enhancementt]]
+[[conversion:Enhancement]]
 
     conversion:bundled_by 
         rdfs:domain conversion:Enhancement;
