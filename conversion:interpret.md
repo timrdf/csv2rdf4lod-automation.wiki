@@ -26,27 +26,27 @@ Note, this structure is also used in [[#Codebook Resource Promotion parameter]],
 
 e.g., [[Dataset 1530]]
 
- :dataset a void:Dataset;
-    conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
-    conversion:source_identifier  "data-gov";
-    conversion:dataset_identifier "1530";
-    conversion:dataset_version    "2009-May-18";
-    conversion:conversion_process [
-       <font color="#FF0000">conversion:interpret [
-          conversion:symbol "-", "- ";
-          conversion:interpretation conversion:null;
-       ];</font>
-    ];
- .
+    :dataset a void:Dataset;
+       conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+       conversion:source_identifier  "data-gov";
+       conversion:dataset_identifier "1530";
+       conversion:dataset_version    "2009-May-18";
+       conversion:conversion_process [
+          <font color="#FF0000">conversion:interpret [
+             conversion:symbol "-", "- ";
+             conversion:interpretation conversion:null;
+          ];</font>
+       ];
+    .
 
- @prefix raw: <http://logd.tw.rpi.edu/source/data-gov/dataset/1530/vocab/raw/> .
+    @prefix raw: <http://logd.tw.rpi.edu/source/data-gov/dataset/1530/vocab/raw/> .
  
- ds1530:thing_1    raw:organization "-" .
- ds1530:thing_2538 raw:closed_date  "- " .
+    ds1530:thing_1    raw:organization "-" .
+    ds1530:thing_2538 raw:closed_date  "- " .
   
- '''becomes'''
+__becomes__
  
- ''no triple asserted''
+    ''no triple asserted''
 
 Other datasets that benefit from this enhancement include [[Health Information National Trends Survey 2005]] ("#NULL!"), [[Dataset 10030]] (" - "), [[Dataset 1330]] ("?? Total").
 
