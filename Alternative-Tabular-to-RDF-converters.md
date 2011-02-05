@@ -42,4 +42,4 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * [http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf)
 * "A Direct Mapping of Relational Data to RDF" as a First Public Working Draft. <http://www.w3.org/TR/rdb-direct-mapping/>
 * <http://www.epimorphics.com/web/wiki/generating-rdf-csv-example-using-xlwrap>
-* [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf)
+* [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
