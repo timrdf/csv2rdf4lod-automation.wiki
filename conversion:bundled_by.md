@@ -4,7 +4,7 @@
 
 implicit bundle is explicitly typed and has [[conversion:property_name]] and [[conversion:type_name]]. implicit bundle does NOT have a ov:csvCol.
 
-explicit bundle has an ov:csvCol .
+
 
 
 Currently still being described at [[Enhancement Parameters Reference]]; will transition to here.
@@ -12,6 +12,8 @@ Currently still being described at [[Enhancement Parameters Reference]]; will tr
 
     conversion:ImplicitBundle 
         rdfs:subClassOf [ owl:onProperty ov:csvCol; owl:maxCardinality 0; a owl:Restriction ] .
+
+explicit bundle must have an ov:csvCol .
 
     conversion:ExplicitBundle 
         rdfs:subClassOf [ owl:onProperty ov:csvCol;                owl:minCardinality 1; a owl:Restriction ] ,
