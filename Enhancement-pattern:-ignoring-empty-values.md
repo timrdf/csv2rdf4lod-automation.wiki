@@ -1,5 +1,5 @@
           conversion:interpret [
-             conversion:symbol "-", "- ";
+             conversion:symbol "", "-", "- ";
              conversion:interpretation conversion:null;
           ];
 
