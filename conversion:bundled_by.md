@@ -3,3 +3,6 @@ range is an implicit bundle or an explicit bundle (which are disjoint).
 implicit bundle is explicitly typed and has property_name and type_name. implicit bundle does NOT have a ov:csvCol.
 
 explicit bundle has an ov:csvCol .
+
+
+Currently still being described at [[Enhancement Parameters Reference]].
