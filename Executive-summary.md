@@ -1,8 +1,9 @@
 (todo :-)
 
 * Provenance-inspired naming of datasets and the entities they describe.
-* Minimal effort to obtain initial RDF
-* Layered predicate design provides backwards-compatible enhancements to initial RDF
-* Parameters control interpretation of RDF from tabular structure
-* Can leverage previous enhancement parameters via an include mechanism..
+* Minimal effort to obtain initial RDF from tabular formats.
+* Declarative interpretation parameters control resulting RDF structure.
+* Parallels RDFS and OWL axioms, but applies to tabular literals instead of existing RDF.
+* Layered predicate design provides backwards-compatible enhancements to initial verbatim RDF interpretation.
+* Can leverage previous enhancement parameters via an include mechanism.
 * Can leverage RDF output of previous conversions as enhancement parameters for subsequent conversions.
