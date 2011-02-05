@@ -7,4 +7,4 @@ See [[conversion:HeaderRow]].
          a conversion:DataEndRow;
       ];
 
-see also [[conversion:HeaderRow]] and [[conversion:DataStartRow]].
+See also and [[conversion:DataStartRow]].
