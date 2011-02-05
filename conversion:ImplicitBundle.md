@@ -1,3 +1,5 @@
+see also [[conversion:bundled_by]]
+
 The first, middle, and last names of visitors are cited in [[Dataset 10025]]. Each of these values is describing an unmodeled person. Using an implicit bundle will create a URI for this person and will be described with the bundled first, middle, and last name properties. When the implicit bundle incorporates these properties, it loses its association to the remaining elements of the csv row -- the row needs to connect to the new implicit bundle. The property conversion:property_name is used to cite the local name of the property from the row resource to the new ImplicitBundle.
 
 The type created from conversion:type_name (e.g., "Person"") can be subclassed to an external class (e.g. foaf:Person) using [[#Subclass enhancement]])
@@ -173,4 +175,3 @@ __becomes__
        rdfs:label "Director of Medicare Services" 
     .
 
-see also [[conversion:bundled_by]]
