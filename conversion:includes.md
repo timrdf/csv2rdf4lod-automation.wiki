@@ -8,3 +8,7 @@
          conversion:range  rdfs:Resource;
          conversion:range_name "Agency";
       ];
+
+### Ontology definition
+
+    conversion:includes rdfs:domain [ owl:unionOf ( conversion:ConversionProcess conversion:Enhancement ) ] .
