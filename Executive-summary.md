@@ -4,6 +4,6 @@
 * Minimal effort to obtain initial RDF from tabular formats. Get what you need and quickly move on to the rest of your application.
 * Declarative interpretation parameters control resulting RDF structure.
 * Parallels RDFS and OWL axioms, but applies to tabular literals instead of existing RDF.
-* Layered predicate design provides backwards-compatible enhancements to initial verbatim RDF interpretation.
+* Provides backwards-compatible enhancements to initial verbatim RDF interpretation (usig layered predicate design).
 * Leverages previous enhancement parameters via an include mechanism.
 * Leverages RDF output of previous conversions as enhancement parameters for subsequent conversions.
