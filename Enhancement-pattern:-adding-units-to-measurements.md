@@ -3,6 +3,7 @@
 Since 1 is the first column, 0 can represent the row.
 
       @prefix muo: <http://purl.oclc.org/NET/muo/muo#> .
+  
       conversion:enhance [
          ov:csvCol         0;
          conversion:predicate muo:measuredIn;
@@ -11,9 +12,11 @@ Since 1 is the first column, 0 can represent the row.
 
 results in:
 
+    @prefix dbpedia: <http://dbpedia.org/resource/> .
+
     :agencyBudgetDistribution_6 
        a vocab:AgencyBudgetDistribution ;
-       muo:measuredIn <http://dbpedia.org/resource/United_States_dollar> ;
+       muo:measuredIn dbpedia:United_States_dollar ;
 
 ### Cell-based
 
