@@ -6,6 +6,8 @@ Two types of logging. The first one always happens, the second should rarely hap
 
     CSV2RDF4LOD_LOG="doc/logs/csv2rdf4lod_log_e${eID}_`date +%Y-%m-%dT%H_%M_%S`.txt"
 
+The number of logs in this directory is asserted as [[conversion:num_invocation_logs]] in the aggregated data dump Turtle file `publish/<dataset-id>-<version-id>.ttl`
+
 ### Turning on the converter's logging
 
 In debugging situations, I might have you turn this on.
