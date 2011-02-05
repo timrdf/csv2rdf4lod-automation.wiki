@@ -1,4 +1,4 @@
-[csv2rdf4lod](Home) is a tool by some folks in the [Tetherless World Constellation](http://tw.rpi.edu/web/) at RPI.
+[csv2rdf4lod](Home) is a tool by some folks in the [Tetherless World Constellation](http://tw.rpi.edu/web/) at RPI. It is currently being used as part of the infrastructure of their [Linking Open Government Data](http://logd.tw.rpi.edu) project.
 
 (todo: this page is about......) (todo: Alternative to what?)
 
