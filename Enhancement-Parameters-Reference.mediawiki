@@ -1750,11 +1750,8 @@ The object may be a resource, but the predicate must be a string. A predicate wi
 See also [[#Subject discriminator parameter]].
 
 ===== Annotating specific columns =====
- conversion:enhance [
-    ov:csvCol 1;
-    conversion:predicate "Predicate for subjects pointing to column 1";
-    conversion:object    "Value of predicate";
- ];
+
+[[conversion:predicate]]
 
 See [[#Multi-dimensional]] for combination with a cell-based conversion.
 
