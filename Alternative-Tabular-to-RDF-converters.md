@@ -2,6 +2,7 @@
 
 (todo: this page is about......) (todo: Alternative to what?)
 
+Please note that this converter was **NOT** used to produce the RDF available on <http://www.data.gov>, such as <http://www.data.gov/semantic/data/alpha/92/dataset-92.rdf.gz>.
 
 Toolsets that produce RDF from tabular data abound. Each has a different set of features and can be better suited for different situations. Below is the start of a list with some points highlighting advantages and disadvantages. (Special thanks to Paola, Li, and Greg for their help in developing this list)
 
