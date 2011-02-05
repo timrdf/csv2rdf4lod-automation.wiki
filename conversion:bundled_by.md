@@ -1,3 +1,5 @@
+[[conversion:Enhancement]]
+
     conversion:bundled_by 
         rdfs:domain conversion:Enhancement;
         rdfs:range [ owl:unionOf ( [[conversion:ImplicitBundle]] [[conversion:ExplicitBundle]] ) ] .
