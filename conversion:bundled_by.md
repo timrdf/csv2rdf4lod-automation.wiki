@@ -2,7 +2,7 @@
         rdfs:domain conversion:Enhancement;
         rdfs:range [ owl:unionOf ( [[conversion:ImplicitBundle]] [[conversion:ExplicitBundle]] ) ] .
 
-implicit bundle is explicitly typed and has property_name and type_name. implicit bundle does NOT have a ov:csvCol.
+implicit bundle is explicitly typed and has [[conversion:property_name]] and [[conversion:type_name]]. implicit bundle does NOT have a ov:csvCol.
 
 explicit bundle has an ov:csvCol .
 
