@@ -12,5 +12,5 @@ Currently still being described at [[Enhancement Parameters Reference]]; will tr
         rdfs:subClassOf [ owl:onProperty ov:csvCol; owl:maxCardinality 0; a owl:Restriction ] .
 
     conversion:ExplicitBundle 
-        rdfs:subClassOf [ owl:onProperty ov:csvCol; owl:minCardinality 1; a owl:Restriction ] ,
+        rdfs:subClassOf [ owl:onProperty ov:csvCol;                owl:minCardinality 1; a owl:Restriction ] ,
                         [ owl:onProperty conversion:property_name; owl:maxCardinality 0; a owl:Restriction ] .
