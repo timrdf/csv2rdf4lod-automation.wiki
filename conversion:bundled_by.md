@@ -8,6 +8,6 @@ explicit bundle has an ov:csvCol .
 Currently still being described at [[Enhancement Parameters Reference]]; will transition to here.
 
 
-    conversion:ImplicitBundle rdfs:subClassOf [ a owl:Restriction; owl:onProperty ov:csvCol; owl:maxCardinality 0 ] .
+    conversion:ImplicitBundle rdfs:subClassOf [ owl:onProperty ov:csvCol; owl:maxCardinality 0; a owl:Restriction ] .
 
-    conversion:ExplicitBundle rdfs:subClassOf [ a owl:Restriction; owl:onProperty ov:csvCol; owl:minCardinality 1 ] .
+    conversion:ExplicitBundle rdfs:subClassOf [ owl:onProperty ov:csvCol; owl:minCardinality 1; a owl:Restriction ] .
