@@ -1,5 +1,7 @@
 ### Row-based
 
+Since 1 is the first column, 0 can represent the row.
+
       @prefix muo: <http://purl.oclc.org/NET/muo/muo#> .
       conversion:enhance [
          ov:csvCol         0;
