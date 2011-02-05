@@ -9,6 +9,11 @@ Since 1 is the first column, 0 can represent the row.
          conversion:object    <http://dbpedia.org/resource/United_States_dollar>;
       ];
 
+results in:
+
+    :agencyBudgetDistribution_6 
+       a vocab:AgencyBudgetDistribution ;
+       muo:measuredIn <http://dbpedia.org/resource/United_States_dollar> ;
 
 ### Cell-based
 
