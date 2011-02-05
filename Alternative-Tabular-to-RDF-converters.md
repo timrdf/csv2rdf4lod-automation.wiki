@@ -12,8 +12,7 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * Concurrent editing for efficient manual data cleaning
 * Reconciliation with Freebase
 * Programmatic control of values
-* RDF export module can be added; 
-* DERI offers extension to export to RDF: <http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/>
+* DERI offers module that exports to RDF: <http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/>
 
 ### UMBC MS thesis
 * Arbitrary target structures
