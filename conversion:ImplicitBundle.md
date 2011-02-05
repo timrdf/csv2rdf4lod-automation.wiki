@@ -43,6 +43,8 @@ The type created from conversion:type_name (e.g., "Person"") can be subclassed t
        ];
     .
 
+with input:
+
     @prefix visitor-records: <http://logd.tw.rpi.edu/source/whitehouse-gov/dataset/visitor-records/version/2010-Mar-26/> .
     @prefix raw:             <http://logd.tw.rpi.edu/source/whitehouse-gov/dataset/visitor-records/vocab/raw/> .
     @prefix e1:              <http://logd.tw.rpi.edu/source/whitehouse-gov/dataset/visitor-records/vocab/enhancement/1/> .
@@ -53,7 +55,7 @@ The type created from conversion:type_name (e.g., "Person"") can be subclassed t
       raw:middle_name "L";
     .
  
-    '''becomes'''
+__becomes__
  
     visitor-records:<font color="#0000FF">thing_1</font>
        e1:<font color="#FF0000">visitor</font> visitor-records:<font color="#FF0000">implicit_visitor_1</font>;
@@ -101,6 +103,8 @@ e.g., [[Dataset 1450]]
        ];
     .
 
+input:
+
     @prefix ds1450: <http://csv2rdf.org/source/data-gov/dataset/1450/version/18-May-2009/> .
     @prefix raw:    <http://csv2rdf.org/source/data-gov/dataset/1450/vocab/raw/> .
  
@@ -122,7 +126,7 @@ e.g., [[Dataset 1450]]
       ov:csvRow                     2;
     .
  
-'''becomes'''
+__becomes__
  
     @prefix e1:           <http://csv2rdf.org/source/data-gov/dataset/1450/vocab/enhancement/1/> . 
     @prefix legal-entity: <http://csv2rdf.org/source/data-gov/dataset/1450/version/18-May-2009/legal-entity/> .
