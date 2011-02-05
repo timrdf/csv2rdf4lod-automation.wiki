@@ -1,4 +1,4 @@
-rdfs:range is an [[conversion:ImplicitBundle]] or an [[conversion:ExplicitBundle]] (which are disjoint).
+    conversion:bundled_by rdfs:range [ owl:unionOf ( [[conversion:ImplicitBundle]] [[conversion:ExplicitBundle]] ) ] .
 
 implicit bundle is explicitly typed and has property_name and type_name. implicit bundle does NOT have a ov:csvCol.
 
