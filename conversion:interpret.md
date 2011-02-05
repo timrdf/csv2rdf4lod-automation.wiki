@@ -76,8 +76,12 @@ Other datasets that benefit from this enhancement includes [[Dataset 1491]].
 
 ### Why does the output RDF have conversion:symbol and conversion:interpretation?
 
+Although this might look like a bug, it is actually intended:
+
     typed_agency:NIH 
         dcterms:identifier "NIH 2" ;
         a federal_research_and_development_budget_for_networking_and_information_technology_vocab:Agency ;
         conversion:symbol "NIH 2" ;
         conversion:interpretation "NIH" ;
+
+* Use by subsequent enhanced conversions.
