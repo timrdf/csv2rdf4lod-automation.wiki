@@ -1,6 +1,6 @@
 (todo :-)
 
-* Provenance-inspired naming of datasets and the entities they describe (using *the essential three*: *version, dataset, and version*).
+* Provenance-inspired naming of datasets and the entities they describe (using "the essential three": *version, dataset, and version*).
 * Minimal effort to obtain initial RDF from tabular formats.
 * Declarative interpretation parameters control resulting RDF structure.
 * Parallels RDFS and OWL axioms, but applies to tabular literals instead of existing RDF.
