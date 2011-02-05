@@ -1,5 +1,6 @@
 ### Row-based
 
+      @prefix muo: <http://purl.oclc.org/NET/muo/muo#> .
       conversion:enhance [
          ov:csvCol         0;
          conversion:predicate muo:measuredIn;
