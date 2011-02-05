@@ -41,3 +41,4 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * UMBC's [RDF123](http://rdf123.umbc.edu/)
 * W3C's [A Direct Mapping of Relational Data to RDF](http://www.w3.org/TR/rdb-direct-mapping/) First Public Working Draft
 * Stanford's [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
+* <http://www.mindawap.org/~mhgoeve/convert/>
