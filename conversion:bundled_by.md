@@ -1,4 +1,6 @@
-    conversion:bundled_by rdfs:range [ owl:unionOf ( [[conversion:ImplicitBundle]] [[conversion:ExplicitBundle]] ) ] .
+    conversion:bundled_by 
+        rdfs:domain conversion:Enhancement;
+        rdfs:range [ owl:unionOf ( [[conversion:ImplicitBundle]] [[conversion:ExplicitBundle]] ) ] .
 
 implicit bundle is explicitly typed and has property_name and type_name. implicit bundle does NOT have a ov:csvCol.
 
