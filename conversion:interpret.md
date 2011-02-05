@@ -76,7 +76,7 @@ Other datasets that benefit from this enhancement includes [[Dataset 1491]].
 
 ### Why does the output RDF have conversion:symbol and conversion:interpretation?
 
-Although this might look like a bug, it is actually intended:
+Although this output might look like a bug with [[conversion:symbol]] and [[conversion:interpretation]], it is actually intended:
 
     typed_agency:NIH 
         dcterms:identifier "NIH 2" ;
@@ -84,4 +84,5 @@ Although this might look like a bug, it is actually intended:
         conversion:symbol "NIH 2" ;
         conversion:interpretation "NIH" ;
 
-* Use by subsequent enhanced conversions.
+* Subsequent enhancement parameters can point to this dataset and get the symbol/interpretation pairings.
+* Subsequent enhancement parameters can also point to this dataset to get dcterms:identifiers during ObjectSameAsLinking.
