@@ -1,4 +1,4 @@
-rdfs:range is an [[conversion:ImplicitBundle]] or an explicit bundle (which are disjoint).
+rdfs:range is an [[conversion:ImplicitBundle]] or an [[conversion:ExplicitBundle]] (which are disjoint).
 
 implicit bundle is explicitly typed and has property_name and type_name. implicit bundle does NOT have a ov:csvCol.
 
