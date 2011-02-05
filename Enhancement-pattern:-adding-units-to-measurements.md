@@ -1,11 +1,16 @@
 ### Row-based
 
+      conversion:enhance [
+         ov:csvCol         0;
+         conversion:predicate muo:measuredIn;
+         conversion:object    <http://dbpedia.org/resource/United_States_dollar>;
+      ];
+
+
 ### Cell-based
 
          @prefix muo: <http://purl.oclc.org/NET/muo/muo#> .
 
-      conversion:enhance [
-         ov:csvCol         1;
          conversion:predicate muo:measuredIn;
          conversion:object    <http://dbpedia.org/resource/United_States_dollar>;
 
