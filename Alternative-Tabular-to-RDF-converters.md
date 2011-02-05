@@ -40,4 +40,4 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * [XLWrap](http://www.epimorphics.com/web/wiki/generating-rdf-csv-example-using-xlwrap) ([ISWC 2009 paper](http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf))
 * UMBC's [RDF123](http://rdf123.umbc.edu/)
 * W3C's [A Direct Mapping of Relational Data to RDF](http://www.w3.org/TR/rdb-direct-mapping/) First Public Working Draft
-* [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
+* Stanford's [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
