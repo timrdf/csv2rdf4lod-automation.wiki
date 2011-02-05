@@ -6,3 +6,8 @@
 
          conversion:predicate muo:measuredIn;
          conversion:object    <http://dbpedia.org/resource/United_States_dollar>;
+
+result:
+
+    typed_agency:thing_1_2
+       muo:measuredIn <http://dbpedia.org/resource/United_States_dollar> .
