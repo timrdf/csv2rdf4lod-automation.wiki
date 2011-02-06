@@ -27,9 +27,13 @@ When the default enhancement parameters are created, the [environment variables]
 
     ./convert-federal_research_and_development_budget_for_networking_and_information_technology.sh
 
+writes `manual/*.e1.params.ttl` if they are not there.
+
 ### Enhancement 2 parameters
 
     ./convert-federal_research_and_development_budget_for_networking_and_information_technology.sh -e 2
+
+writes `manual/*.e2.params.ttl` if they are not there.
 
 ### Implementation
 
