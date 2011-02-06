@@ -25,7 +25,7 @@ The default interpretation just described creates **binary relations** from the 
 As opposed to row-based conversion.
     @prefix scovo:      <http://purl.org/NET/scovo#> .
     @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
-    @prefix :           <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/state-tobacco-tax/version/2001-Jan-01/params/enhancement/1/> .
+    @prefix :  <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/state-tobacco-tax/version/2001-Jan-01/params/enhancement/1/> .
  
     :dataset a void:Dataset;
        conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
