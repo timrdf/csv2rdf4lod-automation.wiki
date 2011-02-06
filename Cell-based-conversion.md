@@ -20,9 +20,7 @@ The default interpretation just described creates **binary relations** from the 
 
 ### Examples
 
-See [[Row-based vs Cell-based csv2rdf4lod conversions]].
-
-[[Script: cell ify params.awk] can help automate the enhancement parameter creation.
+[[Script: cell ify params.awk]] can help automate the enhancement parameter creation.
 
 As opposed to row-based conversion.
     @prefix scovo:      <http://purl.org/NET/scovo#> .
