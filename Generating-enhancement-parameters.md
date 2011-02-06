@@ -23,6 +23,14 @@ When the default enhancement parameters are created, the [environment variables]
     
           dcterms:creator <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>;
 
+### Enhancement 1 parameters 
+
+    ./convert-federal_research_and_development_budget_for_networking_and_information_technology.sh
+
+### Enhancement 2 parameters
+
+    ./convert-federal_research_and_development_budget_for_networking_and_information_technology.sh -e 2
+
 ### Implementation
 
 NOTE: These implementation details are not necessary to use csv2rdf4lod-automation to convert data; they are provided here for informational purposes only.
