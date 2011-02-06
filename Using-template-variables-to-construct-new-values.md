@@ -30,4 +30,5 @@ query for datasets that use it and show them here (any literal in the conversion
 
 The following methods implement the template filling:
 
-`edu.rpi.tw.data.csv.impl.DefaultEnrichmentParameters#fillTemplate`
+* `edu.rpi.tw.data.csv.impl.DefaultEnrichmentParameters#fillTemplate` fills the namespace-type variables `[/]` etc.
+* `edu.rpi.tw.data.csv.impl.CSVRecordTemplateFiller#fillTemplate(String)` fills the row-contextual variables `[@p]`, `[#3]`, `[r]`, `[c]`, etc.
