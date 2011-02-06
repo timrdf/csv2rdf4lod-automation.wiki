@@ -1,3 +1,3 @@
-Used to rename the predicate. Will become the rdfs:label of the predicate created. Values can be human-friendly (e.g., "First Name") -- the converter will URI-ify it to `:first_name`.
+Used to rename the predicate. Will become the rdfs:label of the predicate created. Values can be human-friendly (e.g., "First Name") -- the converter will URI-ify it (e.g., `:first_name`).
 
 Note: `ov:csvHeader` is NOT used for ANYTHING. It is simply there to show you the value from the original CSV to help keep you oriented, just like [[conversion:eg]].
