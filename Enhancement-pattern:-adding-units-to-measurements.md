@@ -20,6 +20,18 @@ results in:
 
 ### Cell-based
 
+row 0 can't stand for all cells in a cell-based conversion because different cells may be measured in different units.
+
+Fortunately, specifying the unit for all cell-based rows is relatively terse:
+
+      conversion:enhance [
+         ov:csvCol         4, 5, 6, 7, 8, 9, 10, 11, 12;
+         conversion:predicate muo:measuredIn;
+         conversion:object    <http://dbpedia.org/resource/United_States_dollar>;
+      ];
+
+__results in __
+
          @prefix muo: <http://purl.oclc.org/NET/muo/muo#> .
 
          conversion:predicate muo:measuredIn;
