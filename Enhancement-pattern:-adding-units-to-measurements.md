@@ -29,3 +29,5 @@ result:
 
     typed_agency:thing_1_2
        muo:measuredIn <http://dbpedia.org/resource/United_States_dollar> .
+
+See also [[conversion:predicate]] and [[conversion:object]].
