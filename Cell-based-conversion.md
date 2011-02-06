@@ -13,6 +13,7 @@ The default interpretation just described creates **binary relations** from the 
 
 ### Writing the enhancement parameters
 
+* Type the [[conversion:Enhancement]] to `scovo:Item`
 * If the [[conversion:object]] predicate is omitted, the object will be a Resource named using the original column header. (hhs chsi e.g.)
     * misses using header as a literal automatically, but shouldn't be going out of your way to keep something a literal, especially something important enough to be listed in the header.
 * An [[conversion:object]] value of `"[/sd]/value-of/[@]/[.]"` will omit the subject discriminator when naming the Resource.
