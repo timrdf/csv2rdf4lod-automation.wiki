@@ -1,3 +1,5 @@
+### Introduction 
+
 csv2rdf4lod is about parameterized specifications for how to interpret a tabular structure to produce well formed RDF that closely corresponds to the domain we are trying to model. Beyond providing a more natural structure for the resulting RDF, it provides very nice defaults for the URI naming scheme for entities mentioned within datasets and offers the flexibility to change the naming conventions used. This allows a bottom-up, incremental, and backward-compatible approach to integrating datasets from multiple datasets from multiple sources.
 
 The default interpretation is **row-based**, where a URI is minted from each row in the table, predicates are minted from the column headers, and values in cells cause a triple from the **row URI** to the **cell value** using the (binary) predicate (a.k.a., property/attribute) derived from the cell's column. The special sauce that csv2rdf4lod provides is a declarative way to express how this relatively trivial interpretation should be tweaked to make more natural representations (e.g., datatyping that string in the cell, promoting it to a (good) URI, restructuring the triple so it describes a different subject, drawing out the implicit entities being described (i.e., "normalization"), etc.). All of that happens with the [[enhancement parameters]], which loosely correspond to the axioms in RDFS (and OWL) where appropriate -- the distinction is that RDFS and OWL assume RDF data and csv2rdf4lod handles arbitrary literals to get them to the RDF level.
@@ -8,3 +10,97 @@ The default interpretation just described creates **binary relations** from the 
     Cell-based interpretation: table is expressing n-ary relations (n bigger than two)
 
 (Note, this topic was previously discussed at <http://data-gov.tw.rpi.edu/wiki/Row-based_vs_Cell-based_csv2rdf4lod_conversions>.)
+
+### Writing the enhancement parameters
+See [[Row-based vs Cell-based csv2rdf4lod conversions]].
+
+[[cell-ify-eparams.awk]] can help automate the enhancement parameter creation.
+
+As opposed to row-based conversion.
+ @prefix scovo:      <http://purl.org/NET/scovo#> .
+ @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
+ @prefix :           <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/state-tobacco-tax/version/2001-Jan-01/params/enhancement/1/> .
+ 
+ :dataset a void:Dataset;
+    conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+    conversion:source_identifier  "nci-nih-gov";
+    conversion:dataset_identifier "state-tobacco-tax";
+    conversion:dataset_version    "2010-Mar-29";
+    conversion:conversion_process [
+       a conversion:RawConversionProcess;
+       conversion:enhancement_identifier "1";
+       conversion:enhance [
+          ov:csvRow 2;
+          a conversion:HeaderRow;
+       ];
+       conversion:enhance [
+          ov:csvRow 53;
+          a conversion:DataEndRow;
+       ];
+       conversion:enhance [
+          ov:csvCol         1;
+          ov:csvHeader     "";
+          conversion:label "State Order";
+          conversion:range  xsd:integer;
+          conversion:bundled_by [ ov:csvCol 2 ];
+       ];
+       conversion:enhance [
+          ov:csvCol         2;
+          ov:csvHeader     "";
+          conversion:label "State"; 
+ 
+          conversion:range  rdfs:Resource;
+ 
+          conversion:range_name "State";
+   
+          conversion:links_via <http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>,
+                               <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>,
+                               <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>;
+          conversion:subject_of dcterms:identifier;
+ 
+          conversion:domain_name "Annual tax average";
+       ];
+       conversion:enhance [
+          ov:csvCol         3;
+          ov:csvHeader     "2000"; 
+ 
+          <font color="#FF0000">a scovo:Item;</font>
+          conversion:label "<font color="#FF0000">Year</font>";            # Property from cell URI to "2000"^^xsd:gYear
+          <font color="#FF0000">conversion:object "2000"^^xsd:gYear;</font>
+ 
+          conversion:range  xsd:decimal; # Range of property "out of page"
+       ];
+
+ @prefix state-tobacco-tax_vocab: <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/state-tobacco-tax/vocab/> .
+ @prefix raw:                     <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/state-tobacco-tax/vocab/raw/> .
+ 
+ state-tobacco-tax:thing_3 
+    raw:column_1 "1" ;
+    raw:column_2 "Alabama" ;
+    <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/state-tobacco-tax/vocab/raw/2000> "16.5¢" ;
+    ov:csvRow 3 .
+ 
+ '''becomes'''
+ 
+ @prefix e1: <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/state-tobacco-tax/vocab/enhancement/1/> .
+ 
+ state-tobacco-tax:annual_tax_average_3_3 
+   a state-tobacco-tax_vocab:Annual_tax_average ;
+   e1:state typed_state:Alabama ;
+   e1:year   "2000"^^xsd:gYear ;
+   rdf:value "16.5"^^xsd:decimal; # TODO: should be in e1.
+   ov:csvRow "3"^^xsd:integer ;
+   ov:csvCol "3"^^xsd:integer .
+
+* If the conversion:object predicate is omitted, the object will be a Resource named using the original column header. (hhs chsi e.g.)
+** misses using header as a literal automatically, but shouldn't be going out ofyour way to keep something a literal, especially something important enough to be listed in the header.
+* An conversion:object value of <code>"[/sd]/value-of/[@]/[.]"</code> will omit the subject discriminator when naming the Resource.
+* The conversion:object can be a template, e.g. <code>conversion:object "[/sd]typed/council/[H]";</code> will type-promote the header outside of the subjectDiscrimiator.
+
+
+Candidates for cell-based conversion: [[Dataset 1612]], [[Dataset 10030]], [[Dataset 1554]], [[Dataset 401]], [[Dataset 402]]
+
+(SEC company financial reports - http://viewerprototype1.com/viewer choose a company, and "export to Excel")
+
+[[Cell based conversion]]
+
