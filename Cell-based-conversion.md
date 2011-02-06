@@ -105,5 +105,3 @@ Candidates for cell-based conversion: [[Dataset 1612]], [[Dataset 10030]], [[Dat
 
 (SEC company financial reports - http://viewerprototype1.com/viewer choose a company, and "export to Excel")
 
-[[Cell based conversion]]
-
