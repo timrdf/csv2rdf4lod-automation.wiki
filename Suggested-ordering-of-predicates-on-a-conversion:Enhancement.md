@@ -8,6 +8,7 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 * `conversion:domain_template` - changes the name of the subject (see [[DEPRECATING: conversion:domain_template]]).
 * `conversion:domain_name` - names the rdfs:label of the rdf:type of the subject; the class URI is constructed from this label.
 * [[conversion:label]] - will become the rdfs:label of the predicate created for the triples instantiated by the current column.
+* [[conversion:object]] - provides the template for the up-value in [[cell based conversion]]s.
 * `conversion:comment` - will become the rdfs:comment of the predicate created for the triples instantiated by the current column.
 * `conversion:subproperty_of` - identities additional predicates to use for the triples instantiated by the current column.
 * `conversion:delimits_object` - specifies a delimiter regex to parse the input value into multiple objects.
@@ -17,3 +18,5 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 * [[conversion:range]] - {rdfs:Literal, rdfs:Resource, xsd:integer, xsd:decimal}
 * [[conversion:links_via]] - cites lod-link files that can be used to assert owl:sameAs from the subject or object.
 * `conversion:subject_of` - identifies the predicate in the lod-link file that should behave as a owl:InverseFunctionalProperty.
+* [[conversion:predicate]] - provides an arbitrary predicate for an additional description.
+* [[conversion:object]] - provides an arbitrary object for an additional description.
