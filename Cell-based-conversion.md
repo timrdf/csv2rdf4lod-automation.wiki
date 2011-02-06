@@ -22,7 +22,7 @@ The default interpretation just described creates **binary relations** from the 
 
 See [[Row-based vs Cell-based csv2rdf4lod conversions]].
 
-[[cell-ify-eparams.awk]] can help automate the enhancement parameter creation.
+[[Script: cell-ify-eparams.awk]] can help automate the enhancement parameter creation.
 
 As opposed to row-based conversion.
     @prefix scovo:      <http://purl.org/NET/scovo#> .
