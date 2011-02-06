@@ -16,7 +16,7 @@ The default interpretation just described creates **binary relations** from the 
 * If the [[conversion:object]] predicate is omitted, the object will be a Resource named using the original column header. (hhs chsi e.g.)
 ** misses using header as a literal automatically, but shouldn't be going out of your way to keep something a literal, especially something important enough to be listed in the header.
 * An [[conversion:object]] value of `"[/sd]/value-of/[@]/[.]"` will omit the subject discriminator when naming the Resource.
-* The conversion:object can be a template, e.g. `conversion:object "[/sd]typed/council/[H]";` will type-promote the header outside of the subjectDiscrimiator.
+* The [[conversion:object]] can be a template, e.g. `conversion:object "[/sd]typed/council/[H]";` will type-promote the header outside of the subjectDiscrimiator.
 
 ### Examples
 
