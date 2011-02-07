@@ -48,4 +48,4 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * Stanford's [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
 * <http://www.mindawap.org/~mhgoeve/convert/>
 * <http://www.mindswap.org/~rreck/excel2rdf.shtml>
-* <http://graphite.ecs.soton.ac.uk/stuff2rdf/>
+* Christopher Gutteridge's <http://graphite.ecs.soton.ac.uk/stuff2rdf/>
