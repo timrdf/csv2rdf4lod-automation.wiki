@@ -7,3 +7,5 @@
 * Provides backwards-compatible enhancements to initial verbatim RDF interpretation (usig layered predicate design).
 * Leverages previous enhancement parameters via an include mechanism.
 * Leverages RDF output of previous conversions as enhancement parameters for subsequent conversions.
+* Abbreviated description of resulting structure (no need to dig into custom code).
+* Uniform treatment and results across dataset application .
