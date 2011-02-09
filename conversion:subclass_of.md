@@ -44,12 +44,12 @@ e.g., [[Dataset 1350]]
           conversion:<font color="#FF0000">subclass_of wgs:SpatialThing</font>;
        ];
 
- @prefix raw:               <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/vocab/raw/> .
- @prefix ds1350-appe-app-e: <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/appe-app-e/version/2009-May-18/> .
+    @prefix raw:               <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/vocab/raw/> .
+    @prefix ds1350-appe-app-e: <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/appe-app-e/version/2009-May-18/> .
  
- <font color="0000FF">ds1350-appe-app-e:thing_1<font>
-   raw:licensee "Aerotest" ;
-   raw:location "San Ramon, CA" .
+    <font color="0000FF">ds1350-appe-app-e:thing_1<font>
+      raw:licensee "Aerotest" ;
+      raw:location "San Ramon, CA" .
  
 __becomes__
  
