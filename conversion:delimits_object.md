@@ -1,4 +1,4 @@
- :dataset a void:Dataset;
+   :dataset a void:Dataset;
     conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
     conversion:source_identifier  "epa-gov-mcmahon-ethan";
     conversion:dataset_identifier "environmental-reports";
@@ -37,10 +37,10 @@ data:
        a environmental-reports_vocab:Report , foaf:Document ;
        <font color="#FF0000">raw</font>:environmental_indicator_scale <font color="#FF0000">"Municipality, County, State, Regional, Watershed"</font> ;
       
-'''becomes'''
+__becomes__
  
     environmental-reports-enviro-reports-and-indicators:report_206 
        dcterms:identifier "report_206" ;
        dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
        a environmental-reports_vocab:Report , foaf:Document ;
-       <font color="#FF0000">e1</font>:environmental_indicator_scale <font color="#FF0000">"Municipality" , "County" , "State" , "Regional" , "Watershed" </font>;
+       e1:environmental_indicator_scale "Municipality" , "County" , "State" , "Regional" , "Watershed";
