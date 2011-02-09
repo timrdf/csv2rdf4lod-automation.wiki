@@ -13,6 +13,8 @@ loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH` (e.g. <http://logd.tw
       }
     } order by ?p
 
+The data is loaded into a named graph named after the dataset:
+
     PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
     SELECT distinct ?p
     WHERE {
