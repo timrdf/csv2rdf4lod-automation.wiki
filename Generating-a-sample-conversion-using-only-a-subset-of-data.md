@@ -41,7 +41,7 @@ Only the sample will be produced:
 
 ### Changing the number of samples
 
-As shown by [[cr-vars.sh]] above, only two samples are created by default. This can be changed by `CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS`:
+As shown by [cr-vars.sh](Script: cr-vars.sh) above, only two samples are created by default. This can be changed by `CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS`:
 
     export CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS="10"
 
