@@ -2,7 +2,7 @@
 
 ### What's first?
 
-* Have csv2rdf4lod [installed](Installing csv2rdf4lod automation)!
+* Have csv2rdf4lod [installed](Installing csv2rdf4lod automation).
 * Know of a dataset that you want to convert to RDF.
 
 ### How do I name?
