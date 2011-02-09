@@ -11,7 +11,7 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 
 ---
 
-* `a conversion:{[Only_if_column](conversion:Only_if_column), [Repeat_previous_if_empty_column](conversion:Repeat_previous_if_empty_column), [Omitted](conversion:Omitted)}` - 
+* `a conversion:`{[Only_if_column](conversion:Only_if_column), [Repeat_previous_if_empty_column](conversion:Repeat_previous_if_empty_column), [Omitted](conversion:Omitted)} - 
 * [[conversion:bundled_by]] - changes the "location" from which to draw the subject of the triples instantiated by the current column.
 * [[conversion:domain_template]] - changes the name of the subject (see [[DEPRECATING: conversion:domain_template]]).
 * [[conversion:domain_name]] - names the rdfs:label of the rdf:type of the subject; the class URI is constructed from this label.
@@ -25,7 +25,7 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 ---
 
 * [[conversion:interpret]]
-* conversion:{[date_pattern](conversion:date_pattern), [datetime_pattern](conversion:datetime_pattern)}
+* `conversion:`{[date_pattern](conversion:date_pattern), [datetime_pattern](conversion:datetime_pattern)}
 * [[conversion:delimits_object]] - specifies a delimiter regex to parse the input value into multiple objects.
 * [[conversion:object]] - provides the template for the up-value in [[cell based conversion]]s.
 * [[conversion:range_template]] - changes the name of the object.
