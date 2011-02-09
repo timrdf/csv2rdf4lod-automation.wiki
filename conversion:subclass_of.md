@@ -51,35 +51,35 @@ e.g., [[Dataset 1350]]
    raw:licensee "Aerotest" ;
    raw:location "San Ramon, CA" .
  
- '''becomes'''
+__becomes__
  
- @prefix e1:                <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/vocab/enhancement/1/> .
- @prefix ds1350_vocab:      <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/vocab/> .
- @prefix value_of_licensee: <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/appe-app-e/value-of/licensee/> .
- @prefix value_of_location: <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/appe-app-e/value-of/location/> .
+    @prefix e1:                <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/vocab/enhancement/1/> .
+    @prefix ds1350_vocab:      <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/vocab/> .
+    @prefix value_of_licensee: <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/appe-app-e/value-of/licensee/> .
+    @prefix value_of_location: <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/appe-app-e/value-of/location/> .
  
- <font color="0000FF">ds1350-appe-app-e:thing_1<font>
-   e1:licensee typed_licensee:Aerotest ;
-   e1:location typed_location:San_Ramon_CA .
+    <font color="0000FF">ds1350-appe-app-e:thing_1<font>
+      e1:licensee typed_licensee:Aerotest ;
+      e1:location typed_location:San_Ramon_CA .
  
- typed_licensee:Aerotest 
-   a ds1350_vocab:<font color="#FF0000">Licensee</font>, <font color="#FF0000">foaf:Organization</font> ;
-   rdfs:label "Aerotest" .
+    typed_licensee:Aerotest 
+      a ds1350_vocab:<font color="#FF0000">Licensee</font>, <font color="#FF0000">foaf:Organization</font> ;
+      rdfs:label "Aerotest" .
  
- typed_location:San_Ramon_CA 
-   a ds1350_vocab:<font color="#FF0000">Location</font>, <font color="#FF0000">wgs:SpatialThing</font> ;
-   rdfs:label "San Ramon, CA" .
+    typed_location:San_Ramon_CA 
+      a ds1350_vocab:<font color="#FF0000">Location</font>, <font color="#FF0000">wgs:SpatialThing</font> ;
+      rdfs:label "San Ramon, CA" .
 
 The <code>conversion:domain_name</code> and <code>conversion:range_name</code> properties provide the local label names to create two classes: 
- <http://logd.tw.rpi.edu/source/data-gov/dataset/1554/vocab/FOIA_Request>
- <http://logd.tw.rpi.edu/source/data-gov/dataset/1554/vocab/Requester>
+    <http://logd.tw.rpi.edu/source/data-gov/dataset/1554/vocab/FOIA_Request>
+    <http://logd.tw.rpi.edu/source/data-gov/dataset/1554/vocab/Requester>
 
 The <code>conversion:class_name</code> property cites the local label name of the class that should be subclassed.
 
 Classes present in the internal dataset namespace are created using when using the properties:
- conv:domain_name (via [[#Subject type parameter]])
- conv:range_name  (via [[#Typed resource promotion parameter]])
- conv:type_name   (via [[#Implicit column bundle resource promotion parameter]])
+    conv:domain_name (via [[#Subject type parameter]])
+    conv:range_name  (via [[#Typed resource promotion parameter]])
+    conv:type_name   (via [[#Implicit column bundle resource promotion parameter]])
 
 Other datasets that benefit from this enhancement include [[Dataset 1530]] (Requester->foaf:Person), and [[Dataset 1492]] (Applicant->foaf:Agent).
 
