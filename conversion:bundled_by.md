@@ -109,7 +109,7 @@ Currently still being described at [[Enhancement Parameters Reference]]; will tr
       }
     }
 
-17 implicit bundles in 7 dataset versions.
+17 implicit bundles in [7 dataset versions](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+rdfs%3A+++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0D%0APREFIX+xsd%3A++++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0D%0APREFIX+ov%3A+++++++++%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0ASELECT+distinct+%3Fdataset%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Fdataset+a+void%3ADataset%3B%0D%0A++++++conversion%3Aconversion_process+[%0D%0A++++++++conversion%3Aenhance+%3Fenhancement%0D%0A++++++]%0D%0A++++.%0D%0A++++%3Fenhancement+conversion%3Abundled_by+%3Fbundle+.%0D%0A++++%3Fbundle+a+conversion%3AImplicitBundle+.%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=).
 
     PREFIX rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
     PREFIX xsd:        <http://www.w3.org/2001/XMLSchema#>
