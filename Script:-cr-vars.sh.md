@@ -1,0 +1,53 @@
+    [lebot@sam 2011-Feb-06]$ cr-vars.sh
+    --
+    CSV2RDF4LOD_HOME                                         /work/data-gov/v2010/csv2rdf4lod-automation
+    CSV2RDF4LOD_BASE_URI                                     http://logd.tw.rpi.edu
+    CSV2RDF4LOD_BASE_URI_OVERRIDE                            http://logd.tw.rpi.edu
+    --
+    CSV2RDF4LOD_CONVERT_MACHINE_URI                          http://tw.rpi.edu/web/inside/machine/sam#
+    CSV2RDF4LOD_CONVERT_PERSON_URI                           http://tw.rpi.edu/instances/TimLebo
+    --
+    CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS                  25
+    CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY                  (will default to: false)
+    CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS                 (no extension will be used)
+    CSV2RDF4LOD_CONVERT_PROVENANCE_GRANULAR                  (will default to: false)
+    CSV2RDF4LOD_CONVERT_DEBUG_LEVEL                          (will default to: none)
+    --
+    CSV2RDF4LOD_PUBLISH                                      (will default to: true)
+    CSV2RDF4LOD_PUBLISH_DELAY_UNTIL_ENHANCED                 false
+    CSV2RDF4LOD_PUBLISH_COMPRESS                             true
+    CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID                        twc-rpi-edu
+    CSV2RDF4LOD_PUBLISH_OUR_DATASET_ID                       dataset-conversion
+    CSV2RDF4LOD_PUBLISH_TTL                                  true
+    CSV2RDF4LOD_PUBLISH_TTL_LAYERS                           true
+    CSV2RDF4LOD_PUBLISH_NT                                   false
+    CSV2RDF4LOD_PUBLISH_RDFXML                               false
+    --
+    CSV2RDF4LOD_PUBLISH_SUBSET_VOID                          true
+    CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH              (will default to: auto)
+    CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS                        true
+    CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH            (will default to: auto)
+    CSV2RDF4LOD_PUBLISH_SUBSET_SAMPLES                       true
+    --
+    CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH        (will default to: auto)
+    --
+    CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION                  false
+    CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WWW_ROOT         /var/www/html/logd.tw.rpi.edu
+    CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WRITE_FREQUENCY  (will default to: 1,000,000)
+    CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_REPORT_FREQUENCY (will default to: 1,000)
+    CSV2RDF4LOD_CONCURRENCY                                  2
+    --
+    CSV2RDF4LOD_PUBLISH_TDB                                  false
+    CSV2RDF4LOD_PUBLISH_TDB_DIR                              (will default to: VVV/publish/tdb/)
+    CSV2RDF4LOD_PUBLISH_TDB_INDIV                            false
+    --
+    CSV2RDF4LOD_PUBLISH_4STORE                               false
+    CSV2RDF4LOD_PUBLISH_4STORE_KB                            (will default to: csv2rdf4lod -- leading to /var/lib/4store/csv2rdf4lod)
+    --
+    CSV2RDF4LOD_PUBLISH_VIRTUOSO                             false
+    --
+    CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT                      false
+    CSV2RDF4LOD_PUBLISH_SPARQL_RESULTS_DIRECTORY             false
+    --
+    see documentation for variables in:
+    /work/data-gov/v2010/csv2rdf4lod-automation/bin/setup.sh
