@@ -90,6 +90,8 @@ Currently still being described at [[Enhancement Parameters Reference]]; will tr
 
 ### What datasets use this enhancement?
 
+109 explicit bundles in 9 dataset versions.
+
     PREFIX rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
     PREFIX xsd:        <http://www.w3.org/2001/XMLSchema#>
     PREFIX ov:         <http://open.vocab.org/terms/>
@@ -104,5 +106,25 @@ Currently still being described at [[Enhancement Parameters Reference]]; will tr
           ]
         .
         ?enhancement conversion:bundled_by [ ov:csvCol ?explicit_bundle_position ] .
+      }
+    }
+
+17 implicit bundles in 7 dataset versions.
+
+    PREFIX rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX xsd:        <http://www.w3.org/2001/XMLSchema#>
+    PREFIX ov:         <http://open.vocab.org/terms/>
+    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+    SELECT count(distinct ?bundle)
+    WHERE {
+      GRAPH <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+        ?dataset a void:Dataset;
+          conversion:conversion_process [
+            conversion:enhance ?enhancement
+          ]
+        .
+        ?enhancement conversion:bundled_by ?bundle .
+        ?bundle a conversion:ImplicitBundle .
       }
     }
