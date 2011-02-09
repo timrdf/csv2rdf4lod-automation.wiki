@@ -7,12 +7,12 @@ The subclass enhancement can be applied to classes created by implicit bundles (
 
 e.g., [[Dataset 1350]]
 
- @prefix foaf:       <http://xmlns.com/foaf/0.1/> .
- @prefix wgs:        <http://www.w3.org/2003/01/geo/wgs84_pos#> .
- @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
- @prefix :           <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/version/2009-May-18/params/enhancement/1/> .
+    @prefix foaf:       <http://xmlns.com/foaf/0.1/> .
+    @prefix wgs:        <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+    @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
+    @prefix :           <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/version/2009-May-18/params/enhancement/1/> .
  
- :dataset a void:Dataset;
+    :dataset a void:Dataset;
     conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
     conversion:source_identifier  "data-gov";
     conversion:dataset_identifier "1350";
