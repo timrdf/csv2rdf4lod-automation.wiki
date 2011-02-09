@@ -1,6 +1,6 @@
 See [[Suggested ordering of predicates on a conversion:Enhancement]].
 
-Objects that are promoted to Resources may be linked to external resources. A list of RDF files containing mappings and a list of predicates to query those mappings may be specified (with conv:links_via and conv:subject_of, respectively). All predicates listed by conv:subject_of will be used in all files listed by conv:links_via. To express more granular control, use multiple ObjectSameAsEnhancements listing different files and predicates.
+Objects that are promoted to Resources may be linked to external resources. A list of RDF files containing mappings and a list of predicates to query those mappings may be specified (with conv:links_via and conv:subject_of, respectively). All predicates listed by [[conversion:subject_of]] will be used in all files listed by conv:links_via. To express more granular control, use multiple ObjectSameAsEnhancements listing different files and predicates.
 
  @prefix dcterms:    <http://purl.org/dc/terms/> .
  @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
