@@ -7,7 +7,7 @@ When developing enhancement parameters, it is helpful to see the results as they
     -rw-r--r--  1 lebot  staff      44692 Dec 16 17:32 automatic/avian.txt.csv.raw.sample.ttl   <- Samples are automatic.
     -rw-r--r--  1 lebot  staff        776 Dec 16 17:31 automatic/avian.txt.csv.raw.params.ttl
 
-all that we need to do is turn off the "full" conversion using the `CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY` environment variable.
+all that we need to do is turn off the "full" conversion using the [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] environment variable.
 
 First, check to see what its current value is (false):
 
@@ -41,7 +41,7 @@ Only the sample will be produced:
 
 ### Changing the number of samples
 
-As shown by `cr-vars.sh` above, only two samples are created by default. This can be changed by `CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS`:
+As shown by [[cr-vars.sh]] above, only two samples are created by default. This can be changed by `CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS`:
 
     export CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS="10"
 
