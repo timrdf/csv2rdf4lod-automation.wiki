@@ -1,14 +1,14 @@
-http://tw.rpi.edu/wiki/tw:17_Sept_2010_SWC_LOG_notes
+<http://tw.rpi.edu/wiki/tw:17_Sept_2010_SWC_LOG_notes>
 
-http://logd.tw.rpi.edu/tutorial/exploring_logd_metadata_with_sparql
+<http://logd.tw.rpi.edu/tutorial/exploring_logd_metadata_with_sparql>
 
 (a few more sprinkled around)
 
-http://code.google.com/p/data-gov-wiki/issues/detail?id=35
+<http://code.google.com/p/data-gov-wiki/issues/detail?id=35>
 
 Is there a way to know which datasets are fully loaded in the sparql endpoint? 
 
-was there any update on this question? Is running the sparql query as below at http://logd.tw.rpi.edu/sparql return the complete list of loaded datasets?
+was there any update on this question? Is running the sparql query as below at <http://logd.tw.rpi.edu/sparql> return the complete list of loaded datasets?
 
 
     PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
