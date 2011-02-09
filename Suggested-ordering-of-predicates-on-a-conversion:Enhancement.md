@@ -25,7 +25,7 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 ---
 
 * [[conversion:interpret]]
-* `conversion:`{[date_pattern](conversion:date_pattern), [datetime_pattern](conversion:datetime_pattern)}
+* `conversion:`{[date_pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:date_pattern), [datetime_pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:datetime_pattern)}
 * [[conversion:delimits_object]] - specifies a delimiter regex to parse the input value into multiple objects.
 * [[conversion:object]] - provides the template for the up-value in [[cell based conversion]]s.
 * [[conversion:range_template]] - changes the name of the object.
