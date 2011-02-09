@@ -1,7 +1,5 @@
 [[conversion:range rdfs:Resource]] or [[conversion:range rdfs:Literal]]
 
-or xsd:integer, xsd:decimal
-
 ### What datasets use this enhancement?
 
 [rdfs:Resource](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+rdfs%3A+++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0ASELECT+distinct+%3Fdataset%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Fdataset+a+void%3ADataset%3B%0D%0A++++++conversion%3Aconversion_process+[%0D%0A++++++++conversion%3Aenhance+[%0D%0A+++++++++++conversion%3Arange+rdfs%3AResource%3B%0D%0A++++++++]%3B%0D%0A++++++]%0D%0A++++.%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=) 
