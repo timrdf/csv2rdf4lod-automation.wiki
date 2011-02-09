@@ -1,5 +1,7 @@
 Although order does not matter for the triples on a conversion:Enhancement, the following order is suggested to align with the order in which they affect the triple asserted. Note that this is FULLY conceptual; order of enhancement specification (and application) is irrelevant. This order could be used when designing a GUI for constructing the enhancement parameters. [[conversion:includes]] should be placed in the position corresponding to the types of enhancements it is including. For example, if it is including [[conversion:symbol]]/[[conversion:interpretation]] pairs, place it at the position that [[conversion:interpret]] would go.
 
+---
+
 * `ov:csvCol` - referencing the column that this enhancement affects.
 * `conversion:property_name` - an alternative way to reference the column via its resulting predicate's local name. NOTE: not implemented.
 
@@ -36,3 +38,5 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 * [[conversion:subject_of]] - identifies the predicate in the lod-link file that should behave as a owl:InverseFunctionalProperty.
 * [[conversion:predicate]] - provides an arbitrary predicate for an additional description.
 * [[conversion:object]] - provides an arbitrary object for an additional description.
+
+---
