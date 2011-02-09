@@ -1,4 +1,4 @@
-   :dataset a void:Dataset;
+    :dataset a void:Dataset;
     conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
     conversion:source_identifier  "epa-gov-mcmahon-ethan";
     conversion:dataset_identifier "environmental-reports";
