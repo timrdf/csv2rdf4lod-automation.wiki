@@ -1,3 +1,5 @@
+See [[Suggested ordering of predicates on a conversion:Enhancement]].
+
 [[conversion:range rdfs:Resource]] or [[conversion:range rdfs:Literal]]
 
 ### What datasets use this enhancement?
