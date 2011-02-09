@@ -1,3 +1,5 @@
+See [[Suggested ordering of predicates on a conversion:Enhancement]].
+
 ### What datasets use this enhancement?
 
 42
