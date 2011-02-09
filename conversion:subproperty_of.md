@@ -1,3 +1,24 @@
 See [[Suggested ordering of predicates on a conversion:Enhancement]].
 
 can be on same or separate enhancements now. see <https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/17>
+
+### What datasets use this enhancement?
+
+94 columns 
+
+    PREFIX rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX xsd:        <http://www.w3.org/2001/XMLSchema#>
+    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+    SELECT distinct ?super
+    WHERE {
+      GRAPH <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+        ?dataset a void:Dataset;
+          conversion:conversion_process [
+            conversion:enhance ?enhancement
+          ]
+        .
+        ?enhancement conversion:subproperty_of ?super .
+        filter(isIRI(?super))
+      }
+    }
