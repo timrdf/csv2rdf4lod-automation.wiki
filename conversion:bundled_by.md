@@ -1,3 +1,7 @@
+### Example
+
+### Ontology
+
 [[conversion:Enhancement]]
 
     conversion:bundled_by 
@@ -21,3 +25,5 @@
 see also [[conversion:property_name]], [[conversion:type_name]] .
 
 Currently still being described at [[Enhancement Parameters Reference]]; will transition to here.
+
+### What datasets use this enhancement?
