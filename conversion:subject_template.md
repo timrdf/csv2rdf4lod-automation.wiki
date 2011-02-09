@@ -45,6 +45,14 @@ The special case
 is equivalent to 
     <font color="#FF0000">a conversion:PrimaryKeyEnhancement</font>
 
+### Ontology 
+
+domain_templates can not be [[conversion:bundled_by]] any bundle.
+
+ conversion:domain_template 
+    rdfs:domain [ owl:onProperty conversion:bundled_by; owl:cardinality 0; a owl:Restriction ] .
+
 ### Issues
 
 <https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/67>
+
