@@ -1,3 +1,5 @@
+cr-vars.sh shows all of the environment variables used to control the conversion automation, which are set by sourcing source-me.sh. You can also `export` for temporary tweaks.
+
     [lebot@sam 2011-Feb-06]$ cr-vars.sh
     --
     CSV2RDF4LOD_HOME                                         /work/data-gov/v2010/csv2rdf4lod-automation
