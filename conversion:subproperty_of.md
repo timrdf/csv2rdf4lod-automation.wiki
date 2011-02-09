@@ -4,7 +4,7 @@ can be on same or separate enhancements now. see <https://github.com/timrdf/csv2
 
 ### What datasets use this enhancement?
 
-94 columns to 24 (3 patterns and 21 resources) in 10 datasets.
+94 columns to 24 (3 patterns and 21 resources) in 10 dataset versions.
 
     PREFIX rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
     PREFIX xsd:        <http://www.w3.org/2001/XMLSchema#>
