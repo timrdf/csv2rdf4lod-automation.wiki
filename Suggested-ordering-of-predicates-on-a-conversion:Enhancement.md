@@ -5,7 +5,7 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 * `ov:csvHeader` - PURELY an (OWL) annotation property; a "poor-man's provenance" from the CSV header to aid identification between the original data file, the enhancements modifying it, and its resulting instance data.
 * `a {conversion:Only_if_column, conversion:Omitted}` - 
 * `ov:bundled_by` - changes the "location" from which to draw the subject of the triples instantiated by the current column.
-* `conversion:domain_template` - changes the name of the subject (see [[DEPRECATING: conversion:domain_template]]).
+* [[conversion:domain_template]] - changes the name of the subject (see [[DEPRECATING: conversion:domain_template]]).
 * `conversion:domain_name` - names the rdfs:label of the rdf:type of the subject; the class URI is constructed from this label.
 * [[conversion:label]] - will become the rdfs:label of the predicate created for the triples instantiated by the current column.
 * [[conversion:comment]] - will become the rdfs:comment of the predicate created for the triples instantiated by the current column.
