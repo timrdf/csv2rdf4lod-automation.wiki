@@ -53,6 +53,7 @@ After setting `CSV2RDF4LOD_BASE_URI` in `source-me.sh`, you don't need to change
 The following dependencies are included in the distribution:
 
 * [lod-materialize](https://github.com/kasei/lod-materialize) (though you'll need to `make` to compile the fast C-based version)
+    * [redland](http://librdf.org/) is needed to compile the c version.
 * [saxonb9-1-0-8j](http://saxon.sourceforge.net/) (The last version before Michael Kay removed Java extension support)
 * [Sesame 2.3.1](http://www.openrdf.org/index.jsp) (and slf4j 1.5.6)
 * [javacsv2.0](http://sourceforge.net/projects/javacsv/)
@@ -61,8 +62,6 @@ lod-materialize has perl and C implementations; you want the C version:
 
     cd csv2rdf4lod-automation/bin/lod-materialize/c/
     make
-
-(redland needs to be installed)
 
 You don't need to do anything to set up Saxon and Sesame; they were added to your classpath by `install.sh`.
 
