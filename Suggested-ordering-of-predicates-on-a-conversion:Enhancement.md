@@ -17,6 +17,6 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 * [[conversion:range_name]] - names the rdfs:label of the rdf:type of the object; the class URI is constructed from this label.
 * [[conversion:range]] - {rdfs:Literal, rdfs:Resource, xsd:integer, xsd:decimal}
 * [[conversion:links_via]] - cites lod-link files that can be used to assert owl:sameAs from the subject or object.
-* `conversion:subject_of` - identifies the predicate in the lod-link file that should behave as a owl:InverseFunctionalProperty.
+* [[conversion:subject_of]] - identifies the predicate in the lod-link file that should behave as a owl:InverseFunctionalProperty.
 * [[conversion:predicate]] - provides an arbitrary predicate for an additional description.
 * [[conversion:object]] - provides an arbitrary object for an additional description.
