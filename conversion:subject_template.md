@@ -49,8 +49,8 @@ is equivalent to
 
 domain_templates can not be [[conversion:bundled_by]] any bundle.
 
- conversion:domain_template 
-    rdfs:domain [ owl:onProperty conversion:bundled_by; owl:cardinality 0; a owl:Restriction ] .
+    conversion:domain_template 
+       rdfs:domain [ owl:onProperty conversion:bundled_by; owl:cardinality 0; a owl:Restriction ] .
 
 ### Issues
 
