@@ -42,7 +42,7 @@
     CSV2RDF4LOD_PUBLISH_TDB_INDIV                            false
     --
     CSV2RDF4LOD_PUBLISH_4STORE                               false
-    CSV2RDF4LOD_PUBLISH_4STORE_KB                            (will default to: csv2rdf4lod -- leading to /var/lib/4store/csv2rdf4lod)
+    CSV2RDF4LOD_PUBLISH_4STORE_KB                            (will default to: csv2rdf4lod -- /var/lib/4store/csv2rdf4lod)
     --
     CSV2RDF4LOD_PUBLISH_VIRTUOSO                             false
     --
