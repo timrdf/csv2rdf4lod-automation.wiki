@@ -57,16 +57,16 @@ An interesting extension to this enhancement would be to add a pattern for what 
 The above example showed how to interpret a symbol as null for all columns. This behavior can be set for a specific column by moving the interpretation to a single enhancement.
 
  :dataset a void:Dataset;
-    conv:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
-    conv:source_identifier  "data-gov";
-    conv:dataset_identifier "1530";
-    conv:dataset_version    "2009-May-18";
-    conv:conversion_process [
-       conv:enhancement [
+    conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+    conversion:source_identifier  "data-gov";
+    conversion:dataset_identifier "1530";
+    conversion:dataset_version    "2009-May-18";
+    conversion:conversion_process [
+       conversion:enhancement [
           ov:csvCol 1;
-          conv:interpret [
-             conv:symbol "-", "- ";
-             conv:interpretation conv:null;
+          conversion:interpret [
+             conversion:symbol "-", "- ";
+             conversion:interpretation conversion:null;
           ];
        ];
     ];
