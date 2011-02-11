@@ -23,9 +23,9 @@ e.g., [[Dataset 1623]]
              ov:csvCol        1;
              conversion:label "Region";
              conversion:range rdfs:Resource;
-             <font color="#FF0000">a conversion:Repeat_previous_if_empty_column</font>;
+             a conversion:Repeat_previous_if_empty_column;
           
-             <font color="#777777">a conversion:TypedResourcePromotion;</font>
+             a conversion:TypedResourcePromotion;
              conversion:range_name "Region";
           ];
 
