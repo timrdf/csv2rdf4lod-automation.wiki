@@ -11,7 +11,7 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 
 ---
 
-* `a conversion:`{[Only_if_column](conversion:Only_if_column), [Repeat_previous_if_empty_column](conversion:Repeat_previous_if_empty_column), [Omitted](conversion:Omitted)} - 
+* `a conversion:`{[Only_if_column](conversion:Only_if_column), [Repeat_previous_if_empty_column](conversion:Repeat_previous_if_empty_column), [Omitted](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Omitted)} - 
 * [[conversion:bundled_by]] - changes the "location" from which to draw the subject of the triples instantiated by the current column.
 * [[conversion:domain_template]] - changes the name of the subject (see [[DEPRECATING: conversion:domain_template]]).
 * [[conversion:domain_name]] - names the rdfs:label of the rdf:type of the subject; the class URI is constructed from this label.
