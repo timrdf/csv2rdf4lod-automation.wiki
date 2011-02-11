@@ -32,10 +32,10 @@ e.g., [[Dataset 1530]]
        conversion:dataset_identifier "1530";
        conversion:dataset_version    "2009-May-18";
        conversion:conversion_process [
-          <font color="#FF0000">conversion:interpret [
+          conversion:interpret [
              conversion:symbol "-", "- ";
              conversion:interpretation conversion:null;
-          ];</font>
+          ];
        ];
     .
 
@@ -64,10 +64,10 @@ The above example showed how to interpret a symbol as null for all columns. This
     conv:conversion_process [
        conv:enhancement [
           ov:csvCol 1;
-          <font color="#FF0000">conv:interpret [
+          conv:interpret [
              conv:symbol "-", "- ";
              conv:interpretation conv:null;
-          ];</font>
+          ];
        ];
     ];
  .
