@@ -1,3 +1,5 @@
+See [[Suggested ordering of predicates on a conversion:Enhancement]].
+
 ### Decipher codes
 
 todo: P, S, H -> president, senate, house example.
