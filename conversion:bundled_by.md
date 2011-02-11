@@ -20,7 +20,7 @@ e.g., [[Dataset 1147]]
             ov:csvCol        3;
             ov:csvHeader    "State_Code_Dest";
  
-            <font color="#FF0000">conversion:range rdfs:Resource</font>; # Inline bundles must be promoted to resources.
+            conversion:range rdfs:Resource; # Inline bundles must be promoted to resources.
  
             a conv:TypedResourcePromotionEnhancement; # This is not required for inline bundling.
             conv:range_name "state";
@@ -30,8 +30,8 @@ e.g., [[Dataset 1147]]
             ov:csvHeader "State_Abbrv";
             conv:range    rdfs:Literal;
  
-            <font color="#FF0000">a conv:ExistingBundleEnhancement;
-            conv:bundled_by [ ov:csvCol 3 ]</font>;
+            a conv:ExistingBundleEnhancement;
+            conv:bundled_by [ ov:csvCol 3 ];
          ];
        ];
     .
