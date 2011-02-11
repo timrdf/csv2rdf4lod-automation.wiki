@@ -11,27 +11,27 @@ e.g., [[Dataset 1147]]
     @prefix : <http://logd.tw.rpi.edu/source/data-gov/dataset/1147/params/enhancement/1/> .
  
     :dataset a void:Dataset;
-       conv:base_uri            "http://logd.tw.rpi.edu"^^xsd:anyURI;
-       conv:source_identifier   "data-gov";
-       conv:dataset_identifier  "1147";
-       conv:dataset_version     "2009-Oct-08";
-       conv:conversion_process [
+       conversion:base_uri            "http://logd.tw.rpi.edu"^^xsd:anyURI;
+       conversion:source_identifier   "data-gov";
+       conversion:dataset_identifier  "1147";
+       conversion:dataset_version     "2009-Oct-08";
+       conversion:conversion_process [
          conversion:enhance [
             ov:csvCol        3;
             ov:csvHeader    "State_Code_Dest";
  
             conversion:range rdfs:Resource; # Inline bundles must be promoted to resources.
  
-            a conv:TypedResourcePromotionEnhancement; # This is not required for inline bundling.
-            conv:range_name "state";
+            a conversion:TypedResourcePromotionEnhancement; # This is not required for inline bundling.
+            conversion:range_name "state";
          ];
          conv:enhance [
             ov:csvCol     5;
             ov:csvHeader "State_Abbrv";
-            conv:range    rdfs:Literal;
+            conversion:range    rdfs:Literal;
  
-            a conv:ExistingBundleEnhancement;
-            conv:bundled_by [ ov:csvCol 3 ];
+            a conversion:ExistingBundleEnhancement;
+            conversion:bundled_by [ ov:csvCol 3 ];
          ];
        ];
     .
