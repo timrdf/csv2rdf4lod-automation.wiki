@@ -15,3 +15,7 @@ result:
 ### By encoding it as actual parameters
 
 done, but fill out an example.
+
+### What namespace prefixes do conversions use?
+
+See [[Aggregating subsets of converted datasets]] for more queries against aggregated datasets.
