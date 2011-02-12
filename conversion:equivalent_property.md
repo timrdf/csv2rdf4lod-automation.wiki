@@ -1,3 +1,5 @@
+See [[Suggested ordering of predicates on a conversion:Enhancement]].
+
       conversion:enhance [
          ov:csvCol         19;
          ov:csvHeader     "Reference Term";
