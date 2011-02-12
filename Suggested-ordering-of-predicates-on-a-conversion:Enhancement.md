@@ -19,7 +19,7 @@ Although order does not matter for the triples on a conversion:Enhancement, the 
 ---
 
 * [[conversion:label]] - will become the rdfs:label of the predicate created for the triples instantiated by the current column.
-* [[conversion:equivalent_property]] - used to specify an external URI for this column, without the local-external redundancy when using [[conversion:subproperty_of]].
+* [[conversion:equivalent_property]] - used to specify an external URI for this column, without the local-external redundancy when using [subproperty_of](conversion:subproperty_of).
 * [[conversion:comment]] - will become the rdfs:comment of the predicate created for the triples instantiated by the current column.
 * [[conversion:subproperty_of]] - identities additional predicates to use for the triples instantiated by the current column.
 
