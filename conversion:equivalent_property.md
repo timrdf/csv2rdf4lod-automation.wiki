@@ -2,7 +2,7 @@ See [[Suggested ordering of predicates on a conversion:Enhancement]].
 
 ### Example 
 
-[google spreadsheet of prov-xg's vocabulary mappings](https://spreadsheets.google.com/ccc?key=0ArTeDpS4-nUDdFBrQ3ZJMXROUHh4SmxRUVE5V0QwbVE&hl=en#gid=0) -> [csv export](http://spreadsheets.google.com/tq?tqx=out:csv&tq=select%20*&key=0ArTeDpS4-nUDdFBrQ3ZJMXROUHh4SmxRUVE5V0QwbVE) -> 
+[google spreadsheet of prov-xg's vocabulary mappings](https://spreadsheets.google.com/ccc?key=0ArTeDpS4-nUDdFBrQ3ZJMXROUHh4SmxRUVE5V0QwbVE&hl=en#gid=0) -> [google spreadsheet csv export](http://spreadsheets.google.com/tq?tqx=out:csv&tq=select%20*&key=0ArTeDpS4-nUDdFBrQ3ZJMXROUHh4SmxRUVE5V0QwbVE) -> 
 [interpretation parameters](https://github.com/timrdf/plunk/tree/master/ontologies/source/spreadsheets-google-com/prov-xgs-vocabulary-mappings/version/2011-Feb-11/manual) -> [enhancement 1 output](https://github.com/timrdf/plunk/tree/master/ontologies/source/spreadsheets-google-com/prov-xgs-vocabulary-mappings/version/2011-Feb-11/publish).
 
       conversion:enhance [
