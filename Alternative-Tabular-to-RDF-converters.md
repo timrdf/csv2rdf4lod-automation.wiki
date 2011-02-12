@@ -20,9 +20,9 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * Programmatic control of values
 * DERI offers module that exports to RDF: <http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/>
 
-### UMBC MS thesis
+### T2LD
 * Arbitrary target structures
-* Varish Mulwad/UMBC [T2LD](http://ebiquity.umbc.edu/paper/html/id/480/T2LD-An-automatic-framework-for-extracting-interpreting-and-representing-tables-as-Linked-Data)
+* Varish Mulwad/UMBC [T2LD](http://ebiquity.umbc.edu/paper/html/id/480/T2LD-An-automatic-framework-for-extracting-interpreting-and-representing-tables-as-Linked-Data) MS Thesis
 
 ### OWL spreadsheets
 
