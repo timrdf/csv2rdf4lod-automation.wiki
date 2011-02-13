@@ -65,6 +65,16 @@ The following states of the system must be met for the trigger (below) to initia
 * __Principle actor__'s web browser requests the redirected page.
 * The LOGD web server constructs and invokes a SPARQL query to the [LOGD SPARQL endpoint](http://logd.tw.rpi.edu/sparql).
 
+### Alternative Flow
+
+
+### Post Conditions
+
+
+### Activity Diagram 
+
+<img src="http://inference-web.org/w/images/6/61/Nitrd-usaid-dfid-suggest-via-fiscal-year.png" alt="diagram showing flow from original data providers to principle actor"/>
+
 ### Ontology
 
     Data re-publisher subclassOf Data catalog provider .
