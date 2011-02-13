@@ -81,3 +81,7 @@ Thanks to Alvaro for helping with the .htaccess from rpi.edu/~lebot:
     RewriteRule csv2rdf4lod.tgz https://github.com/timrdf/csv2rdf4lod-automation/tarball/master [R=301,L]
 
 
+### Greg's SPARQL -> SPIN
+
+    cd ~utilities/rdf-trine/2011-Jan-26/RDF-Query-2.904
+    perl bin/deparse.pl -S ~source/dvcs-w3-org/tmo-indivo-instances/version/c1cef20da460-hg/TMO-Indivo/syntheticPatients/tests/q6.rq
