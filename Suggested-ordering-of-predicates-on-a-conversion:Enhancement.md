@@ -22,6 +22,7 @@ The namespace for the conversion vocabulary is <http://purl.org/twc/vocab/conver
 
 * [[conversion:equivalent_property]] - used to specify an external URI for this column, without the local-external redundancy of [subproperty_of](conversion:subproperty_of).
 * [[conversion:label]] - will become the rdfs:label of the predicate created for the triples instantiated by the current column.
+* [[conversion:eg]] - gives an example value from a cell in the column.
 * [[conversion:comment]] - will become the rdfs:comment of the predicate created for the triples instantiated by the current column.
 * [[conversion:subproperty_of]] - identities additional predicates to use for the triples instantiated by the current column.
 
