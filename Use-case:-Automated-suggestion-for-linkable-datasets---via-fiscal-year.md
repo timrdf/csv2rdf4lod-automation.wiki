@@ -12,7 +12,7 @@ The principle actor explores a dataset listing, finds interest in a financial da
 
 ### Summary
 
-The __principle actor__ explores a [dataset listing](http://logd.tw.rpi.edu/datasets) curated by [Tetherless World Constellation's](http://tw.rpi.edu/web/) (TWC) [Linking Open Government Data](http://logd.tw.rpi.edu/about) (LOGD) group. The listing shows datasets from a variety of sources and offers references to the original data sources as well as RDF-encoded conversions that were created by the LOGD group. One advantage of the RDF-encoded conversions is the addition of explicit connections that do not exist among the original disparate datasets.
+The __principle actor__ explores a [dataset listing](http://logd.tw.rpi.edu/datasets) curated by [Tetherless World Constellation's](http://tw.rpi.edu/web/) (TWC) [Linking Open Government Data](http://logd.tw.rpi.edu/about) (LOGD) group. The listing shows datasets from a variety of sources and offers references to the original data sources as well as RDF-encoded conversions that were created by the LOGD group. One advantage of the RDF-encoded conversions is the addition of explicit connections that do not exist among the original disparate datasets. These explicit connections are the result of interpretations codified by human curation that become parameters to their conversion tool.
 
 The principle actor explores the datasets listed at , finds interest in the financial dataset <http://logd.tw.rpi.edu/source/dfid-gov-uk/dataset/statistics-on-international-development-2009>, and receives a recommendation to incorporate a second dataset for subsequent analysis.
 
