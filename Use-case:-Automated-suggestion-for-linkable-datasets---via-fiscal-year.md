@@ -42,6 +42,8 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
 
 ### Preconditions
 
+The following states of the system must be met for the trigger (below) to initiate the use case.
+
 * The datasets must have been available from the __Originating data source providers__ (NITRD, USAID, DFID).
 * The __Data finders__ (Jim Hendler and James Michaelis) must have informed the __Data re-publishers__ and __Data catalog providers__ of the existence of the datasets.
 * The __Data enhancers__ must have specified the appropriate interpretation parameters to the csv2rdf4lod converter.
