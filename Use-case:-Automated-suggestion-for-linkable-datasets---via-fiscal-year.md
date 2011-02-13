@@ -62,6 +62,8 @@ The following states of the system must be met for the trigger (below) to initia
 ### Basic Flow
 
 * __Principle actor__ requests the [URI of the NITRD dataset](http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology) and is redirected to a page describing it.
+* __Principle actor__'s web browser requests the redirected page.
+* The LOGD web server constructs and invokes a SPARQL query to the [LOGD SPARQL endpoint](http://logd.tw.rpi.edu/sparql).
 
 ### Ontology
 
