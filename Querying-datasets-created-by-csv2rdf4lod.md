@@ -3,6 +3,33 @@
 * [[Namespace prefix handling]]
 * [[Aggregating subsets of converted datasets]]
 
+###
+
+    PREFIX dcterms:    <http://purl.org/dc/terms/>
+    PREFIX doap:       <http://usefulinc.com/ns/doap#>
+    PREFIX pmlp:       <http://inference-web.org/2.0/pml-provenance.owl#>
+    PREFIX pmlj:       <http://inference-web.org/2.0/pml-justification.owl#>
+    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+    SELECT distinct ?dataset ?engine ?revision ?identifier
+    WHERE {
+      GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
+
+        ?dataset a conversion:VersionedDataset; 
+                 void:dataDump ?dumpFile .
+
+        ?ns pmlj:hasConclusion ?dumpFile;
+            pmlj:isConsequentOf [
+               a pmlj:InferenceStep;
+               pmlj:hasInferenceEngine ?engine
+            ]
+        .
+        optional { ?engine doap:revision      ?revision   }
+        optional { ?engine dcterms:identifier ?identifier }
+      }
+    } order by ?engine
+
+
 ### Drafts
 
 Is there a way to know which datasets are fully loaded in the sparql endpoint? 
