@@ -71,6 +71,7 @@ The following states of the system must be met for the trigger (below) to initia
 
 ### Alternative Flow
 
+* URIs for [NITRD dataset](http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology), [URI of the USAID dataset](http://logd.tw.rpi.edu/source/data-gov/dataset/1554),  [URI of the DFID dataset](http://logd.tw.rpi.edu/source/dfid-gov-uk/dataset/statistics-on-international-development-2009), [the notion of Fiscal Year](http://logd.tw.rpi.edu/instance-hub/financial/fiscal-year/united-states/FY_1994), or [the property of fiscal_year](http://logd.tw.rpi.edu/vocab/fiscal_year) are not resolvable.
 
 ### Post Conditions
 
