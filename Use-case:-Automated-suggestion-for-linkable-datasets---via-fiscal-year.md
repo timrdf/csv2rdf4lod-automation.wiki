@@ -73,7 +73,7 @@ The following states of the system must be met for the trigger (below) to initia
 
 ### Activity Diagram 
 
-<img src="http://inference-web.org/w/images/6/61/Nitrd-usaid-dfid-suggest-via-fiscal-year.png" alt="diagram showing flow from original data providers to principle actor"/>
+<img src="http://inference-web.org/w/images/6/61/Nitrd-usaid-dfid-suggest-via-fiscal-year.png" alt="diagram showing flow from original data providers to principle actor" width="800px"/>
 
 ### Ontology
 
