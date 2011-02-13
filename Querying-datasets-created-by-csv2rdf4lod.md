@@ -1,5 +1,3 @@
-See also: [[Aggregating subsets of converted datasets]].
-
 Is there a way to know which datasets are fully loaded in the sparql endpoint? 
 
 was there any update on this question? Is running the sparql query as below at <http://logd.tw.rpi.edu/sparql> return the complete list of loaded datasets?
@@ -70,6 +68,11 @@ Alvaro is using this query <http://logd.tw.rpi.edu/query/logd-data-list-latest-d
     ORDER BY DESC(?creationtime)
 
 There are also queries leveraging [aggregated subsets of converted datasets](Aggregating subsets of converted datasets).
+
+### Other pages showing queries
+
+* [[Namespace prefix handling]]
+* [[Aggregating subsets of converted datasets]]
 
 ### misc
 
