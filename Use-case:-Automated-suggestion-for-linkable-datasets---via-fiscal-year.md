@@ -1,6 +1,6 @@
-Use Case Name: Automated suggestion for linkable datasets - via fiscal year
+__Use Case Name:__ _Automated suggestion for linkable datasets - via fiscal year_
 
-Point of Contact Name: [Timothy Lebo](http://tw.rpi.edu/instances/TimLebo)
+__Point of Contact Name:__ [Timothy Lebo](http://tw.rpi.edu/instances/TimLebo)
 
 ### Use Case Name
 
