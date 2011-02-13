@@ -8,7 +8,7 @@ Automated suggestion for linkable datasets - via fiscal year
 
 ### Goal
 
-The principle actor explores the datasets listed at <http://logd.tw.rpi.edu/datasets>, finds interest in a financial dataset, and receives a recommendation to incorporate two other datasets for subsequent analysis.
+The principle actor explores the datasets listed at <http://logd.tw.rpi.edu/datasets>, finds interest in the financial dataset <http://logd.tw.rpi.edu/source/dfid-gov-uk/dataset/statistics-on-international-development-2009>, and receives a recommendation to incorporate a second dataset for subsequent analysis.
 
 ### Summary
 
