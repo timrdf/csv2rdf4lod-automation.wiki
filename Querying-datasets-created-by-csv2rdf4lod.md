@@ -2,6 +2,7 @@
 
 * [[Namespace prefix handling]]
 * [[Aggregating subsets of converted datasets]]
+* [[Dataset composition resulting from naming by source, dataset, and version]]
 
 ### What version of the converter was used?
 
