@@ -8,11 +8,13 @@ Automated suggestion for linkable datasets - via fiscal year
 
 ### Goal
 
-The principle actor explores the datasets listed at <http://logd.tw.rpi.edu/datasets>, finds interest in the financial dataset <http://logd.tw.rpi.edu/source/dfid-gov-uk/dataset/statistics-on-international-development-2009>, and receives a recommendation to incorporate a second dataset for subsequent analysis.
+The principle actor explores a dataset listing, finds interest in a financial dataset, and receives a recommendation to incorporate two other datasets for subsequent analysis.
 
 ### Summary
 
-The __principle actor__ explores a dataset listing curated 
+The __principle actor__ explores a [dataset listing](http://logd.tw.rpi.edu/datasets) curated by [Tetherless World Constellation's](http://tw.rpi.edu/web/) (TWC) [Linking Open Government Data group](http://logd.tw.rpi.edu/about) (LOGD). The listing shows datasets from a variety of sources and offers references to the original data sources as well as RDF-encoded versions that were created by the LOGD group.
+
+The principle actor explores the datasets listed at , finds interest in the financial dataset <http://logd.tw.rpi.edu/source/dfid-gov-uk/dataset/statistics-on-international-development-2009>, and receives a recommendation to incorporate a second dataset for subsequent analysis.
 
 ### Actors
 
