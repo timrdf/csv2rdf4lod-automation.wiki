@@ -34,7 +34,7 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
     * [James Michaelis](http://tw.rpi.edu/web/person/JamesMichaelis) informed LOGD of the datasets from USAID and DFID.
 * __Data transformers__ - An organization or person responsible for transforming the original published data into alternative formats (with relatively little increase in structural information).
     * [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) probably did most of this.
-* __Data enhancers__ - An organization or person responsible for transforming the original published data into alternative formats that _increases_ the structural information.
+* __Data enhancers__ - An organization or person responsible for transforming the original published data into alternative formats that _significantly increases_ the structural information.
     * Tim Lebo wrote enhancement parameters for all three datasets (NITRD, USAID, DFID).
 * __Data catalog providers__ - An organization or person providing discovery of the original published data.
     * James Michaelis used [data.gov](http://www.data.gov) to find the USAID data; [one of their pages](http://www.data.gov/raw/1554/) lists the USAID's data, referring to [USAID's site](http://gbk.eads.usaidallnet.gov) to obtain the actual data.
