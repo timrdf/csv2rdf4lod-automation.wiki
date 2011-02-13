@@ -67,8 +67,6 @@ Alvaro is using this query <http://logd.tw.rpi.edu/query/logd-data-list-latest-d
     }
     ORDER BY DESC(?creationtime)
 
-There are also queries leveraging [aggregated subsets of converted datasets](Aggregating subsets of converted datasets).
-
 ### Other pages showing queries
 
 * [[Namespace prefix handling]]
