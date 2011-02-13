@@ -96,3 +96,5 @@ The following diagram shows how different agents were informed about a particula
 ### Resources
 
 This section lists the set of resources (data, services, systems that offer them) required to support the capabilities described in this use case.
+
+<img src="http://inference-web.org/w/images/6/61/Nitrd-usaid-dfid-suggest-via-fiscal-year-2.png" alt="diagram showing flow from original data providers to principle actor" width="800px"/>
