@@ -34,3 +34,4 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
     * James Michaelis informed LOGD of the datasets from USAID and DFID.
 * __Data catalog providers__ - An organization or person providing discovery of the original published data.
     * James Michaelis used [data.gov](http://www.data.gov) to find the USAID data; [one of their pages](http://www.data.gov/raw/1554/) lists the USAID's data, referring to [USAID's site](http://gbk.eads.usaidallnet.gov) to obtain the actual data.
+    * The __principle actor__ used the [LOGD](http://logd.tw.rpi.edu) site to find all three datasets (NITRD, USAID, DFID).
