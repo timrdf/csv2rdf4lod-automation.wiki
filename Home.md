@@ -11,7 +11,7 @@ In its '''advanced form''', csv2rdf4lod is a custom reasoner tailored for some h
 
 <center>''But first!''</center>
 
-Before getting to the point of making consistent, approachable, explicitly connected, integrated, ''[http://www.w3.org/DesignIssues/LinkedData linked]'', ontology-ready, and provenance-captured semantic web instance data, you'll need to get started by [[Installing csv2rdf4lod automation]] on your favorite unix flavor. Apologies to those non-unix folks out there, but our initial focus was on the capability. We're looking for suggestions and mockups for a GUI that can effectively convey what the converter to do, but we haven't yet found anything that we are happy with. We're also looking for help to set up a RESTful service to expose the converter's capability (::nudge:: ::nudge::).
+Before getting to the point of making consistent, approachable, explicitly connected, integrated, ''[linked](http://www.w3.org/DesignIssues/LinkedData)'', ontology-ready, and provenance-captured semantic web instance data, you'll need to get started by [[Installing csv2rdf4lod automation]] on your favorite unix flavor. Apologies to those non-unix folks out there, but our initial focus was on the capability. We're looking for suggestions and mockups for a GUI that can effectively convey what the converter to do, but we haven't yet found anything that we are happy with. We're also looking for help to set up a RESTful service to expose the converter's capability (::nudge:: ::nudge::).
 
 <center>''Too much, too quick?''</center>
 
@@ -19,6 +19,6 @@ If you're not quite ready to dig in, you can listen in on how csv2rdf4lod was us
 
 <center>''Go explore!''</center>
 
-For more, see the list of [https://github.com/timrdf/csv2rdf4lod-automation/wiki/_pages wiki pages] on github. Although some of it is terse and fragmented, it will be the go-to place for me to synthesize all of the materials I've made over the past year while working on this toolset. It should give you a hint as to what is available and what is coming down the pipeline. Also, feel free to shoot me questions or make suggestions! One of my URIs is http://tw.rpi.edu/instances/TimLebo and you can find my email by following your nose. Or check out the [[Publications]] and [[Presentations]].
+For more, see the list of [wiki pages](https://github.com/timrdf/csv2rdf4lod-automation/wiki/_pages) on github. Although some of it is terse and fragmented, it will be the go-to place for me to synthesize all of the materials I've made over the past year while working on this toolset. It should give you a hint as to what is available and what is coming down the pipeline. Also, feel free to shoot me questions or make suggestions! One of my URIs is <http://tw.rpi.edu/instances/TimLebo> and you can find my email by following your nose. Or check out the [[Publications]] and [[Presentations]].
 
 <center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki" alt="qrcode linking to csv2rdf4lod's github"/><p>QR Code for this page.</p></center>
