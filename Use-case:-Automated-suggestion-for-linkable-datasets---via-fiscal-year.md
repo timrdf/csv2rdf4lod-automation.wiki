@@ -55,6 +55,8 @@ The following states of the system must be met for the trigger (below) to initia
 
 __Principle actor__ requests the [URI of the NITRD dataset](http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology) and is redirected to a page describing it.
 
+__Principle actor__ requests the [URI of the notion of Fiscal Year](http://logd.tw.rpi.edu/instance-hub/financial/fiscal-year/united-states/FY_1994) and is redirected to a page describing it.
+
 ### Ontology
 
     Data re-publisher subclassOf Data catalog provider .
