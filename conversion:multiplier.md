@@ -1,3 +1,5 @@
+See [[Suggested ordering of predicates on a conversion:Enhancement]].
+
 Providing a multiplier to scale value during conversion:
 
  <http://logd.tw.rpi.edu/data-gov/conversionParams/326/enrichment/1> {
