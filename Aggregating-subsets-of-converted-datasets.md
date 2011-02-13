@@ -101,6 +101,16 @@ Superproperties referenced:
 
 TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
 
+### Draft
+
+The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three special named graphs:
+
+- <a href="http://logd.tw.rpi.edu/vocab/Dataset">http://logd.tw.rpi.edu/vocab/Dataset</a> contains information about the LOGD datasets that was asserted during conversion to RDF. This includes the <a href="http://vocab.deri.ie/void">VoID</a> subset hierarchy and dataDumps, <a href="http://sw.joanneum.at/scovo/schema.html">SCOVO</a> triple counts, references to (and definitions of) the predicates and classes used, and some <a href="http://inference-web.org/wiki/Publications">PML</a> justifications tracing the provenance of the tabular conversions to RDF. 
+- <a href="http://purl.org/twc/vocab/conversion/MetaDataset">http://purl.org/twc/vocab/conversion/MetaDataset</a> contains information about datasets obtained from other sources. For example, it includes data.gov's Dataset 92 because it describes the rest of data.gov's offerings. A second dataset is TWC's own data catalog that describes similar aspects for datasets from other sources.
+- <a href="http://purl.org/twc/vocab/conversion/SameAsDataset">http://purl.org/twc/vocab/conversion/SameAsDataset</a> contains owl:sameAs links among entities within the LOGD datasets as well as into <a href="http://dbpedia.org/About">DBPedia</a>, <a href="http://www.geonames.org/ontology/">Geonames</a>, and <a href="http://www.govtrack.us/">GovTrack</a>. All of the links are co-located in a single graph to help explore the interconnectivity of the LOGD datasets.
+
+
+
 ### See also
 
 * Queries using non-subsets of data are at [[Querying datasets created by csv2rdf4lod]].
