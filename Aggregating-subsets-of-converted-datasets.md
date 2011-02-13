@@ -110,6 +110,26 @@ TODO: demonstrate query that accesses dataset's data based on it's enhancement p
 
 ### Metadata Datasets
 
+    PREFIX void:       <http://rdfs.org/ns/void#>
+    PREFIX ov:         <http://open.vocab.org/terms/>
+    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+    SELECT distinct ?source_id ?dataset_id ?version_id
+    WHERE {
+      GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+        # Datasets that have been converted
+        ?converted a conversion:VersionedDataset;
+                   conversion:source_identifier  ?source_id ;
+                   conversion:dataset_identifier ?dataset_id ;
+                   conversion:version_identifier ?version_id .
+      }
+      GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset>  {
+        # But we have no metadata for it.
+        optional { ?converted ov:csvRow ?row }
+        filter(!bound(?row))
+      }
+    } order by ?source_id ?dataset_id ?version_id
+
 
 
 ### Draft
