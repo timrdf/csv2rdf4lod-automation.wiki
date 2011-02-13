@@ -28,10 +28,14 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
     * DFID offers their data from [their own site](http://www.dfid.gov.uk/About-DFID/Finance-and-performance/Aid-Statistics/Statistics-on-International-Development-2009/)
 * __Data re-publishers__ - An organization or person providing the original data (or a modified version) to others.
     * The organization responsible for the [different site](http://gbk.eads.usaidallnet.gov) that provides USAID's data.
-    * The TWC [Linking Open Government Data](http://logd.tw.rpi.edu/about) group cached, converted, and hosts links to the original data and RDF conversions of all three datasets (NITRD, USAID, DFID).
+    * The TWC [Linking Open Government Data](http://logd.tw.rpi.edu/about) hosts links to the original data and RDF conversions of all three datasets (NITRD, USAID, DFID).
 * __Data finder__ - An organization or person responsible for informing a _Data re-publisher_ or _Data catalog provider_ of the existence of a particular dataset.
     * Jim Hendler informed LOGD of NITRD's dataset.
     * James Michaelis informed LOGD of the datasets from USAID and DFID.
+* __Data transformers__ - An organization or person responsible for transforming the original published data into alternative formats (with relatively little increase in structural information).
+    * [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) probably did most of this.
+* __Data enhancers__ - An organization or person responsible for transforming the original published data into alternative formats that _increases_ the structural information.
+    * [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) wrote enhancement parameters for all three datasets (NITRD, USAID, DFID).
 * __Data catalog providers__ - An organization or person providing discovery of the original published data.
     * James Michaelis used [data.gov](http://www.data.gov) to find the USAID data; [one of their pages](http://www.data.gov/raw/1554/) lists the USAID's data, referring to [USAID's site](http://gbk.eads.usaidallnet.gov) to obtain the actual data.
     * The __principle actor__ used the [LOGD](http://logd.tw.rpi.edu) site to find all three datasets (NITRD, USAID, DFID).
