@@ -51,6 +51,8 @@ The following states of the system must be met for the trigger (below) to initia
 * The __Data re-publishers__ (Tim Lebo as part of LOGD) must have published the results of the newly aggregated datasets.
 * The appropriate search apparatuses are in place to lead the __principle actor__ to dereference the [URI of the NITRD dataset](http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology).
 
+These preconditions are illustrated in the Activity Diagram below.
+
 ### Triggers
 
 * Trigger 1: __Principle actor__ requests the [URI of the NITRD dataset](http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology).
