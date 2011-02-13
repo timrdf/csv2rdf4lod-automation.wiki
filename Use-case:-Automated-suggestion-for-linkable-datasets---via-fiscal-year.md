@@ -74,6 +74,8 @@ The following states of the system must be met for the trigger (below) to initia
 
 ### Post Conditions
 
+* __Principle actor__ is aware of the related datasets and can decide if they are worth incorporating during subsequent analysis.
+* __Principle actor__ has a conceptual understanding of how the related datasets are connected.
 
 ### Activity Diagram 
 
