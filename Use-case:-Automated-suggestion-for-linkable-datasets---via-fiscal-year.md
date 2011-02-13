@@ -20,8 +20,11 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
 
 * __Originating data source providers__ - An organization or person responsible for the creation of data.
     * [National Coordination Office (NCO) for Networking and Information Technology Research and Development (NITRD)](http://www.nitrd.gov/about/about_nco.aspx)
-    * [United States Agency International Development](http://www.usaid.gov)
+    * [United States Agency International Development (USAID)](http://www.usaid.gov)
     * [Department for International Development (DFID)](http://www.dfid.gov.uk/)
 * __Originating data source publishers__ - An organization or person responsible for providing the original data to others. Often the _Originating data source provider_ or an agent entrusted by the same.
+    * NITRD offers their data from [their site](http://nitrd.gov/open/)
+    * USAID offers their data through [a different site](http://gbk.eads.usaidallnet.gov) still affiliated with USAID.
+    * DFID offers their data from [their site](http://www.dfid.gov.uk/About-DFID/Finance-and-performance/Aid-Statistics/Statistics-on-International-Development-2009/)
 * __Data re-publishers__ - An organization or person providing the original data (or a modified version) to others.
 * __Data catalog providers__ - An organization or person providing discovery of the original published data.
