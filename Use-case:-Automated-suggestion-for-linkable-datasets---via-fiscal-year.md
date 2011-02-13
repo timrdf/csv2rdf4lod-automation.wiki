@@ -30,6 +30,7 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
     * The organization responsible for the [different site](http://gbk.eads.usaidallnet.gov) that provides USAID's data.
     * The TWC [Linking Open Government Data](http://logd.tw.rpi.edu/about) group hosts links to the original data and RDF conversions of all three datasets (NITRD, USAID, DFID).
 * __Data finders__ - An organization or person responsible for informing a _Data re-publisher_ or _Data catalog provider_ of the existence of a particular dataset.
+    * USAID informs their second-party host of their data.
     * [Jim Hendler](http://tw.rpi.edu/instance/JimHendler) informed LOGD of NITRD's dataset.
     * [James Michaelis](http://tw.rpi.edu/web/person/JamesMichaelis) informed LOGD of the datasets from USAID and DFID.
 * __Data transformers__ - An organization or person responsible for transforming the original published data into alternative formats (with relatively little increase in structural information).
