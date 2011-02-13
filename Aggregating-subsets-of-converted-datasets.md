@@ -1,9 +1,10 @@
-Three types of aggregations are placed in different named graphs for easy access.
+Four types of aggregations are placed in different named graphs for easy access.
 All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql>. See also [[Querying datasets created by csv2rdf4lod]].
 
-* Datasets' Conversion Metadata
-* owl:sameAs links
-* Conversion Parameters
+* Datasets' Conversion Metadata - Metadata output by the converter during conversion to RDF.
+* owl:sameAs links - All owl:sameAs triples
+* Conversion Parameters - Conversion parameters used during conversion to RDF.
+* Metadata Datasets - Datasets that describe datasets
 
 Each is described below.
 
@@ -106,6 +107,10 @@ Superproperties referenced:
     order by ?superproperty
 
 TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
+
+### Metadata Datasets
+
+
 
 ### Draft
 
