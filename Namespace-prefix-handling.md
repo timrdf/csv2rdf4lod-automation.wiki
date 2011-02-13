@@ -33,3 +33,6 @@ See [[Aggregating subsets of converted datasets]] for more queries against aggre
       }
     } order by ?namespace ?prefix
 
+### See also
+
+* [[Querying datasets created by csv2rdf4lod]]
