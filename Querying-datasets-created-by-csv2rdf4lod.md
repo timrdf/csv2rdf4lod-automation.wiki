@@ -105,10 +105,9 @@ Alvaro is using this query <http://logd.tw.rpi.edu/query/logd-data-list-latest-d
 
 ### misc
 
-<http://tw.rpi.edu/wiki/tw:17_Sept_2010_SWC_LOG_notes>
-
-<http://logd.tw.rpi.edu/tutorial/exploring_logd_metadata_with_sparql>
+* <http://tw.rpi.edu/wiki/tw:17_Sept_2010_SWC_LOG_notes>
+* <http://logd.tw.rpi.edu/tutorial/exploring_logd_metadata_with_sparql>
+* <http://logd.tw.rpi.edu/tutorial/How_to_find_datasets_using_the_LOGD_sparql_endpoint>
+* <http://code.google.com/p/data-gov-wiki/issues/detail?id=35>
 
 (a few more sprinkled around)
-
-<http://code.google.com/p/data-gov-wiki/issues/detail?id=35>
