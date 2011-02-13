@@ -36,3 +36,6 @@
 ### cr-publish-sameas-to-endpoint.sh
 
 ### update-csv2rdf4lod-bin.sh
+
+### List
+* [[Script: distinct-values-2-symbol-interps.pl]] - executes a SPARQL query against a given endpoint and returns [[codebook enhancements]].
