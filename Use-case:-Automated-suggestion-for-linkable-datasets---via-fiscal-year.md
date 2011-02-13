@@ -49,6 +49,11 @@ The following states of the system must be met for the trigger (below) to initia
 * The __Data finders__ (Jim Hendler, USAID, James Michaelis) must have informed the __Data re-publishers__ (second-party USAID site hosts, LOGD group) and __Data catalog providers__  (data.gov, LOGD group) of the existence of the datasets.
 * The __Data enhancers__ (Tim Lebo) must have specified the appropriate interpretation parameters to the [csv2rdf4lod converter](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 * The __Data re-publishers__ (Tim Lebo as part of LOGD) must have published the results of the newly aggregated datasets.
+* The appropriate search apparatuses are in place to lead the __principle actor__ to dereference the [URI of the NITRD dataset](http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology).
+
+### Triggers
+
+__Principle actor__ requests the [URI of the NITRD dataset](http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology) and is redirected to a page describing it.
 
 ### Ontology
 
