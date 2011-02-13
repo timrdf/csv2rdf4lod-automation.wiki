@@ -1,3 +1,7 @@
+### See also
+
+* [[Querying datasets created by csv2rdf4lod]]
+
 ## Understanding the void:subset hierarchy
 
 In addition to these special named graphs, there are many named graphs that fall into four categories. These categories are listed in order of size and correspond to their level within the void:subset hierarchy:
