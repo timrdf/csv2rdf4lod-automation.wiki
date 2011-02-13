@@ -1,6 +1,3 @@
-For more specific types of queries, see <a href="http://logd.tw.rpi.edu/tutorial/example_logd_dataset_queries">
-Example LOGD dataset queries</a>.
-
 Understanding the void:subset hierarchy
 ==
 The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three special named graphs:
