@@ -6,9 +6,13 @@ __Point of Contact Name:__ [Timothy Lebo](http://tw.rpi.edu/instances/TimLebo)
 
 Automated suggestion for linkable datasets - via fiscal year
 
+### Goal
+
+The principle actor explores a dataset listing, finds interest in a financial dataset, and receives a recommendation to incorporate two other datasets for subsequent analysis.
+
 ### Summary
 
-The principle actor explores a dataset listing, finds interest in a financial dataset, and receives a recommendation to incorporate two other datasets in subsequent analysis.
+The __principle actor__ explores a dataset listing curated 
 
 ### Actors
 
