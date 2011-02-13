@@ -92,3 +92,7 @@ The following diagram shows how different agents were informed about a particula
 
     Data re-publisher subclassOf Data catalog provider .
     Data enhancer subClassOf Data transformer .
+
+### Resources
+
+This section lists the set of resources (data, services, systems that offer them) required to support the capabilities described in this use case.
