@@ -52,5 +52,5 @@ The following states of the system must be met for the trigger (below) to initia
 
 ### Ontology
 
-    Data re-publisher subclassOf Data catalog providers .
-    Data enhancers subClassOf Data transformers .
+    Data re-publisher subclassOf Data catalog provider .
+    Data enhancer subClassOf Data transformer .
