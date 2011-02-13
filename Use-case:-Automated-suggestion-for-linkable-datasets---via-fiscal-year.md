@@ -28,7 +28,7 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
     * DFID offers their data from [their own site](http://www.dfid.gov.uk/About-DFID/Finance-and-performance/Aid-Statistics/Statistics-on-International-Development-2009/)
 * __Data re-publishers__ - An organization or person providing the original data (or a modified version) to others.
     * The organization responsible for the [different site](http://gbk.eads.usaidallnet.gov) that provides USAID's data.
-    * The TWC [Linking Open Government Data](http://logd.tw.rpi.edu/about) hosts links to the original data and RDF conversions of all three datasets (NITRD, USAID, DFID).
+    * The TWC [Linking Open Government Data](http://logd.tw.rpi.edu/about) group hosts links to the original data and RDF conversions of all three datasets (NITRD, USAID, DFID).
 * __Data finders__ - An organization or person responsible for informing a _Data re-publisher_ or _Data catalog provider_ of the existence of a particular dataset.
     * [Jim Hendler](http://tw.rpi.edu/instance/JimHendler) informed LOGD of NITRD's dataset.
     * [James Michaelis](http://tw.rpi.edu/web/person/JamesMichaelis) informed LOGD of the datasets from USAID and DFID.
