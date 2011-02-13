@@ -525,6 +525,10 @@ WHERE {
 } order by ?type
 </blockcode>
 
+### See also
+
+* [[Querying datasets created by csv2rdf4lod]]
+
 ### Historical note
 
 * This was originally developed on [LOGD's site](http://logd.tw.rpi.edu/tutorial/How_to_find_datasets_using_the_LOGD_sparql_endpoint)
