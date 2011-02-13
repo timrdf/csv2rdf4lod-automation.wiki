@@ -23,9 +23,9 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
     * [United States Agency International Development (USAID)](http://www.usaid.gov)
     * [United Kingdom's Department for International Development (DFID)](http://www.dfid.gov.uk/)
 * __Originating data source publishers__ - An organization or person responsible for providing the original data to others. Is often the _Originating data source provider_ or an agent entrusted by the same.
-    * NITRD offers their data from [their site](http://nitrd.gov/open/)
+    * NITRD offers their data from [their own site](http://nitrd.gov/open/)
     * USAID offers their data through [a different site](http://gbk.eads.usaidallnet.gov) still affiliated with USAID.
-    * DFID offers their data from [their site](http://www.dfid.gov.uk/About-DFID/Finance-and-performance/Aid-Statistics/Statistics-on-International-Development-2009/)
+    * DFID offers their data from [their own site](http://www.dfid.gov.uk/About-DFID/Finance-and-performance/Aid-Statistics/Statistics-on-International-Development-2009/)
 * __Data re-publishers__ - An organization or person providing the original data (or a modified version) to others.
     * The TWC [Linking Open Government Data](http://logd.tw.rpi.edu/about) group cached, converted, and hosts links to the original data and RDF conversions of all three datasets.
 * __Data finder__ - An organization or person responsible for informing a _Data re-publisher_ or _Data catalog provider_ of the existence of a particular dataset.
