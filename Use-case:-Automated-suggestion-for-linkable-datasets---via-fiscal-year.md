@@ -47,5 +47,5 @@ The following states of the system must be met for the trigger (below) to initia
 
 * The datasets must have been available from the __Originating data source providers__ (NITRD, USAID, DFID).
 * The __Data finders__ (Jim Hendler, USAID, James Michaelis) must have informed the __Data re-publishers__ (second-party USAID site hosts, LOGD group) and __Data catalog providers__  (data.gov, LOGD group) of the existence of the datasets.
-* The __Data enhancers__ must have specified the appropriate interpretation parameters to the csv2rdf4lod converter.
+* The __Data enhancers__ (Tim Lebo) must have specified the appropriate interpretation parameters to the csv2rdf4lod converter.
 * The __Data re-publishers__ must have published the results of the newly aggregated datasets.
