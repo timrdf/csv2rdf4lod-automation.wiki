@@ -29,7 +29,7 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
 * __Data re-publishers__ - An organization or person providing the original data (or a modified version) to others.
     * The organization responsible for the [different site](http://gbk.eads.usaidallnet.gov) that provides USAID's data.
     * The TWC [Linking Open Government Data](http://logd.tw.rpi.edu/about) hosts links to the original data and RDF conversions of all three datasets (NITRD, USAID, DFID).
-* __Data finder__ - An organization or person responsible for informing a _Data re-publisher_ or _Data catalog provider_ of the existence of a particular dataset.
+* __Data finders__ - An organization or person responsible for informing a _Data re-publisher_ or _Data catalog provider_ of the existence of a particular dataset.
     * [Jim Hendler](http://tw.rpi.edu/instance/JimHendler) informed LOGD of NITRD's dataset.
     * [James Michaelis](http://tw.rpi.edu/web/person/JamesMichaelis) informed LOGD of the datasets from USAID and DFID.
 * __Data transformers__ - An organization or person responsible for transforming the original published data into alternative formats (with relatively little increase in structural information).
@@ -39,3 +39,10 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
 * __Data catalog providers__ - An organization or person providing discovery of the original published data.
     * [data.gov](http://www.data.gov) provides [a page](http://www.data.gov/raw/1554/) listing the USAID's data, referring to [USAID's site](http://gbk.eads.usaidallnet.gov) to obtain the actual data. James Michaelis used this to find the USAID data.
     * The __principle actor__ used the [LOGD](http://logd.tw.rpi.edu) site to find all three datasets (NITRD, USAID, DFID).
+
+### Preconditions
+
+* The datasets must have been available from the __Originating data source providers__ (NITRD, USAID, DFID).
+* The __Data finders__ (Jim Hendler and James Michaelis) must have informed the __Data re-publishers__ and __Data catalog providers__ of the existence of the datasets.
+* The __Data enhancers__ must have specified the appropriate interpretation parameters to the csv2rdf4lod converter.
+* The __Data re-publishers__ must have published the results of the newly aggregated datasets.
