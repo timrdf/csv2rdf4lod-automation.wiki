@@ -31,7 +31,7 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
     * The TWC [Linking Open Government Data](http://logd.tw.rpi.edu/about) hosts links to the original data and RDF conversions of all three datasets (NITRD, USAID, DFID).
 * __Data finder__ - An organization or person responsible for informing a _Data re-publisher_ or _Data catalog provider_ of the existence of a particular dataset.
     * [Jim Hendler](http://tw.rpi.edu/instance/JimHendler) informed LOGD of NITRD's dataset.
-    * James Michaelis informed LOGD of the datasets from USAID and DFID.
+    * [James Michaelis](http://tw.rpi.edu/web/person/JamesMichaelis) informed LOGD of the datasets from USAID and DFID.
 * __Data transformers__ - An organization or person responsible for transforming the original published data into alternative formats (with relatively little increase in structural information).
     * [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) probably did most of this.
 * __Data enhancers__ - An organization or person responsible for transforming the original published data into alternative formats that _increases_ the structural information.
