@@ -66,6 +66,7 @@ The following states of the system must be met for the trigger (below) to initia
 * The LOGD web server constructs and invokes a SPARQL query to the [LOGD SPARQL endpoint](http://logd.tw.rpi.edu/sparql).
 * __Principle actor__'s web browser displays the resulting page with a section suggesting USAID and DFID's datasets, citing them by their URIs.
 * __Principle actor__ requests the [URI of the USAID dataset](http://logd.tw.rpi.edu/source/data-gov/dataset/1554) and is redirected to a page describing it.
+* __Principle actor__ requests the [URI of the NITRD dataset](http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology) by pressing the web browser's back button.
 * __Principle actor__ requests the [URI of the DFID dataset](http://logd.tw.rpi.edu/source/dfid-gov-uk/dataset/statistics-on-international-development-2009) and is redirected to a page describing it.
 
 ### Alternative Flow
