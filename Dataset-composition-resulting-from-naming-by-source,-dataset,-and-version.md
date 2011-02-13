@@ -1,7 +1,3 @@
-<p>
-After checking out the live LOGD <a href="http://logd.tw.rpi.edu/twc-logd">Data Description and Statistics</a>, we encourage you to start exploring TWC's <a href="http://logd.tw.rpi.edu/">Linking Open Government Data</a> using the <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a>.
-</p>
-
 For more specific types of queries, see <a href="http://logd.tw.rpi.edu/tutorial/example_logd_dataset_queries">
 Example LOGD dataset queries</a>.
 
