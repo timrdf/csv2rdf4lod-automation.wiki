@@ -25,7 +25,7 @@ The data is loaded into a named graph named after the dataset:
 
 ### owl:sameAs links
 
-loaded into `$CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH` (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>)
+loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>)
 
 <http://logd.tw.rpi.edu/query/logd-stat-num-outlinks.sparql>:
     prefix owl: <http://www.w3.org/2002/07/owl#>
@@ -62,7 +62,7 @@ TODO: links among VersionedDataset URIs vs. links between VersionedDataset URIs 
 
 ### Conversion Parameters
 
-loaded into `$CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH` (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>)
+loaded into $[[CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>)
 
 Datasets that promote their properties to [geonames](http://www.geonames.org/ontology/documentation.html):parentFeature:
     prefix geonames:   <http://www.geonames.org/ontology#>
@@ -102,6 +102,6 @@ Superproperties referenced:
 TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
 
 ### See also
-Queries using non-subsets of data are at [[Querying datasets created by csv2rdf4lod]].
 
-[[Namespace prefix handling]] for a query.
+* Queries using non-subsets of data are at [[Querying datasets created by csv2rdf4lod]].
+* [[Namespace prefix handling]]
