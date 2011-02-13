@@ -84,7 +84,7 @@ The following diagram shows how different agents were informed about a particula
 
 <img src="http://inference-web.org/w/images/6/61/Nitrd-usaid-dfid-suggest-via-fiscal-year.png" alt="diagram showing flow from original data providers to principle actor" width="800px"/>
 
-### Ontology
+### Notes
 
     Data re-publisher subclassOf Data catalog provider .
     Data enhancer subClassOf Data transformer .
