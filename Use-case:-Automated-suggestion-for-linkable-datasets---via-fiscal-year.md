@@ -12,7 +12,7 @@ The principle actor explores a dataset listing, finds interest in a financial da
 
 ### Actors
 
-* Originating data source providers - An organization or person responsible for the creation of data.
-* Originating data source publishers - An organization or person responsible for providing the original data to others. Often the _Originating data source provider_ or an agent entrusted by the same.
-* Data re-publishers - An organization or person providing the original data (or a modified version) to others.
-* Data catalog providers - An organization or person providing discovery of the original published data.
+* __Originating data source providers__ - An organization or person responsible for the creation of data.
+* __Originating data source publishers__ - An organization or person responsible for providing the original data to others. Often the _Originating data source provider_ or an agent entrusted by the same.
+* __Data re-publishers__ - An organization or person providing the original data (or a modified version) to others.
+* __Data catalog providers__ - An organization or person providing discovery of the original published data.
