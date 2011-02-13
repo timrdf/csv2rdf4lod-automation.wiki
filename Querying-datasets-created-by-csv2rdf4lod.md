@@ -3,7 +3,7 @@
 * [[Namespace prefix handling]]
 * [[Aggregating subsets of converted datasets]]
 
-###
+### What version of the converter was used?
 
     PREFIX dcterms:    <http://purl.org/dc/terms/>
     PREFIX doap:       <http://usefulinc.com/ns/doap#>
