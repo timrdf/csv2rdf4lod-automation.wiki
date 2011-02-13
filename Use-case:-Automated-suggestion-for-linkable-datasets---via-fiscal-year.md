@@ -37,7 +37,7 @@ Using this listing, the __principle actor__ finds interest in the [R&D budget da
     * [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) probably did most of this.
 * __Data enhancers__ - An organization or person responsible for transforming the original published data into alternative formats that _significantly increases_ the structural information.
     * Tim Lebo wrote enhancement parameters for all three datasets (NITRD, USAID, DFID).
-* __Data catalog providers__ - An organization or person providing discovery of the original published data.
+* __Data catalog providers__ - An organization or person providing others' discovery of the original published data.
     * [data.gov](http://www.data.gov) provides [a page](http://www.data.gov/raw/1554/) listing the USAID's data, referring to [USAID's site](http://gbk.eads.usaidallnet.gov) to obtain the actual data. James Michaelis used this to find the USAID data.
     * The __principle actor__ used the [LOGD](http://logd.tw.rpi.edu) site to find all three datasets (NITRD, USAID, DFID).
 
