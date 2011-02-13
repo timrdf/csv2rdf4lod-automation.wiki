@@ -1,6 +1,12 @@
 Three types of aggregations are placed in different named graphs for easy access.
 All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql>. See also [[Querying datasets created by csv2rdf4lod]].
 
+* Datasets' Conversion Metadata
+* owl:sameAs links
+* Conversion Parameters
+
+Each is described below.
+
 ### Datasets' Conversion Metadata
 
 loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]] (e.g. <http://logd.tw.rpi.edu/vocab/Dataset>)
