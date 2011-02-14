@@ -2,7 +2,10 @@
 
 ## What's first?
 
-[[Conversion process phase: csv-ify]]
+* [[Installing csv2rdf4lod automation]]
+* [[Conversion process phase: name]]
+* [[Conversion process phase: retrieve]]
+* [[Conversion process phase: csv-ify]]
 
 
 
