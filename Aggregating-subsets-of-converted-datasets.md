@@ -110,7 +110,7 @@ TODO: demonstrate query that accesses dataset's data based on it's enhancement p
 
 ### Metadata Datasets
 
-Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of the others. All of these datasets are loaded into a special named graph so they can be accessed to augment dataset descriptions.
+Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded into a special named graph so they can be accessed to augment dataset descriptions. The following query lists datasets that have been converted, but have not been described by another dataset (via the csv2rdf4lod converter, which asserts the `ov:csvRow`). Thanks to [Greg](https://github.com/kasei/) for tweaking the query for efficiency.
 
     PREFIX void:       <http://rdfs.org/ns/void#>
     PREFIX ov:         <http://open.vocab.org/terms/>
