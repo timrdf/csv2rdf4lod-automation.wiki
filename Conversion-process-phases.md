@@ -14,5 +14,5 @@ Converting data involves the following phases:
 
 ### See also
 
-* [[A quick and easy conversion]]
+* [[A quick and easy conversion]] - converting some oil well data from scraperwiki
 * [[Real world examples]]
