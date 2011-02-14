@@ -88,8 +88,11 @@ You can **ALWAYS** delete the `publish/` directory without fear of permanently l
 * `automatic/`
 * `publish/`
 
+The ONE time we leave the conversion cockpit is when we retrieve data. Once we do, we get back in as soon as possible.
+
     bash-3-2$ cd source/
     bash-3-2$ pcurl.sh http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0111.zip
+    bash-3-2$ cd ..
     
 
 
