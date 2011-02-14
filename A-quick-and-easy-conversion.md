@@ -55,4 +55,4 @@ Hop into `source/` and grab the data and get back into our [[conversion cockpit]
 ### What's next?
 
 * Step through the [[Conversion process phases]]
-* Read about how csv2rdf4lod has been used to address [[Real world examples]]
+* Read how csv2rdf4lod has been used to address [[Real world examples]]
