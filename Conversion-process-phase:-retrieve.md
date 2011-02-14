@@ -65,14 +65,14 @@ You should **NEVER** delete anything in the `manual/` directory.
 
 ### [[conversion cockpit]]: what goes in `automatic/`?
 
-(We not need to explicitly create `automatic/` since the conversion automation will do along the way)
+(We not need explicitly create `automatic/` since the conversion automation will do along the way)
 
 
 You can **ALWAYS** delete the `automatic/` directory without fear of permanently losing work.
 
 ### [[conversion cockpit]]: what goes in `publish/`?
 
-(We not need to explicitly create `publish/` since the conversion automation will do along the way)
+(We not need explicitly create `publish/` since the conversion automation will do along the way)
 
 `publish/bin`
 
