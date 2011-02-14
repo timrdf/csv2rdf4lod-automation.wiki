@@ -63,7 +63,7 @@ The materials in `source/` should stay __as is__. You should also **NEVER** dele
 
 ### [[conversion cockpit]]: what goes in `manual/`?
 
-Unfortunately (or fortunately?), computers need humans to do stuff for them. Inevitably, we need to get our hands dirty and do something to "tidy up" the data we get from our `source` organization. This could be something as simple as changing a field delimiter (pipes or tabs to commas), or something a little less mindless. The results of our labor go into `manual/`. Because of the un-reproducible nature of this activity, you should **NEVER** delete anything in the `manual/` directory. The files in `manual/` are likely to parallel the files in `source/`, since they will be modified and pristine analogues of on another, respectively.
+Unfortunately (or fortunately?), computers need humans to do stuff for them. Inevitably, we need to get our hands dirty and do something to "tidy up" the data we get from our `source` organization. This could be something as simple as changing a field delimiter (pipes or tabs to commas), or something a little less mindless. In either case, the results of our labor go into `manual/`. Because of the un-reproducible nature of this activity, you should **NEVER** delete anything in the `manual/` directory. The files in `manual/` are likely to parallel the files in `source/`, since they will be modified and pristine analogues of on another, respectively.
 
 ### [[conversion cockpit]]: what goes in `automatic/`?
 
