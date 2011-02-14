@@ -9,7 +9,7 @@
 
 ### How do I create my conversion trigger?
 
-[[Conversion trigger]]s are created within your [[conversion cockpit]] and placed into your conversion cockpit.
+Conversion triggers are created within your [[conversion cockpit]] and placed into your conversion cockpit.
 
 First, go into one of your conversion cockpits:
 
