@@ -80,10 +80,17 @@ You can **ALWAYS** delete the `publish/` directory without fear of permanently l
 
 ### How do I retrieve data?
 
+    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
+    bash-3-2$ ls
+
 * `source/`
 * `manual/`
 * `automatic/`
 * `publish/`
+
+    bash-3-2$ cd source/
+    bash-3-2$ pcurl.sh http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0111.zip
+    
 
 
 
