@@ -12,6 +12,6 @@ Converting data involves the following phases:
 * ... (rinse and repeat; flavor to taste) ...
 * [[Conversion process phase: publish]]
 
-----
+### See also
 
-[[Real world examples]]
+* [[Real world examples]]
