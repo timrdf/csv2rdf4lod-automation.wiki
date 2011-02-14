@@ -1,8 +1,4 @@
-### What's first?
-
-* If you haven't followed [[Installing csv2rdf4lod automation]], you might want to check that out.
-* Since this convention follows [[Design Paradigm: 3 Part Dataset Naming: source, dataset, and version]], you might want to check that out, too.
-
+The material here was incorporated with [[Conversion process phase: retrieve]]
 
 
 ### What's next?
