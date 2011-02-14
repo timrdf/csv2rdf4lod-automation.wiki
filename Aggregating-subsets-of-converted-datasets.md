@@ -110,50 +110,29 @@ TODO: demonstrate query that accesses dataset's data based on it's enhancement p
 
 ### Metadata Datasets
 
+Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of the others. All of these datasets are loaded into a special named graph so they can be accessed to augment dataset descriptions.
+
     PREFIX void:       <http://rdfs.org/ns/void#>
     PREFIX ov:         <http://open.vocab.org/terms/>
     PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
 
-    SELECT distinct ?source_id ?dataset_id ?version_id
+    SELECT ?source_id ?dataset_id ?version_id
     WHERE {
-      GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
-        # Datasets that have been converted
-        ?converted a conversion:VersionedDataset;
-                   conversion:source_identifier  ?source_id ;
-                   conversion:dataset_identifier ?dataset_id ;
-                   conversion:version_identifier ?version_id .
-      }
-      GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset>  {
-        # But we have no metadata for it.
-        optional { ?converted ov:csvRow ?row }
-        filter(!bound(?row))
-      }
+     GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+       # Datasets that have been converted
+       ?converted a conversion:VersionedDataset;
+                  conversion:source_identifier  ?source_id ;
+                  conversion:dataset_identifier ?dataset_id ;
+                  conversion:version_identifier ?version_id .
+     }
+    OPTIONAL {
+     GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset>  {
+       # But we have no metadata for it.
+       ?converted ov:csvRow ?row
+     }
+    }
+       filter(!bound(?row))
     } order by ?source_id ?dataset_id ?version_id
-
-newer:
-
-    PREFIX dcterms:    <http://purl.org/dc/terms/>
-    PREFIX void:       <http://rdfs.org/ns/void#>
-    PREFIX ov:         <http://open.vocab.org/terms/>
-    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-
-    SELECT distinct ?source_id ?dataset_id ?version_id
-    WHERE {
-      GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
-        # Datasets that have been converted
-        ?converted a conversion:VersionedDataset;
-                   conversion:source_identifier  ?source_id ;
-                   conversion:dataset_identifier ?dataset_id ;
-                   conversion:version_identifier ?version_id .
-      }
-      GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset>  {
-        # But we have no metadata for it.
-        ?converted ov:csvRow ?row .
-        optional { ?converted dcterms:title ?title }
-        filter(!bound(?title))
-      }
-    } order by ?source_id ?dataset_id ?version_id
-
 
 ### Draft
 
