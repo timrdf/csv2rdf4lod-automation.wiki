@@ -1,7 +1,7 @@
 ### What's first?
 
 * [[Installing csv2rdf4lod automation]].
-* It would help to be familiar with the material in  [[Conversion process phase: name]] and [[Conversion process phase: retreive]], but you can charge ahead and come back to it if things get hairy.
+* It would help to be familiar with the material in  [[Conversion process phase: name]] and [[Conversion process phase: retrieve]], but you can charge ahead and come back to it if things get hairy.
 
 ### An example
 
