@@ -11,3 +11,7 @@ Converting data involves the following phases:
 * Conversion process phase: tweak enhancement parameters __(repeated)__
 * ... (rinse and repeat; flavor to taste) ...
 * [[Conversion process phase: publish]]
+
+----
+
+[[Real world examples]]
