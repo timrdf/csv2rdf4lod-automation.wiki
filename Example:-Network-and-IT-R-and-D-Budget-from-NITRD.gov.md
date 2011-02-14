@@ -13,3 +13,24 @@ Second hiccup: NITRD encoded two statistical dimensions into the same cell: `FY 
 Need [[conversion:subject_discriminator]] to remain the default to differentiate the row names among all 20 table files. [Omitted](conversion:Omitted) columns 13-16 because they do not contain data, set column 2 to be a [[conversion:Only_if_column]] to skip the non-data in the row after the budget types (it contains their acronyms). Added [[conversion:multiplier]] of 1,000,000. Promoted Fiscal Year to a [typed resource](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:range_name), [templating](conversion:object_template) its URI to LOGD's instance-hub. [Typed the row](conversion:domain_name) to `AgencyBudgetDistribution`. Added [[codebook enhancements]] to eliminate footnote references within agency names (e.g., `NIH 2` -> `NIH`), and [included](conversion:includes) them in the parameters for all 20 tables. Promoted Agency [to a URI](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:range-rdfs:Resource) and [typed it](conversion:range_name) to `Agency`, [asserting owl:sameAs via lod-links](conversion:links_via) to DBPedia using a lod-link file derived from a [google spreadsheet](https://spreadsheets.google.com/ccc?hl=en&key=tejNArOGrsY_mV1VeZhYCYg&authkey=CJ-ymcgH&hl=en#gid=0). Citing [unit of measure](Enhancement pattern: adding units to measurements) as <http://dbpedia.org/resource/United_States_dollar>. Added [last data row](conversion:DataEndRow) for all 20 tables. Subproperty'ing fiscal_year and agency to LOGD's predicates.
 
 In FY07, I cheated and manually edited the input csv to avoid: `[] e2:program_component_area <....Cyber_Security_Information_Assurance_1>`. The right way to handle it would be a codebook enhancement on that particular column, but I'm not sure if that is implemented for cell-based conversion (hence the cheat).
+
+### Queries
+
+    PREFIX rdf:       <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX ov:         <http://open.vocab.org/terms/>
+    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+    PREFIX vocab: <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology/vocab/>
+    PREFIX muo:   <http://purl.oclc.org/NET/muo/muo#>
+    PREFIX logd:  <http://logd.tw.rpi.edu/vocab/>
+
+    SELECT distinct ?fy ?agency ?in ?value
+    WHERE {
+      GRAPH <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology/version/2011-Jan-27>  {
+        ?b a vocab:AgencyBudget;
+           logd:fiscal_year ?fy;
+           logd:agency      ?agency; 
+           rdf:value        ?value;
+           muo:measuredIn   ?in .
+      }
+    }
+
