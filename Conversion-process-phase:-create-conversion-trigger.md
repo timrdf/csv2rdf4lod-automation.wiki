@@ -29,6 +29,8 @@ And see that it is there:
     manual/
     convert-exercise-jogging-statistics.sh
 
+Itching to pull it? Check out the next phase.
+
 ### What's next?
 
 * [[Conversion process phase: pull conversion trigger]]
