@@ -57,6 +57,8 @@ Once we've [[Conversion process phase: name]]d a dataset version and have its [[
 
 ### [[conversion cockpit]]: what goes in `source/`?
 
+The `source/` directory should contain all materials that you obtained from, well, your source (`rpi-edu-lebot`, `whitehouse-gov`, etc).
+
 You should **NEVER** delete anything in the `source/` directory.
 
 ### [[conversion cockpit]]: what goes in `manual/`?
