@@ -4,7 +4,7 @@ All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql
 * Datasets' Conversion Metadata - Metadata output by the converter during conversion to RDF.
 * owl:sameAs links - All owl:sameAs triples
 * Conversion Parameters - Conversion parameters used during conversion to RDF.
-* Metadata Datasets - Datasets that describe datasets
+* MetaDatasets - Datasets that describe datasets
 
 Each is described below.
 
@@ -108,7 +108,7 @@ Superproperties referenced:
 
 TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
 
-### Metadata Datasets
+### MetaDatasets
 
 Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded into a special named graph so they can be accessed to augment dataset descriptions. The following query lists datasets that have been converted, but have not been described by another dataset (via the csv2rdf4lod converter, which asserts the `ov:csvRow`). Thanks to [Greg](https://github.com/kasei/) for tweaking the query for efficiency.
 
