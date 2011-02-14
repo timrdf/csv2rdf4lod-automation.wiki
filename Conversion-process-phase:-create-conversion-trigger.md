@@ -7,6 +7,10 @@
 * [[Conversion process phase: retrieve]]
 * [[Conversion process phase: csv-ify]]
 
+### How do I create my conversion trigger?
+
+    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
+    bash-3-2$ cr-create-convert-sh.sh -w source/*.csv
 
 
 ### What's next?
