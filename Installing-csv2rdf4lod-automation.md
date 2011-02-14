@@ -77,7 +77,8 @@ Not having the following dependencies available will cause varying degrees of fa
 
 ### What's next?
 
-Follow through [[A quick and easy conversion]], check out the first stage of conversion: [[Conversion process phase: name]], or check out csv2rdf4lod's [[Directory Conventions]].
+* Follow through [[A quick and easy conversion]]
+* Step through the [[Conversion process phases]]
 
 ### Historical note
 
