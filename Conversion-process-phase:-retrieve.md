@@ -2,7 +2,8 @@
 
 ## What's first
 
-[[Conversion process phase: name]]
+* [[Installing csv2rdf4lod automation]]
+* [[Conversion process phase: name]]
 
 ### Starting a Data Directory (`source/`)
 
