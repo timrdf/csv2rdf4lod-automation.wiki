@@ -10,7 +10,7 @@
 
 ### How do I convert data?
 
-Pull the conversion trigger:
+Hop into your [[conversion cockpit]] and pull the conversion trigger:
 
     bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
     bash-3-2$ ./exercise-jogging-statistics.sh
