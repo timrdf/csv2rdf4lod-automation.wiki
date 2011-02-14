@@ -20,7 +20,7 @@ So, lets start a data directory:
 
 Once you start your data directory, you can **always** feel free to drag that `source/` directory anywhere on your disk and you won't break anything -- everything is rooted at that `source/` directory. This naturally lends itself to your favorite version control system.
 
-### "Please find attached my running stats..."
+### Example: "Please find attached my jogging stats..."
 
 Let's say I emailed you a data file. That makes me a `source`, so you choose an identifier for me and make a place for everything I send you:
 
@@ -28,27 +28,27 @@ Let's say I emailed you a data file. That makes me a `source`, so you choose an 
     
     bash-3.2$ mkdir rpi-edu-lebot
 
-Let's say I emailed you a CSV file, saying "here's my running stats from last week." As a data curator, you need to choose an identifier that you think reflects my (implicit) dataset and make a place for any updates that might happen:
+Let's say I emailed you a CSV file, saying "here's my jogging stats from last week." As a data curator, you need to choose an identifier that you think reflects my (implicit) dataset and make a place for any updates that might happen:
 
     bash-3.2$ cd ~/Desktop/source/rpi-edu-lebot
     
-    bash-3.2$ mkdir exercise-running-statistics
+    bash-3.2$ mkdir exercise-jogging-statistics
 
 The final thing to consider before finishing up the directory structure: `version`. It seems like I might send you weekly updates of my running stats, so you could choose `week-of-2011-Jan-16`, but you aren't sure so you just stick with the date that I sent it to you (`2011-Jan-24`).
 
-    bash-3.2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics
+    bash-3.2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics
     
     bash-3.2$ mkdir -p version/2011-Jan-24
 
 You now have a home for the data file I sent you:
 
-    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics/version/2011-Jan-24
+    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
 
 While explaining this to folks, I have found it useful to refer to this type of directory the `conversion cockpit`, because it is **THE** place to go when you want to convert data and it is **THE** place you stay throughout the conversion process. If you have an eye for symmetry and consistency, you might notice that `source/rpi-edu-lebot` and `version/2011-Jan-24` are part of the path, but `dataset/` is missing in `exercise-running-statistics`. If this bothers you, please take solace in that it bothers us, too. If it *really* bothers you, please vote for the [issue](https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/3) and we'll see what we can do.
 
 ### Setting up the `conversion cockpit`
 
-    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics/version/2011-Jan-24
+    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
     bash-3-2$ mkdir source
     bash-3-2$ mkdir manual
 
