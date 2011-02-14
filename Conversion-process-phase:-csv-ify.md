@@ -6,6 +6,10 @@
 * [[Conversion process phase: name]]
 * [[Conversion process phase: retrieve]]
 
+### How do I csv-ify?
+
+    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
+
 
 ### What's next?
 
