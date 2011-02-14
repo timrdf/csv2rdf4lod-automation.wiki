@@ -92,8 +92,13 @@ The ONE time we leave the conversion cockpit is when we retrieve data. Once we d
 
     bash-3-2$ cd source/
     bash-3-2$ pcurl.sh http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0111.zip
+    bash-3-2$ punzip.sh WhiteHouse-WAVES-Released-0111.zip
     bash-3-2$ cd ..
-    
+    bash-3-2$ ls source/
+    WhiteHouse-WAVES-Released-0111.zip
+    WhiteHouse-WAVES-Released-0111.zip.pml.ttl
+    WhiteHouse-WAVES-Released-0111.csv
+    WhiteHouse-WAVES-Released-0111.csv.pml.ttl
 
 
 
