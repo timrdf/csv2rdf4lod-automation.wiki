@@ -2,8 +2,9 @@
 
 ## What's first?
 
-[[Conversion process phase: retrieve]]
-
+* [[Installing csv2rdf4lod automation]]
+* [[Conversion process phase: name]]
+* [[Conversion process phase: retrieve]]
 
 
 ### What's next?
