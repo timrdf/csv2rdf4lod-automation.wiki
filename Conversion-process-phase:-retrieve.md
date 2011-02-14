@@ -57,7 +57,7 @@ Once we've [[Conversion process phase: name]]d a dataset version and have its [[
 
 ### [[conversion cockpit]]: what goes in `source/`?
 
-The `source/` directory should contain all materials that you obtained from, well, your source (`rpi-edu-lebot`, `whitehouse-gov`, etc).
+The `source/` directory should contain all materials that you obtained from, well, your source (`rpi-edu-lebot`, `whitehouse-gov`, etc). Ideally, you will use `pcurl.sh` from within `source/` to retrieve the data so that we can capture the provenance between the file now on your disk and the source organization's URL. This provides a critical link from "some data you have sitting around" to the (more) authoritative source that provided it to you.
 
 You should **NEVER** delete anything in the `source/` directory.
 
