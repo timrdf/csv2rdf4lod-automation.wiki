@@ -59,7 +59,7 @@ Once we've [[Conversion process phase: name]]d a dataset version and have its [[
 
 The `source/` directory should contain all materials that you obtained from, well, your source (`rpi-edu-lebot`, `whitehouse-gov`, etc). Ideally, you will use `pcurl.sh` from within `source/` to retrieve the data so that we can capture the provenance between the file now on your disk and the source organization's URL. This provides a critical link from "some data you have sitting around" to the (more) authoritative source that provided it to you.
 
-The materials in `source/` should stay __as is__. You should also **NEVER** delete anything in the `source/` directory. Preserving these materials is your ticket to accountability. If anybody doubts your data, you can point to this and say "but __this__ is what I got from __them__."
+The materials in `source/` should stay __as is__. You should also **NEVER** delete anything in the `source/` directory. Preserving these materials is your ticket to accountability. If anybody doubts your data, you can point to this directory and say "but __this__ is what I got from __them__."
 
 ### [[conversion cockpit]]: what goes in `manual/`?
 
