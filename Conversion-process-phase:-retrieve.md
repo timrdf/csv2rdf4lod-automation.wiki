@@ -48,6 +48,8 @@ While explaining this to folks, I have found it useful to refer to this type of 
 
 ### Setting up the `conversion cockpit`
 
+Once we've [[Conversion process phase: name]]d a dataset version and have its [[conversion cockpit]] directory, we can hop in and set up shop:
+
     bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
     bash-3-2$ mkdir source
     bash-3-2$ mkdir manual
@@ -62,14 +64,14 @@ You should **NEVER** delete anything in the `manual/` directory.
 
 ### [[conversion cockpit]]: what goes in `automatic/`?
 
-(Note that you do not need to explicitly create `automatic/`, as the conversion automation will do it for you)
+(We not need to explicitly create `automatic/` since the conversion automation will do along the way)
 
 
 You can **ALWAYS** delete the `automatic/` directory without fear of permanently losing work.
 
 ### [[conversion cockpit]]: what goes in `publish/`?
 
-(Note that you do not need to explicitly create `publish/`, as the conversion automation will do it for you)
+(We not need to explicitly create `publish/` since the conversion automation will do along the way)
 
 `publish/bin`
 
@@ -79,7 +81,7 @@ You can **ALWAYS** delete the `publish/` directory without fear of permanently l
 
 ### How do I retrieve data?
 
-Once we've [[Conversion process phase: name]]d a dataset version and have its [[conversion cockpit]] directory, we can hop in and set up shop:
+
 
 (this is described in [[Directory Conventions]] - need to reconcile...)
 
