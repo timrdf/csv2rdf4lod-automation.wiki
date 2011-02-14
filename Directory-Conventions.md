@@ -3,78 +3,7 @@
 * If you haven't followed [[Installing csv2rdf4lod automation]], you might want to check that out.
 * Since this convention follows [[Design Paradigm: 3 Part Dataset Naming: source, dataset, and version]], you might want to check that out, too.
 
-### Starting a Data Directory
 
-`csv2rdf4lod-automation` provides a set of command line tools to facilitate the invocation of the csv2rdf4lod converter (the converter itself is a Java jar). Although one could "just toss" a CSV at the converter, things will become disorganized rather quickly. And since, as described in [[Design Objective: Capturing and Exposing Provenance]], it is important to stay organized, the command line tools assume (i.e., *require*) a particular directory structure. We think that this extra effort up front will make us a better steward of the data we accumulate and share with the world.
-
-First, there is **NO** required relation between where you install `csv2rdf4lod-automation` and where you maintain your data. As long as the scripts in `csv2rdf4lod-automation` are on your path, you can perform operations on your data. A consequence of this design is that you can maintain *multiple* data directories.
-
-Data directories are rooted with the directory `source/`. The directories in `source/` are named after the organizations/people/agents from which you obtained your data. For example, `census-gov`, `edu-rpi-lebot`, and `wind-vane-23` could identify a source of data. These directories, in turn, hold directories naming the `dataset` that the `source` provides. For example, `census-2011`, `exercise-running-statistics`, and `datafeed` could identify a dataset *within the scope* of its `source`. The final level of the directory structure organizes the `version` of a `dataset`. For example, `release-1`, `week-4`, and `2011-Jan-24` could be used to distinguish among many possible versions one may encounter when aggregating data.
-
-So, lets start a data directory:
-
-    bash-3.2$ cd ~/Desktop/
-    
-    bash-3.2$ mkdir source
-
-Once you start your data directory, you can **always** feel free to drag that `source/` directory anywhere on your disk and you won't break anything -- everything is rooted at that `source/` directory. This naturally lends itself to your favorite version control system.
-
-### "Please find attached my running stats..."
-
-Let's say I emailed you a data file. That makes me a `source`, so you choose an identifier for me and make a place for everything I send you:
-
-    bash-3.2$ cd ~/Desktop/source
-    
-    bash-3.2$ mkdir rpi-edu-lebot
-
-Let's say I emailed you a CSV file, saying "here's my running stats from last week." As a data curator, you need to choose an identifier that you think reflects my (implicit) dataset and make a place for any updates that might happen:
-
-    bash-3.2$ cd ~/Desktop/source/rpi-edu-lebot
-    
-    bash-3.2$ mkdir exercise-running-statistics
-
-The final thing to consider before finishing up the directory structure: `version`. It seems like I might send you weekly updates of my running stats, so you could choose `week-of-2011-Jan-16`, but you aren't sure so you just stick with the date that I sent it to you (`2011-Jan-24`).
-
-    bash-3.2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics
-    
-    bash-3.2$ mkdir -p version/2011-Jan-24
-
-You now have a home for the data file I sent you:
-
-    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics/version/2011-Jan-24
-
-While explaining this to folks, I have found it useful to refer to this type of directory the `conversion cockpit`, because it is **THE** place to go when you want to convert data and it is **THE** place you stay throughout the conversion process. If you have an eye for symmetry and consistency, you might notice that `source/rpi-edu-lebot` and `version/2011-Jan-24` are part of the path, but `dataset/` is missing in `exercise-running-statistics`. If this bothers you, please take solace in that it bothers us, too. If it *really* bothers you, please vote for the [issue](https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/3) and we'll see what we can do.
-
-### Setting up the `conversion cockpit`
-
-    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-running-statistics/version/2011-Jan-24
-    bash-3-2$ mkdir source
-    bash-3-2$ mkdir manual
-
-### [[conversion cockpit]]: what goes in `source/`?
-
-You should **NEVER** delete anything in the `source/` directory.
-
-### [[conversion cockpit]]: what goes in `manual/`?
-
-You should **NEVER** delete anything in the `manual/` directory.
-
-### [[conversion cockpit]]: what goes in `automatic/`?
-
-(Note that you do not need to explicitly create `automatic/`, as the conversion automation will do it for you)
-
-
-You can **ALWAYS** delete the `automatic/` directory without fear of permanently losing work.
-
-### [[conversion cockpit]]: what goes in `publish/`?
-
-(Note that you do not need to explicitly create `publish/`, as the conversion automation will do it for you)
-
-`publish/bin`
-
-You can **ALWAYS** delete the `publish/` directory without fear of permanently losing work.
-
-(TODO: reconcile this page with [[Conversion process phase: retrieve]])
 
 ### What's next?
 
