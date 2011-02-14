@@ -78,8 +78,6 @@ You can **ALWAYS** delete the `automatic/` directory without fear of permanently
 
 You can **ALWAYS** delete the `publish/` directory without fear of permanently losing work.
 
-(TODO: reconcile this page with [[Conversion process phase: retrieve]])
-
 ### How do I retrieve data?
 
 
