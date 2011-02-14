@@ -20,17 +20,20 @@ In FY07, I cheated and manually edited the input csv to avoid: `[] e2:program_co
     PREFIX ov:         <http://open.vocab.org/terms/>
     PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
     PREFIX vocab: <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology/vocab/>
+    PREFIX e2:    <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology/vocab/enhancement/2/>
     PREFIX muo:   <http://purl.oclc.org/NET/muo/muo#>
     PREFIX logd:  <http://logd.tw.rpi.edu/vocab/>
-
-    SELECT distinct ?fy ?agency ?in ?value
+    
+    SELECT distinct ?fy ?agency ?pac ?in ?value
     WHERE {
       GRAPH <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology/version/2011-Jan-27>  {
         ?b a vocab:AgencyBudget;
            logd:fiscal_year ?fy;
-           logd:agency      ?agency; 
+           logd:agency      ?agency;
+           e2:program_component_area ?pac;
            rdf:value        ?value;
-           muo:measuredIn   ?in .
+           muo:measuredIn   ?in 
       }
     }
+
 [results](http://logd.tw.rpi.edu/sparql?query-option=text&query=+PREFIX+rdf%3A+++++++%3Chttp%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%3E%0D%0APREFIX+ov%3A+++++++++%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0APREFIX+vocab%3A+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fnitrd-gov%2Fdataset%2Ffederal_research_and_development_budget_for_networking_and_information_technology%2Fvocab%2F%3E%0D%0APREFIX+e2%3A++++%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fnitrd-gov%2Fdataset%2Ffederal_research_and_development_budget_for_networking_and_information_technology%2Fvocab%2Fenhancement%2F2%2F%3E%0D%0APREFIX+muo%3A+++%3Chttp%3A%2F%2Fpurl.oclc.org%2FNET%2Fmuo%2Fmuo%23%3E%0D%0APREFIX+logd%3A++%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2F%3E%0D%0A%0D%0ASELECT+distinct+%3Ffy+%3Fagency+%3Fpac+%3Fin+%3Fvalue%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fnitrd-gov%2Fdataset%2Ffederal_research_and_development_budget_for_networking_and_information_technology%2Fversion%2F2011-Jan-27%3E++{%0D%0A++++%3Fb+a+vocab%3AAgencyBudget%3B%0D%0A+++++++logd%3Afiscal_year+%3Ffy%3B%0D%0A+++++++logd%3Aagency++++++%3Fagency%3B%0D%0A+++++++e2%3Aprogram_component_area+%3Fpac%3B%0D%0A+++++++rdf%3Avalue++++++++%3Fvalue%3B%0D%0A+++++++muo%3AmeasuredIn+++%3Fin+%0D%0A++}%0D%0A}%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)
