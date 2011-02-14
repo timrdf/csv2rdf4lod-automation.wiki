@@ -60,15 +60,6 @@ When using a date, use the form `2010-Dec-31` in "year-mon-day" form. This follo
 
 After establishing identifiers for source, dataset, and version, they can be used to construct the [[conversion cockpit]] -- the place to be when converting a dataset.
 
-### Historical note
-
-This page aggregates and replaces:
-
-* [a LOGD FAQ](http://logd.tw.rpi.edu/lab/faq/what_conventions_should_we_use_when_choosing_conversionsource_identifier_conversiondataset_identifier_and_conversionversion_identifier)
-* [a LOGD Drupal node](http://logd.tw.rpi.edu/node/4144)
-
-
-
 ### What's next?
 
 * [[Conversion process phase: retrieve]]
@@ -80,3 +71,11 @@ This page aggregates and replaces:
 * Conversion process phase: tweak enhancement parameters
 * ... (rinse and repeat; flavor to taste) ...
 * [[Conversion process phase: publish]]
+
+
+### Historical note
+
+This page aggregates and replaces:
+
+* [a LOGD FAQ](http://logd.tw.rpi.edu/lab/faq/what_conventions_should_we_use_when_choosing_conversionsource_identifier_conversiondataset_identifier_and_conversionversion_identifier)
+* [a LOGD Drupal node](http://logd.tw.rpi.edu/node/4144)
