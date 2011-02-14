@@ -80,10 +80,6 @@ You can **ALWAYS** delete the `publish/` directory without fear of permanently l
 
 ### How do I retrieve data?
 
-
-
-(this is described in [[Directory Conventions]] - need to reconcile...)
-
 * `source/`
 * `manual/`
 * `automatic/`
