@@ -82,11 +82,9 @@ You can **ALWAYS** delete the `publish/` directory without fear of permanently l
 
     bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
     bash-3-2$ ls
+    source/
+    manual/
 
-* `source/`
-* `manual/`
-* `automatic/`
-* `publish/`
 
 The ONE time we leave the conversion cockpit is when we retrieve data. Once we do, we get back in as soon as possible.
 
@@ -100,7 +98,7 @@ The ONE time we leave the conversion cockpit is when we retrieve data. Once we d
     WhiteHouse-WAVES-Released-0111.csv
     WhiteHouse-WAVES-Released-0111.csv.pml.ttl
 
-
+If the data isn't available from a URL (like our via-email jogging example), just place what you got into the `source/` directory.
 
 ### What's next?
 
