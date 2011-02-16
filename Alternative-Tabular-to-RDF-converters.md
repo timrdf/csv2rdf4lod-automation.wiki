@@ -51,6 +51,10 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * <http://www.mindswap.org/~rreck/excel2rdf.shtml>
 * Christopher Gutteridge's <http://graphite.ecs.soton.ac.uk/stuff2rdf/>
 
+### Other (non-converter) related work
+
+* <http://code.google.com/p/court/wiki/COIN>
+* <http://tools.ietf.org/html/draft-gregorio-uritemplate-04>
 ### meta
 
 reuse comparison table from <http://www.toodledo.com/info/compare.php>?
