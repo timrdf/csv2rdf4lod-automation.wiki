@@ -105,5 +105,5 @@ __becomes__
 
 Candidates for cell-based conversion: [[Dataset 1612]], [[Dataset 10030]], [[Dataset 1554]], [[Dataset 401]], [[Dataset 402]]
 
-(SEC company financial reports - http://viewerprototype1.com/viewer choose a company, and "export to Excel")
+(SEC company financial reports - <http://viewerprototype1.com/viewer> choose a company, and "export to Excel")
 
