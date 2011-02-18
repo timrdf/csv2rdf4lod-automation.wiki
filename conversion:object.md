@@ -1,5 +1,3 @@
-See [[Enhancement pattern: adding units to measurements ]].
+See [[conversion:predicate]] for annotating subjects or objects with arbitrary descriptions.
 
-[[conversion:predicate]] for annotating rows and cells.
-
-[[Cell based conversion]] for templating the up object.
+__conversion:object__ is also used in [[Cell based conversion]] to specify the _up object_.
