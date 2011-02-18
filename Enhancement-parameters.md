@@ -1,3 +1,5 @@
+See [[conversion:Enhancement]].
+
 Enhancement parameters constitute 80% of why csv2rdf4lod exists. 
 
 * Getting RDF from CSV is trivial; 
