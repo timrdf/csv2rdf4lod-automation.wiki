@@ -1,4 +1,4 @@
-The subjects created from a particular row or the objects created from a particular cell can be annotated with arbitrary descriptions.
+The subjects created from a particular row and the objects created from a particular cell can be annotated with arbitrary descriptions.
 
 ### Annotating the object
 
