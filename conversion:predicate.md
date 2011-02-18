@@ -1,3 +1,5 @@
+See [[conversion:Enhancement]].
+
 Arbitrary _attribute-value_ descriptions can be added to 1) the subjects created from a particular row __and__ 2) the objects created from a particular cell.
 
 ### Annotating the object
