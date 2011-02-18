@@ -18,6 +18,7 @@ Next, we'll hop into our [[conversion cockpit]] and *set up shop*:
 
 Hop into `source/` and grab the data and get back into our [[conversion cockpit]]:
 
+    bash-3.2$ cd source/
     bash-3.2$ pcurl.sh http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells
     bash-3.2$ cd ..
 
