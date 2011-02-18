@@ -9,7 +9,7 @@ The namespace for the conversion vocabulary is <http://purl.org/twc/vocab/conver
 
 ---
 
-* `ov:csvHeader` - PURELY an (OWL) annotation property; a "poor-man's provenance" retrieved from the CSV header to aid identification between the 1) original data file, 2) the enhancements modifying it, and 3) its resulting instance data. The converter does not look for this nor does it behave differently with our without this value or when this value changes. It only exists for human reference.
+* `ov:csvHeader` - PURELY an (OWL) annotation property; a "poor-man's provenance" retrieved from the CSV header to aid identification between the 1) original data file, 2) the enhancements modifying it, and 3) its resulting instance data. The converter does not look for this nor does it behave differently with our without this value or when this value changes. It only exists for human reference. See [[conversion:label]].
 
 ---
 
