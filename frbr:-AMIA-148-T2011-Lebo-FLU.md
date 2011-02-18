@@ -3,7 +3,7 @@ frbr: AMIA 148 T2011 Lebo FLU
 
 This page describes the poster (an frbr:Work).
 
-<img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3AWork%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode"  />
+<img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode"  />
 
 
 The poster has frbr:Expression in my graffle file, as a pdf [on the web](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf) and on my laptop, and as a printed pdf.
