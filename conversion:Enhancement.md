@@ -13,7 +13,7 @@ The namespace for the conversion vocabulary is <http://purl.org/twc/vocab/conver
 
 ---
 
-* `a conversion:`{[Only_if_column](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Only_if_column), [Omitted](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Omitted)} - 
+* `a conversion:`{[Omitted](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Omitted), [Only_if_column](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Only_if_column)} - aborts the assertion of a triple always or if the cell in the current column is empty, respectively.
 * [[conversion:bundled_by]] - changes the "location" from which to draw the subject of the triples instantiated by the current column.
 * [[conversion:domain_template]] - changes the name of the subject (see [[DEPRECATING: conversion:domain_template]]).
 * [[conversion:domain_name]] - names the rdfs:label of the rdf:type of the subject; the class URI is constructed from this label.
