@@ -1,5 +1,6 @@
 frbr: AMIA 148 T2011 Lebo FLU
 
+See [[Example: linking animal surveillance from fludb.org]].
 
 This page describes the poster (an frbr:Work).
 
