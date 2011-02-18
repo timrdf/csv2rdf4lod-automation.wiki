@@ -1,3 +1,5 @@
+See [[conversion:Enhancement]].
+
 The processing of an entire row can be omitted using the Only if column enhancement type. When an enhancement is typed to this class, its column must contain a non-empty value to be processed.
 
 e.g. [[Dataset 10030]]
