@@ -2,7 +2,7 @@ Arbitrary _attribute-value_ descriptions can be added to 1) the subjects created
 
 ### Annotating the object
 
-For a given `conversion:predicate/conversion:object` pair, the default behavior is to annotate the rdfs:Resource resulting from a cell value's resource promotion. This is the case for columns 1 and greater. Note that the `conversion:range` must be `rdfs:Resource` to promote the cell's value to a resource.
+For a given `conversion:predicate/conversion:object` pair, the default behavior ("annotating the object") is to annotate the rdfs:Resource resulting from a cell value's resource promotion. This is the case for columns 1 and greater. Note that the `conversion:range` must be `rdfs:Resource` to promote the cell's value to a resource.
 
     conversion:enhance [
        ov:csvCol 1;
