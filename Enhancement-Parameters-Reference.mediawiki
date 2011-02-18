@@ -1,4 +1,4 @@
-__PLEASE NOTE__ Although this page was awesome within a wikimedia wiki, it does NOT behave well here in github. So this page is transitioning to [[Suggested ordering of predicates on a conversion:Enhancement]].
+'''PLEASE NOTE''' Although this page was awesome within a wikimedia wiki, it does NOT behave well here in github. So this page is transitioning to [[Suggested ordering of predicates on a conversion:Enhancement]].
 
 == Essential parameters ==
 
