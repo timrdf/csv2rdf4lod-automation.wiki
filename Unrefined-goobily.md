@@ -85,3 +85,11 @@ Thanks to Alvaro for helping with the .htaccess from rpi.edu/~lebot:
 
     cd ~utilities/rdf-trine/2011-Jan-26/RDF-Query-2.904
     perl bin/deparse.pl -S ~source/dvcs-w3-org/tmo-indivo-instances/version/c1cef20da460-hg/TMO-Indivo/syntheticPatients/tests/q6.rq
+
+
+### Xian
+
+installed Git from dmg
+added git path to .bashrc
+TODO: change default to gz and FIX LOGD's.
+tweaked some envvars.
