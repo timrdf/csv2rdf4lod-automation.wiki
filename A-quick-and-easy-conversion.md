@@ -33,8 +33,11 @@ Hop into `source/` and grab the data and get back into our [[conversion cockpit]
 
     bash-3.2$ vi automatic/uk-offshore-oil-wells.csv.raw.ttl
 
+There's your RDF as a verbatim interpretation of the tabular literals. But having an enhanced version is better!
 
 ### Letting RDFa drive
+
+These instructions repeat the instructions above, but uses some automation driven by parameters available in an RDFa file the the web or local to your disk. If you did the stuff above, you don't need to do the stuff below.
 
     bash-3.2$ cd ~Desktop/source
 
