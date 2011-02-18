@@ -1,0 +1,26 @@
+### Dependencies
+
+The following dependencies are included in the distribution:
+
+* [lod-materialize](https://github.com/kasei/lod-materialize) (though you'll need to `make` to compile the fast C-based version)
+    * [redland](http://librdf.org/) is needed to compile the c version.
+* [saxonb9-1-0-8j](http://saxon.sourceforge.net/) (The last version before Michael Kay removed Java extension support)
+* [Sesame 2.3.1](http://www.openrdf.org/index.jsp) (and slf4j 1.5.6)
+* [javacsv2.0](http://sourceforge.net/projects/javacsv/)
+
+lod-materialize has perl and C implementations; you want the C version:
+
+    cd csv2rdf4lod-automation/bin/lod-materialize/c/
+    make
+
+You don't need to do anything to set up Saxon and Sesame; they were added to your classpath by `install.sh`.
+
+**The following dependencies are NOT included:**
+
+Not having the following dependencies available will cause varying degrees of failure for csv2rdf4lod-automation:
+
+* Java 6 JVM - needed to invoke the converter (so, relatively essential).
+* curl - used to fetch URLs. (Used in at least `pcurl.sh` and `dg-create-dataset-dir.sh`)
+* [tidy](http://tidy.sourceforge.net) - used when scraping HTML. (Used to parse data.gov info pages in `dg-create-dataset-dir.sh`)
+* [rapper](http://download.librdf.org/source/) - a must-have for any semantic web practitioner; changes among different RDF serializations. (grab a tarball, read README)
+* RDF::Trine - used by lod-materialize when publishing lod materializations; see [[How csv2rdf4lod uses RDF::Trine]].
