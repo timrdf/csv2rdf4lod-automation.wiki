@@ -1,4 +1,4 @@
-See [[Suggested ordering of predicates on a conversion:Enhancement]].
+See [[conversion:Enhancement]].
 
 Providing a multiplier to scale value during conversion:
 
