@@ -14,7 +14,7 @@ Converting data involves the following phases:
 
 ----
 
-If you followed through [[A quick and easy conversion]], then you already did the first **five** phases (*name*, *retrieve*, *csv-ify*, *create trigger*, and *pull trigger*). The only **two** phases we didn't cover are [tweak enhancement parameters](Conversion process phase: tweak enhancement parameters) and *publish*.
+If you followed through [[A quick and easy conversion]], then you already did the first **five** phases (*name*, *retrieve*, *csv-ify*, *create trigger*, and *pull trigger*). The only **two** phases we didn't cover are *tweak enhancement parameters* and *publish*. To get there, we suggest you review the first five by walking through them starting at [[Conversion process phase: name]].
 
 ### See also
 
