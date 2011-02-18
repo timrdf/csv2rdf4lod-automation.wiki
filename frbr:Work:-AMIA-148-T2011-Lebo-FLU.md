@@ -1,3 +1,6 @@
 This page describes the poster.
 
+<img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3AWork%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode"  />
+
+
 it has expression in my graffle file, as a pdf, as a printed pdf.
