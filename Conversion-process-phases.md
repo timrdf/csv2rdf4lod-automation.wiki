@@ -12,6 +12,8 @@ Converting data involves the following phases:
 * ... (rinse and repeat; flavor to taste) ...
 * [[Conversion process phase: publish]]
 
+If you followed through [[A quick and easy conversion]], then you already did five steps (*name*, *retrieve*, *csv-ify*, *create trigger*, and *pull trigger*).
+
 ### See also
 
 * [[A quick and easy conversion]] - converting some oil well data from scraperwiki
