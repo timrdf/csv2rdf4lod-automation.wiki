@@ -27,6 +27,23 @@ __Q__: *What version of csv2rdf4lod.jar do I have?*
 
 __Q__: *memory error!*
 
+    laptop:~/research/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24$ ./convert-uk-offshore-oil-wells.sh 
+    --------------------------------------------------------------------------------
+    uk-offshore-oil-wells.csv
+    convert-uk-offshore-oil-wells.sh converting newlines of source/uk-offshore-oil-wells.csv
+    10720 rows in source/uk-offshore-oil-wells.csv
+    RAW CONVERSION
+    Error occurred during initialization of VM
+    Could not reserve enough space for object heap
+    Could not create the Java virtual machine.
+    cat: automatic/uk-offshore-oil-wells.csv.raw.ttl: No such file or directory
+       convert.sh done
+    convert-aggregate.sh delaying publishing until an enhancement is available.
+      To publish with only raw, set CSV2RDF4LOD_PUBLISH_DELAY_UNTIL_ENHANCED="false" in $CSV2RDF4LOD_HOME/source-me.sh.
+      To publish raw with enhanced, add enhancement to manual/uk-offshore-oil-wells.csv.e1.params.ttl and rerun convert-uk-offshore-oil-wells.sh
+      To force publishing now, run publish/bin/publish.sh
+    ===========================================================================================
+
 By default, requests 3GB of memory.
 To reduce that, in your `source-me.sh`:
     export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.data.csv.CSVtoRDF"
