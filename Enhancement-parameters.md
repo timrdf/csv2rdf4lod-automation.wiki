@@ -34,3 +34,4 @@ Fortunately, csv2rdf4lod takes care of all of this.
 
 [[Reusing enhancement parameters for multiple versions or datasets]]
 
+See [[conversion:Enhancement]].
