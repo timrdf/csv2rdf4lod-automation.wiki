@@ -5,7 +5,7 @@ The namespace for the conversion vocabulary is <http://purl.org/twc/vocab/conver
 ---
 
 * `ov:csvCol` - referencing the column that this enhancement affects.
-* `conversion:property_name` - an alternative way to reference the column via its resulting predicate's local name. NOTE: not fully implemented; full implementation has fundamental issues.
+* `conversion:property_name` - an alternative way to reference the column via its resulting predicate's local name. NOTE: not implemented.
 
 ---
 
