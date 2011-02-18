@@ -1,4 +1,4 @@
-Arbitrary "attribute-value" descriptions can be added to 1) the subjects created from a particular row and 2) the objects created from a particular cell.
+Arbitrary "attribute-value" descriptions can be added to 1) the subjects created from a particular row __and__ 2) the objects created from a particular cell.
 
 ### Annotating the object
 
