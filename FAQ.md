@@ -40,7 +40,7 @@ __Q__: *memory error!*
        convert.sh done
     convert-aggregate.sh delaying publishing until an enhancement is available.
       To publish with only raw, set CSV2RDF4LOD_PUBLISH_DELAY_UNTIL_ENHANCED="false" in $CSV2RDF4LOD_HOME/source-me.sh.
-      To publish raw with enhanced, add enhancement to manual/uk-offshore-oil-wells.csv.e1.params.ttl and rerun convert-uk-...wells.sh
+      To publish raw with enhanced, add enhancement to manual/uk-offshore-oil-wells.csv.e1.params.ttl and rerun convert...wells.sh
       To force publishing now, run publish/bin/publish.sh
     ===========================================================================================
 
