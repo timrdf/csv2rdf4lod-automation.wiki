@@ -17,6 +17,8 @@ The namespace for the conversion vocabulary is <http://purl.org/twc/vocab/conver
 * [[conversion:bundled_by]] - changes the "location" from which to draw the subject of the triples instantiated by the current column.
 * [[conversion:domain_template]] - changes the URI used to name the subject (see [[DEPRECATING: conversion:domain_template]]).
 * [[conversion:domain_name]] - names the rdfs:label of the rdf:type of the subject; the class URI is constructed from this label.
+* [[conversion:predicate]] - (when ov:csvCol 0) provides an arbitrary predicate for an additional description of the resource subject created.
+* [[conversion:object]] - (when ov:csvCol 0) provides an arbitrary object for an additional description of the resource subject created.
 
 ---
 
