@@ -3,4 +3,4 @@ This page describes the poster.
 <img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3AWork%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode"  />
 
 
-it has expression in my graffle file, as [a pdf](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf), as a printed pdf.
+it has expression in my graffle file, as a pdf [on the web](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf) and on my laptop, as a printed pdf.
