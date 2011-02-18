@@ -27,11 +27,11 @@ Hop into `source/` and grab the data and get back into our [[conversion cockpit]
 [Make the conversion trigger](Conversion process phase: create conversion trigger), [pull it](Conversion process phase: pull conversion trigger), and see [what it did](A guided tour of csv2rdf4lod's Turtle dump file):
 
     ~/Desktop/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
-    bash-3.2$ cr-create-convert-sh.sh -w source/uk-offshore-oil-wells
+    bash-3.2$ cr-create-convert-sh.sh -w source/uk-offshore-oil-wells.csv
 
     bash-3.2$ ./convert-scraperwiki-com.sh
 
-    bash-3.2$ vi automatic/uk-offshore-oil-wells.raw.ttl
+    bash-3.2$ vi automatic/uk-offshore-oil-wells.csv.raw.ttl
 
 
 ### Letting RDFa drive
@@ -43,18 +43,18 @@ Hop into `source/` and grab the data and get back into our [[conversion cockpit]
 
     bash-3.2$ ls -lt scraperwiki-com/uk-offshore-oil-wells/2011-Jan-24/source/
     total 6856
-    -rw-r--r--  1 lebot  staff  3489521 Jan 24 20:54 uk-offshore-oil-wells
-    -rw-r--r--  1 lebot  staff     3441 Jan 24 20:54 uk-offshore-oil-wells.pml.ttl
+    -rw-r--r--  1 lebot  staff  3489521 Jan 24 20:54 uk-offshore-oil-wells.csv
+    -rw-r--r--  1 lebot  staff     3441 Jan 24 20:54 uk-offshore-oil-wells.csv.pml.ttl
     -rw-r--r--  1 lebot  staff     1928 Jan 24 20:54 scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml
     -rw-r--r--  1 lebot  staff     4278 Jan 24 20:54 scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml.pml.ttl
 
     bash-3.2$ cd scraperwiki-com/uk-offshore-oil-wells/2011-Jan-24/
 
-    bash-3.2$ cr-create-convert-sh.sh -w source/uk-offshore-oil-wells
+    bash-3.2$ cr-create-convert-sh.sh -w source/uk-offshore-oil-wells.csv
 
     bash-3.2$ ./convert-scraperwiki-com.sh
 
-    bash-3.2$ vi automatic/uk-offshore-oil-wells.raw.ttl
+    bash-3.2$ vi automatic/uk-offshore-oil-wells.csv.raw.ttl
 
 ### What's next?
 
