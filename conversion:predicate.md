@@ -1,8 +1,8 @@
-The subjects created from a particular row, and the objects created from a particular cell, can be annotated with arbitrary descriptions.
+Arbitrary "attribute-value" descriptions can be added to 1) the subjects created from a particular row and 2) the objects created from a particular cell.
 
 ### Annotating the object
 
-The default behavior is to annotate the rdfs:Resource resulting from promoting the cell value. This is the case for columns 1 and greater.
+For a given `conversion:predicate/conversion:object` pair, the default behavior is to annotate the rdfs:Resource resulting from promoting the cell value. This is the case for columns 1 and greater. Note that the `conversion:range` must be `rdfs:Resource` to promote the cell's value to a resource.
 
     conversion:enhance [
        ov:csvCol 1;
