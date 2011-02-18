@@ -24,3 +24,9 @@ __Q__: *What version of csv2rdf4lod.jar do I have?*
 
     bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
     CSVtoRDF: version 2011-Jan-23
+
+__Q__: *memory error!*
+
+By default, requests 3GB of memory.
+To reduce that, in your `source-me.sh`:
+    export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.data.csv.CSVtoRDF"
