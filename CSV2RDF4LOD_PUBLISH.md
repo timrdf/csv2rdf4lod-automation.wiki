@@ -1,0 +1,1 @@
+If set to false, nothing will be created within `publish/`.
