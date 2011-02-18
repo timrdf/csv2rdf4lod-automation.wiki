@@ -1,4 +1,4 @@
-This page describes the poster.
+This page describes the poster (an frbr:Work).
 
 <img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3AWork%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode"  />
 
