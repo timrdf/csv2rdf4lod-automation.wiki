@@ -50,6 +50,14 @@ After setting `CSV2RDF4LOD_BASE_URI` in `source-me.sh`, you don't need to change
 
 For some added features, you can walk through [[Installing csv2rdf4lod automation - complete]], but it is not required to get started converting.
 
+### Want credit?
+
+To get some credit for your efforts converting and enhancing data, add the URIs for your machine and yourself. This is optional but highly recommended - you might get cited in the future!
+
+    export CSV2RDF4LOD_CONVERT_MACHINE_URI="http://your.edu/web/inside/machine/gemini#"
+    ...
+    export CSV2RDF4LOD_CONVERT_PERSON_URI="http://tw.rpi.edu/instances/notTimLebo"
+
 ### What's next?
 
 * Follow through [[A quick and easy conversion]]
