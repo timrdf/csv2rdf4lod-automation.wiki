@@ -60,6 +60,7 @@ Determining 6 unique geographic parent features through 10 datasets:
       FILTER(?region != ?region2)
     }
 
+The geonnames children features of everything in fludb ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+owl%3A++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%0D%0APREFIX+geonames%3A+%3Chttp%3A%2F%2Fwww.geonames.org%2Fontology%23%3E%0D%0A%0D%0ASELECT+distinct%28%3Fchild%29+%0D%0AWHERE+{+%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Ffludb-org%2Fdataset%2Fanimal-surveillance%2Fversion%2F2010-Nov-30%3E+{%0D%0A++++%3Fregion+owl%3AsameAs+%3Flink+.+%0D%0A++}%0D%0A++GRAPH+%3Fdataset+{%0D%0A++++%3Fchild+geonames%3AparentFeature+[+owl%3AsameAs+%3Flink+]%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=)):
 
     PREFIX owl:      <http://www.w3.org/2002/07/owl#>
     PREFIX geonames: <http://www.geonames.org/ontology#>
@@ -73,4 +74,3 @@ Determining 6 unique geographic parent features through 10 datasets:
         ?child geonames:parentFeature [ owl:sameAs ?link ]
       }
     }
-[results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+owl%3A++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%0D%0APREFIX+geonames%3A+%3Chttp%3A%2F%2Fwww.geonames.org%2Fontology%23%3E%0D%0A%0D%0ASELECT+distinct%28%3Fchild%29+%0D%0AWHERE+{+%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Ffludb-org%2Fdataset%2Fanimal-surveillance%2Fversion%2F2010-Nov-30%3E+{%0D%0A++++%3Fregion+owl%3AsameAs+%3Flink+.+%0D%0A++}%0D%0A++GRAPH+%3Fdataset+{%0D%0A++++%3Fchild+geonames%3AparentFeature+[+owl%3AsameAs+%3Flink+]%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=)
