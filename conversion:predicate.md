@@ -12,9 +12,12 @@ For a given `conversion:predicate/conversion:object` pair, the default behavior 
 
 ### Annotating the subject
 
+The one special case is to apply a `conversion:predicate/conversion:object` pair to an enhancement for column 0. Since column counting begins at 1, we aren't annotating any cell. Conceptually, the row is at position 0. Since the subject is created from the row by default, annotating column 0 will annotate the subject instead of the object.
+
+    conversion:enhance [
+       ov:csvCol 0;
+       conversion:predicate "";
+       conversion:object    "";
+    ];
+
 see [[Enhancement pattern: adding units to measurements]] for an example. 
-
-
-
-
-See also [[conversion:object]].
