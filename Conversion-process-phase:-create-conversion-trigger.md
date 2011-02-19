@@ -9,9 +9,7 @@
 
 ### How do I create my conversion trigger?
 
-Create your conversion trigger from within your [[conversion cockpit]].
-
-First, go into one of your conversion cockpits:
+Create your conversion trigger by going into one of your [[conversion cockpit]]s:
 
     bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
     bash-3-2$ ls
