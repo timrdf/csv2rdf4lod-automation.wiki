@@ -2,7 +2,7 @@ __Conversion cockpit__ is a metaphor that refers to the directories from which y
 
 ### What does a "conversion cockpit" look like?
 
-    /source/SSS/DDD/version/VVV
+    source/SSS/DDD/version/VVV
 
 Where `SSS`, `DDD`, `VVV` are identifiers for the `source`, `dataset`, and `version` for the data files that you will collect and convert.
 
