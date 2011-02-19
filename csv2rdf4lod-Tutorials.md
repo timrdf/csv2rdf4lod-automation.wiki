@@ -1,6 +1,6 @@
 The latest and greatest is [[Conversion process phases]].
 
-### Historical note 
+### Historical notes
 
 * The original: http://data-gov.tw.rpi.edu/wiki/Csv2rdf4lod
 * Johanna Flores helped make a nice version at
