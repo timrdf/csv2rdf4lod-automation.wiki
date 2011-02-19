@@ -10,6 +10,8 @@
 
 As discussed in [[Conversion process phase: retrieve]], a  [[conversion cockpit]]'s `source/` directory holds an unmodified copy of the data that you received from the `source` (e.g. `rpi-edu-lebot`, `whitehouse-gov`). If you used [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh), then you also captured the provenance justifying the file on disk by citing the authoritative URL from which it came. You __SHOULD NOT__ modify any of the files you get from your `source`. If you need to, make a modified copy in `manual/`.
 
+### How do I csv-ify?
+
 A simple example of this is to convert a tab or pipe delimited file into csv:
 
     bash-3.2$ cat source/some.tsv | sed -e 's/^/"/' -e 's/|/","/g' -e 's/$/"/' > manual/some.tsv.csv
@@ -21,7 +23,6 @@ Here, we use a convention to append the new file extension (`.csv`) to the entir
 This creates `manual/some.tsv.csv.pml.ttl` and records that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit`.
 
 
-### How do I csv-ify?
 
     bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
 
