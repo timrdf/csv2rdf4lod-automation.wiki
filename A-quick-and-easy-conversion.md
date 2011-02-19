@@ -18,7 +18,7 @@ Next, we'll hop into our [[conversion cockpit]] and *set up shop*:
     bash-3.2$ mkdir source
     bash-3.2$ mkdir manual
 
-Hop into `source/` and grab the data and get back into our [[conversion cockpit]]:
+Hop into `source/` and grab the data (with [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh) and get back into our [[conversion cockpit]]:
 
     ~/Desktop/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
     bash-3.2$ cd source/
