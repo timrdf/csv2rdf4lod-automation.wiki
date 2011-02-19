@@ -24,12 +24,12 @@ The namespace for the conversion vocabulary is <http://purl.org/twc/vocab/conver
 
 * [[conversion:equivalent_property]] - used to specify an external URI for this column, without the local-external redundancy of [subproperty_of](conversion:subproperty_of).
 * [[conversion:label]] - will become the rdfs:label of the predicate created for the triples instantiated by the current column.
-* [[conversion:eg]] - gives an example value from a cell in the column. Present only for human reference.
 * [[conversion:comment]] - will become the rdfs:comment of the predicate created for the triples instantiated by the current column.
 * [[conversion:subproperty_of]] - identities additional predicates to use for the triples instantiated by the current column.
 
 ---
 
+* [[conversion:eg]] - gives an example value from a cell in the column. Present only for human reference.
 * `a conversion:`{[Repeat_previous_if_empty_column](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Repeat_previous_if_empty_column)} - 
 * [[conversion:interpret]]
 * `conversion:`{[date_pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:date_pattern), [datetime_pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:datetime_pattern)}
