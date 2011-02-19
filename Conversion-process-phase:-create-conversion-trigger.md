@@ -20,7 +20,7 @@ Then create the conversion trigger (`-w` stands for _write to disk_) by pointing
 
     bash-3-2$ cr-create-convert-sh.sh -w source/*.csv
 
-And see the new `convert-*.sh` shell script:
+Next, see the new `convert-*.sh` shell script:
 
     bash-3-2$ ls
     source/
