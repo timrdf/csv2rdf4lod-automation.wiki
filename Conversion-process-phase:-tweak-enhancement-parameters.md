@@ -11,16 +11,23 @@
 
 ### How to tweak enhancement parameters.
 
-When you pulled the conversion trigger the first time, the automation created the initial verbatim interpretations as RDF Turtle files in `automatic/`. It also saw that you didn't have any enhancement parameters available for each file you converted, so it created a template for you in `manual/`.
+When you pulled the conversion trigger the first time, the automation created the initial verbatim interpretations as RDF Turtle files in `automatic/`. It also saw that you didn't have any enhancement parameters available for each file you converted, so it created a template for you in `manual/`. Once these enhancement parameters are there, the automation will not modify them again -- the ball is in your court.
+
+First, make sure you are in a conversion cockpit:
 
     $bash cd ~/Desktop/source/SSS/DDD/version/VVV
+
+Then change the enhancement parameters:
+
     $bash vi manual/some.e1.params.ttl
     <change an enhancement>
     :wq
 
 [[conversion:Enhancement]] shows the most popular changes that you can specify.
 
-    ./convert
+Then pull the same conversion trigger:
+
+    $bash ./convert-*.sh
 
 ### What's next?
 
