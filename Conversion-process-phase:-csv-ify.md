@@ -22,12 +22,6 @@ Here, we use a convention to append the new file extension (`.csv`) to the entir
 
 This creates `manual/some.tsv.csv.pml.ttl` and records that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit`.
 
-
-
-    bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
-
-
-
 ### What's next?
 
 * [[Conversion process phase: create conversion trigger]]
