@@ -9,9 +9,11 @@
 
 `csv2rdf4lod-automation` provides a set of command line tools to facilitate the invocation of the csv2rdf4lod converter (the converter itself is a Java jar). Although one could "just toss" a CSV at the converter, things will become disorganized rather quickly. And since, as described in [[Design Objective: Capturing and Exposing Provenance]], it is important to stay organized, the command line tools assume (i.e., *require*) a particular directory structure. We think that this extra effort up front will make us a better steward of the data we accumulate and share with the world.
 
-### Starting a Data Directory (`source/`)
+### Automation vs. Data
 
 First, there is **NO** required relation between where you install `csv2rdf4lod-automation` and where you maintain your data. As long as the scripts in `csv2rdf4lod-automation` are on your path, you can perform operations on your data. A consequence of this design is that you can maintain *multiple* data directories.
+
+### Starting a Data Directory (`source/`)
 
 Data directories are rooted with the directory `source/`. The directories in `source/` are named after the organizations/people/agents from which you obtained your data. For example, `census-gov`, `edu-rpi-lebot`, and `wind-vane-23` could identify a source of data. These directories, in turn, hold directories naming the `dataset` that the `source` provides. For example, `census-2011`, `exercise-running-statistics`, and `datafeed` could identify a dataset *within the scope* of its `source`. The final level of the directory structure organizes the `version` of a `dataset`. For example, `release-1`, `week-4`, and `2011-Jan-24` could be used to distinguish among many possible versions one may encounter when aggregating data.
 
