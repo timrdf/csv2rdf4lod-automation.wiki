@@ -1,0 +1,3 @@
+__pcurl.sh__ is one of the most essential scripts in csv2rdf4lod.
+
+It is our ticket to accountability and attribution, since it captures the association between your file on disk and the URL from which you obtained it - encoded in the Proof Markup Language.
