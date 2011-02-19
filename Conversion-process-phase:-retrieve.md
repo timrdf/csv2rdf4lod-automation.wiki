@@ -57,7 +57,7 @@ While explaining this to folks, I have found it useful to refer to this type of 
 
 (If you have an eye for symmetry and consistency, you might notice that `source/rpi-edu-lebot` and `version/2011-Jan-24` are part of the path, but `dataset/` is missing in `exercise-running-statistics`. If this bothers you, please take solace in that it bothers us, too. If it *really* bothers you, please vote for the [issue](https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/3) and we'll see what we can do.)
 
-### Setting up the `conversion cockpit`
+### Setting up the [[conversion cockpit]]
 
 Once we've [[Conversion process phase: name]]d a dataset version and have its [[conversion cockpit]] directory, we can hop in and set up shop:
 
