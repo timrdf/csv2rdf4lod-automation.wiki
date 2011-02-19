@@ -13,6 +13,7 @@ As discussed in [[Conversion process phase: retrieve]], a  [[conversion cockpit]
 A simple example of this is to convert a tab or pipe delimited file into csv:
 
     bash-3.2$ cat source/some.tsv | sed -e 's/^/"/' -e 's/|/","/g' -e 's/$/"/' > manual/some.tsv.csv
+    bash-3.2$ justify.sh source/some.tsv manual/some.tsv.csv redelimit
 
 
 ### How do I csv-ify?
