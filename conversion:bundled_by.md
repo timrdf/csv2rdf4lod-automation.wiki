@@ -128,3 +128,23 @@ Currently still being described at [[Enhancement Parameters Reference]]; will tr
         ?bundle a conversion:ImplicitBundle .
       }
     }
+
+    PREFIX rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX xsd:        <http://www.w3.org/2001/XMLSchema#>
+    PREFIX ov:         <http://open.vocab.org/terms/>
+    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+    SELECT distinct ?in_property ?type ?dataset
+    WHERE {
+      GRAPH <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+        ?dataset a void:Dataset;
+          conversion:conversion_process [
+            conversion:enhance ?enhancement
+          ]
+        .
+        ?enhancement conversion:bundled_by ?bundle .
+        ?bundle a conversion:ImplicitBundle .
+        OPTIONAL { ?bundle conversion:type_name     ?type }
+        OPTIONAL { ?bundle conversion:property_name ?in_property }
+      }
+    } order by ?type ?in_property ?dataset
