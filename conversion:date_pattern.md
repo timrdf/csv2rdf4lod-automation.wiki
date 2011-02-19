@@ -1,9 +1,11 @@
 See [[conversion:Enhancement]].
 
-### w
+### DATE FAILED ?!
 
-
+    bash-3.2$ ./convert-uk-offshore-oil-wells.sh 
+    ...
     DATE FAILED: "1989-10-02" !~ 0 templates @ :thing_2 :completion_date
+    ...
 
 Change the parameters from:
 
