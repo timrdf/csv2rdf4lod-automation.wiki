@@ -45,5 +45,7 @@ __Q__: *memory error!*
     ===========================================================================================
 
 By default, requests 3GB of memory.
-To reduce that, in your `source-me.sh`:
+To reduce that, in your `source-me.sh`, change:
+    export CSV2RDF4LOD_CONVERTER=""
+to:
     export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.data.csv.CSVtoRDF"
