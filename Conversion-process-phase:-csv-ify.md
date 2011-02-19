@@ -18,7 +18,7 @@ Here, we use a convention to append the new file extension (`.csv`) to the entir
 
     bash-3.2$ justify.sh source/some.tsv manual/some.tsv.csv redelimit
 
-This creates `manual/some.tsv.csv.pml.ttl` and describes that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit`.
+This creates `manual/some.tsv.csv.pml.ttl` and records that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit`.
 
 
 ### How do I csv-ify?
