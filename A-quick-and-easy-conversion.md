@@ -30,7 +30,7 @@ Hop into `source/` and grab the data (with [pcurl.sh](https://github.com/timrdf/
     ~/Desktop/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
     bash-3.2$ cr-create-convert-sh.sh -w source/uk-offshore-oil-wells.csv
 
-    bash-3.2$ ./convert-scraperwiki-com.sh
+    bash-3.2$ ./convert-uk-offshore-oil-wells.sh
 
     bash-3.2$ vi automatic/uk-offshore-oil-wells.csv.raw.ttl
 
