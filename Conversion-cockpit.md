@@ -18,6 +18,12 @@ They also contain the [[conversion trigger]] script:
 
 * `convert-*.sh`
 
+### When should I be in a _conversion cockpit_?
+
+(*always*)
+
+A conversion cockpit directory should be your working directory every time you do work with the data.
+
 The `bin/publish/*.sh` scripts should be run from conversion cockpit directories.
 
 Conversion cockpit directories are situated within the `source/`, `dataset/`, `version/` hierarchy that corresponds to how datasets are named. For more information, see [[conversion process phase: name]]. Example conversion cockpit directories include:
