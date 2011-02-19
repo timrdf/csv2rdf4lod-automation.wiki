@@ -28,7 +28,7 @@ Not having the following dependencies available will cause varying degrees of fa
 * Java 6 JVM - needed to invoke the converter (so, relatively essential).
 * curl - used to fetch URLs. (Used in at least [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh) and `dg-create-dataset-dir.sh`)
 * [rapper](http://download.librdf.org/source/) - a must-have for any semantic web practitioner; changes among different RDF serializations.
-    * See [install page](http://librdf.org/raptor/INSTALL.html), but go to <http://download.librdf.org/source/>, and grab the latest tarball
+    * See [install page](http://librdf.org/raptor/INSTALL.html), but go to <http://download.librdf.org/source/> and grab the latest tarball.
     * Do the usual `./configure; make; sudo make install` and get `utils/rapper` on your path.
 * [tidy](http://tidy.sourceforge.net) - used when scraping HTML. (Used to parse data.gov info pages in `dg-create-dataset-dir.sh`)
 * RDF::Trine - used by lod-materialize when publishing lod materializations; see [[How csv2rdf4lod uses RDF::Trine]].
