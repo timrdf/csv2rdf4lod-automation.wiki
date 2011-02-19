@@ -9,7 +9,7 @@
 
 * Creating a data directory (done once)
 * Creating the [[conversion cockpit]] (by naming the `source`, `dataset`, and `version`)
-* Setting up the conversion cockpit
+* Setting up the conversion cockpit (by creating `source` and `manual`)
 * Retrieving the data into the conversion cockpit
 
 ### Background
