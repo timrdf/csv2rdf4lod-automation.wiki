@@ -34,7 +34,7 @@ Hop into `source/` and grab the data (with [pcurl.sh](https://github.com/timrdf/
 
     bash-3.2$ vi automatic/uk-offshore-oil-wells.csv.raw.ttl
 
-There's your RDF `-------^^` as a verbatim interpretation of the tabular literals. But having an enhanced version is better! Start by reviewing the [[Conversion process phases]], one of which will show you how to make an enhancement to add to your initial conversion. [[conversion:Enhancement]] shows a good set of things you can tell the converter to make nicely-structured RDF from a bucket of literals.
+There's your RDF `---------^^` as a verbatim interpretation of the tabular literals. But having an enhanced version is better! Start by reviewing the [[Conversion process phases]], one of which will show you how to make an enhancement to add to your initial conversion. [[conversion:Enhancement]] shows a good set of things you can tell the converter to make nicely-structured RDF from a bucket of literals.
 
 ### Letting RDFa drive
 
