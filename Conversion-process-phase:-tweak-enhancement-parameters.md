@@ -9,6 +9,18 @@
 * [[Conversion process phase: create conversion trigger]]
 * [[Conversion process phase: pull conversion trigger]]
 
+### How to tweak enhancement parameters.
+
+When you pulled the conversion trigger the first time, the automation created the verbatim interpretation in `automatic/`. It also saw that you didn't have any enhancement parameters available for each file you converted, so it created a template for you in `manual/`.
+
+    $bash cd ~/Desktop/source/SSS/DDD/version/VVV
+    $bash vi manual/some.e1.params.ttl
+    <change an enhancement>
+    :wq
+
+[[conversion:Enhancement]] shows the most popular changes that you can specify.
+
+    ./convert
 
 ### What's next?
 
