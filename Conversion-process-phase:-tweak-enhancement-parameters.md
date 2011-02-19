@@ -37,7 +37,6 @@ to:
          conversion:equivalent_property wgs:long;
          conversion:range  xsd:decimal;
       ];
-    :wq
 
 [[conversion:Enhancement]] shows the most popular changes that you can specify.
 
