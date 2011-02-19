@@ -32,7 +32,7 @@ Next, see the new [[conversion trigger]] `convert-*.sh` shell script:
 
 Itching to pull it? Check out the next phase.
 
-__NOTE:__ If you had to csv-ify the files in `source/`, then you should have put your results in `manual/` and can create your conversion trigger pointing to the files in `manual/` instead of `source/`:
+__NOTE:__ If you had to [csv-ify](Conversion process phase: csv ify) the files in `source/`, then you should have put your results in `manual/` and can create your conversion trigger pointing to the files in `manual/` instead of `source/`:
 
     bash-3-2$ cr-create-convert-sh.sh -w manual/*.csv
 
