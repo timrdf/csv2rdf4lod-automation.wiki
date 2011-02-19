@@ -17,12 +17,29 @@ Using the example from [[A quick and easy conversion]].
 
 First, make sure you are in a conversion cockpit:
 
-    $bash cd ~/Desktop/source/SSS/DDD/version/VVV
+    bash-3.2$ cd ~/Desktop/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
 
 Then change the enhancement parameters:
 
-    $bash vi manual/some.e1.params.ttl
-    <change an enhancement>
+    bash-3.2$ vi manual/uk-offshore-oil-wells.csv.e1.params.ttl 
+    change
+      conversion:enhance [
+         ov:csvCol         7;
+         ov:csvHeader     "lng";
+         conversion:label "lng";
+         conversion:comment "";
+         conversion:range  todo:Literal;
+      ];
+    to:
+      conversion:enhance [
+         ov:csvCol         7;
+         ov:csvHeader     "lng";
+         conversion:label "lng";
+         conversion:comment "";
+         conversion:equivalent_property wgs:long;
+         conversion:range  xsd:decimal;
+      ];
+
     :wq
 
 [[conversion:Enhancement]] shows the most popular changes that you can specify.
