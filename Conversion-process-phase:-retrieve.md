@@ -29,7 +29,7 @@ Once you start your data directory, you can **always** feel free to drag that `s
 
 ### Example: "Please find attached my jogging stats..."
 
-Let's say I emailed you a data file. That makes me a `source`, so you choose an identifier for me and make a place for everything I send you:
+Let's say I gave you a data file. That makes me a `source`, so you choose an identifier for me and make a place for everything I send you:
 
     bash-3.2$ cd ~/Desktop/source
     
