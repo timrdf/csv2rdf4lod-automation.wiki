@@ -20,7 +20,7 @@ First, make sure you are in a conversion cockpit (using the example from [[A qui
 Then change the enhancement parameters:
 
     bash-3.2$ vi manual/uk-offshore-oil-wells.csv.e1.params.ttl 
-    change
+change
       conversion:enhance [
          ov:csvCol         7;
          ov:csvHeader     "lng";
@@ -28,7 +28,7 @@ Then change the enhancement parameters:
          conversion:comment "";
          conversion:range  todo:Literal;
       ];
-    to:
+to:
       conversion:enhance [
          ov:csvCol         7;
          ov:csvHeader     "lng";
