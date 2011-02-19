@@ -37,9 +37,9 @@ Let's say I gave you a data file. That makes me a `source`, so you choose an ide
 
 Let's say I emailed you a CSV file, saying "here's my jogging stats from last week." As a data curator, you need to choose an identifier that you think reflects my (implicit) dataset and make a place for any updates that might happen:
 
-    bash-3.2$ cd ~/Desktop/source/rpi-edu-lebot
+    bash-3.2$ cd ~/Desktop/source/
     
-    bash-3.2$ mkdir exercise-jogging-statistics
+    bash-3.2$ mkdir -p rpi-edu-lebot/exercise-jogging-statistics
 
 The final thing to consider before finishing up the directory structure: `version`. It seems like I might send you weekly updates of my running stats, so you could choose `week-of-2011-Jan-16`, but you aren't sure so you just stick with the date that I sent it to you (`2011-Jan-24`).
 
