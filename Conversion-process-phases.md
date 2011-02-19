@@ -17,5 +17,6 @@ If you followed through [[A quick and easy conversion]], then you already did th
 
 ### See also
 
+* [[Conversion process phase: name]] - the first phase of conversion
 * [[A quick and easy conversion]] - converting some oil well data from scraperwiki
 * [[Real world examples]]
