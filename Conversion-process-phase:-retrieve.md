@@ -112,6 +112,8 @@ The ONE time we leave the conversion cockpit is when we retrieve data. Once we d
     WhiteHouse-WAVES-Released-0111.csv
     WhiteHouse-WAVES-Released-0111.csv.pml.ttl
 
+The script [pcurl.sh](Script: pcurl.sh) is an essential part of adding accountability to our workflow. See its page for its description. 
+
 If the data isn't available from a URL (like our via-email jogging example), just place what you got into the `source/` directory.
 
 ### What's next?
