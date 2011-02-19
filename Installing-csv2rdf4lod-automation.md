@@ -16,7 +16,7 @@ You can use `git` to get the code, or you can grab the [tarball](https://github.
 
 ### Install
 
-(NOTE: csv2rdf4lod-automation currently provides environment variables as bash; if you'd like support for another shell, vote for the [issue on github](https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/23))
+Go into the directory that `git` set up and run `install.sh`:
 
     bash-3.2$ cd ~/Desktop/csv2rdf4lod-automation/
     bash-3.2$ ./install.sh 
@@ -27,7 +27,9 @@ You can use `git` to get the code, or you can grab the [tarball](https://github.
     What to do next:
        'source source-me.sh' to set environment variables.
         sourcing source-me.sh must be done each time you log in, so consider adding it to your .login/.bashrc.
-    
+
+`install.sh` will tell you what it did and what you should do next:
+
     bash-3.2$ source source-me.sh
     --
     CSV2RDF4LOD_HOME                                         /Users/timrdf/Desktop/csv2rdf4lod-automation
@@ -36,6 +38,8 @@ You can use `git` to get the code, or you can grab the [tarball](https://github.
     ...
 
     use cr-vars.sh to see the environment variables that CSV2RDF4LOD uses to control execution flow.
+
+(NOTE: csv2rdf4lod-automation currently provides environment variables as bash; if you'd like support for another shell, vote for the [issue on github](https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/23))
 
 As you're starting, you **only** need to worry about the environment variable `CSV2RDF4LOD_BASE_URI` -- change it to your data-hosting site:
 
