@@ -33,7 +33,7 @@ Let's say I gave you a data file. That makes me a `source`, so you choose an ide
     bash-3.2$ cd ~/Desktop/source
     bash-3.2$ mkdir rpi-edu-lebot
 
-Let's say I emailed you a CSV file, saying "here's my jogging stats from last week." As a data curator, you need to choose an identifier that you think reflects my (implicit) dataset and make a place for any updates that might happen:
+Let's say I emailed you a CSV file, saying "here's my jogging stats from last week." That (implicitly) makes the data a give you a `dataset`. As a data curator, you need to choose an identifier that reflects my dataset and make a place for the current version and any subsequent versions that might happen:
 
     bash-3.2$ cd ~/Desktop/source/
     bash-3.2$ mkdir -p rpi-edu-lebot/exercise-jogging-statistics
