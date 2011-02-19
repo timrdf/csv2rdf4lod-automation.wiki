@@ -61,5 +61,7 @@ Use it!
 * Grab a dump file off of the web
 * Query your SPARQL endpoint
 
+Review: 
+
 * Follow through [[A quick and easy conversion]]
 * Remember the [[Conversion process phases]]
