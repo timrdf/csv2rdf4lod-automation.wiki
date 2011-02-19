@@ -1,5 +1,34 @@
 See [[conversion:Enhancement]].
 
+### w
+
+
+    DATE FAILED: "1989-10-02" !~ 0 templates @ :thing_2 :completion_date
+
+Change the parameters from:
+
+      conversion:enhance [
+         ov:csvCol         4;
+         ov:csvHeader     "Completion_Date";
+         conversion:label "Completion_Date";
+         conversion:comment "";
+         conversion:range  xsd:date;
+      ];
+
+to: 
+
+      conversion:enhance [
+         ov:csvCol         4;
+         ov:csvHeader     "Completion_Date";
+         conversion:label "Completion_Date";
+         conversion:eg           "1989-10-02";
+         conversion:date_pattern "yyyy-mm-dd";
+         conversion:comment "";
+         conversion:range  xsd:date;
+      ];
+
+
+
 ### What datasets use this enhancement?
 
 42
