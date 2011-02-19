@@ -66,32 +66,6 @@ Other datasets that benefit from this enhancement include [[Dataset 1492]].
 
 <http://logd.tw.rpi.edu/source/data-gov/provenance_file/1292/version/2009-May-18/manual/sc09pre.csv.e1.params.ttl>
 
-### Ontology
-
-[[conversion:Enhancement]]
-
-    conversion:bundled_by 
-        rdfs:domain conversion:Enhancement;
-        rdfs:range [ owl:unionOf ( [[conversion:ImplicitBundle]] [[conversion:ExplicitBundle]] ) ] .
-
-[[conversion:ImplicitBundle]] is explicitly typed and has [[conversion:property_name]] and [[conversion:type_name]]. implicit bundle does NOT have a ov:csvCol.
-
-    conversion:ImplicitBundle 
-        rdfs:subClassOf [ owl:onProperty ov:csvCol;                owl:maxCardinality 0; a owl:Restriction ] ,
-                        [ owl:onProperty conversion:property_name; owl:cardinality    1; a owl:Restriction ] ,
-                        [ owl:onProperty conversion:type_name;     owl:maxCardinality 1; a owl:Restriction ] .
-
-[[conversion:ExplicitBundle]] must have an ov:csvCol .
-
-    conversion:ExplicitBundle 
-        rdfs:subClassOf [ owl:onProperty ov:csvCol;                owl:minCardinality 1; a owl:Restriction ] ,
-                        [ owl:onProperty conversion:property_name; owl:maxCardinality 0; a owl:Restriction ] ,
-                        [ owl:onProperty conversion:type_name;     owl:maxCardinality 0; a owl:Restriction ] .
-
-see also [[conversion:property_name]], [[conversion:type_name]] .
-
-Currently still being described at [[Enhancement Parameters Reference]]; will transition to here.
-
 ### What datasets use the Explicit Bundle enhancement?
 
 109 explicit bundles in 9 dataset versions.
@@ -156,3 +130,29 @@ The properties going to Implicit Bundles, their bundle types, and datasets enhan
         OPTIONAL { ?bundle conversion:property_name ?in_property }
       }
     } order by ?type ?in_property ?dataset
+
+### Ontology
+
+[[conversion:Enhancement]]
+
+    conversion:bundled_by 
+        rdfs:domain conversion:Enhancement;
+        rdfs:range [ owl:unionOf ( [[conversion:ImplicitBundle]] [[conversion:ExplicitBundle]] ) ] .
+
+[[conversion:ImplicitBundle]] is explicitly typed and has [[conversion:property_name]] and [[conversion:type_name]]. implicit bundle does NOT have a ov:csvCol.
+
+    conversion:ImplicitBundle 
+        rdfs:subClassOf [ owl:onProperty ov:csvCol;                owl:maxCardinality 0; a owl:Restriction ] ,
+                        [ owl:onProperty conversion:property_name; owl:cardinality    1; a owl:Restriction ] ,
+                        [ owl:onProperty conversion:type_name;     owl:maxCardinality 1; a owl:Restriction ] .
+
+[[conversion:ExplicitBundle]] must have an ov:csvCol .
+
+    conversion:ExplicitBundle 
+        rdfs:subClassOf [ owl:onProperty ov:csvCol;                owl:minCardinality 1; a owl:Restriction ] ,
+                        [ owl:onProperty conversion:property_name; owl:maxCardinality 0; a owl:Restriction ] ,
+                        [ owl:onProperty conversion:type_name;     owl:maxCardinality 0; a owl:Restriction ] .
+
+see also [[conversion:property_name]], [[conversion:type_name]] .
+
+Currently still being described at [[Enhancement Parameters Reference]]; will transition to here.
