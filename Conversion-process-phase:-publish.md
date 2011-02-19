@@ -60,3 +60,6 @@ Use it!
 * Follow linked data
 * Grab a dump file off of the web
 * Query your SPARQL endpoint
+
+* Follow through [[A quick and easy conversion]]
+* Remember the [[Conversion process phases]]
