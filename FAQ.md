@@ -49,3 +49,15 @@ To reduce that, in your `source-me.sh`, change:
     export CSV2RDF4LOD_CONVERTER=""
 to:
     export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.data.csv.CSVtoRDF"
+
+__Q:__ The date failed
+
+    DATE FAILED: "1989-10-02" !~ 0 templates @ :thing_2 :completion_date
+
+      conversion:enhance [
+         ov:csvCol         4;
+         ov:csvHeader     "Completion_Date";
+         conversion:label "Completion_Date";
+         conversion:comment "";
+         conversion:range  xsd:date;
+      ];
