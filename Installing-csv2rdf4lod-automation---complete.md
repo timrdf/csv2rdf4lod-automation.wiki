@@ -2,7 +2,7 @@
 
 This page extends the minimal installation introduced in [[Installing csv2rdf4lod automation]]. See that first.
 
-### Dependencies
+### Included Dependencies
 
 The following dependencies are included in the distribution:
 
@@ -18,6 +18,8 @@ lod-materialize has perl and C implementations; you want the C version:
     make
 
 You don't need to do anything to set up Saxon and Sesame; they were added to your classpath by `install.sh`.
+
+### Dependencies Not Included
 
 **The following dependencies are NOT included:**
 
