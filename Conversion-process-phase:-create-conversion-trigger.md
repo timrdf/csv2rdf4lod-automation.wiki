@@ -16,11 +16,9 @@ Create your conversion trigger by going into one of your [[conversion cockpit]]s
     source/
     manual/
 
-Then create the conversion trigger:
+Then create the conversion trigger (`-w` stands for _write to disk_):
 
     bash-3-2$ cr-create-convert-sh.sh -w source/*.csv
-
-(`-w` stands for _write to disk_)
 
 And see the new `convert-*.sh` shell script:
 
