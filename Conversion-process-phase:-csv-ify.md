@@ -23,6 +23,10 @@ we use a convention to append the new file extension (`.csv`) to the entire file
 
 This creates `manual/some.tsv.csv.pml.ttl` and records that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit`.
 
+### What if it already __is__ a CSV?
+
+If the file that you obtained is already in the CSV format, then you do __NOT__ need to duplicate the file into `manual/`. You can create the [[conversion trigger]] directly from the files in `source/`. Check out the next phase for more about that.
+
 ### What's next?
 
 * [[Conversion process phase: create conversion trigger]]
