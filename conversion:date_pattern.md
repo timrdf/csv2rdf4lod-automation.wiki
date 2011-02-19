@@ -1,5 +1,7 @@
 See [[conversion:Enhancement]].
 
+conversion:date_pattern specifies how to parse the literal value into a date. The value uses Java's date patterns.
+
 ### DATE FAILED ?!
 
     bash-3.2$ ./convert-uk-offshore-oil-wells.sh 
