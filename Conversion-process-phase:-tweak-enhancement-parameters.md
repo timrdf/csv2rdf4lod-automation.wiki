@@ -13,6 +13,8 @@
 
 When you pulled the conversion trigger the first time, the automation created the initial verbatim interpretations as RDF Turtle files in `automatic/`. It also saw that you didn't have any enhancement parameters available for each file you converted, so it created a template for you in `manual/`. Once these enhancement parameters are there, the automation will not modify them again -- the ball is in your court.
 
+Using the example from [[A quick and easy conversion]].
+
 First, make sure you are in a conversion cockpit:
 
     $bash cd ~/Desktop/source/SSS/DDD/version/VVV
