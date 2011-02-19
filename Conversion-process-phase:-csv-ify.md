@@ -13,7 +13,12 @@ As discussed in [[Conversion process phase: retrieve]], a  [[conversion cockpit]
 A simple example of this is to convert a tab or pipe delimited file into csv:
 
     bash-3.2$ cat source/some.tsv | sed -e 's/^/"/' -e 's/|/","/g' -e 's/$/"/' > manual/some.tsv.csv
+
+Here, we use a convention to append the new file extension (`.csv`) to the entire file name of the original file (`some.tsv`). This helps one to trace the lineage using only file names and without any overhead of metadata. However, the metadata is still useful, so we can generate it using:
+
     bash-3.2$ justify.sh source/some.tsv manual/some.tsv.csv redelimit
+
+This creates `manual/some.tsv.csv.pml.ttl` and describes that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit`.
 
 
 ### How do I csv-ify?
