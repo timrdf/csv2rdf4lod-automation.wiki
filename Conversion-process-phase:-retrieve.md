@@ -18,7 +18,6 @@ First, there is **NO** required relation between where you install `csv2rdf4lod-
 Data directories are rooted with the directory `source/`. So, lets start a data directory:
 
     bash-3.2$ cd ~/Desktop/
-    
     bash-3.2$ mkdir source
 
 The directories in `source/` are named after the organizations/people/agents from which you obtained your data. For example, `census-gov`, `edu-rpi-lebot`, and `wind-vane-23` could identify a source of data. These directories, in turn, hold directories naming the `dataset` that the `source` provides. For example, `census-2011`, `exercise-running-statistics`, and `datafeed` could identify a dataset *within the scope* of its `source`. The final level of the directory structure organizes the `version` of a `dataset`. For example, `release-1`, `week-4`, and `2011-Jan-24` could be used to distinguish among many possible versions one may encounter when aggregating data.
@@ -32,19 +31,16 @@ Once you start your data directory, you can **always** feel free to drag that `s
 Let's say I gave you a data file. That makes me a `source`, so you choose an identifier for me and make a place for everything I send you:
 
     bash-3.2$ cd ~/Desktop/source
-    
     bash-3.2$ mkdir rpi-edu-lebot
 
 Let's say I emailed you a CSV file, saying "here's my jogging stats from last week." As a data curator, you need to choose an identifier that you think reflects my (implicit) dataset and make a place for any updates that might happen:
 
     bash-3.2$ cd ~/Desktop/source/
-    
     bash-3.2$ mkdir -p rpi-edu-lebot/exercise-jogging-statistics
 
 The final thing to consider before finishing up the directory structure: `version`. It seems like I might send you weekly updates of my running stats, so you could choose `week-of-2011-Jan-16`, but you aren't sure so you just stick with the date that I sent it to you (`2011-Jan-24`).
 
     bash-3.2$ cd ~/Desktop/source/
-    
     bash-3.2$ mkdir -p rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
 
 You now have a home for the data file I sent you:
