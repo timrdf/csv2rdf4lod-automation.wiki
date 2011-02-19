@@ -38,13 +38,15 @@ to:
          conversion:range  xsd:decimal;
       ];
 
-[[conversion:Enhancement]] shows the most popular changes that you can specify.
-
 Then pull the same conversion trigger:
 
-    $bash ./convert-*.sh
+    bash-3.2$ ./convert-uk-offshore-oil-wells.sh
 
 The conversion triggers sees 1) the initial conversions exist and 2) the enhancement parameters exist and 3) the enhancement parameters are different from the original template that it created for you earlier. So, it uses the enhancement parameters in `manual/` to create a new conversion in `automatic/`.
+
+__Keep enhancing__
+
+[[conversion:Enhancement]] shows the changes that you can specify.
 
 ### What's next?
 
