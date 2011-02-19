@@ -22,6 +22,7 @@ That creates a bunch of Turtle in `automatic/`. Pulling the trigger again will n
 
 * [[Conversion process phase: tweak enhancement parameters]]
 * Conversion process phase: pull conversion trigger
-* Conversion process phase: tweak enhancement parameters
 * ... (rinse and repeat; flavor to taste) ...
+    * [[Conversion process phase: tweak enhancement parameters]]
+    * Conversion process phase: pull conversion trigger
 * [[Conversion process phase: publish]]
