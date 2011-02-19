@@ -1,6 +1,6 @@
 See [[conversion:Enhancement]].
 
-conversion:date_pattern specifies how to parse the literal value into a date. The value uses Java's date patterns.
+conversion:date_pattern specifies how to parse the literal value into a date. The value uses Java's date patterns. This only has effect when [[conversion:range]] is xsd:date.
 
 ### DATE FAILED ?!
 
