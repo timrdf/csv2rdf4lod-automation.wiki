@@ -8,7 +8,7 @@ Converting data involves the following phases:
 * [[Conversion process phase: pull conversion trigger]]
 * ... (rinse and repeat; flavor to taste) ...
     * [[Conversion process phase: tweak enhancement parameters]]
-    * Conversion process phase: pull conversion trigger __(repeated)__
+    * Conversion process phase: pull conversion trigger
 * [[Conversion process phase: publish]]
 
 ----
