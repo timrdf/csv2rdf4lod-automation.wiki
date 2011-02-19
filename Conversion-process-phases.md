@@ -15,6 +15,8 @@ Converting data involves the following phases:
 
 If you followed through [[A quick and easy conversion]], then you already did the first **five** phases (*name*, *retrieve*, *csv-ify*, *create trigger*, and *pull trigger*). The only **two** phases we didn't cover are *tweak enhancement parameters* and *publish*. To get there, we suggest you review the first five by walking through them starting at [[Conversion process phase: name]].
 
+<img src="http://tw.rpi.edu/wiki.tw/images/d/d3/Csv2rdf4lod-Workflow-documentation.png" alt="workflow diagram for converting a dataset"/>
+
 ### See also
 
 * [[Conversion process phase: name]] - the first phase of conversion
