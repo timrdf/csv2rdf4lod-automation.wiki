@@ -66,7 +66,7 @@ While explaining this to folks, I have found it useful to refer to this type of 
 
 ### Setting up the [[conversion cockpit]]
 
-Once we've [[Conversion process phase: name]]d a dataset version and have its [[conversion cockpit]] directory, we can hop in and set up shop:
+Once we've [named](Conversion process phase: name) a dataset version and have its [[conversion cockpit]] directory, we can hop in and set up shop:
 
     bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
     bash-3-2$ mkdir source
