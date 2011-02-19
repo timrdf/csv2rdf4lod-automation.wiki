@@ -15,9 +15,7 @@ First, there is **NO** required relation between where you install `csv2rdf4lod-
 
 ### Starting a Data Directory (`source/`)
 
-Data directories are rooted with the directory `source/`. 
-
-So, lets start a data directory:
+Data directories are rooted with the directory `source/`. So, lets start a data directory:
 
     bash-3.2$ cd ~/Desktop/
     
