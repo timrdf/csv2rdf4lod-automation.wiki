@@ -5,6 +5,13 @@
 * [[Installing csv2rdf4lod automation]]
 * [[Conversion process phase: name]]
 
+### What we'll cover here
+
+* Creating a data directory (done once)
+* Creating the [[conversion cockpit]] for some data you got
+* Setting up the conversion cockpit
+* Retrieving the data into the conversion cockpit
+
 ### Background
 
 `csv2rdf4lod-automation` provides a set of command line tools to facilitate the invocation of the csv2rdf4lod converter (the converter itself is a Java jar). Although one could "just toss" a CSV at the converter, things will become disorganized rather quickly. And since, as described in [[Design Objective: Capturing and Exposing Provenance]], it is important to stay organized, the command line tools assume (i.e., *require*) a particular directory structure. We think that this extra effort up front will make us a better steward of the data we accumulate and share with the world.
