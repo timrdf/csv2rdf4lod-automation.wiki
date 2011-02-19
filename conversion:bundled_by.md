@@ -62,6 +62,10 @@ __becomes__
 
 Other datasets that benefit from this enhancement include [[Dataset 1492]].
 
+### Example - Bundling into an Implicit Bundle
+
+<http://logd.tw.rpi.edu/source/data-gov/provenance_file/1292/version/2009-May-18/manual/sc09pre.csv.e1.params.ttl>
+
 ### Ontology
 
 [[conversion:Enhancement]]
