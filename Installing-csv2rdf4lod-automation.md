@@ -18,7 +18,7 @@ You can use `git` to get the code, or you can grab the [tarball](https://github.
 
 (NOTE: csv2rdf4lod-automation currently provides environment variables as bash; if you'd like support for another shell, vote for the [issue on github](https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/23))
 
-    bash-3.2$ cd csv2rdf4lod-automation/
+    bash-3.2$ cd ~/Desktop/csv2rdf4lod-automation/
     
     bash-3.2$ ./install.sh 
     install.sh:
