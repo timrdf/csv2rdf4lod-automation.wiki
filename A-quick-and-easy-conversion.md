@@ -38,7 +38,7 @@ There's your RDF `--------^^` as a verbatim interpretation of the tabular litera
 
 ### Letting RDFa drive
 
-These instructions repeat the instructions above, but uses some automation driven by parameters available in an RDFa file the the web or local to your disk. If you did the stuff above, you don't need to do the stuff below.
+These instructions repeat the instructions above, but use some automation driven by parameters available in an RDFa file the the web or local to your disk. If you did the stuff above, you don't need to do the stuff below.
 
     bash-3.2$ cd ~Desktop/source
 
