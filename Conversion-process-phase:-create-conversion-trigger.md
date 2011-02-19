@@ -12,6 +12,9 @@
 Create your conversion trigger by going into one of your [[conversion cockpit]]s:
 
     bash-3-2$ cd ~/Desktop/source/rpi-edu-lebot/exercise-jogging-statistics/version/2011-Jan-24
+
+Check that you are in the right place (conversion cockpits always have these directories):
+
     bash-3-2$ ls
     source/
     manual/
