@@ -29,6 +29,8 @@ Then pull the same conversion trigger:
 
     $bash ./convert-*.sh
 
+The conversion triggers sees 1) the initial conversions exist and 2) the enhancement parameters exist and 3) the enhancement parameters are different from the original template that it created for you earlier. So, it uses the enhancement parameters to create a new conversion in `automatic/`.
+
 ### What's next?
 
 * [[Conversion process phase: pull conversion trigger]]
