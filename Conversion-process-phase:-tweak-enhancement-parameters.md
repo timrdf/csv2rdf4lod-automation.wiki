@@ -48,7 +48,7 @@ __Keep enhancing__
 
 [[conversion:Enhancement]] shows the changes that you can specify.
 
-[f2da7777](https://github.com/timrdf/csv2rdf4lod-automation/blob/f2da7777d5a9e4f2ff3beeeb438121520f46116f/doc/examples/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24/manual) shows a good first step for enhancing the oil wells example. You can diff it with [the initial template](https://github.com/timrdf/csv2rdf4lod-automation/blob/cbef0e5b347db4e45260e79ec1aebd0ef929495f/doc/examples/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24/manual) to see the changes.
+[f2da7777](https://github.com/timrdf/csv2rdf4lod-automation/blob/f2da7777d5a9e4f2ff3beeeb438121520f46116f/doc/examples/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24/manual) shows a good first step for enhancing the oil wells example. You can diff it with [the initial template](https://github.com/timrdf/csv2rdf4lod-automation/blob/cbef0e5b347db4e45260e79ec1aebd0ef929495f/doc/examples/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24/manual/uk-offshore-oil-wells.csv.e1.params.ttl) to see the changes.
 
 ### What's next?
 
