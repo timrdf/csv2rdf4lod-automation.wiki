@@ -1,6 +1,6 @@
 See [[conversion:Enhancement]].
 
-### Example
+### Example - Bundling into an Explicit Bundle
 
 Values can be bundled by an implicit resource (as in [[Dataset 10025]]) or an inline resource (as in [[Dataset 1147]]). In the case of an implicit resource a URI is created to bundle the values, while in the inline case no URI is created and the values are associated with a resource that was promoted from an existing value.
 
