@@ -11,8 +11,6 @@ The default interpretation just described creates **binary relations** from the 
     Row-based  interpretation: table is expressing binary relations
     Cell-based interpretation: table is expressing n-ary relations (n bigger than two)
 
-(Note, this topic was previously discussed at <http://data-gov.tw.rpi.edu/wiki/Row-based_vs_Cell-based_csv2rdf4lod_conversions>.)
-
 ### Writing the enhancement parameters
 
 * Type the [[conversion:Enhancement]] to `scovo:Item`
@@ -112,3 +110,7 @@ Candidates for cell-based conversion: [[Dataset 1612]], [[Dataset 10030]], [[Dat
 ### RDF Data Cube's example
 
 Source code is at <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/publishing-statistical-data-googlecode-com/example-statwales-003311/version/2011-Feb-10>.
+
+### Historical note
+
+* This topic was previously discussed at <http://data-gov.tw.rpi.edu/wiki/Row-based_vs_Cell-based_csv2rdf4lod_conversions>.
