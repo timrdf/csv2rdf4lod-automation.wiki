@@ -22,7 +22,7 @@
 
 ### If both are set
 
-`whoami` is appended to `$CSV2RDF4LOD_CONVERT_MACHINE_URI` to name the `dcterms:creator` of the `conversion:EnhancementConversionProcess`, while `$CSV2RDF4LOD_CONVERT_PERSON_URI` is asserted to hold the `foaf:OnlineAccount` that created the `conversion:EnhancementConversionProcess`.
+`whoami` is appended to `$CSV2RDF4LOD_CONVERT_MACHINE_URI` to name the `dcterms:creator` of the `conversion:EnhancementConversionProcess`, while `$CSV2RDF4LOD_CONVERT_PERSON_URI` is asserted to hold the `foaf:OnlineAccount` that created the `conversion:EnhancementConversionProcess`. `sioc:account_of` (`foaf:holdsAccount`'s inverse) is also asserted between the `foaf:OnlineAccount` and Person.
 
     <http://tw.rpi.edu/instances/TimLebo> foaf:holdsAccount <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot> . #
     <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>                                                           #
