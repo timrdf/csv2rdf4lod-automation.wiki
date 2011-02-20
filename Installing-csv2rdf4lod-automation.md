@@ -61,6 +61,8 @@ To get some credit for your efforts converting and enhancing data, add the URIs 
     ...
     export CSV2RDF4LOD_CONVERT_PERSON_URI="http://tw.rpi.edu/instances/notTimLebo"
 
+To see where these values are used, see [[CSV2RDF4LOD_CONVERT_PERSON_URI]].
+
 ### What's next?
 
 * Follow through [[A quick and easy conversion]]
