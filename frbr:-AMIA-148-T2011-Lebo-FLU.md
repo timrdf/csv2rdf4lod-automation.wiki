@@ -1,3 +1,5 @@
+Presented at [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/)
+
 See [[Example: linking animal surveillance from fludb.org]].
 
 This page describes the poster (an frbr:Work).
