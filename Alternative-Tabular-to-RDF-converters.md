@@ -50,6 +50,7 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * <http://www.mindawap.org/~mhgoeve/convert/>
 * <http://www.mindswap.org/~rreck/excel2rdf.shtml>
 * Christopher Gutteridge's <http://graphite.ecs.soton.ac.uk/stuff2rdf/>
+* <http://aksw.org/Projects/Triplify>
 
 ### Other (non-converter) related work
 
