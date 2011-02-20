@@ -110,7 +110,7 @@ Candidates for cell-based conversion: [[Dataset 1612]], [[Dataset 10030]], [[Dat
 
 ### RDF Data Cube's example
 
-Source code is at <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/publishing-statistical-data-googlecode-com/example-statwales-003311/version/2011-Feb-10>.
+Source code for example reproducing [RDF Data Cube's example](http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html) is at <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/publishing-statistical-data-googlecode-com/example-statwales-003311/version/2011-Feb-10>.
 
 ### Historical note
 
