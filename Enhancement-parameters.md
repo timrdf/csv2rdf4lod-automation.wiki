@@ -1,4 +1,4 @@
-See [[conversion:Enhancement]].
+See [[conversion:Enhancement]] for a more intuitive organization.
 
 Enhancement parameters constitute 80% of why csv2rdf4lod exists. 
 
