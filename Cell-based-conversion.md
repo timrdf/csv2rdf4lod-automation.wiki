@@ -20,11 +20,10 @@ The default interpretation just described creates **binary relations** from the 
 * An [[conversion:object]] value of `"[/sd]/value-of/[@]/[.]"` will omit the subject discriminator when naming the Resource.
 * The [[conversion:object]] can be a template, e.g. `conversion:object "[/sd]typed/council/[H]";` will type-promote the header outside of the subjectDiscrimiator.
 
+When facing many cell-based columns, the [[Script: cell ify params.awk]] can help automate to modify the enhancement parameters.
+
 ### Examples
 
-[[Script: cell ify params.awk]] can help automate the enhancement parameter creation.
-
-As opposed to row-based conversion.
     @prefix scovo:      <http://purl.org/NET/scovo#> .
     @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
     @prefix :  <http://logd.tw.rpi.edu/source/nci-nih-gov/dataset/state-tobacco-tax/version/2001-Jan-01/params/enhancement/1/> .
