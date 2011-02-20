@@ -4,6 +4,8 @@
     ...
     export CSV2RDF4LOD_CONVERT_PERSON_URI=""
 
+These values are used to annotate the enhancement parameters when they are created. Since the converter includes the conversion parameters into its output dataset and metadata, the citation will carry through to those consuming the data.
+
 ### If neither are set
 
 `whoami` is asserted as a `foaf:accountName` of an anonymous `foaf:OnlineAccount`. The `foaf:OnlineAccount` becomes the `dc:creator` of the `conversion:EnhancementConversionProcess`.
