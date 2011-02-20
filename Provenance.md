@@ -6,12 +6,16 @@
 
 Where am I mentioned in LOGD's csv2rdf4lod instance? [results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fp%0D%0AWHERE+{%0D%0A++GRAPH+%3Fg++{%0D%0A++++%3Fs+%3Fp+%3Chttp%3A%2F%2Ftw.rpi.edu%2Finstances%2FTimLebo%3E%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=)
     PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-    SELECT distinct ?p
+    SELECT distinct ?s ?p ?o
     WHERE {
-      GRAPH ?g  {
-        ?s ?p <http://tw.rpi.edu/instances/TimLebo>
-      }
-    }
+      {GRAPH ?g {
+        ?s ?p <http://tw.rpi.edu/instances/TimLebo> 
+      }}
+      UNION 
+      {GRAPH ?g {
+        <http://tw.rpi.edu/instances/TimLebo> ?p ?o 
+      }}
+    } order by ?s ?o ?p
 
 ### JWS section 
 Collecting, converting, enhancing, and republishing data raises important concerns about the integrity of the resulting data products and applications that use them. For TWC LGOD, this is especially true as a university aggregating a variety of governmental data from both government and non-government sources -- each with their own degree of authority and trustworthiness. To address this, we have incorporated provenance capture to facilitate transparency by allowing data consumers to inspect and query the lineage of the data products we produce. The ability to accurately cite original data source organizations is a direct consequence of this transparency, allowing improved credibility for derived data products and applications. This additional metadata also gives credit where credit is due for those you have spent a lot of time and energy to create the original data [EOS, TRANSACTIONS, AMERICAN GEOPHYSICAL UNION 91 p. 297-298].
