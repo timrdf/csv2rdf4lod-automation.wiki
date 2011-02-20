@@ -1,3 +1,5 @@
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod-interpretations-row-vs-cell.png" alt="diagram comparing row and cell based interpretations"/>
+
 ### Introduction 
 
 csv2rdf4lod is about parameterized specifications for how to interpret a tabular structure to produce well formed RDF that closely corresponds to the domain we are trying to model. Beyond providing a more natural structure for the resulting RDF, it provides very nice defaults for the URI naming scheme for entities mentioned within datasets and offers the flexibility to change the naming conventions used. This allows a bottom-up, incremental, and backward-compatible approach to integrating datasets from multiple datasets from multiple sources.
