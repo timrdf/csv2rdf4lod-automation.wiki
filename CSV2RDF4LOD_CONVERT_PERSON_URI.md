@@ -63,3 +63,17 @@
           dcterms:created "2011-02-20T10:49:35-05:00"^^xsd:dateTime;
 
 ### If just person URI is set
+
+    <http://tw.rpi.edu/instances/TimLebo> dcterms:identifier "lebot" .
+
+    :dataset a void:Dataset;
+       conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+       conversion:source_identifier  "source";
+       conversion:dataset_identifier "scraperwiki-com";
+       conversion:version_identifier "2011-Jan-24";
+       conversion:conversion_process [
+          a conversion:EnhancementConversionProcess;
+          conversion:enhancement_identifier "1";
+
+          dcterms:creator [ a foaf:OnlineAccount; foaf:accountName "lebot";
+                            sioc:account_of <http://tw.rpi.edu/instances/TimLebo> ];
