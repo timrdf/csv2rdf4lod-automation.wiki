@@ -1,1 +1,1 @@
-`CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_PERSON_URI` are environment variables used to cite yourself for the work that do to produce high-quality data from a sea of ambiguity.
+`CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_PERSON_URI` are environment variables used to cite yourself for the work that do to produce high-quality data from a sea of ambiguity. To see the current values, use [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script: cr-vars.sh).
