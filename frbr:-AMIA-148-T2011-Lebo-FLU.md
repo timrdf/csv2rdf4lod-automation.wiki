@@ -2,7 +2,7 @@ This page describes the poster presented at [2011 AMIA Summit on Translational B
 
 A [PDF copy](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf) of the poster is available and the [one-page abstract](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/AMIA-148-T2011_Lebo_FLU.pdf) describing the same work is available, too.
 
-<center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode for this web page"  /><p><a href="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU">qrcode</a> for this web page.</p></center>
+<center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode for this web page"  /><p><a href="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU">qrcode for this web page</a>.</p></center>
 
 See [[Example: linking animal surveillance from fludb.org]].
 
