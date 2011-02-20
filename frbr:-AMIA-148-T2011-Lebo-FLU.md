@@ -15,3 +15,5 @@ Someone can grab my pdf off of the web.
 Someone can take a photograph of my printed pdf.
 
 what about the draft I saved as pdf and sent to Joanne?
+
+<http://tw.rpi.edu/web/inside/ideas/SPAREvaluation> 
