@@ -52,3 +52,7 @@ The namespace for the conversion vocabulary is <http://purl.org/twc/vocab/conver
 ### Notes
 
 [[conversion:includes]] should be placed in the position corresponding to the types of enhancements it is including. For example, if it is including [[conversion:symbol]]/[[conversion:interpretation]] pairs, place it at the position that [[conversion:interpret]] would go.
+
+### Historical note
+
+* [[Enhancement Parameters Reference]] was the original one-stop-shop for the enhancements that could be performed, but the wikimedia syntax isn't too happy on github. So, I'm breaking it up into this page and pages for each enhancement.
