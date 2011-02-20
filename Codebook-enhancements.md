@@ -1,8 +1,8 @@
+See [[conversion:Enhancement]]; see also [[Enhancement parameters]].
+
 Codebook enhancements effectively replace values found in cells of CSVs with a predefined value. This is done to avoid modifying the input file. Often, codes are used to abbreviate longer, more meaningful, values. Codebook enhancements are shown in [[Enhancement Parameters Reference]].
 
 [[conversion:interpret]]
-
-See [[conversion:Enhancement]]; see also [[Enhancement parameters]].
 
 ### Java implementation
 
