@@ -1,3 +1,3 @@
 Created once (by `install.sh`) during installation, `source-me.sh` sets the CSV2RDF4LOD_* environment variables needed while running conversions. You need to `source` this script within each shell that you open, so it makes sense to add it to your `.profile`, `.bashrc`, or the like.
 
-The script `cr-vars.sh` will list the values for each environment variable and provide an indication how it will be treated (e.g., `not required`, or `will default to: false`).
+The script `cr-vars.sh` will list the values for each environment variable and provide an indication about how it will be treated (e.g., `not required`, or `will default to: false`).
