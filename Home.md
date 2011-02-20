@@ -30,7 +30,8 @@ For more, see the list of [wiki pages](https://github.com/timrdf/csv2rdf4lod-aut
 </td>
 
 <td>
-<img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki" alt="qrcode linking to csv2rdf4lod's github"/><p>QR Code for this page.</p>
+<img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki" alt="qrcode linking to csv2rdf4lod's github"/>
+<center><p>QR Code for this page.</p></center>
 </td>
 
 </tr>
