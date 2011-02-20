@@ -7,12 +7,14 @@ A [PDF copy](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A
 <tr>
 
 <td>
+<center>
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/wiki">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod.png" alt="csv2rdf4lod logo" width="70%"/>
 </a>
-<center><p>
+<p>
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/wiki">csv2rdf4lod</a>
-</p></center>
+</p>
+</center>
 </td>
 
 <td>
