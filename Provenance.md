@@ -4,7 +4,7 @@
 
 [[Script: pcurl.sh]]
 
-Where am I mentioned in LOGD's csv2rdf4lod instance? [results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fs+%3Fp+%3Fo%0D%0AWHERE+{%0D%0A++{GRAPH+%3Fg+{%0D%0A++++%3Fs+%3Fp+%3Chttp%3A%2F%2Ftw.rpi.edu%2Finstances%2FTimLebo%3E+%0D%0A++}}%0D%0A++UNION+%0D%0A++{GRAPH+%3Fg+{%0D%0A++++%3Chttp%3A%2F%2Ftw.rpi.edu%2Finstances%2FTimLebo%3E+%3Fp+%3Fo+%0D%0A++}}%0D%0A}+order+by+%3Fs+%3Fo+%3Fp&service-uri=&output=html&callback=&tqx=&tp=)
+Where am I mentioned in LOGD's csv2rdf4lod instance? ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fs+%3Fp+%3Fo%0D%0AWHERE+{%0D%0A++{GRAPH+%3Fg+{%0D%0A++++%3Fs+%3Fp+%3Chttp%3A%2F%2Ftw.rpi.edu%2Finstances%2FTimLebo%3E+%0D%0A++}}%0D%0A++UNION+%0D%0A++{GRAPH+%3Fg+{%0D%0A++++%3Chttp%3A%2F%2Ftw.rpi.edu%2Finstances%2FTimLebo%3E+%3Fp+%3Fo+%0D%0A++}}%0D%0A}+order+by+%3Fs+%3Fo+%3Fp&service-uri=&output=html&callback=&tqx=&tp=)): 
     PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
     SELECT distinct ?s ?p ?o
     WHERE {
