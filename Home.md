@@ -26,7 +26,7 @@ For more, see the list of [wiki pages](https://github.com/timrdf/csv2rdf4lod-aut
 <tr>
 
 <td>
-<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod.png" alt="csv2rdf4lod logo" width="60%"/>
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod.png" alt="csv2rdf4lod logo" width="70%"/>
 </td>
 
 <td>
