@@ -2,7 +2,22 @@ This page describes the poster by [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 
 A [PDF copy](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf) of the poster is available and the [one-page abstract](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/AMIA-148-T2011_Lebo_FLU.pdf) describing the same work is available, too. [[Example: linking animal surveillance from fludb.org]] provides some additional technical notes on the work.
 
-<center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode for this web page"  /><p><a href="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU">qrcode for this web page</a>.</p></center>
+<center>
+<table>
+<tr>
+
+<td>
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod.png" alt="csv2rdf4lod logo" width="70%"/>
+</td>
+
+<td>
+<img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode for this web page"/>
+<center><p><a href="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU">qrcode for this web page</a>.</p></center>
+</td>
+
+</tr>
+</table>
+</center>
 
 ### Meta: Using this poster as a use case for SPAR / FRBR
 
