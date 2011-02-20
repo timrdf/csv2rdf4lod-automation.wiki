@@ -76,4 +76,4 @@
           conversion:enhancement_identifier "1";
 
           dcterms:creator [ a foaf:OnlineAccount; foaf:accountName "lebot";                                               #
-                            sioc:account_of <http://tw.rpi.edu/instances/TimLebo> ];                                     #
+                            sioc:account_of <http://tw.rpi.edu/instances/TimLebo> ];                                      #
