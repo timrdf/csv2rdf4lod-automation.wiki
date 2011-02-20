@@ -1,0 +1,1 @@
+Created once (by `install.sh`) during installation. `source-me.sh` sets the CSV2RDF4LOD_* environment variables needed while running conversions. You need to `source` this script within each shell that you open, so it makes sense to add it to your `.profile`, `.bashrc`, or the like.
