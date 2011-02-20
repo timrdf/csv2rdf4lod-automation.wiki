@@ -1,3 +1,5 @@
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod-interpretations-implicit-vs-explicit.png" alt="diagram comparing implicit and explicit bundling" width="80%"/>
+
 See [[conversion:Enhancement]].
 
 ### Example - Bundling into an Explicit Bundle
