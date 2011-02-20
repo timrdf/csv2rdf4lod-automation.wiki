@@ -25,9 +25,7 @@ For more, see the list of [wiki pages](https://github.com/timrdf/csv2rdf4lod-aut
 <tr>
 
 <td>
-<a href="https://github.com/timrdf/csv2rdf4lod-automation/wiki">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod.png" alt="csv2rdf4lod logo" width="70%"/>
-</a><p><a href="https://github.com/timrdf/csv2rdf4lod-automation/wiki">csv2rdf4lod</a></p>
 </td>
 
 <td>
