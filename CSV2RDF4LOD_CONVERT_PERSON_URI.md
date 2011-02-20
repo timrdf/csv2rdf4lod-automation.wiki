@@ -64,7 +64,7 @@
 
 ### If just person URI is set
 
-    <http://tw.rpi.edu/instances/TimLebo> dcterms:identifier "lebot" .                                                    #
+    <http://tw.rpi.edu/instances/TimLebo> dcterms:identifier "lebot" .                                                   #
 
     :dataset a void:Dataset;
        conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
@@ -75,5 +75,5 @@
           a conversion:EnhancementConversionProcess;
           conversion:enhancement_identifier "1";
 
-          dcterms:creator [ a foaf:OnlineAccount; foaf:accountName "lebot";                                               #
-                            sioc:account_of <http://tw.rpi.edu/instances/TimLebo> ];                                      #
+          dcterms:creator [ a foaf:OnlineAccount; foaf:accountName "lebot";                                              #
+                            sioc:account_of <http://tw.rpi.edu/instances/TimLebo> ];                                     #
