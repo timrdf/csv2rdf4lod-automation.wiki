@@ -6,4 +6,7 @@
 * scovo
 * pml
 * sioc
-* <http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html>
+*  Vocabulary for multi-dimensional (e.g. statistical) data publishing
+    * <http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html>
+    * <http://purl.org/linked-data/cube#>
+    * [diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/cube-0.1.pdf?raw=true)
