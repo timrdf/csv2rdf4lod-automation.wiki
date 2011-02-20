@@ -6,7 +6,7 @@
 
 ### If neither are set
 
-`whoami`` is asserted as a `foaf:accountName` of an anonymous `foaf:OnlineAccount`. The `foaf:OnlineAccount` becomes the `dc:creator` of the `conversion:EnhancementConversionProcess`.
+`whoami` is asserted as a `foaf:accountName` of an anonymous `foaf:OnlineAccount`. The `foaf:OnlineAccount` becomes the `dc:creator` of the `conversion:EnhancementConversionProcess`.
 
     :dataset a void:Dataset;
        conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
