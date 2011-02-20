@@ -26,7 +26,7 @@
 
     <http://tw.rpi.edu/instances/TimLebo> foaf:holdsAccount <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot> . #
     <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>                                                           #
-       a foaf:OnlineAccount;                                                                                             #
+       a foaf:OnlineAccount;                                                                                            #
        foaf:accountName "lebot";                                                                                         #
        sioc:account_of <http://tw.rpi.edu/instances/TimLebo>;                                                            #
     .
