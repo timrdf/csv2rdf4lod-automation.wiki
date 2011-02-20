@@ -1,6 +1,6 @@
 This page describes the poster presented at [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/). 
 
-A PDF copy is available [here](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf). The [one-page abstract](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/AMIA-148-T2011_Lebo_FLU.pdf) describing the same work is available, too.
+A PDF copy of the poster is available [here](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf). The [one-page abstract](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/AMIA-148-T2011_Lebo_FLU.pdf) describing the same work is available, too.
 
 <img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode for this web page"  />
 
