@@ -1,11 +1,11 @@
-Presented at [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/)
+This page describes the poster (an frbr:Work) presented at [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/).
+
+<img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode for this web page"  />
 
 See [[Example: linking animal surveillance from fludb.org]].
 
-This page describes the poster (an frbr:Work).
 
-<img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-AMIA-148-T2011-Lebo-FLU" alt="qrcode"  />
-
+### Meta: Using this poster as a use case for SPAR / FRBR
 
 The poster has frbr:Expression in my graffle file, as a pdf [on the web](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf) and on my laptop, and as a printed pdf.
 
