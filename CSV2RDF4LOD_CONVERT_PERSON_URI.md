@@ -59,7 +59,7 @@
           a conversion:EnhancementConversionProcess;
           conversion:enhancement_identifier "1";
 
-          dcterms:creator <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>;
+          dcterms:creator <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>;                                    #
           dcterms:created "2011-02-20T10:49:35-05:00"^^xsd:dateTime;
 
 ### If just person URI is set
