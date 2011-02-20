@@ -45,9 +45,9 @@
 
 ### If just machine URI is set
 
-    <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>                                                            #
-       a foaf:OnlineAccount;
-       foaf:accountName "lebot";
+    <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>                                                           #
+       a foaf:OnlineAccount;                                                                                              #
+       foaf:accountName "lebot";                                                                                         #
     .
 
     :dataset a void:Dataset;
