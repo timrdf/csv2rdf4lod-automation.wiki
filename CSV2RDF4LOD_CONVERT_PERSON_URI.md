@@ -17,7 +17,7 @@
           a conversion:EnhancementConversionProcess;
           conversion:enhancement_identifier "1";
 
-          dcterms:creator [ a foaf:OnlineAccount; foaf:accountName "lebot" ];
+          dcterms:creator [ a foaf:OnlineAccount; foaf:accountName "lebot" ];                                             #
           dcterms:created "2011-02-20T10:28:47-05:00"^^xsd:dateTime;
 
 ### If both are set
