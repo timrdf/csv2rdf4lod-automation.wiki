@@ -21,5 +21,19 @@ If you're not quite ready to dig in, you can listen in on how csv2rdf4lod was us
 
 For more, see the list of [wiki pages](https://github.com/timrdf/csv2rdf4lod-automation/wiki/_pages) on github. Although some of it is terse and fragmented, it will be the go-to place for me to synthesize all of the materials I've made over the past year while working on this toolset. It should give you a hint as to what is available and what is coming down the pipeline. Also, feel free to shoot me questions or make suggestions! One of my URIs is <http://tw.rpi.edu/instances/TimLebo> and you can find my email by following your nose. Or check out the [[Publications]] and [[Presentations]].
 
-<center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki" alt="qrcode linking to csv2rdf4lod's github"/><p>QR Code for this page.</p></center>
+<center>
+<table>
+<tr>
+
+<td>
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod.png" alt="csv2rdf4lod logo"/>
+</td>
+
+<td>
+<img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki" alt="qrcode linking to csv2rdf4lod's github"/><p>QR Code for this page.</p>
+</td>
+
+</tr>
+</table>
+</center>
+
