@@ -53,3 +53,6 @@ cr-vars.sh shows all of the environment variables used to control the conversion
     --
     see documentation for variables in:
     /work/data-gov/v2010/csv2rdf4lod-automation/bin/setup.sh
+
+See:
+* [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
