@@ -109,3 +109,6 @@ Candidates for cell-based conversion: [[Dataset 1612]], [[Dataset 10030]], [[Dat
 
 (SEC company financial reports - <http://viewerprototype1.com/viewer> choose a company, and "export to Excel")
 
+### RDF Data Cube's example
+
+Source code is at <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/publishing-statistical-data-googlecode-com/example-statwales-003311/version/2011-Feb-10>.
