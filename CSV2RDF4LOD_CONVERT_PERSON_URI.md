@@ -4,6 +4,20 @@
     ...
     export CSV2RDF4LOD_CONVERT_PERSON_URI=""
 
+### If neither are set
+
+    :dataset a void:Dataset;
+       conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+       conversion:source_identifier  "source";
+       conversion:dataset_identifier "scraperwiki-com";
+       conversion:version_identifier "2011-Jan-24";
+       conversion:conversion_process [
+          a conversion:EnhancementConversionProcess;
+          conversion:enhancement_identifier "1";
+
+          dcterms:creator "lebot";
+          dcterms:created "2011-02-20T10:28:47-05:00"^^xsd:dateTime;
+
 ### If both are set
 
     <http://tw.rpi.edu/instances/TimLebo> foaf:holdsAccount <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot> .
