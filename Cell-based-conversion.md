@@ -1,4 +1,4 @@
-<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod-interpretations-row-vs-cell.png" alt="diagram comparing row and cell based interpretations"/>
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod-interpretations-row-vs-cell.png" alt="diagram comparing row and cell based interpretations" width="80%"/>
 
 ### Introduction 
 
