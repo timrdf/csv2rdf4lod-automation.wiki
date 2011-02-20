@@ -8,7 +8,7 @@ A [PDF copy](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A
 
 The poster (an frbr:Work) has frbr:Expression in my graffle file, as a pdf [on the web](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf) and on my laptop, and as a printed pdf.
 
-### The explosion begins
+__The explosion begins__
 
 Someone can grab my pdf off of the web.
 
