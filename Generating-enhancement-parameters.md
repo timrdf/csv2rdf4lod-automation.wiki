@@ -108,6 +108,8 @@ The script `$CSV2RDF4LOD_HOME/bin/util/header2params2.awk` can accept these head
              conversion:comment "";
              conversion:range  todo:Literal;
           ];
+
 ### What's next?
 
-[[Reusing enhancement parameters for multiple versions or datasets]]
+* [[Reusing enhancement parameters for multiple versions or datasets]]
+* [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
