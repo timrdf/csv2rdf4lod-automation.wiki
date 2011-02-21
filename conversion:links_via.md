@@ -211,13 +211,13 @@ Quality Assurance: For a predicate that we expect to point to a lod-linked resou
     }
 
 
-```sparql
-    SELECT distinct ?taxon ?id
-    WHERE {
-      GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
-        [] roe:epa_web_taxonomy_term ?taxon .
-        optional { ?taxon dcterms:identifier ?id }
-        optional { ?taxon owl:sameAs ?o } filter(!bound(?o))
-      }
-    }
+```
+SELECT distinct ?taxon ?id
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
+    [] roe:epa_web_taxonomy_term ?taxon .
+    optional { ?taxon dcterms:identifier ?id }
+    optional { ?taxon owl:sameAs ?o } filter(!bound(?o))
+  }
+}
 ```
