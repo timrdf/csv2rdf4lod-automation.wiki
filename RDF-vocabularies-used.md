@@ -1,5 +1,7 @@
-* purl twc conversion
-* void
+
+purl twc conversion
+
+void
 
 [VANN: A vocabulary for annotating vocabulary descriptions](http://vocab.org/vann/.html)
 
@@ -7,11 +9,15 @@
 * __namespace:__ <http://purl.org/vocab/vann/>
 * __diagram:__ so simple, it doesn't need one.
 
-* dct
-* foaf
-* scovo
-* pml
-* sioc
+dct
+
+foaf
+
+scovo
+
+pml
+
+sioc
 
 
 [Vocabulary for multi-dimensional (e.g. statistical) data publishing](http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html)
