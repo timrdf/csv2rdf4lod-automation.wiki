@@ -41,9 +41,9 @@ __Q__: *Who is using csv2rdf4lod?*
 
 FAQs elsewhere that should be consolidated to this page:
 
-* http://logd.tw.rpi.edu/lab/faq/what_conventions_should_we_use_when_choosing_conversionsource_identifier_conversiondataset_identifier_and_conversionversion_identifier
-* http://logd.tw.rpi.edu/lab/faq/how_do_we_identify_versions_abstract_dataset
-* http://logd.tw.rpi.edu/lab/faq/why_csv2rdf4lods_cr-create-convert-shsh_not_creating_script_instead_just_printing_it_out
+* <http://logd.tw.rpi.edu/lab/faq/what_conventions_should_we_use_when_choosing_conversionsource_identifier_conversiondataset_identifier_and_conversionversion_identifier>
+* <http://logd.tw.rpi.edu/lab/faq/how_do_we_identify_versions_abstract_dataset>
+* <http://logd.tw.rpi.edu/lab/faq/why_csv2rdf4lods_cr-create-convert-shsh_not_creating_script_instead_just_printing_it_out>
 
 __Q__: *What version of csv2rdf4lod.jar do I have?*
 
