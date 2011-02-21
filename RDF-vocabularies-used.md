@@ -6,12 +6,16 @@ purl twc conversion
 * __we use:__ all of it.
 * __see:__ [[conversion:Enhancement]]
 
+----
+
 [Vocabulary of Interlinked Datasets (VoID)](http://vocab.deri.ie/void)
 
 * __prefix:__ `void`
 * __namespace:__
 * __diagram:__ IOU
 * __we use:__ `void:subset`, `void:dataDump`
+
+----
 
 [VANN: A vocabulary for annotating vocabulary descriptions](http://vocab.org/vann/.html)
 
@@ -21,16 +25,27 @@ purl twc conversion
 * __we use:__ `vann:preferredNamespacePrefix` and `vann:preferredNamespaceUri` point to untyped literals.
 * __see:__ [[Namespace prefix handling]]
 
+----
+
 dct
+
+----
 
 foaf
 
+----
+
 scovo
+
+----
 
 pml
 
+----
+
 sioc
 
+----
 
 [Vocabulary for multi-dimensional (e.g. statistical) data publishing](http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html)
 
