@@ -13,7 +13,7 @@ purl twc conversion
 * __prefix:__ `void`
 * __namespace:__
 * __diagram:__ IOU
-* __we use:__ `void:subset`, `void:dataDump`
+* __we use:__ `void:Dataset`, `void:subset`, `void:dataDump`, `void:vocabulary`
 
 ----
 
