@@ -35,7 +35,8 @@ data:
      
      environmental-reports-enviro-reports-and-indicators:report_206 
        dcterms:identifier "report_206" ;
-       dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
+       dcterms:isReferencedBy 
+          <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
        a environmental-reports_vocab:Report , foaf:Document ;
        <font color="#FF0000">raw</font>:environmental_indicator_scale <font color="#FF0000">"Municipality, County, State, Regional, Watershed"</font> ;
       
@@ -43,6 +44,7 @@ __becomes__
  
     environmental-reports-enviro-reports-and-indicators:report_206 
        dcterms:identifier "report_206" ;
-       dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
+       dcterms:isReferencedBy 
+          <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
        a environmental-reports_vocab:Report , foaf:Document ;
        e1:environmental_indicator_scale "Municipality" , "County" , "State" , "Regional" , "Watershed";
