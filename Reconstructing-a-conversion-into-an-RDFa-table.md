@@ -1,3 +1,5 @@
+(Note, this starts to overlap with the [vsr](https://github.com/timrdf/vsr) project; see <https://github.com/timrdf/vsr/wiki/RDFa>.)
+
     PREFIX dcterms:    <http://purl.org/dc/terms/>
     PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
     PREFIX ov:         <http://open.vocab.org/terms/>
