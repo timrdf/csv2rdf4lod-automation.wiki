@@ -41,6 +41,10 @@ writes `manual/*.e1.params.ttl` if they are not there.
 
 writes `manual/*.e2.params.ttl` if they are not there.
 
+### Enhancement *N* parameters
+
+Same as *N = 2* above, but with a different value.
+
 ### Implementation
 
 NOTE: These implementation details are not necessary to use csv2rdf4lod-automation to convert data; they are provided here for informational purposes only.
