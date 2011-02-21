@@ -33,18 +33,6 @@ __Q__: *What dependencies does csv2rdf4lod-automation have?*
 
 __Q__: *[[Is pcurl.sh hanging?]]*
 
-__Q__: *Who is using csv2rdf4lod?*
-
-* Well, I guess just Tetherless World :-/ 
-* Please let us know if you know of any other adoptions.
-* See [[List of SPARQL endpoints containing datasets produced by csv2rdf4lod]]
-
-FAQs elsewhere that should be consolidated to this page:
-
-* <http://logd.tw.rpi.edu/lab/faq/what_conventions_should_we_use_when_choosing_conversionsource_identifier_conversiondataset_identifier_and_conversionversion_identifier>
-* <http://logd.tw.rpi.edu/lab/faq/how_do_we_identify_versions_abstract_dataset>
-* <http://logd.tw.rpi.edu/lab/faq/why_csv2rdf4lods_cr-create-convert-shsh_not_creating_script_instead_just_printing_it_out>
-
 __Q__: *What version of csv2rdf4lod.jar do I have?*
 
     bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
@@ -57,4 +45,17 @@ __Q:__ The date failed
     DATE FAILED: "1989-10-02" !~ 0 templates @ :thing_2 :completion_date
 
 See [[conversion:date_pattern]].
+
+__Q__: *Who is using csv2rdf4lod?*
+
+* Well, I guess just Tetherless World :-/ 
+* Please let us know if you know of any other adoptions.
+* See [[List of SPARQL endpoints containing datasets produced by csv2rdf4lod]]
+
+### Historical note
+FAQs elsewhere that should be consolidated to this page:
+
+* <http://logd.tw.rpi.edu/lab/faq/what_conventions_should_we_use_when_choosing_conversionsource_identifier_conversiondataset_identifier_and_conversionversion_identifier>
+* <http://logd.tw.rpi.edu/lab/faq/how_do_we_identify_versions_abstract_dataset>
+* <http://logd.tw.rpi.edu/lab/faq/why_csv2rdf4lods_cr-create-convert-shsh_not_creating_script_instead_just_printing_it_out>
 
