@@ -38,7 +38,7 @@ data:
        dcterms:isReferencedBy 
           <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
        a environmental-reports_vocab:Report , foaf:Document ;
-       <font color="#FF0000">raw</font>:environmental_indicator_scale <font color="#FF0000">"Municipality, County, State, Regional, Watershed"</font> ;
+       raw:environmental_indicator_scale "Municipality, County, State, Regional, Watershed" ;
       
 __becomes__
  
