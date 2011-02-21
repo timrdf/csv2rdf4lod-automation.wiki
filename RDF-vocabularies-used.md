@@ -32,10 +32,10 @@ dct
 
 ----
 
-### foaf
+### [Friend of a Friend (FOAF)](http://www.foaf-project.org/)
 
 * __prefix:__ `foaf`
-* __namespace:__ <>
+* __namespace:__ <http://xmlns.com/foaf/0.1/>
 * __diagram:__ 
 * __we use:__ `foaf:OnlineAccount`, `foaf:hasAccount`
 * __see:__ 
