@@ -8,7 +8,7 @@ purl twc conversion
 
 ----
 
-<center>[Vocabulary of Interlinked Datasets (VoID)](http://vocab.deri.ie/void)</center>
+### [Vocabulary of Interlinked Datasets (VoID)](http://vocab.deri.ie/void)
 
 * __prefix:__ `void`
 * __namespace:__
