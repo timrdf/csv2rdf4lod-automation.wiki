@@ -2,6 +2,7 @@
 * void
 * vann
     * homepage: <http://vocab.org/vann/.html>
+    * namespace: <http://purl.org/vocab/vann/>
 * dct
 * foaf
 * scovo
