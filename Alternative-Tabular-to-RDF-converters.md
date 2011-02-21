@@ -52,6 +52,7 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * Christopher Gutteridge's <http://graphite.ecs.soton.ac.uk/stuff2rdf/>
 * <http://aksw.org/Projects/Triplify>
 * <http://aksw.org/Projects/Stats2RDF>
+* Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
 
 ### Other (non-converter) related work
 
