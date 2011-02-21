@@ -1,2 +1,2 @@
-The material here was incorporated with [[Conversion process phase: retrieve]]
+The material here was incorporated into [[Conversion process phase: retrieve]]
 
