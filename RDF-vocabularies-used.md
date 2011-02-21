@@ -52,8 +52,13 @@ dct
 
 ----
 
-scovo
+### [The Statistical Core Vocabulary (scovo)](http://sw.joanneum.at/scovo/schema.html)
 
+* __prefix:__ `scovo`
+* __namespace:__ <http://purl.org/NET/scovo#>
+* __diagram:__ 
+* __we use:__ `scovo:Item` and "number of triples" on output dataset.
+* __see:__ 
 
 ----
 
