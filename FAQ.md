@@ -17,7 +17,7 @@ __Q__: *memory error!*
       To force publishing now, run publish/bin/publish.sh
     ===========================================================================================
 
-By default, requests 3GB of memory.
+By default, csv2rdf4lod-automation requests 3GB of memory for csv2rdf4lod.
 To reduce that, in your `source-me.sh`, change:
     export CSV2RDF4LOD_CONVERTER=""
 to:
