@@ -211,6 +211,7 @@ WHERE {
   }
 }
 ```
+
 Quality Assurance: For a predicate that we expect to point to a lod-linked resource, which objects did not link?
 
 ```sparql
