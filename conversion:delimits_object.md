@@ -28,23 +28,27 @@ See [[conversion:Enhancement]].
 
 data:
 
-     @prefix environmental-reports-enviro-reports-and-indicators: 
-    <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/enviro-reports-and-indicators/version/2011-Jan-12/> .
-     @prefix raw: <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/raw/> .
-     @prefix e1:  <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/> .
+```
+@prefix environmental-reports-enviro-reports-and-indicators: 
+<http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/enviro-reports-and-indicators/version/2011-Jan-12/> .
+@prefix raw: <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/raw/> .
+@prefix e1:  <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/> .
      
-     environmental-reports-enviro-reports-and-indicators:report_206 
-       dcterms:identifier "report_206" ;
-       dcterms:isReferencedBy 
-          <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
-       a environmental-reports_vocab:Report , foaf:Document ;
-       raw:environmental_indicator_scale "Municipality, County, State, Regional, Watershed" ;
-      
+environmental-reports-enviro-reports-and-indicators:report_206 
+  dcterms:identifier "report_206" ;
+  dcterms:isReferencedBy 
+  <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
+  a environmental-reports_vocab:Report , foaf:Document ;
+  raw:environmental_indicator_scale "Municipality, County, State, Regional, Watershed" ;
+```
+    
 __becomes__
  
-    environmental-reports-enviro-reports-and-indicators:report_206 
-       dcterms:identifier "report_206" ;
-       dcterms:isReferencedBy 
-          <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
-       a environmental-reports_vocab:Report , foaf:Document ;
-       e1:environmental_indicator_scale "Municipality" , "County" , "State" , "Regional" , "Watershed";
+```
+environmental-reports-enviro-reports-and-indicators:report_206 
+   dcterms:identifier "report_206" ;
+   dcterms:isReferencedBy 
+   <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
+   a environmental-reports_vocab:Report , foaf:Document ;
+   e1:environmental_indicator_scale "Municipality" , "County" , "State" , "Regional" , "Watershed";
+```
