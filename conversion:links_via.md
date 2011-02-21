@@ -211,7 +211,7 @@ Quality Assurance: For a predicate that we expect to point to a lod-linked resou
     }
 
 
-```sql
+```sparql
     SELECT distinct ?taxon ?id
     WHERE {
       GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
