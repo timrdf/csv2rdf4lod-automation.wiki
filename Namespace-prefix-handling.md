@@ -14,7 +14,8 @@ result:
 
 ### By encoding it as actual parameters
 
-done, but fill out an example.
+Since prefix definitions get squashed in some belligerent RDF syntaxes, it is helpful to encode it in the RDF itself:
+
 ```
 :dataset conversion:conversion_process [
    conversion:interpret [                       
@@ -24,6 +25,20 @@ done, but fill out an example.
 ] .
 ```
 
+Note that `vann:preferredNamespacePrefix`/`vann:preferredNamespaceUri` pairs are included in the conversion output, so they can persist. A nice consequent of this is being able to query any named graph for its prefix abbreviations:
+
+```
+PREFIX vann:    <http://purl.org/vocab/vann/>
+
+CONSTRUCT {
+ ?s vann:preferredNamespacePrefix ?prefix; vann:preferredNamespaceUri ?ns
+}
+WHERE {
+ GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
+  ?s vann:preferredNamespacePrefix ?prefix; vann:preferredNamespaceUri ?ns
+ }
+}
+```
 ### What namespace prefixes do conversions use?
 
 See [[Aggregating subsets of converted datasets]] for more queries against aggregated datasets.
