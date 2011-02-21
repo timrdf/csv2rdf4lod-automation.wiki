@@ -38,6 +38,7 @@ foaf
 
 scovo
 
+
 ----
 
 ### [Proof Markup Language](http://inference-web.org/wiki/Documentation)
@@ -50,7 +51,13 @@ scovo
 
 ----
 
-sioc
+### [Semantically-Interlinked Online Communities (SIOC)](http://sioc-project.org/)
+
+* __prefix:__ `sioc`
+* __namespace:__ <http://rdfs.org/sioc/ns#>
+* __diagram:__ 
+* __we use:__ `sioc:account_of`
+* __see:__ 
 
 ----
 
