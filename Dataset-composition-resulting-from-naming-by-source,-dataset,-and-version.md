@@ -82,7 +82,7 @@ WHERE {
 
 How many verbatim conversions are there?
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix foaf:       <http://xmlns.com/foaf/0.1/>
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:       <http://rdfs.org/ns/void#>
@@ -95,11 +95,11 @@ WHERE {
              conversion:conversion_identifier "raw" .
   }
 }
-</blockcode>
+```
 
 What datasets are part of the LOD cloud?  
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
  
@@ -111,11 +111,11 @@ WHERE {
                            void:dataDump ?dump ] 
   }  
 }   
-</blockcode>
+```
 
 What dataset samples are there, and which are loaded in the triple store?
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -146,12 +146,12 @@ WHERE {
     }
   }
 } ORDER BY ?source_id ?dataset_id ?version_id ?layer_id
-</blockcode>
+```
 
 
 What datasets are from "data-gov"?  
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 
@@ -161,11 +161,12 @@ where {
     ?dataset a conversion:Dataset;
     conversion:source_identifier "data-gov" .
   }
-}</blockcode>
+}
+```
 
 What Datasets are at the root of the void:subset hierarchy?  
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 
@@ -176,11 +177,11 @@ WHERE {
              void:subset [ a conversion:VersionedDataset ] .
   }
 }
-</blockcode>
+```
 
 What VoID data subsets are within data-gov's dataset 1008?
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix void:       <http://rdfs.org/ns/void#>
 
@@ -195,11 +196,11 @@ where {
     optional { ?subdataset void:dataDump          ?dump }  
   }  
 } order by ?dataset ?subdataset 
-</blockcode>
+```
 
 Is data.gov's dataset 8 loaded in the sparql endpoint?
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 
@@ -218,11 +219,11 @@ WHERE {
      [] a []
   }
 } 
-</blockcode>
+```
 
 Is the raw sample loaded?
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix ov:         <http://open.vocab.org/terms/>
 
 ask
@@ -231,11 +232,11 @@ WHERE {
      [] ov:csvRow ?row
   }
 }
-</blockcode>
+```
 
 Is the first enhancement sample loaded?
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix ov:         <http://open.vocab.org/terms/>
 
 ask
@@ -244,11 +245,11 @@ WHERE {
      [] ov:csvRow ?row
   }
 }
-</blockcode>
+```
 
 What predicates do the datasets use?
 == 
-<blockcode language="sql" linenumbers="none">
+```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 
 select distinct ?dataset ?predicate
@@ -257,11 +258,11 @@ where {
     ?dataset conversion:uses_predicate ?predicate
   }
 }
-</blockcode>
+```
 
 Datasets with wgs:lat
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix wgs:        <http://www.w3.org/2003/01/geo/wgs84_pos#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix void:       <http://rdfs.org/ns/void#>
@@ -272,7 +273,7 @@ where {
     ?s wgs:lat ?lat 
   } 
 }
-</blockcode> 
+```
 
 
 3-level vs. 4-level void:subset hierarchy (cf. single vs. multiple CSVs)
@@ -280,7 +281,7 @@ where {
 Datasets comprising only one CSV create a 3-level hierarchy, while datasets comprising more than one CSV create a 4-level hierarchy.
 Query for all unversioned datasets
 
-<blockcode language="sql" linenumbers="none">
+```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 
@@ -305,12 +306,12 @@ where {
     }
   }
 } order by ?unversioned 
-</blockcode>
+```
 
  Same as above:
 ===
 
-<blockcode language="sql" linenumbers="none">
+```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 
@@ -338,12 +339,12 @@ where {
     }
   }
 } 
-</blockcode>
+```
 (see http://data-gov.tw.rpi.edu/wiki/URI_design_for_RDF_conversion_of_CSV-based_data#VoID_descriptions  for a diagram illustrating the different VoID hierarchies between single- and multi-CSV datasets.)  
 
 A 3-level example with explicit names
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 select ?p ?o
@@ -358,11 +359,11 @@ where {
     <http://logd.tw.rpi.edu/source/data-gov/dataset/1008/version/2010-Jul-21/conversion/raw> ?p ?o .
   }
 }
-</blockcode>
+```
 
 A 4-level example with explicit names
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 select ?p ?o
@@ -377,11 +378,11 @@ where {
     <http://logd.tw.rpi.edu/source/data-gov/dataset/1033/FM_FACILITY_FILE/version/1st-anniversary/conversion/raw> ?p ?o
   }
 }   
-</blockcode>
+```
 
 All dump files and their triple counts of an (unversioned) Dataset
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 
@@ -407,11 +408,11 @@ WHERE {
     }
   }
 }
-</blockcode>
+```
 Getting a dump file of a sample subset of a dataset
 ==
 
-<blockcode language="sql" linenumbers="none">
+```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix void:       <http://rdfs.org/ns/void#>
 select distinct ?dataset ?versionedDataset ?layerDataset ?sample ?dump
@@ -426,11 +427,11 @@ where {
                       void:dataDump ?dump .
   }
 } order by ?dataset ?versionedDataset ?layerDataset ?sample
-</blockcode>
+```
  
 Getting a dump file of a sample subset of a dataset (#2)
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix void:       <http://rdfs.org/ns/void#>
 SELECT DISTINCT ?source_id ?dataset_id ?sample ?dump
@@ -443,10 +444,10 @@ WHERE {
             void:dataDump ?dump .
   }
 } ORDER BY ?sample
-</blockcode>
+```
 Attributes on Datasets with void:dataDumps
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:          <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -460,11 +461,11 @@ WHERE {
    optional { ?dataset conversion:dataset_version ?version_id }
   }  
 }
-</blockcode>
+```
 
 Counts of datasets with different sets of attributes
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:          <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -487,11 +488,11 @@ WHERE {
     {?dataset4 void:dataDump ?dumpfile; conversion:source_identifier ?source_id; conversion:dataset_identifier ?dataset_id; conversion:dataset_version ?version_id}
   }  
 }
-</blockcode>
+```
 
 Datasets (intentionally) without a version
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:          <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -504,14 +505,14 @@ WHERE {
     filter(!bound(?version_id))
   }  
 } order by ?dataset3
-</blockcode>
+```
 
 
 
 
 What types are instances of void:Dataset?
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix void:          <http://rdfs.org/ns/void#>
 
@@ -521,7 +522,7 @@ WHERE {
      ?dataset a void:Dataset ; a ?type .
   }
 } order by ?type
-</blockcode>
+```
 
 ### See also
 
