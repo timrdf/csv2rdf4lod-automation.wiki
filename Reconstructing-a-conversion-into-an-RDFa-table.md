@@ -5,7 +5,8 @@
     SELECT ?row ?col ?s ?p ?o
     WHERE {
       GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
-        ?s dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/enviro-reports-and-indicators>;
+        ?s dcterms:isReferencedBy 
+           <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/enviro-reports-and-indicators>;
            ov:csvRow ?row; 
            ?p ?o .
         ?p ov:csvCol ?col .
