@@ -32,7 +32,13 @@ dct
 
 ----
 
-foaf
+### foaf
+
+* __prefix:__ `foaf`
+* __namespace:__ <>
+* __diagram:__ 
+* __we use:__ `foaf:OnlineAccount`, `foaf:hasAccount`
+* __see:__ 
 
 ----
 
