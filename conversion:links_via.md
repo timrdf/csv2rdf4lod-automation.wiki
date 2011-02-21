@@ -41,11 +41,11 @@ Objects that are promoted to Resources may be linked to external resources. A li
  
  __becomes__
  
-  @prefix e1:     <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/vocab/enhancement/1/> .
+    @prefix e1:     <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/vocab/enhancement/1/> .
  
-  <font color="#0000FF">ds1356:thing_2</font> 
-     e1:state_code <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/typed/state/01> ;
-  .
+    <font color="#0000FF">ds1356:thing_2</font> 
+       e1:state_code <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/typed/state/01> ;
+    .
  
     <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/typed/state/01> 
       a ds1356_vocab:state ;
@@ -59,6 +59,7 @@ Objects that are promoted to Resources may be linked to external resources. A li
 e.g. [[Dataset 1147]]
 
 data-gov-1147-2009-Oct-08.csv.e1.params.ttl:
+
     @prefix dcterms: <http://purl.org/dc/terms/> .
     @prefix :        <http://logd.tw.rpi.edu/source/data-gov/dataset/1147/params/enhancement/1/> .
  
