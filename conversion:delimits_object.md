@@ -51,3 +51,25 @@ environmental-reports-enviro-reports-and-indicators:report_206
    a environmental-reports_vocab:Report , foaf:Document ;
    e1:environmental_indicator_scale "Municipality" , "County" , "State" , "Regional" , "Watershed";
 ```
+
+### How many datasets use __conversion:delimits_object__?
+
+[two](http://logd.tw.rpi.edu/sparql?query-option=text&query=prefix+geonames%3A+++%3Chttp%3A%2F%2Fwww.geonames.org%2Fontology%23%3E%0D%0Aprefix+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0Aselect+%3Fdataset+count%28*%29+as+%3Fcount%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Fdataset+conversion%3Aconversion_process+[%0D%0A++++++conversion%3Aenhancement_identifier+%3Fe%3B%0D%0A++++++conversion%3Aenhance+[+%0D%0A++++++++conversion%3Adelimits_object+%3Fdelimiter%0D%0A++++++]%0D%0A++++]+%0D%0A++}%0D%0A}%0D%0Agroup+by+%3Fdataset+%3Fe%0D%0Aorder+by+%3Fcount%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)
+```
+prefix geonames:   <http://www.geonames.org/ontology#>
+prefix conversion: <http://purl.org/twc/vocab/conversion/>
+
+select ?dataset count(*) as ?count
+where {
+  graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+    ?dataset conversion:conversion_process [
+      conversion:enhancement_identifier ?e;
+      conversion:enhance [ 
+        conversion:delimits_object ?delimiter
+      ]
+    ] 
+  }
+}
+group by ?dataset ?e
+order by ?count
+```
