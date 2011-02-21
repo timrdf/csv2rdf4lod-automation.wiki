@@ -7,7 +7,7 @@ void
 * __prefix:__ `vann`
 * __namespace:__ <http://purl.org/vocab/vann/>
 * __diagram:__ so simple, it doesn't need one.
-* __our use:__ `vann:preferredNamespacePrefix` and `vann:preferredNamespaceUri` (both point to strings)
+* __our use:__ `vann:preferredNamespacePrefix` and `vann:preferredNamespaceUri` point to untyped literals.
 
 dct
 
