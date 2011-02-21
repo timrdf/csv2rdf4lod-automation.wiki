@@ -194,7 +194,7 @@ What predicates point to something that is owl:sameAs something else?
 
 Quality Assurance: For a predicate that we expect to point to a lod-linked resource, which objects did not link?
 
-```
+```sparql
 PREFIX owl:        <http://www.w3.org/2002/07/owl#>
 PREFIX dcterms:    <http://purl.org/dc/terms/>
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
