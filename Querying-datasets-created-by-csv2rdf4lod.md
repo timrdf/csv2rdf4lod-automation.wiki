@@ -104,7 +104,7 @@ Alvaro is using this query <http://logd.tw.rpi.edu/query/logd-data-list-latest-d
 
 
 
-### misc
+### Historical notes
 
 * <http://tw.rpi.edu/wiki/tw:17_Sept_2010_SWC_LOG_notes>
 * <http://logd.tw.rpi.edu/tutorial/exploring_logd_metadata_with_sparql>
