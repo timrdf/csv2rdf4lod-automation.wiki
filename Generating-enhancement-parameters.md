@@ -23,6 +23,12 @@ When the default enhancement parameters are created, the environment variables [
     
           dcterms:creator <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>;
 
+### Verbatim (i.e., *initial*, *raw*) parameters
+
+    ./convert-federal_research_and_development_budget_for_networking_and_information_technology.sh
+
+writes `automatic/*.raw.params.ttl` __every__ time it performs the verbatim conversion.
+
 ### Enhancement 1 parameters 
 
     ./convert-federal_research_and_development_budget_for_networking_and_information_technology.sh
