@@ -22,7 +22,7 @@ See [[conversion:Enhancement]].
           ov:csvHeader     "Environmental Indicator Scale";
           conversion:label "Environmental Indicator Scale";
           conversion:comment "";
-          <font color="#FF0000">conversion:delimits_object ",\\s*"</font>;
+          conversion:delimits_object ",\\s*";
           conversion:range  rdfs:Literal;
        ];
 
