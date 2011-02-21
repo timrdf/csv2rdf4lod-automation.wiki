@@ -23,30 +23,30 @@ To reduce that, in your `source-me.sh`, change:
 to:
     export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.data.csv.CSVtoRDF"
 
-__Q__: *How do I install csv2rdf4lod-automation?*
+### __Q__: *How do I install csv2rdf4lod-automation?*
 
 * see [[Installing csv2rdf4lod automation]]
 
-__Q__: *What dependencies does csv2rdf4lod-automation have?*
+### __Q__: *What dependencies does csv2rdf4lod-automation have?*
 
 * Dependencies are listed in [[Installing csv2rdf4lod automation - complete]]
 
-__Q__: *[[Is pcurl.sh hanging?]]*
+### __Q__: *[[Is pcurl.sh hanging?]]*
 
-__Q__: *What version of csv2rdf4lod.jar do I have?*
+### __Q__: *What version of csv2rdf4lod.jar do I have?*
 
     bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
     CSVtoRDF: version 2011-Jan-23
 
 
 
-__Q:__ The date failed
+### __Q:__ The date failed
 
     DATE FAILED: "1989-10-02" !~ 0 templates @ :thing_2 :completion_date
 
 See [[conversion:date_pattern]].
 
-__Q__: *Who is using csv2rdf4lod?*
+### __Q__: *Who is using csv2rdf4lod?*
 
 * Well, I guess just Tetherless World :-/ 
 * Please let us know if you know of any other adoptions.
