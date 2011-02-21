@@ -40,7 +40,7 @@ to:
 
 
 
-### __Q:__ The date failed
+### __Q:__ *The date failed*
 
     DATE FAILED: "1989-10-02" !~ 0 templates @ :thing_2 :completion_date
 
