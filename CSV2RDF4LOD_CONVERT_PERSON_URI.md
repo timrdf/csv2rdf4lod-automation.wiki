@@ -79,3 +79,7 @@ These values are used to annotate the enhancement parameters (`manual/*.e1.param
 
           dcterms:creator <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>;                                    #
           dcterms:created "2011-02-20T10:49:35-05:00"^^xsd:dateTime;
+
+### See also
+
+* [[Generating enhancement parameters]].
