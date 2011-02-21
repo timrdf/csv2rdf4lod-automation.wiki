@@ -22,7 +22,7 @@ The following queries can be used at <a href="http://logd.tw.rpi.edu/sparql">htt
 
 How up to date are the dataset descriptions?
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -34,12 +34,11 @@ WHERE {
     logd:Dataset dcterms:modified ?modified .
   }  
 }
-</blockcode>
+```
  
 How do the datasets fit into the void:subset hierarchy?
 ==
-<blockcode language="sql" linenumbers="none">
-
+```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix void:          <http://rdfs.org/ns/void#>
 
@@ -52,12 +51,11 @@ where {
       optional { ?subdataset void:dataDump          ?dump } 
   } 
 } order by ?dataset ?subdataset 
-
-</blockcode>
+```
 
 What (unversioned) datasets are at the roots of the void:subset hierarchies?
 ==
-<blockcode language="sql" linenumbers="none">
+```
 prefix foaf:       <http://xmlns.com/foaf/0.1/>
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:       <http://rdfs.org/ns/void#>
@@ -80,7 +78,7 @@ WHERE {
     #exceeds execution time threshold: optional{ ?dataset      foaf:homepage ?dataset_homepage }
   }  
 } ORDER BY ?dataset
-</blockcode>
+```
 
 How many verbatim conversions are there?
 ==
