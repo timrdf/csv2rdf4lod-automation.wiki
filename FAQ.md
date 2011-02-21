@@ -29,7 +29,7 @@ __Q__: *How do I install csv2rdf4lod-automation?*
 
 __Q__: *What dependencies does csv2rdf4lod-automation have?*
 
-* Dependencies are listed in [[Installing csv2rdf4lod automation]]
+* Dependencies are listed in [[Installing csv2rdf4lod automation - complete]]
 
 __Q__: *[[Is pcurl.sh hanging?]]*
 
