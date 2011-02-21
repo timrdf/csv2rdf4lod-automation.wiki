@@ -134,7 +134,7 @@ Some datasets are actually describing other datasets. For example, data.gov's 92
        filter(!bound(?row))
     } order by ?source_id ?dataset_id ?version_id
 
-### Draft
+### Example: LOGD's instance of csv2rdf4lod
 
 The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three special named graphs:
 
