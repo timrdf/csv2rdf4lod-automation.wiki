@@ -15,6 +15,14 @@ result:
 ### By encoding it as actual parameters
 
 done, but fill out an example.
+```
+:dataset conversion:conversion_process [
+   conversion:interpret [                       
+      vann:preferredNamespacePrefix "rdfs";    
+      vann:preferredNamespaceUri    "http://www.w3.org/2000/01/rdf-schema#"; 
+   ];                                           
+] .
+```
 
 ### What namespace prefixes do conversions use?
 
