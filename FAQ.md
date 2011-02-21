@@ -26,10 +26,6 @@ to:
 
 ### __Q__: *Do you start counting at 0 or 1?*
 
-The first column is column 1. We're humans, not computers. Any enhancement with `ov:csvCol 0` is referring to the **row**.
-
-See the descriptions at [[conversion:Enhancement]] and [[conversion:predicate]].
-
 ```
  I think there is 0th col in your example
 
@@ -40,6 +36,12 @@ conversion:enhance [
 <https://www.og.decc.gov.uk/pls/wons/wdep0100.qryWell>;
      ];
 ```
+
+The first column is column 1. We're humans, not computers. Any enhancement with `ov:csvCol 0` is referring to the **row**.
+
+See the descriptions at [[conversion:Enhancement]] and [[conversion:predicate]].
+
+
 ### __Q__: *How do I install csv2rdf4lod-automation?*
 
 * see [[Installing csv2rdf4lod automation]]
