@@ -19,16 +19,21 @@ WHERE {
 } ORDER BY ?row ?col ?s ?p ?o
 ```
 
+Find the dimensions of the table:
 ```
 PREFIX dcterms:    <http://purl.org/dc/terms/>
 PREFIX ov:         <http://open.vocab.org/terms/>
 
-SELECT max(?row) as ?max
+SELECT max(?row) as ?rows max(?col) as ?cols
 WHERE {
-  GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
+  {GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
     ?s dcterms:isReferencedBy 
        <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/enviro-reports-and-indicators>;
        ov:csvRow ?row .
-  }
+  }}
+  union
+  {GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
+    ?p ov:csvCol ?col
+  }}
 }
 ```
