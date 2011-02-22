@@ -2,7 +2,7 @@ See [[conversion:Enhancement]].
 
 ### Example
 
-What datasets mention Maine ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Fg+%3Fmaine%0D%0AWHERE+{%0D%0A++GRAPH+%3Fg++{%0D%0A++++%3Fmaine+owl%3AsameAs+%3Chttp%3A%2F%2Fdbpedia.org%2Fresource%2FMaine%3E%0D%0A++}%0D%0A++filter%28%3Fg+!%3D+conversion%3ASameAsDataset%29%0D%0A}order+by+%3Fg+%3Fmaine&service-uri=&output=html&callback=&tqx=&tp=)?
+What datasets mention Maine ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Fg+%3Fmaine%0D%0AWHERE+{%0D%0A++GRAPH+%3Fg++{%0D%0A++++%3Fmaine+owl%3AsameAs+%3Chttp%3A%2F%2Fdbpedia.org%2Fresource%2FMaine%3E%0D%0A++}%0D%0A++filter%28%3Fg+!%3D+conversion%3ASameAsDataset%29%0D%0A}order+by+%3Fg+%3Fmaine&service-uri=&output=html&callback=&tqx=&tp=))?
 
 ```
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
