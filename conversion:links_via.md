@@ -141,45 +141,15 @@ WHERE {
 ### DRAFT
 
 
-(TODO: consider materializing from row to external same-as resources: 
+__Regarding materializing from row to external same-as resources__
+
+``` 
  :thing_1 e1:state_code_origin <http://dbpedia.org/resource/Alabama> .
-On one hand it would allow loading this RDF into a store with dbpedia data and querying directly across them without having to know there are sameAs links. On the other, if you just wanted to query for { ds1147:thing_1 e1:state_code_origin ?origin }, materializing the sameAs assertions would return you several results instead of just one (which might be expected).
-)
-
-mock ups to illustrate other multi-typings:
-
-```
-conversion:enhance [
-   a conv:ObjectSameAsEnhancement, conv:DefaultResourcePromotion;
-   ov:csvCol           7;
-   conv:property_name "state";
-   conv:range          rdfs:Resource;
-   conv:linksVia      <http://url.to/my_mappings.rdf>;
-   conv:subjectOf      dcterms:identifier;
-];
-
-conversion:enhance [
-   a conv:ObjectSameAsEnhancement; # If not other type, uses PredicateScopedResourcePromotion
-   ov:csvCol           7;
-   conv:property_name "state";
-   conv:range          rdfs:Resource;
-   conv:links_via      <http://url.to/my_mappings.rdf>;
-   conv:subject_of     dcterms:identifier;
-];
 ```
 
-
-Put into ontology: (ObjectSameAsEnhancement rdfs:subClassOf ResourcePromotionResource)
+On one hand it would allow loading this RDF into a store with DBPedia data and querying directly across them without having to know there are owl:sameAs links. On the other, if you just wanted to query for `ds1147:thing_1 e1:state_code_origin ?origin `, materializing the owl:sameAs assertions would return you several results instead of just one (which might be expected).
 
 Other datasets that benefit from this enhancement include [[Dataset 1330]].
-
-```
-prefix owl: <http://www.w3.org/2002/07/owl#>
-select distinct ?o
-where {
-  ?o owl:sameAs ?e
-}
-```
 
 ### SubjectSameAsEnhancement parameter
 
