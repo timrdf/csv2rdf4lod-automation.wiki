@@ -184,6 +184,8 @@ On one hand it would allow loading this RDF into a store with DBPedia data and q
 
 __SubjectSameAsEnhancement parameter__
 
+Although it is much more common that an object will need to link to an external entity, the subject may need to as well. For example, many tables describing the same nuclear plants should be linked. However, [[conversion:domain_template]] can be used to rename the subject to overlap directly with the name of the external entity. This more direct approach can also be done for the object using [[conversion:range_template]].
+
 ```
 conversion:enhance [
    a conv:SubjectSameAsEnhancement, conv:TypedResourcePromotionEnhancement;
