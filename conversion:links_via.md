@@ -111,9 +111,10 @@ PREFIX e1:         <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/
 SELECT distinct ?p
 WHERE {
   GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
-    ?s ?p ?t .
-    ?t owl:sameAs ?o .
-    optional { ?o dcterms:isReferencedBy ?b } filter(!bound(?b))
+    ?s ?predicate ?link .
+                  ?link owl:sameAs ?o .
+                        optional { ?o dcterms:isReferencedBy ?dataset } 
+                                               filter(!bound(?dataset))
   }
 }
 ```
