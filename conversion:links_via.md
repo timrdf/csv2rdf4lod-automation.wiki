@@ -26,65 +26,6 @@ __convesion:links_via__ cites lod-link files that should be used to perform loca
 
 ### Writing the enhancement parameters
 
-```
-@prefix dcterms:    <http://purl.org/dc/terms/> .
-@prefix conversion: <http://purl.org/twc/vocab/conversion/> .
-@prefix :           <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/version/2009-Dec-03/params/enhancement/1/> .
- 
-:dataset a void:Dataset;
-   conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
-   conversion:source_identifier  "data-gov";
-   conversion:dataset_identifier "1356";
-   conversion:dataset_version    "2009-Dec-03";
-   conversion:conversion_process [
-      a conversion:RawConversionProcess;
-      conversion:enhancement_identifier "1";
-      conversion:enhance [
-         ov:csvCol        1;
-         rdfs:label       "State_Code";
-         <font color="#777777">a conversion:ObjectSameAsEnhancement;</font>
-         conversion:range rdfs:Resource;
-         conversion:links_via <http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>,
-                              <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>,
-                              <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>;
-         conversion:subject_of dcterms:identifier;
-  
-         conversion:range_name          "State"; 
-         <font color="#777777">a conversion:TypedResourcePromotionEnhancement;</font>
-         conversion:predicate      geonames:parentFeature;
-         conversion:object         <http://www.dbpedia.org/resource/United_States>;
-      ];
-```
-
-The input:
-
-```
-@prefix ds1356: <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/version/2009-Dec-03/> .
-@prefix raw:    <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/vocab/raw/> .
-
-<font color="#0000FF">ds1356:thing_2</font>
-   raw:state_code "01" ;
-.
-```
- 
- __becomes__
-
-``` 
-@prefix e1:     <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/vocab/enhancement/1/> .
- 
-<font color="#0000FF">ds1356:thing_2</font> 
-   e1:state_code <http://logd.tw.rpi.edu/source/data-gov/dataset/1356/typed/state/01> ;
-.
- 
-<http://logd.tw.rpi.edu/source/data-gov/dataset/1356/typed/state/01> 
-  a ds1356_vocab:state ;
-  rdfs:label "01" ;
-  owl:sameAs <http://dbpedia.org/resource/Alabama> , 
-             <http://www.rdfabout.com/rdf/usgov/geo/us/AL> , 
-             <http://sws.geonames.org/4829764/> 
-.
-```
-
 e.g. [[Dataset 1147]]
 
 data-gov-1147-2009-Oct-08.csv.e1.params.ttl:
