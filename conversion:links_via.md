@@ -26,7 +26,7 @@ __convesion:links_via__ cites lod-link files that should be used to perform loca
 
 ### Writing the enhancement parameters
 
-e.g. [[Dataset 1147]]
+e.g. [data-gov's 1147 dataset](http://logd.tw.rpi.edu/source/data-gov/dataset/1147/version/2009-Oct-07)
 
 [countyoutflow0708.csv.e1.params.ttl](http://logd.tw.rpi.edu/source/data-gov/provenance_file/1147/version/2009-Oct-07/manual/countyoutflow0708.csv.e1.params.ttl):
 
