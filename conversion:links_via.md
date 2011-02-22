@@ -181,8 +181,6 @@ __Regarding materializing from row to external same-as resources__
 
 On one hand it would allow loading this RDF into a store with DBPedia data and querying directly across them without having to know there are owl:sameAs links. On the other, if you just wanted to query for `ds1147:thing_1 e1:state_code_origin ?origin `, materializing the owl:sameAs assertions would return you several results instead of just one (which might be expected).
 
-Other datasets that benefit from this enhancement include [[Dataset 1330]].
-
 __SubjectSameAsEnhancement parameter__
 
 ```
