@@ -97,6 +97,50 @@ ds1147:thing_1  e1:state_code_origin <http://logd.tw.rpi.edu/source/data-gov/dat
 .
 ```
 
+### Queries
+
+What predicates point to something that is owl:sameAs something else?
+
+```
+PREFIX owl:        <http://www.w3.org/2002/07/owl#>
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+PREFIX ov:         <http://open.vocab.org/terms/>
+PREFIX e1:         <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/>
+
+SELECT distinct ?p
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
+    ?s ?p ?t .
+    ?t owl:sameAs ?o .
+    optional { ?o dcterms:isReferencedBy ?b } filter(!bound(?b))
+  }
+}
+```
+
+Quality Assurance: For a predicate that we expect to point to a lod-linked resource, which objects did not link?
+
+```sparql
+PREFIX owl:        <http://www.w3.org/2002/07/owl#>
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+PREFIX ov:         <http://open.vocab.org/terms/>
+PREFIX roe:        <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/>
+PREFIX e1:         <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/>
+
+SELECT distinct ?taxon ?id
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
+    [] roe:epa_web_taxonomy_term ?taxon .
+    optional { ?taxon dcterms:identifier ?id }
+    optional { ?taxon owl:sameAs ?o } filter(!bound(?o))
+  }
+}
+```
+
+### DRAFT
+
+
 (TODO: consider materializing from row to external same-as resources: 
  :thing_1 e1:state_code_origin <http://dbpedia.org/resource/Alabama> .
 On one hand it would allow loading this RDF into a store with dbpedia data and querying directly across them without having to know there are sameAs links. On the other, if you just wanted to query for { ds1147:thing_1 e1:state_code_origin ?origin }, materializing the sameAs assertions would return you several results instead of just one (which might be expected).
@@ -155,44 +199,3 @@ conversion:enhance [
 Same multi-typed as ObjectSameAsEnhancement
 
 e.g., nuclear reactor 957?
-
-### Queries
-
-What predicates point to something that is owl:sameAs something else?
-
-```
-PREFIX owl:        <http://www.w3.org/2002/07/owl#>
-PREFIX dcterms:    <http://purl.org/dc/terms/>
-PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-PREFIX ov:         <http://open.vocab.org/terms/>
-PREFIX e1:         <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/>
-
-SELECT distinct ?p
-WHERE {
-  GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
-    ?s ?p ?t .
-    ?t owl:sameAs ?o .
-    optional { ?o dcterms:isReferencedBy ?b } filter(!bound(?b))
-  }
-}
-```
-
-Quality Assurance: For a predicate that we expect to point to a lod-linked resource, which objects did not link?
-
-```sparql
-PREFIX owl:        <http://www.w3.org/2002/07/owl#>
-PREFIX dcterms:    <http://purl.org/dc/terms/>
-PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-PREFIX ov:         <http://open.vocab.org/terms/>
-PREFIX roe:        <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/>
-PREFIX e1:         <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/>
-
-SELECT distinct ?taxon ?id
-WHERE {
-  GRAPH <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12>  {
-    [] roe:epa_web_taxonomy_term ?taxon .
-    optional { ?taxon dcterms:identifier ?id }
-    optional { ?taxon owl:sameAs ?o } filter(!bound(?o))
-  }
-}
-```
