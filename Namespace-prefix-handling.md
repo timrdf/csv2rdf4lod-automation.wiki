@@ -1,4 +1,4 @@
-Reading URIs is almost always easier when viewing them as CURIEs (aka QNames). e.g., instead of:
+Reading URIs is almost always easier when viewing them as CURIEs (aka QNames, like in XML). e.g., instead of:
 
 ```
 <http://logd.tw.rpi.edu/source/visualizing-org/dataset/2010-global-agenda-council-interlinkage-survey/interlinkagesurveydata-metadata/typed/country/> 
