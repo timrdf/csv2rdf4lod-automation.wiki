@@ -74,7 +74,7 @@ state-fips-govtrack.ttl
  <http://www.rdfabout.com/rdf/usgov/geo/us/AL> dc:identifier "01", "AL", "Alabama", "ALABAMA", "alabama" .
 ```
 
-And input:
+And [input](http://logd.tw.rpi.edu/source/data-gov/file/1147/version/2009-Oct-07/conversion/data-gov-1147-2009-Oct-07.raw.ttl.tgz):
 
 ```
  @prefix ds1147: <http://logd.tw.rpi.edu/source/data-gov/dataset/1147/version/2009-Oct-08/> .
