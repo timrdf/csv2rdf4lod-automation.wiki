@@ -11,7 +11,7 @@ we get:
 typed_council:Ecosystems_Biodiversity dcterms:identifier "Ecosystems & Biodiversity" .
 ```
 
-Although an essential contributor to human readability, namespace abbreviations are not a fundamental part of RDF. In csv2rdf4lod, we do as much as we can to preserve this implicit and under-appreciated bit of knowledge.
+Although an essential contributor to human readability, namespace abbreviations are not a fundamental part of RDF. Although RDF/XML and Turtle permit prefix declarations, passing the model through the N-TRIPLEs syntax will lose all of it. In csv2rdf4lod, we do as much as we can to preserve this implicit and under-appreciated bit of knowledge.
 
 ### By adding prefixes into the parameters Turtle file
 
