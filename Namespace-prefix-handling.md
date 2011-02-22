@@ -44,13 +44,17 @@ Since prefix definitions get squashed in some belligerent RDF syntaxes, it is he
 ```
 :dataset conversion:conversion_process [
    conversion:interpret [                       
-      vann:preferredNamespacePrefix "rdfs";    
-      vann:preferredNamespaceUri    "http://www.w3.org/2000/01/rdf-schema#"; 
+      vann:preferredNamespacePrefix "provenir";    
+      vann:preferredNamespaceUri    "http://knoesis.wright.edu/provenir/provenir.owl#"; 
    ];                                           
 ] .
 ```
 
-Note that `vann:preferredNamespacePrefix`/`vann:preferredNamespaceUri` pairs are included in the conversion output, so they can persist. A nice consequent of this is being able to query any named graph for its prefix abbreviations:
+Note either of these approaches is sufficient to achieve the same abbreviated result.
+
+### Encoding those abbreviations explicitly into the RDF output of the conversion
+
+[VANN](http://vocab.org/vann/.html)'s `vann:preferredNamespacePrefix`/`vann:preferredNamespaceUri` pairs are included in the conversion output, so they can persist. A nice consequent of this is being able to query any named graph for its prefix abbreviations:
 
 ```
 PREFIX vann:    <http://purl.org/vocab/vann/>
@@ -64,7 +68,6 @@ WHERE {
  }
 }
 ```
-### Encoding those abbreviations explicitly into the RDF output of the conversion
 
 See [[Aggregating subsets of converted datasets]] for more queries against aggregated datasets.
 
