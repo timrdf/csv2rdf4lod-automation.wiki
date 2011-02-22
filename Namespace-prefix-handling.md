@@ -17,7 +17,7 @@ We do it in three ways:
 
 * By recognizing and reusing any prefixes declarations you provide in the parameters
 * By defining good prefixes for namespaces that the converter creates and uses
-* By encoding those abbreviations explicitly into the RDF output of the conversion
+* By encoding those abbreviations explicitly into the converted RDF output
 
 ### Recognizing and reusing any prefixes declarations you provide in the parameters
 
