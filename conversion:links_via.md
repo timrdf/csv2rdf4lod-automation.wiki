@@ -1,5 +1,20 @@
 See [[conversion:Enhancement]].
 
+### Example
+
+What datasets mention Maine ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Fg+%3Fmaine%0D%0AWHERE+{%0D%0A++GRAPH+%3Fg++{%0D%0A++++%3Fmaine+owl%3AsameAs+%3Chttp%3A%2F%2Fdbpedia.org%2Fresource%2FMaine%3E%0D%0A++}%0D%0A++filter%28%3Fg+!%3D+conversion%3ASameAsDataset%29%0D%0A}order+by+%3Fg+%3Fmaine&service-uri=&output=html&callback=&tqx=&tp=)?
+
+```
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT ?g ?maine
+WHERE {
+  GRAPH ?g  {
+    ?maine owl:sameAs <http://dbpedia.org/resource/Maine>
+  }
+  filter(?g != conversion:SameAsDataset)
+}order by ?g ?maine
+```
+
 __convesion:links_via__ cites lod-link files that should be used to perform locally scoped `owl:InverseFunctionalProperty` or `owl:FunctionalProperty` reasoning to derive an `owl:sameAs` for the subject or object of a triple created during conversion.
 
 Objects that are promoted to Resources may be linked to external resources. A list of RDF files containing mappings and a list of predicates to query those mappings may be specified (with conv:links_via and conv:subject_of, respectively). All predicates listed by [[conversion:subject_of]] will be used in all files listed by conv:links_via. To express more granular control, use multiple ObjectSameAsEnhancements listing different files and predicates.
