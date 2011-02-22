@@ -138,6 +138,24 @@ WHERE {
 }
 ```
 
+```
+prefix geonames:   <http://www.geonames.org/ontology#>
+prefix conversion: <http://purl.org/twc/vocab/conversion/>
+
+select ?dataset count(*) as ?count
+where {
+  graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+    ?dataset conversion:conversion_process [
+      conversion:enhancement_identifier ?e;
+      conversion:enhance [ 
+        conversion:links_via ?lod-links
+      ]
+    ] 
+  }
+}
+group by ?dataset ?e
+order by ?count
+```
 ### DRAFT
 
 
