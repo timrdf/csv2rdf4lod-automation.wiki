@@ -1,3 +1,16 @@
+Reading URIs is almost always easier when viewing them as CURIEs (aka QNames). e.g., instead of:
+
+```
+<http://logd.tw.rpi.edu/source/visualizing-org/dataset/2010-global-agenda-council-interlinkage-survey/interlinkagesurveydata-metadata/typed/country/> 
+   <http://purl.org/dc/terms/> "Ecosystems & Biodiversity" .
+```
+
+we get:
+
+```
+typed_council:Ecosystems_Biodiversity dcterms:identifier "Ecosystems & Biodiversity" .
+```
+
 ### By adding prefixes into the parameters Turtle file
 
     :term_Mapping_2
