@@ -13,9 +13,10 @@ typed_council:Ecosystems_Biodiversity dcterms:identifier "Ecosystems & Biodivers
 
 Although an essential contributor to human readability, namespace abbreviations are not a fundamental part of RDF. Although RDF/XML and Turtle permit prefix declarations, passing the model through the N-TRIPLEs syntax will lose it all. In csv2rdf4lod, we do as much as we can to preserve this implicit and under-appreciated bit of knowledge.
 
-We do it in two ways:
+We do it in three ways:
 
 * By recognizing and reusing any prefixes declarations you provide in the parameters
+* By defining good prefixes for namespaces that the converter creates and uses
 * By encoding those abbreviations explicitly into the RDF output of the conversion
 
 ### Recognizing and reusing any prefixes declarations you provide in the parameters
