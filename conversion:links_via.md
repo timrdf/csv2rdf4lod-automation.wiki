@@ -120,7 +120,7 @@ data-gov-1147-2009-Oct-08.csv.e1.params.ttl:
 .
 ```
 
-The lod-link file:
+The lod-link files [state-fips-dbpedia.ttl](http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl), [state-fips-geonames.ttl](http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl), [state-fips-govtrack.ttl](http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl):
 
 ```
 @prefix dcterms: <http://purl.org/dc/terms/> .
