@@ -17,9 +17,14 @@ WHERE {
 }order by ?g ?maine
 ```
 
-__convesion:links_via__ cites lod-link files that should be used to perform locally scoped `owl:InverseFunctionalProperty` or `owl:FunctionalProperty` reasoning to derive an `owl:sameAs` for the subject or object of a triple created during conversion.
+### Introduction
 
 Objects that are promoted to Resources may be linked to external resources. A list of RDF files containing mappings and a list of predicates to query those mappings may be specified (with conv:links_via and conv:subject_of, respectively). All predicates listed by [[conversion:subject_of]] will be used in all files listed by conv:links_via. To express more granular control, use multiple ObjectSameAsEnhancements listing different files and predicates.
+
+### Relationship to `owl:InverseFunctionalProperty`
+__convesion:links_via__ cites lod-link files that should be used to perform locally scoped `owl:InverseFunctionalProperty` or `owl:FunctionalProperty` reasoning to derive an `owl:sameAs` for the subject or object of a triple created during conversion.
+
+### Writing the enhancement parameters
 
 ```
 @prefix dcterms:    <http://purl.org/dc/terms/> .
