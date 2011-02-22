@@ -171,6 +171,11 @@ where {
   }
 } group by ?lodlinks order by desc(?count)
 ```
+
+### See also
+
+See also [[conversion:range_template]] to control the URI produced for an object. This allows direct connection because the URI for the new entity will be identical to the URI of the external entity. [[conversion:domain_template]] does the same thing for naming the subject.
+
 ### DRAFT
 
 
