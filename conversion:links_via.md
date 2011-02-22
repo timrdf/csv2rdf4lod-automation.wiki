@@ -151,7 +151,7 @@ On one hand it would allow loading this RDF into a store with DBPedia data and q
 
 Other datasets that benefit from this enhancement include [[Dataset 1330]].
 
-### SubjectSameAsEnhancement parameter
+__SubjectSameAsEnhancement parameter__
 
 ```
 conversion:enhance [
