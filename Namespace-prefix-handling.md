@@ -20,6 +20,8 @@ We do this in two ways:
 
 ### Recognizing and reusing any prefixes declarations you provide in the parameters
 
+Prefix declarations are recognized in two forms. The first works for Turtle input files, while the second works for any input syntax.
+
 __By adding prefixes into the parameters Turtle file__
 
     :term_Mapping_2
