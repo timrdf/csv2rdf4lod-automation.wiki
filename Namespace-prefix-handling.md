@@ -18,7 +18,9 @@ We do this in two ways:
 * By recognizing and reusing any prefixes declarations you provide in the parameters
 * By encoding those abbreviations explicitly into the RDF output of the conversion
 
-### By adding prefixes into the parameters Turtle file
+### Recognizing and reusing any prefixes declarations you provide in the parameters
+
+__By adding prefixes into the parameters Turtle file__
 
     :term_Mapping_2
        owl:annotatedTarget <http://knoesis.wright.edu/provenir/provenir.owl#process> ;
@@ -32,7 +34,7 @@ result:
     :term_Mapping_2
        owl:annotatedTarget provenir:process ;
 
-### By encoding it as actual parameters
+__By encoding it as actual parameters__
 
 Since prefix definitions get squashed in some belligerent RDF syntaxes, it is helpful to encode it in the RDF itself:
 
@@ -59,7 +61,7 @@ WHERE {
  }
 }
 ```
-### What namespace prefixes do conversions use?
+### Encoding those abbreviations explicitly into the RDF output of the conversion
 
 See [[Aggregating subsets of converted datasets]] for more queries against aggregated datasets.
 
