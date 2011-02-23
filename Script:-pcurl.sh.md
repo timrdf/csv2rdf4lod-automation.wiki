@@ -38,7 +38,11 @@ creates `WhiteHouse-WAVES-Released-0111.zip` and `WhiteHouse-WAVES-Released-0111
 @prefix conv:     <http://purl.org/twc/vocab/conversion/> .
 @prefix httphead: <http://inference-web.org/registry/MPR/HTTP_1_1_HEAD.owl#> .
 @prefix httpget:  <http://inference-web.org/registry/MPR/HTTP_1_1_GET.owl#> .
+```
 
+The URL from which we retrieved our file, with a modification date reported by the HTTP server:
+
+```
 <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0111.zip>
    a pmlp:Source;
 .
@@ -47,7 +51,11 @@ creates `WhiteHouse-WAVES-Released-0111.zip` and `WhiteHouse-WAVES-Released-0111
    a pmlp:Source;
    pmlp:hasModificationDateTime "2011-01-28T23:19:12"^^xsd:dateTime;
 .
+```
 
+The file on our local disk, which we md5 hashed:
+
+```
 <WhiteHouse-WAVES-Released-0111.zip>
    a pmlp:Information;
    pmlp:hasReferenceSourceUsage <sourceUsage_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_content>;
@@ -59,7 +67,9 @@ creates `WhiteHouse-WAVES-Released-0111.zip` and `WhiteHouse-WAVES-Released-0111
    nfo:hashAlgorithm "md5";
    nfo:hasHash "b76602e45b2e9a76869200b877d01f1c";
 .
-
+```
+Justifying the existence of our file on disk as the result of `curl` HTTP requesting the file:
+```
 <nodeSet_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_content>
    a pmlj:NodeSet;
    pmlj:hasConclusion <WhiteHouse-WAVES-Released-0111.zip>;
@@ -72,13 +82,17 @@ creates `WhiteHouse-WAVES-Released-0111.zip` and `WhiteHouse-WAVES-Released-0111
       pmlj:hasInferenceRule   httpget:HTTP_1_1_GET;
    ];
 .
-
+```
+The time that we retrieved the file:
+```
 <sourceUsage_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_content>
    a pmlp:SourceUsage;
    pmlp:hasSource        <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0111.zip>;
    pmlp:hasUsageDateTime "2011-02-22T22:30:42-05:00"^^xsd:dateTime;
 .
- 
+```
+The header information of the HTTP retrieval:
+``` 
 <info_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_url_header>
    a pmlp:Information, conv:HTTPHeader;
    pmlp:hasRawString """HTTP/1.1 200 OK
@@ -95,7 +109,9 @@ P3P: CP="NON DSP COR ADM DEV IVA OTPi OUR LEG"
 """;
    pmlp:hasReferenceSourceUsage <sourceUsage_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_url_header>;
 .
- 
+```
+Justifying the HTTP header as the result of `curl` requesting an HTTP HEAD:
+```
 <nodeSet_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_url_header>
    a pmlj:NodeSet;
    pmlj:hasConclusion <info_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_url_header>;
@@ -108,14 +124,17 @@ P3P: CP="NON DSP COR ADM DEV IVA OTPi OUR LEG"
       pmlj:hasInferenceRule   httphead:HTTP_1_1_HEAD;
    ];
 .
-
+```
+The time that we retrieved the HTTP HEAD:
+```
 <sourceUsage_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_url_header>
    a pmlp:SourceUsage;
    pmlp:hasSource        <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0111.zip>;
    pmlp:hasUsageDateTime "2011-02-22T22:30:42-05:00"^^xsd:dateTime;
 .
-
-
+```
+Identifying the `curl` implementation that performed the retrievals for us:
+```
 conv:curl_md5_5670dffdc5533a4c57243fc97b19a654
    a pmlp:InferenceEngine, conv:Curl;
    dcterms:identifier "md5_5670dffdc5533a4c57243fc97b19a654";
