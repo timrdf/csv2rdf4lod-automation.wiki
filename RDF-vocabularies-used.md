@@ -104,3 +104,13 @@
 * __diagram:__ Mine is not good enough to publish.
 * __we use:__: 
 * __see:__ [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script: pcurl.sh) 
+
+----
+
+### D2RQ
+
+* __prefix:__: `d2rq`
+* __namespace:__ <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#>
+* __diagram:__ done.
+* __we use:__
+* __see:__
