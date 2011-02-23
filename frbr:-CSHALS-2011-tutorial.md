@@ -42,7 +42,7 @@ cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/
 
 ```
 
-We only need *homo sapien*, and it's tab-delimit. We make a manual tweak and store it in `manual/`:
+We only need *homo sapien*, and it's tab-delimited. We make a manual tweak and store it in `manual/`:
 
 ```
 cat source/gene2go | TODO  > manual/gene2go
