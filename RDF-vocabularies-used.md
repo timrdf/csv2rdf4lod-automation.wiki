@@ -107,7 +107,7 @@
 
 ----
 
-### D2RQ
+### [D2RQ](http://www4.wiwiss.fu-berlin.de/bizer/d2rq/)
 
 * __prefix:__: `d2rq`
 * __namespace:__ <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#>
