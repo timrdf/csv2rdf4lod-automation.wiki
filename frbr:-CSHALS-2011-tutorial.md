@@ -62,7 +62,7 @@ grep "^9606" source/gene2go | perl -pe 's/^/"/; s/GO://; s/\t/","/g; s/$/"/' > m
 
 __Step a.5__: Create verbatim interpretation of tabular literals ([create](Conversion process phase: create conversion trigger) and [pull](Conversion process phase: pull conversion trigger) the conversion trigger):
 ```
-cr-create-convert-sh.sh -w manual/gene2go.csv
+cr-create-convert-sh.sh -w manual/gene2go-9606.csv
 ./convert-gene2go.sh
 ```
 
