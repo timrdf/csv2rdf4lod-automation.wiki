@@ -50,7 +50,7 @@ cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/
 
 We only need *homo sapien*, and it's tab-delimited (we need comma-separated). We make a manual tweak and store it in `manual/`:
 ```
-grep "^9606" source/gene2go | TODO  > manual/gene2go.csv
+grep "^9606" source/gene2go | perl -pe 's/\t/","/g' | perl -pe 's/^/"/' | perl -pe 's/$/"/' > manual/gene2go-9606.csv
 ```
 
 Create verbatim interpretation of tabular literals:
