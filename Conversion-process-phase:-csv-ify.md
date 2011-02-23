@@ -31,8 +31,7 @@ If the file that you obtained is already in the CSV format, then you do __NOT__ 
 
 * [[Conversion process phase: create conversion trigger]]
 * [[Conversion process phase: pull conversion trigger]]
-* [[Conversion process phase: tweak enhancement parameters]]
-* Conversion process phase: pull conversion trigger
-* Conversion process phase: tweak enhancement parameters
-* ... (rinse and repeat; flavor to taste) ...
+    * [[Conversion process phase: tweak enhancement parameters]]
+    * Conversion process phase: pull conversion trigger
+    * ... (rinse and repeat; flavor to taste) ...
 * [[Conversion process phase: publish]]
