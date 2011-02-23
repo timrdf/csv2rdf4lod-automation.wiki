@@ -37,3 +37,10 @@ Accept-ranges: bytes
 ```
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/source
 ```
+
+### source files on GitHub
+
+You can get the source at:
+
+<https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/ncbi-nih-gov>
+
