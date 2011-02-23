@@ -6,7 +6,7 @@ Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz>
 
 * source: `ncbi-nih-gov`
 * dataset: `gene2go`
-* version: `2011-Feb-23`
+* version: `2011-Feb-23` (see [Conversion process phase: name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name))
 
 ```
 bash-3.2$ curl -I ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz
