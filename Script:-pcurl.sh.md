@@ -21,7 +21,7 @@ usage: pcurl.sh [-I] url [-n name] [-e extension] [url [-n name] [-e extension]]
 pcurl.sh http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0111.zip
 ```
 
-creates `WhiteHouse-WAVES-Released-0111.zip` and `WhiteHouse-WAVES-Released-0111.zip.pml.ttl` in the current working directory.
+creates `WhiteHouse-WAVES-Released-0111.zip` __and__ `WhiteHouse-WAVES-Released-0111.zip.pml.ttl` in the current working directory.
 
 ### Example provenance captured
 
