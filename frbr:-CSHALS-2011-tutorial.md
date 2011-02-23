@@ -20,7 +20,7 @@ You can get the source at:
 
 Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz>
 
-[name](Conversion process phase: name) the data.
+[name](Conversion process phase: name) the data:
 
 * base URI: `http://sparql.tw.rpi.edu/ontowiki/`
 * source: `ncbi-nih-gov`
@@ -36,9 +36,7 @@ Content-Length: 12359614
 Accept-ranges: bytes
 ```
 
-[retrieve](Conversion process phase: retrieve) the data.
-
-Create the directory to keep a local copy of NIH's data:
+[retrieve](Conversion process phase: retrieve) the data: Create the directory to keep a local copy of NIH's data:
 ```
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
