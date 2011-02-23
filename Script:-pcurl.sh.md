@@ -28,14 +28,14 @@ creates `WhiteHouse-WAVES-Released-0111.zip` and `WhiteHouse-WAVES-Released-0111
 ### Example provenance captured
 
 ```
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix pmlp: <http://inference-web.org/2.0/pml-provenance.owl#> .
-@prefix pmlj: <http://inference-web.org/2.0/pml-justification.owl#> .
-@prefix irw:  <http://www.ontologydesignpatterns.org/ont/web/irw.owl#> .
-@prefix nfo: <http://www.semanticdesktop.org/ontologies/nfo/#> .
-@prefix conv: <http://purl.org/twc/vocab/conversion/> .
+@prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:      <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms:  <http://purl.org/dc/terms/> .
+@prefix pmlp:     <http://inference-web.org/2.0/pml-provenance.owl#> .
+@prefix pmlj:     <http://inference-web.org/2.0/pml-justification.owl#> .
+@prefix irw:      <http://www.ontologydesignpatterns.org/ont/web/irw.owl#> .
+@prefix nfo:      <http://www.semanticdesktop.org/ontologies/nfo/#> .
+@prefix conv:     <http://purl.org/twc/vocab/conversion/> .
 @prefix httphead: <http://inference-web.org/registry/MPR/HTTP_1_1_HEAD.owl#> .
 @prefix httpget:  <http://inference-web.org/registry/MPR/HTTP_1_1_GET.owl#> .
 
