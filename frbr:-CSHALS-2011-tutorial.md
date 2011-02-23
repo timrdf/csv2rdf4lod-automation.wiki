@@ -192,10 +192,10 @@ __Step b.8:__
 <http://bio2rdf.org/geneid:1> 
    dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/ncbi-nih-gov/dataset/gene-mammalia-homo-sapien/version/2011-Feb-23> ;
    a <http://purl.obolibrary.org/obo/SO_0000704> , local_vocab:Gene ;
-   e1:has_species      <http://bio2rdf.org/taxon:9606> ;
-   dcterms:identifier "1" ;
-   rdfs:label "A1BG" ;
-   <http://logd.tw.rpi.edu/vocab/enhancement/1/has_symbol> "A1BG" ;
+   e1:has_species                            <http://bio2rdf.org/taxon:9606> ;
+   dcterms:identifier                        "1" ;
+   jim:has_symbol                            "A1BG" ;
+   rdfs:label                                "A1BG" ;
    e1:has_symbol                             "HYST2477" , "DKFZp686F0970" , "ABG" , "GAB" , "A1B" ;
    dcterms:identifier                        "MIM:138670" , "HGNC:5" , "HPRD:00726" , "Ensembl:ENSG00000121410" ;
    e1:has_location                           <http://bio2rdf.org/mapviewer:19q13_4> ;
