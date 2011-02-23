@@ -66,7 +66,7 @@ cr-create-convert-sh.sh -w manual/gene2go-9606.csv
 ./convert-gene2go.sh
 ```
 
-__Step a.6__: Cheat and get Jim's [tweaked](Conversion process phase: tweak enhancement parameters) [enhanced interpretation parameters](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/manual/gene2go-9606.csv.e1.params.ttl):
+__Step a.6__: Cheat and get Jim's [tweaked](Conversion process phase: tweak enhancement parameters) enhanced[interpretation parameters](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/manual/gene2go-9606.csv.e1.params.ttl):
 ```
 curl https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/manual/gene2go-9606.csv.e1.params.ttl > manual/gene2go-9606.csv.e1.params.ttl
 ```
