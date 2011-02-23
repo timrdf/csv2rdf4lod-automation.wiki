@@ -175,7 +175,7 @@ cat source/Homo_sapiens.gene_info | perl -pe 's/^/"/; s/\t/","/g; s/$/"/' > manu
 justify.sh source/Homo_sapiens.gene_info manual/Homo_sapiens.gene_info.csv tab2comma
 ```
 
-__Step b.5:__ Create verbatim interpretation of tabular literals )[pull](Conversion process phase: pull conversion trigger) the conversion trigger):
+__Step b.5:__ Create verbatim interpretation of tabular literals ([pull](Conversion process phase: pull conversion trigger) the conversion trigger):
 ```
 cr-create-convert-sh.sh -w manual/Homo_sapiens.gene_info.csv
 ./convert-gene-mammalia-homo-sapien.sh
