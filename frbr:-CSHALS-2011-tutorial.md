@@ -15,6 +15,10 @@ Content-Length: 12359614
 Accept-ranges: bytes
 ```
 
+```
+mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
+```
+
 ### *homo sapiens* gene info
 
 Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz>
@@ -28,4 +32,8 @@ bash-3.2$ curl -I ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapie
 Last-Modified: Wed, 23 Feb 2011 08:04:26 GMT
 Content-Length: 2402004
 Accept-ranges: bytes
+```
+
+```
+mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/source
 ```
