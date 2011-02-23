@@ -10,6 +10,7 @@
 
 Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz>
 
+* base URI: `http://sparql.tw.rpi.edu/ontowiki/`
 * source: `ncbi-nih-gov`
 * dataset: `gene2go`
 * version: `2011-Feb-23` (see [Conversion process phase: name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name))
@@ -29,6 +30,7 @@ mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23
 
 Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz>
 
+* base URI: `http://sparql.tw.rpi.edu/ontowiki/`
 * source: `ncbi-nih-gov`
 * dataset: `gene-mammalia-homo-sapien`
 * version: `2011-Feb-23`
