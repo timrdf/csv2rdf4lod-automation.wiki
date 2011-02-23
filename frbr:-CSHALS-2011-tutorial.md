@@ -6,6 +6,13 @@ Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz>
 * dataset: `gene2go`
 * version: ``
 
+```
+bash-3.2$ curl -I ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz
+Last-Modified: Wed, 23 Feb 2011 07:49:05 GMT
+Content-Length: 12359614
+Accept-ranges: bytes
+```
+
 Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz>
 
 * source: `ncbi-nih-gov`
