@@ -1,3 +1,5 @@
+# http://bitly.com/hfQTNE
+
 ### In-depth conversion for Jim's tutorial
 
 [Jim McCusker](http://tw.rpi.edu/instances/JamesMcCusker) used csv2rdf4lod to incorporate some data for his [Semantic Healthcare and Life Sciences Tutorial](http://sparql.tw.rpi.edu/?page_id=66). This (on-the-fly!) tutorial provides some more detail on how he did it. I am piecing it together from the [[Provenance]] captured by csv2rdf4lod while Jim originally used it for his demo.
@@ -171,18 +173,18 @@ cat source/Homo_sapiens.gene_info | perl -pe 's/^/"/; s/\t/","/g; s/$/"/' > manu
 justify.sh source/Homo_sapiens.gene_info manual/Homo_sapiens.gene_info.csv tab2comma
 ```
 
-__Step b.5:__ Create verbatim interpretation of tabular literals:
+__Step b.5:__ Create verbatim interpretation of tabular literals )[pull](Conversion process phase: pull conversion trigger) the conversion trigger):
 ```
 cr-create-convert-sh.sh -w manual/Homo_sapiens.gene_info.csv
 ./convert-gene-mammalia-homo-sapien.sh
 ```
 
-__Step b.6:__ Cheat and get Jim's enhanced interpretation parameters:
+__Step b.6:__ Cheat and get Jim's [tweaked](Conversion process phase: tweak enhancement parameters) enhanced interpretation parameters:
 ```
 curl https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/manual/Homo_sapiens.gene_info.csv.e1.params.ttl > manual/Homo_sapiens.gene_info.csv.e1.params.ttl
 ```
 
-__Step b.7:__ Create enhanced interpretation of tabular literals:
+__Step b.7:__ Create enhanced interpretation of tabular literals ([pull](Conversion process phase: pull conversion trigger) the conversion trigger again):
 ```
 ./convert-gene-mammalia-homo-sapien.sh
 ```
