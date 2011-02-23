@@ -35,7 +35,6 @@ Accept-ranges: bytes
 ```
 
 Create the directory to keep a local copy of NIH's data:
-
 ```
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
@@ -50,26 +49,22 @@ cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/
 ```
 
 We only need *homo sapien*, and it's tab-delimited. We make a manual tweak and store it in `manual/`:
-
 ```
 grep "^9606" source/gene2go | TODO  > manual/gene2go.csv
 ```
 
 Create verbatim interpretation of tabular literals:
-
 ```
 cr-create-convert-sh.sh -w manual/gene2go.csv
 ./convert-gene2go.sh
 ```
 
 Cheat and get Jim's enhanced interpretation parameters:
-
 ```
 curl https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/manual/gene2go-9606.csv.e1.params.ttl > manual/gene2go-9606.csv.e1.params.ttl
 ```
 
 Create enhanced interpretation of tabular literals:
-
 ```
 ./convert-gene2go.sh
 ```
@@ -85,6 +80,8 @@ Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_inf
 * dataset: `gene-mammalia-homo-sapien`
 * version: `2011-Feb-23`
 
+Use the HTTP modification date to name the `version`:
+
 ```
 bash-3.2$ curl -I ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz
 Last-Modified: Wed, 23 Feb 2011 08:04:26 GMT
@@ -92,9 +89,15 @@ Content-Length: 2402004
 Accept-ranges: bytes
 ```
 
+Create the directory to keep a local copy of NIH's data:
+
 ```
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/source
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/source
+```
+
+Get the zip, uncompress, and log the provenance.
+```
 pcurl.sh ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz
 gunzip -c Homo_sapiens.gene_info.gz > Homo_sapiens.gene_info
 justify.sh Homo_sapiens.gene_info.gz Homo_sapiens.gene_info uncompress
