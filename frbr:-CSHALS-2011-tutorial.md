@@ -35,11 +35,14 @@ Accept-ranges: bytes
 ```
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
+```
+
+Get the zip, uncompress, and log the provenance.
+```
 pcurl.sh ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz
 gunzip -c gene2go.gz > gene2go
 justify.sh gene2go.gz gene2go uncompress
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/
-
 ```
 
 We only need *homo sapien*, and it's tab-delimited. We make a manual tweak and store it in `manual/`:
