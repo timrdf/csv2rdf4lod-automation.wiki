@@ -39,6 +39,12 @@ pcurl.sh ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/
 ```
 
+Cheat and get Jim's enhanced interpretation parameters:
+
+```
+curl https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/manual/gene2go-9606.csv.e1.params.ttl > manual/gene2go-9606.csv.e1.params.ttl
+```
+
 ### *homo sapiens* gene info
 
 Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz>
