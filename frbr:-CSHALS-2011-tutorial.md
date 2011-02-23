@@ -165,7 +165,7 @@ justify.sh Homo_sapiens.gene_info.gz Homo_sapiens.gene_info uncompress
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/
 ```
 
-__Step b.4__: We only need *homo sapien*, and it's tab-delimited (we need comma-separated). We make a manual tweak and store it in `manual/` (capturing the provenance):
+__Step b.4__: [csv-ify](Conversion process phase: csv-ify) the data: NIH's data is tab-delimited (we need comma-separated). We make a manual tweak and store it in `manual/` (capturing the provenance):
 ```
 cat source/Homo_sapiens.gene_info | perl -pe 's/^/"/; s/\t/","/g; s/$/"/' > manual/Homo_sapiens.gene_info.csv
 justify.sh source/Homo_sapiens.gene_info manual/Homo_sapiens.gene_info.csv tab2comma
