@@ -20,6 +20,8 @@ You can get the source at:
 
 Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz>
 
+[name](Conversion process phase: name) the data.
+
 * base URI: `http://sparql.tw.rpi.edu/ontowiki/`
 * source: `ncbi-nih-gov`
 * dataset: `gene2go`
