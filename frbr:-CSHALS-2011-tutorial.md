@@ -45,8 +45,16 @@ cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/
 We only need *homo sapien*, and it's tab-delimited. We make a manual tweak and store it in `manual/`:
 
 ```
-grep "^9606" source/gene2go | TODO  > manual/gene2go
+grep "^9606" source/gene2go | TODO  > manual/gene2go.csv
 ```
+
+Create verbatim interpretation of tabular literals:
+
+```
+cr-create-convert-sh.sh -w manual/gene2go.csv
+./convert-gene2go.sh
+```
+
 
 Cheat and get Jim's enhanced interpretation parameters:
 
