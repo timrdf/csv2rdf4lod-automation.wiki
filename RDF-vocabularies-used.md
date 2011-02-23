@@ -44,7 +44,7 @@
 * __namespace:__ <http://purl.org/dc/terms/>
 * __diagram:__ none; the web page is good enough.
 * __we use:__ `foaf:OnlineAccount`, `foaf:hasAccount`
-* __see:__ 
+* __see:__ [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
 
 ----
 
