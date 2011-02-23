@@ -2,6 +2,12 @@
 
 [Jim McCusker](http://tw.rpi.edu/instances/JamesMcCusker) used csv2rdf4lod to incorporate some data for his [Semantic Healthcare and Life Sciences Tutorial](http://sparql.tw.rpi.edu/?page_id=66). This (on-the-fly!) tutorial provides some more detail on how he did it. I am piecing it together from the [[Provenance]] captured by csv2rdf4lod while Jim originally used it for his demo.
 
+### Source files on GitHub
+
+You can get the source at:
+
+<https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/ncbi-nih-gov>
+
 ### Overview of csv2rdf4lod workflow
 
 <img src="http://logd.tw.rpi.edu/images/diagram/csv2rdf4lod-provenance-overview.png" alt="diagram of provenance captured during csv2rdf4lod conversion" width="700px"/>
@@ -55,10 +61,4 @@ cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/vers
 pcurl.sh ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/
 ```
-
-### source files on GitHub
-
-You can get the source at:
-
-<https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/ncbi-nih-gov>
 
