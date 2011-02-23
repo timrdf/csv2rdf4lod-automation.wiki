@@ -6,6 +6,10 @@
 
 <img src="http://logd.tw.rpi.edu/images/diagram/csv2rdf4lod-provenance-overview.png" alt="diagram of provenance captured during csv2rdf4lod conversion" width="700px"/>
 
+### Install csv2rdf4lod
+
+[[Installing csv2rdf4lod automation]]
+
 ### gene2go
 
 Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz>
