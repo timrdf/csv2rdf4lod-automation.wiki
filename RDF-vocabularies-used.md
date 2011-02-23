@@ -64,7 +64,7 @@
 * __namespace:__ <http://purl.org/NET/scovo#>
 * __diagram:__ 
 * __we use:__ `scovo:Item` and "number of triples" on output dataset.
-* __see:__ 
+* __see:__ [[A guided tour of csv2rdf4lod's Turtle dump file]]
 
 ----
 
