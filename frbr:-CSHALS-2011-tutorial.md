@@ -108,7 +108,18 @@ cat source/Homo_sapiens.gene_info | perl -pe 's/^/"/; s/\t/","/g; s/$/"/' | > ma
 justify.sh source/Homo_sapiens.gene_info manual/Homo_sapiens.gene_info.csv tab2comma
 ```
 
+Create verbatim interpretation of tabular literals:
+```
+cr-create-convert-sh.sh -w manual/Homo_sapiens.gene_info.csv
+./convert-gene-mammalia-homo-sapien.sh
+```
+
 Cheat and get Jim's enhanced interpretation parameters:
 ```
 curl https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/manual/Homo_sapiens.gene_info.csv.e1.params.ttl > manual/Homo_sapiens.gene_info.csv.e1.params.ttl
+```
+
+Create enhanced interpretation of tabular literals:
+```
+./convert-gene-mammalia-homo-sapien.sh
 ```
