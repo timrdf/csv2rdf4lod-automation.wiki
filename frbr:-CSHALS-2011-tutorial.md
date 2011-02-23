@@ -74,6 +74,8 @@ Create enhanced interpretation of tabular literals:
 ./convert-gene2go.sh
 ```
 
+Check out `automatic/gene2go-9606.csv.e1.ttl`
+
 ### *homo sapiens* gene info
 
 Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz>
