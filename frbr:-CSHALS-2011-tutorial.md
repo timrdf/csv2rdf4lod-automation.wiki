@@ -186,7 +186,7 @@ __Step b.7:__ Create enhanced interpretation of tabular literals:
 ./convert-gene-mammalia-homo-sapien.sh
 ```
 
-__Step b.8:__
+__Step b.8:__ Check out `automatic/Homo_sapiens.gene_info.csv.e1.ttl`
 
 ```
 <http://bio2rdf.org/geneid:1> 
