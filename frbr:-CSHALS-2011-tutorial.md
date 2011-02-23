@@ -127,3 +127,26 @@ __Step b.7:__ Create enhanced interpretation of tabular literals:
 ```
 ./convert-gene-mammalia-homo-sapien.sh
 ```
+
+__Step b.8:__
+
+```
+<http://bio2rdf.org/geneid:1> 
+   dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/ncbi-nih-gov/dataset/gene-mammalia-homo-sapien/version/2011-Feb-23> ;
+   a <http://purl.obolibrary.org/obo/SO_0000704> , local_vocab:Gene ;
+   e1:has_species <http://bio2rdf.org/taxon:9606> ;
+   dcterms:identifier "1" ;
+   rdfs:label "A1BG" ;
+   <http://logd.tw.rpi.edu/vocab/enhancement/1/has_symbol> "A1BG" ;
+   e1:has_symbol "HYST2477" , "DKFZp686F0970" , "ABG" , "GAB" , "A1B" ;
+   dcterms:identifier "MIM:138670" , "HGNC:5" , "HPRD:00726" , "Ensembl:ENSG00000121410" ;
+   e1:has_location <http://bio2rdf.org/mapviewer:19q13_4> ;
+   dcterms:description "alpha-1-B glycoprotein" ;
+   e1:has_gene_type "protein-coding" ;
+   e1:has_symbol_from_nomenclature_authority "A1BG" ;
+   e1:has_name_from_nomenclature_authority "alpha-1-B glycoprotein" ;
+   e1:has_nomenclature_status "Official" ;
+   e1:has_other_designation "alpha-1B-glycoprotein" ;
+   dcterms:modified "2011-02-06"^^xsd:date ;
+   ov:csvRow "1"^^xsd:integer .
+```
