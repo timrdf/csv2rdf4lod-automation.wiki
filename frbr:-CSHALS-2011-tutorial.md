@@ -25,12 +25,16 @@ Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz>
 * dataset: `gene2go`
 * version: `2011-Feb-23` (see [Conversion process phase: name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name))
 
+Use the HTTP modification date to name the `version`:
+
 ```
 bash-3.2$ curl -I ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz
 Last-Modified: Wed, 23 Feb 2011 07:49:05 GMT
 Content-Length: 12359614
 Accept-ranges: bytes
 ```
+
+Create the directory to keep a local copy of NIH's data:
 
 ```
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
