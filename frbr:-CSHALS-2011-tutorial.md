@@ -50,7 +50,7 @@ justify.sh gene2go.gz gene2go uncompress
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/
 ```
 
-__Step a.4__: [csv-ify](Conversion process phase: csv-ify) the data: We only need *homo sapien*, and it's tab-delimited (we need comma-separated). We make a manual tweak and store it in `manual/` (capturing the provenance):
+__Step a.4__: [csv-ify](Conversion process phase: csv-ify) the data: We only need *homo sapien*, and it's tab-delimited (we need comma-separated). We also want to strip out `GO:` so that we can construct URIs that overlap with [bio2rdf](http://bio2rdf.org/). We make a manual tweak and store it in `manual/` (capturing the provenance):
 ```
 grep "^9606" source/gene2go | perl -pe 's/^/"/; s/GO://; s/\t/","/g; s/$/"/' > manual/gene2go-9606.csv
 ```
