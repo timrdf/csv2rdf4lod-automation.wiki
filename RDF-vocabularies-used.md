@@ -2,7 +2,7 @@
 
 * __prefix:__ `conversion`
 * __namespace:__ <http://purl.org/twc/vocab/conversion/>
-* __diagram:__ IOU
+* __diagram:__ Not finished b/c ontology is not finished.
 * __we use:__ all of it.
 * __see:__ [[conversion:Enhancement]]
 
@@ -12,7 +12,7 @@
 
 * __prefix:__ `void`
 * __namespace:__
-* __diagram:__ IOU
+* __diagram:__ Not needed; their web page is awesome enough.
 * __we use:__ `void:Dataset`, `void:subset`, `void:dataDump`, `void:vocabulary`
 * __see:__ [[Dataset composition resulting from naming by source, dataset, and version]]
 
@@ -22,7 +22,7 @@
 
 * __prefix:__ `vann`
 * __namespace:__ <http://purl.org/vocab/vann/>
-* __diagram:__ so simple, it doesn't need one.
+* __diagram:__ so simple, it doesn't need one. Check their web page.
 * __we use:__ `vann:preferredNamespacePrefix` and `vann:preferredNamespaceUri` point to untyped literals.
 * __see:__ [[Namespace prefix handling]]
 
@@ -33,7 +33,7 @@
 * __prefix:__ `pmlp`, `pmlj`
 * __namespace:__ <http://inference-web.org/2.0/pml-provenance.owl#> <http://inference-web.org/2.0/pml-justification.owl#>,
 * __diagram:__ [pml-p](http://inference-web.org/w/images/b/b6/Pml-provenance.owl.owl.manual.graffle.pdf) [pml-j](http://inference-web.org/w/images/8/82/Pml-justification.owl.owl.manual.graffle.pdf)
-* __we use:__ a lot
+* __we use:__ a *lot*
 * __see:__ [[Provenance]], <https://github.com/timrdf/plunk/wiki>
 
 ----
@@ -52,7 +52,7 @@
 
 * __prefix:__ `foaf`
 * __namespace:__ <http://xmlns.com/foaf/0.1/>
-* __diagram:__ 
+* __diagram:__ Done. IOU.
 * __we use:__ `foaf:OnlineAccount`, `foaf:hasAccount`
 * __see:__ [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
 
@@ -83,6 +83,8 @@
 * __prefixes:__ `qb`, `cube`
 * __namespace:__ <http://purl.org/linked-data/cube#>
 * [diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/cube-0.1.pdf?raw=true)
+* __we use:__
+* __see:__
 
 ----
 
