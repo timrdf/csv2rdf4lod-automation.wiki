@@ -99,6 +99,6 @@
 
 * __prefix:__ `irw`
 * __namespace:__ <http://www.ontologydesignpatterns.org/ont/web/irw.owl#>
-* __diagram:__ Not good enough to publish.
+* __diagram:__ Mine is not good enough to publish.
 * __we use:__: 
 * __see:__ [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script: pcurl.sh) 
