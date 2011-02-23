@@ -73,6 +73,64 @@ __Step a.7__: Create enhanced interpretation of tabular literals ([pull](Convers
 
 __Step a.8__: Check out `automatic/gene2go-9606.csv.e1.ttl`
 
+```
+<http://bio2rdf.org/geneid:2> 
+   dcterms:isReferencedBy <http://sparql.tw.rpi.edu/ontowiki/source/ncbi-nih-gov/dataset/gene2go/version/2011-Feb-23> ;
+   a gene2go_vocab:Gene ;
+   e1:has_species <http://bio2rdf.org/taxon:9606> ;
+   dcterms:identifier "2" ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0001869> ;
+   e1:has_evidence_code "IDA" ;
+   ov:csvRow "4"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0002576> ;
+   e1:has_evidence_code "TAS" ;
+   ov:csvRow "5"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0004867> ;
+   ov:csvRow "6"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0005096> ;
+   ov:csvRow "7"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0005515> ;
+   e1:has_evidence_code "IPI" ;
+   ov:csvRow "8"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0005576> ;
+   e1:has_evidence_code "NAS" ;
+   ov:csvRow "9"^^xsd:integer , "10"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0005615> ;
+   e1:has_evidence_code "IEA" ;
+   ov:csvRow "11"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0005829> ;
+   ov:csvRow "12"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0006953> ;
+   ov:csvRow "13"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0007264> ;
+   ov:csvRow "14"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0007584> ;
+   ov:csvRow "15"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0007596> ;
+   ov:csvRow "16"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0007597> ;
+   ov:csvRow "17"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0010037> ;
+   ov:csvRow "18"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0019838> ;
+   ov:csvRow "19"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0019899> ;
+   ov:csvRow "20"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0019959> ;
+   ov:csvRow "21"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0019966> ;
+   ov:csvRow "22"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0030168> ;
+   ov:csvRow "23"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0031093> ;
+   ov:csvRow "24"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0043120> ;
+   ov:csvRow "25"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0051056> ;
+   ov:csvRow "26"^^xsd:integer ;
+   skos:broadMatch <http://purl.org/obo/owl/GO#GO_0051384> ;
+   ov:csvRow "27"^^xsd:integer .
+```
 ### *homo sapiens* gene info
 
 Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz>
