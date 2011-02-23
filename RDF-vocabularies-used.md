@@ -88,7 +88,7 @@
 
 ----
 
-[NEPOMUK File Ontology](http://www.semanticdesktop.org/ontologies/nfo/)
+### [NEPOMUK File Ontology](http://www.semanticdesktop.org/ontologies/nfo/)
 
 * __prefix:__ `nfo`
 * __we use:__ `nfo:FileHash`, `nfo:hasHash`, and `nfo:hashAlgorithm`.
