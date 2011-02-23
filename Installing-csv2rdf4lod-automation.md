@@ -2,7 +2,8 @@ After installing, be sure to step through the [[Conversion process phases]].
 
 ### What you need
 
-* Unix-flavor OS
+* Unix-flavor operating system (including Mac OS X Terminal.app)
+* Familiarity with command line
 
 ### Get the code
 
