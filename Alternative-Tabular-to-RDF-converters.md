@@ -55,6 +55,7 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
 * <http://datalift.org/en/>
 * <http://dataincubator.org/>
+* <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2843%29>
 
 ### Other (non-converter) related work
 
