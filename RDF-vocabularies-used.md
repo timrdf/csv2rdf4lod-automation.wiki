@@ -54,7 +54,7 @@
 * __namespace:__ <http://xmlns.com/foaf/0.1/>
 * __diagram:__ 
 * __we use:__ `foaf:OnlineAccount`, `foaf:hasAccount`
-* __see:__ 
+* __see:__ [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
 
 ----
 
