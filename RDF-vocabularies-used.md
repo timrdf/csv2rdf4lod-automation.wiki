@@ -87,4 +87,5 @@
 ----
 
 [NEPOMUK File Ontology](http://www.semanticdesktop.org/ontologies/nfo/)
+
 * __prefix:__ `nfo`
