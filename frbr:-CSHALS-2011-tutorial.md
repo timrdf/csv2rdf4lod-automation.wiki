@@ -103,9 +103,10 @@ justify.sh Homo_sapiens.gene_info.gz Homo_sapiens.gene_info uncompress
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/
 ```
 
-We only need *homo sapien*, and it's tab-delimited (we need comma-separated). We make a manual tweak and store it in `manual/`:
+We only need *homo sapien*, and it's tab-delimited (we need comma-separated). We make a manual tweak and store it in `manual/` (capturing the provenance):
 ```
-grep "^9606" source/Homo_sapiens.gene_info | TODO > manual/Homo_sapiens.gene_info.csv
+cat source/Homo_sapiens.gene_info | perl -pe 's/\t/","/g' | perl -pe 's/^/"/' | perl -pe 's/$/"/' | > manual/Homo_sapiens.gene_info.csv
+justify.sh source/Homo_sapiens.gene_info manual/Homo_sapiens.gene_info.csv tab2comma
 ```
 
 Cheat and get Jim's enhanced interpretation parameters:
