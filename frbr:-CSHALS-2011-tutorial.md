@@ -1,6 +1,6 @@
 ### In-depth conversion for Jim's tutorial
 
-Jim McCusker used csv2rdf4lod to incorporate some data for his [Semantic Healthcare and Life Sciences Tutorial(http://sparql.tw.rpi.edu/?page_id=66). This tutorial provides some more detail on how he did it.
+Jim McCusker used csv2rdf4lod to incorporate some data for his [Semantic Healthcare and Life Sciences Tutorial](http://sparql.tw.rpi.edu/?page_id=66). This tutorial provides some more detail on how he did it.
 
 ### Overview of csv2rdf4lod workflow
 
