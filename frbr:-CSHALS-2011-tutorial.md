@@ -1,3 +1,7 @@
+### In-depth conversion for Jim's tutorial
+
+Jim McCusker used csv2rdf4lod to incorporate some data for his [Semantic Healthcare and Life Sciences Tutorial(http://sparql.tw.rpi.edu/?page_id=66). This tutorial provides some more detail on how he did it.
+
 ### Overview of csv2rdf4lod workflow
 
 <img src="http://logd.tw.rpi.edu/images/diagram/csv2rdf4lod-provenance-overview.png" alt="diagram of provenance captured during csv2rdf4lod conversion" width="700px"/>
