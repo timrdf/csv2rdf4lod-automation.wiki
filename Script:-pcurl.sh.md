@@ -10,7 +10,7 @@ See also [[Design Objective: Capturing and Exposing Provenance]].
 
 ```
 bash-3.2$ pcurl.sh 
-usage: pcurl.sh -I url [-n name] [-e extension] [url [-n name] [-e extension]] ...
+usage: pcurl.sh [-I] url [-n name] [-e extension] [url [-n name] [-e extension]] ...
 ```
 
 ### Example usage
