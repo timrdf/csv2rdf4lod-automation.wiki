@@ -24,6 +24,8 @@ Accept-ranges: bytes
 
 ```
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
+cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
+pcurl.sh ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz
 ```
 
 ### *homo sapiens* gene info
@@ -44,6 +46,8 @@ Accept-ranges: bytes
 
 ```
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/source
+cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/source
+pcurl.sh ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz
 ```
 
 ### source files on GitHub
