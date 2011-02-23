@@ -91,3 +91,14 @@
 * __prefix:__ `nfo`
 * __we use:__ `nfo:FileHash`, `nfo:hasHash`, and `nfo:hashAlgorithm`.
 * __see:__ [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script: pcurl.sh) 
+
+
+----
+
+### IRW
+
+* __prefix:__ `irw`
+* __namespace:__ <http://www.ontologydesignpatterns.org/ont/web/irw.owl#>
+* __diagram:__ Not good enough to publish.
+* __we use:__: 
+* __see:__ [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script: pcurl.sh) 
