@@ -6,7 +6,7 @@ Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz>
 
 * source: `ncbi-nih-gov`
 * dataset: `gene2go`
-* version: ``
+* version: `2011-Feb-23`
 
 ```
 bash-3.2$ curl -I ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz
@@ -21,4 +21,11 @@ Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_inf
 
 * source: `ncbi-nih-gov`
 * dataset: `gene-mammalia-homo-sapien`
-* version: ``
+* version: `2011-Feb-23`
+
+```
+bash-3.2$ curl -I ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz
+Last-Modified: Wed, 23 Feb 2011 08:04:26 GMT
+Content-Length: 2402004
+Accept-ranges: bytes
+```
