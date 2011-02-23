@@ -27,6 +27,8 @@ creates `WhiteHouse-WAVES-Released-0111.zip` and `WhiteHouse-WAVES-Released-0111
 
 ### Example provenance captured
 
+The remaining blocks of PML encoded in Turtle are one continuous provenance capture of a URL retrieval, with comments describing the subsequent representation.
+
 ```
 @prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:      <http://www.w3.org/2001/XMLSchema#> .
