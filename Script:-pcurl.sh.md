@@ -6,6 +6,13 @@ It is our ticket to accountability, repeatability, and attribution, since it cap
 
 See also [[Design Objective: Capturing and Exposing Provenance]].
 
+### Usage
+
+```
+bash-3.2$ pcurl.sh 
+usage: pcurl.sh -I url [-n name] [-e extension] [url [-n name] [-e extension]] ...
+```
+
 ### Example usage
 
 ```
