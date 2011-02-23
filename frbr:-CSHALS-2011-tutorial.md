@@ -34,6 +34,8 @@ Content-Length: 12359614
 Accept-ranges: bytes
 ```
 
+[retrieve](Conversion process phase: retrieve) the data.
+
 Create the directory to keep a local copy of NIH's data:
 ```
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
