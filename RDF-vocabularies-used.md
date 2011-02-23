@@ -74,7 +74,7 @@
 * __namespace:__ <http://rdfs.org/sioc/ns#>
 * __diagram:__ 
 * __we use:__ `sioc:account_of`
-* __see:__ 
+* __see:__ [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
 
 ----
 
