@@ -43,8 +43,8 @@
 * __prefix:__ `dcterms`
 * __namespace:__ <http://purl.org/dc/terms/>
 * __diagram:__ none; the web page is good enough.
-* __we use:__ `foaf:OnlineAccount`, `foaf:hasAccount`
-* __see:__ [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
+* __we use:__ `dcterms:identifier`, `dcterms:creator`, `dcterms:created`, `dcterms:modified`
+* __see:__ [[A guided tour of csv2rdf4lod's Turtle dump file]], [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
 
 ----
 
