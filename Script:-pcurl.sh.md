@@ -70,7 +70,9 @@ The file on our local disk, which we md5 hashed:
    nfo:hasHash "b76602e45b2e9a76869200b877d01f1c";
 .
 ```
+
 Justifying the existence of our file on disk as the result of `curl` HTTP requesting the file:
+
 ```
 <nodeSet_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_content>
    a pmlj:NodeSet;
@@ -85,7 +87,9 @@ Justifying the existence of our file on disk as the result of `curl` HTTP reques
    ];
 .
 ```
+
 The time that we retrieved the file:
+
 ```
 <sourceUsage_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_content>
    a pmlp:SourceUsage;
@@ -93,7 +97,9 @@ The time that we retrieved the file:
    pmlp:hasUsageDateTime "2011-02-22T22:30:42-05:00"^^xsd:dateTime;
 .
 ```
+
 The header information of the HTTP retrieval:
+
 ``` 
 <info_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_url_header>
    a pmlp:Information, conv:HTTPHeader;
@@ -112,7 +118,9 @@ P3P: CP="NON DSP COR ADM DEV IVA OTPi OUR LEG"
    pmlp:hasReferenceSourceUsage <sourceUsage_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_url_header>;
 .
 ```
+
 Justifying the HTTP header as the result of `curl` requesting an HTTP HEAD:
+
 ```
 <nodeSet_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_url_header>
    a pmlj:NodeSet;
@@ -127,7 +135,9 @@ Justifying the HTTP header as the result of `curl` requesting an HTTP HEAD:
    ];
 .
 ```
+
 The time that we retrieved the HTTP HEAD:
+
 ```
 <sourceUsage_4921a599-96e2-46a3-bb6e-e6769d4b3fdf_url_header>
    a pmlp:SourceUsage;
@@ -135,7 +145,9 @@ The time that we retrieved the HTTP HEAD:
    pmlp:hasUsageDateTime "2011-02-22T22:30:42-05:00"^^xsd:dateTime;
 .
 ```
+
 Identifying the `curl` implementation that performed the retrievals for us:
+
 ```
 conv:curl_md5_5670dffdc5533a4c57243fc97b19a654
    a pmlp:InferenceEngine, conv:Curl;
