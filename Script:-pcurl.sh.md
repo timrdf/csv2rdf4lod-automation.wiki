@@ -10,7 +10,11 @@ See also [[Design Objective: Capturing and Exposing Provenance]].
 
 ```
 bash-3.2$ pcurl.sh 
-usage: pcurl.sh [-I] url [-n name] [-e extension] [url [-n name] [-e extension]] ...
+usage: pcurl.sh [-I] url [-n name] [-e extension] [url [-n name] [-e extension]]*
+  -I  : do not download file; just obtain HTTP header information (c.f. curl -I)
+  url : the URL to retrieve
+  -n  : use 'name' as the local file name.
+  -e  : use 'extension' as the extension to the local file name.
 ```
 
 ### Example usage
