@@ -87,7 +87,13 @@ Accept-ranges: bytes
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/source
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/source
 pcurl.sh ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz
+gunzip -c Homo_sapiens.gene_info.gz > Homo_sapiens.gene_info
+justify.sh Homo_sapiens.gene_info.gz Homo_sapiens.gene_info uncompress
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/
+```
+
+```
+grep "^9606" source/Homo_sapiens.gene_info | TODO > manual/Homo_sapiens.gene_info.csv
 ```
 
 Cheat and get Jim's enhanced interpretation parameters:
