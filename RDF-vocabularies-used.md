@@ -83,3 +83,8 @@
 * __prefixes:__ `qb`, `cube`
 * __namespace:__ <http://purl.org/linked-data/cube#>
 * [diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/cube-0.1.pdf?raw=true)
+
+----
+
+[NEPOMUK File Ontology](http://www.semanticdesktop.org/ontologies/nfo/)
+* __prefix:__ `nfo`
