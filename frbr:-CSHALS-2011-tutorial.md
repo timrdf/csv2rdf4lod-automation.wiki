@@ -40,7 +40,7 @@ mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene2go/version/2011-Feb-23/source
 ```
 
-Get the zip, uncompress, and log the provenance.
+Get the zip, uncompress, and log the provenance:
 ```
 pcurl.sh ftp://ftp.ncbi.nih.gov/gene/DATA/gene2go.gz
 gunzip -c gene2go.gz > gene2go
@@ -81,7 +81,6 @@ Data: <ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_inf
 * version: `2011-Feb-23`
 
 Use the HTTP modification date to name the `version`:
-
 ```
 bash-3.2$ curl -I ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz
 Last-Modified: Wed, 23 Feb 2011 08:04:26 GMT
@@ -90,7 +89,6 @@ Accept-ranges: bytes
 ```
 
 Create the directory to keep a local copy of NIH's data:
-
 ```
 mkdir ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/source
 cd ~/Desktop/cshals-2011-demo/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/source
@@ -109,8 +107,6 @@ grep "^9606" source/Homo_sapiens.gene_info | TODO > manual/Homo_sapiens.gene_inf
 ```
 
 Cheat and get Jim's enhanced interpretation parameters:
-
 ```
 curl https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/ncbi-nih-gov/gene-mammalia-homo-sapien/version/2011-Feb-23/manual/Homo_sapiens.gene_info.csv.e1.params.ttl > manual/Homo_sapiens.gene_info.csv.e1.params.ttl
 ```
-
