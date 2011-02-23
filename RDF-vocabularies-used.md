@@ -89,5 +89,5 @@
 [NEPOMUK File Ontology](http://www.semanticdesktop.org/ontologies/nfo/)
 
 * __prefix:__ `nfo`
-* __we use:__ `nfo:FileHash`, `nfo:hasHash`, and `nfo:hashALgorithm`.
+* __we use:__ `nfo:FileHash`, `nfo:hasHash`, and `nfo:hashAlgorithm`.
 * __see:__ [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script: pcurl.sh) 
