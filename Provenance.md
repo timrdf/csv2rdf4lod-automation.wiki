@@ -25,3 +25,18 @@ Collecting, converting, enhancing, and republishing data raises important concer
 Provenance in the LOGD workflow begins with the naming of the dataset. Short identifiers for the “source”, “dataset”, and “version” are central to the construction of the dataset’s URI and implicitly place it within the provenance context of who, what, and which. The URLs from which the government data files are retrieved is captured at the time they are retrieved and is encoded using the Proof Markup Language (PML) [5]. Although relatively simple, this information is critically valuable for associating any subsequent data products to its authoritative source. Through the rest of the LOGD workflow, data products are organized into those produced automatically (and repeatably) and those influenced by manual effort (and less repeatably) with their causal associations captured and encoded using PML. The development of a converter capable of interpreting the tabular structure of CSV formats according to declarative parameters [<http://doi.acm.org/10.1145/1839707.1839755>] was essential for minimizing the amount of manual modification of original government files.
 
 In addition to capturing the provenance among holistic files, the csv2rdf4lod converter provides provenance at the granular triple. This ability was motivated by previous analysis of user-based trust in semantic-based mashups [<http://dx.doi.org/10.1007/978-3-642-17819-1_21>]. This allows inquiry and inspection as the assertion level, such as “*How do you know that the UK gave Ethiopia $107,958,576 USD for Education in 2007/8?*” The following figure shows one web application leveraging this granular provenance. Clicking the text “*oh yeah?*” in the table invokes a SPARQL DESCRIBE query on the triple’s subject and predicate, causing provenance fragments from the original CSV’s rows and columns to be combined to identify the original spreadsheet’s URL, the cell that caused the triple, the interpretation parameters applied, and the author of the parameters.
+
+### Develop
+
+Make OWL property chain to assert `dcterms:source`:
+
+* file `C` was downloaded and used to create a void:subset `T` of conversion:Dataset `D`.
+* `T` dcterms:source `C` .
+* `D dcterms:source C` .
+
+```
+[] rdfs:subPropertyOf dcterms:source;
+   owl:propertyChain (
+       :todo
+     ).
+```
