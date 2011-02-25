@@ -119,3 +119,10 @@
 * __diagram:__ done.
 * __we use:__
 * __see:__
+
+### [SPARQL Service Description](http://www.w3.org/ns/sparql-service-description)
+* __prefix:__: `sparqlserv`
+* __namespace:__ <http://www.w3.org/ns/sparql-service-description#>
+* __diagram:__ [here](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.pdf)
+* __we use:__
+* __see:__
