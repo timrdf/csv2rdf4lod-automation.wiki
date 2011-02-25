@@ -167,3 +167,11 @@ pcurl.sh http://www.data.gov/download/1554/csv -n 1554 -e csv
 ```
 
 results in [this PML](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554/version/2011-Jan-12/source/1554.csv.pml.ttl), which is illustrated in this [pdf diagram](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554/version/2011-Jan-12/doc/pcurl-example-data-gov-1554-2011-02-25.pdf)
+
+### Using previous provenance to re-retrieve URLs
+
+(Note: using VSR, which isn't published yet)
+
+```
+pcurl.sh `vsr-query-redirect-beginning-sources.sh ../../2010-10-31/source/sparql-service-description.ttl.pml.ttl` -e ttl
+```
