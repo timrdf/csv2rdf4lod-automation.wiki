@@ -72,3 +72,7 @@ Make OWL property chain to assert `dcterms:source`:
        :todo
      ).
 ```
+
+### Crediting data catalog for discovery of a dataset
+
+Can be done by looking at beginning of irw:redirects in pcurl.sh's provenance.
