@@ -1,5 +1,7 @@
 [[Design Objective: Capturing and Exposing Provenance]] provides an overview of the entire curation workflow.
 
+Provenance and attribution should be [[Considerations for choosing an identifier for conversion:source_identifier]].
+
 [[Script: pcurl.sh]] is the essential first step for capturing provenance in a dataset aggregation, conversion, curation, and re-publishing infrastructure.
 
 [[Generating enhancement parameters]] discusses capturing information about the person curating the data, which can be used to calculate impact on subsequent uses.
@@ -33,8 +35,6 @@ Where am I mentioned in LOGD's csv2rdf4lod instance? ([results](http://logd.tw.r
         <http://tw.rpi.edu/instances/TimLebo> ?p ?o 
       }}
     } order by ?s ?o ?p
-
-Discussion at [[Considerations for choosing an identifier for conversion:source_identifier]]
 
 ### JWS section 
 Collecting, converting, enhancing, and republishing data raises important concerns about the integrity of the resulting data products and applications that use them. For TWC LGOD, this is especially true as a university aggregating a variety of governmental data from both government and non-government sources -- each with their own degree of authority and trustworthiness. To address this, we have incorporated provenance capture to facilitate transparency by allowing data consumers to inspect and query the lineage of the data products we produce. The ability to accurately cite original data source organizations is a direct consequence of this transparency, allowing improved credibility for derived data products and applications. This additional metadata also gives credit where credit is due for those you have spent a lot of time and energy to create the original data [EOS, TRANSACTIONS, AMERICAN GEOPHYSICAL UNION 91 p. 297-298].
