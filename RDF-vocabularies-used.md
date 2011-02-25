@@ -107,7 +107,7 @@
 * __prefix:__ `irw`
 * __namespace:__ <http://www.ontologydesignpatterns.org/ont/web/irw.owl#>
 * __diagram:__ Mine is not good enough to publish.
-* __we use:__: (e.g., <http://www.data.gov/download/1554/csv> `irw:redirectsTo` <http://gbk.eads.usaidallnet.gov/data/files/us_economic_assistance.csv>)
+* __we use:__ (e.g., <http://www.data.gov/download/1554/csv> `irw:redirectsTo` <http://gbk.eads.usaidallnet.gov/data/files/us_economic_assistance.csv>)
 * __see:__ [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script: pcurl.sh) 
 
 ----
