@@ -2,7 +2,7 @@ See also [[Provenance]].
 
 ### Introduction 
 
-When the default [enhancement parameters are created](Generating enhancement parameters), the environment variables ``CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_PERSON_URI` are used to capture information about the person responsible. With this extra information, you cite yourself for the time and consideration that you spend producing high-quality data from a sea of chaotic ambiguity. It can then be used to calculate the impact your data curation has on subsequent data products and demonstrations.
+When the default [enhancement parameters are created](Generating enhancement parameters), the environment variables ``CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_PERSON_URI` are used to capture information about the person responsible. With this extra information, you cite yourself for the time and consideration that you spend producing high-quality data from a sea of chaotic ambiguity. It can also be used to calculate the impact your data curation efforts have on subsequent data products and demonstrations.
 
 ### Setting up to get attribution
 
