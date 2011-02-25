@@ -8,7 +8,7 @@ Provenance and attribution should be [[Considerations for choosing an identifier
 
 ### Proof Markup Language
 
-Histogram of PML predicates used ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Fp+count%28*%29+as+%3Fcount%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E+{%0D%0A++++[]+%3Fp+[]%0D%0A++}%0D%0A++filter%28regex%28%3Fp%2C%27^http%3A%2F%2Finference-web.org%2F2.0.*%27%29%29%0D%0A}+group+by+%3Fp+order+by+desc%28%3Fcount%29&service-uri=&output=html&callback=&tqx=&tp=)):
+PML predicate use distribution ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Fp+count%28*%29+as+%3Fcount%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E+{%0D%0A++++[]+%3Fp+[]%0D%0A++}%0D%0A++filter%28regex%28%3Fp%2C%27^http%3A%2F%2Finference-web.org%2F2.0.*%27%29%29%0D%0A}+group+by+%3Fp+order+by+desc%28%3Fcount%29&service-uri=&output=html&callback=&tqx=&tp=)):
 
 ```
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
@@ -19,6 +19,19 @@ WHERE {
   }
   filter(regex(?p,'^http://inference-web.org/2.0.*'))
 } group by ?p order by desc(?count)
+```
+
+PML class use distribution ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Ftype+count%28*%29+as+%3Fcount%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E+{%0D%0A++++[]+a+%3Ftype%0D%0A++}%0D%0A++filter%28regex%28%3Ftype%2C%27^http%3A%2F%2Finference-web.org%2F2.0.*%27%29%29%0D%0A}+group+by+%3Ftype+order+by+desc%28%3Fcount%29&service-uri=&output=html&callback=&tqx=&tp=):
+
+```
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT ?type count(*) as ?count
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+    [] a ?type
+  }
+  filter(regex(?type,'^http://inference-web.org/2.0.*'))
+} group by ?type order by desc(?count))
 ```
 
 ### Attribution 
