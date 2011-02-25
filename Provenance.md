@@ -26,7 +26,7 @@ Provenance in the LOGD workflow begins with the naming of the dataset. Short ide
 
 In addition to capturing the provenance among holistic files, the csv2rdf4lod converter provides provenance at the granular triple. This ability was motivated by previous analysis of user-based trust in semantic-based mashups [<http://dx.doi.org/10.1007/978-3-642-17819-1_21>]. This allows inquiry and inspection as the assertion level, such as “*How do you know that the UK gave Ethiopia $107,958,576 USD for Education in 2007/8?*” The following figure shows one web application leveraging this granular provenance. Clicking the text “*oh yeah?*” in the table invokes a SPARQL DESCRIBE query on the triple’s subject and predicate, causing provenance fragments from the original CSV’s rows and columns to be combined to identify the original spreadsheet’s URL, the cell that caused the triple, the interpretation parameters applied, and the author of the parameters.
 
-### Develop
+### Identifying a converted dataset's source data using retrieval and conversion provenance
 
 Make OWL property chain to assert `dcterms:source`:
 
