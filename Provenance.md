@@ -16,7 +16,7 @@ WHERE {
     [] ?p []
   }
   filter(regex(?p,'^http://inference-web.org/2.0.*'))
-} group by ?p order by ?count
+} group by ?p order by desc(?count)
 ```
 
 ### Attribution 
