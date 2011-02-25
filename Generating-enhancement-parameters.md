@@ -125,5 +125,6 @@ The script `$CSV2RDF4LOD_HOME/bin/util/header2params2.awk` can accept these head
 
 ### What's next?
 
+* [[Conversion process phase: pull conversion trigger]] - when the parameters are created for you.
 * [[Reusing enhancement parameters for multiple versions or datasets]]
-* [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
+* [[CSV2RDF4LOD_CONVERT_PERSON_URI]] - an environment variable used to augment the generated enhancement parameters with enough info to cite you.
