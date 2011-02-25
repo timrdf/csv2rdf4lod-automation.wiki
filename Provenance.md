@@ -2,7 +2,7 @@
 
 [[Design Objective: Capturing and Exposing Provenance]] discusses the entire curation workflow.
 
-[[Script: pcurl.sh]]
+[[Script: pcurl.sh]] is the essential first step for capturing provenance in a dataset aggregation, curation, and re-publishing infrastructure.
 
 ### Proof Markup Language
 
