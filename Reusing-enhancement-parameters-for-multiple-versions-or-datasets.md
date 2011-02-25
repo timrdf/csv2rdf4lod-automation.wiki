@@ -1,6 +1,10 @@
 ### What's first?
 
-[[Generating enhancement parameters]]
+* [[Generating enhancement parameters]]
+
+### Introduction 
+
+There are two ways to apply enhancement parameters outside of the one `manual/*.e1.params.ttl` file that is used by default.
 
 ### Applying "Global" enhancement parameters
 
