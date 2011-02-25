@@ -45,7 +45,7 @@
 * __diagram:__ none; the web page is good enough.
 * __we use:__ 
     * `dcterms:identifier` - 
-    * `dcterms:creator` - [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
+    * `dcterms:creator`     - [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
     * `dcterms:contributor` - [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
     * `dcterms:created` - [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
     * `dcterms:modified` - [conversion output](A guided tour of csv2rdf4lod's Turtle dump file),  [enhancement parameters](CSV2RDF4LOD_CONVERT_PERSON_URI)
