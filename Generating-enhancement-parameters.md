@@ -1,5 +1,7 @@
 See [[Conversion process phase: pull conversion trigger]], which is where enhancement parameters are generated for you.
 
+### Introduction 
+
 [[Enhancement parameters]] are automatically generated and placed in `manual/` when the initial raw conversion is performed. As described in [[Directory Conventions]], the purpose of the `manual/` directory is to hold all files that involved a human's touch. Although the enhancement parameters are automatically generated, someone needs to tweak them by asserting more than just the default `[ conversion:range todo:Literal; ]`.
 
 ### Authorship of enhancement parameters
