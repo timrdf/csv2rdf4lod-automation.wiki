@@ -1,6 +1,6 @@
 See also [[Provenance]] and [[Installing csv2rdf4lod automation]].
 
-`CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_PERSON_URI` are environment variables used to cite yourself for the work that you do to produce high-quality data from a sea of chaotic ambiguity. 
+`CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_PERSON_URI` are environment variables used to cite yourself for the time and consideration that you spend producing high-quality data from a sea of chaotic ambiguity. 
 
 ### Setting up to get attribution
 
