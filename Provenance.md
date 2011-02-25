@@ -28,7 +28,7 @@ In addition to capturing the provenance among holistic files, the csv2rdf4lod co
 
 ### Identifying a dataset's source data using retrieval and conversion provenance
 
-(use case being developed)
+(example being developed)
 
 Make OWL property chain to assert `dcterms:source`:
 
