@@ -18,6 +18,8 @@ Hop into your [[conversion cockpit]] and pull the conversion trigger:
 
 That creates a bunch of Turtle in `automatic/`. Pulling the trigger again will not do anything because it knows that things are up to date and the enhancement conversion is not ready. You'll need to tweak enhancement parameters first...
 
+See [[Generating enhancement parameters]] for a discussion of how the enhancement parameters are created for you when they are not present.
+
 ### What's next?
 
 * ... (rinse and repeat; flavor to taste) ...
