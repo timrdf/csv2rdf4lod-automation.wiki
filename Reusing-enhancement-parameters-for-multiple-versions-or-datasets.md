@@ -2,7 +2,7 @@
 
 [[Generating enhancement parameters]]
 
-### Reusing
+### Applying "Global" enhancement parameters
 
 (Paths are relative to the "conversion cockpit"; see [[Directory Conventions]])
 
@@ -21,3 +21,6 @@ if not there, it looks for:
 
 (for the actual implementation, see `$CSV2RDF4LOD_HOME/bin/convert.sh`)
 
+### Using `conversion:includes`
+
+[[conversion:includes]]
