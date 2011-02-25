@@ -23,7 +23,7 @@ pcurl.sh http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-R
 
 creates `WhiteHouse-WAVES-Released-0111.zip` __and__ `WhiteHouse-WAVES-Released-0111.zip.pml.ttl` in the current working directory.
 
-### Example provenance captured
+### Example provenance captured - Direct URL from whitehouse.gov
 
 The remaining blocks of PML encoded in Turtle are one continuous provenance capture of the URL retrieval shown above, with comments describing the subsequent representation.
 
@@ -157,3 +157,13 @@ Features: GSS-Negotiate IPv6 Largefile NTLM SSL libz """;
 
 conv:Curl rdfs:subClassOf pmlp:InferenceEngine .
 ```
+
+### Example provenance captured - Following HTTP redirects to the final URL
+
+Invoking
+
+```
+pcurl.sh http://www.data.gov/download/1554/csv -n 1554 -e csv
+```
+
+results in [this PML], which is illustrated in this [pdf diagram](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554/version/2011-Jan-12/doc/pcurl-example-data-gov-1554-2011-02-25.pdf)
