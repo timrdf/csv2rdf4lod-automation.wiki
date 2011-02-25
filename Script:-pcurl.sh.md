@@ -166,4 +166,4 @@ Invoking
 pcurl.sh http://www.data.gov/download/1554/csv -n 1554 -e csv
 ```
 
-results in [this PML], which is illustrated in this [pdf diagram](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554/version/2011-Jan-12/doc/pcurl-example-data-gov-1554-2011-02-25.pdf)
+results in [this PML](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554/version/2011-Jan-12/source/1554.csv.pml.ttl), which is illustrated in this [pdf diagram](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554/version/2011-Jan-12/doc/pcurl-example-data-gov-1554-2011-02-25.pdf)
