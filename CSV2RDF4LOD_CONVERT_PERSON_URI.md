@@ -1,5 +1,9 @@
 See also [[Provenance]].
 
+### Introduction 
+
+When the default enhancement parameters are created, the environment variables ``CSV2RDF4LOD_CONVERT_MACHINE_URI` and [[CSV2RDF4LOD_CONVERT_PERSON_URI]] are used to capture information about the person responsible. This can then be used to acknowledge the person's effort and calculate the impact their data curation has on subsequent data products and demonstrations. The unix command `whoami` is also used to describe the creatorship.
+
 `CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_PERSON_URI` are environment variables used to cite yourself for the time and consideration that you spend producing high-quality data from a sea of chaotic ambiguity. 
 
 ### Setting up to get attribution
