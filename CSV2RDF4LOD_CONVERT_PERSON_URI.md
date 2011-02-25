@@ -12,7 +12,7 @@ To see the current values, use [cr-vars.sh](https://github.com/timrdf/csv2rdf4lo
 
 These values are used to annotate the enhancement parameters (`manual/*.e1.params.ttl`) when they are created. Since the converter includes the conversion parameters into its output dataset and metadata, the citation will carry through to those consuming the data.
 
-### If neither are set
+### Getting credit - If neither are set
 
 `whoami` is asserted as a `foaf:accountName` of an anonymous `foaf:OnlineAccount`. The `foaf:OnlineAccount` becomes the `dc:creator` of the `conversion:EnhancementConversionProcess`.
 
@@ -28,7 +28,7 @@ These values are used to annotate the enhancement parameters (`manual/*.e1.param
           dcterms:creator [ a foaf:OnlineAccount; foaf:accountName "lebot" ];                                            #
           dcterms:created "2011-02-20T10:28:47-05:00"^^xsd:dateTime;
 
-### If both are set
+### Getting credit - If both are set
 
 `whoami` is appended to `$CSV2RDF4LOD_CONVERT_MACHINE_URI` to name the `dcterms:creator` of the `conversion:EnhancementConversionProcess`, while `$CSV2RDF4LOD_CONVERT_PERSON_URI` is asserted to hold the `foaf:OnlineAccount` that created the `conversion:EnhancementConversionProcess`. `sioc:account_of` (`foaf:holdsAccount`'s inverse) is also asserted between the `foaf:OnlineAccount` and Person.
 
@@ -51,7 +51,7 @@ These values are used to annotate the enhancement parameters (`manual/*.e1.param
           dcterms:creator <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>;                                    #
           dcterms:created "2011-02-20T10:26:45-05:00"^^xsd:dateTime;
 
-### If just person URI is set
+### Getting credit - If just person URI is set
 
     <http://tw.rpi.edu/instances/TimLebo> dcterms:identifier "lebot" .                                                   #
 
@@ -67,7 +67,7 @@ These values are used to annotate the enhancement parameters (`manual/*.e1.param
           dcterms:creator [ a foaf:OnlineAccount; foaf:accountName "lebot";                                              #
                             sioc:account_of <http://tw.rpi.edu/instances/TimLebo> ];                                     #
 
-### If just machine URI is set
+### Getting credit - If just machine URI is set
 
     <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>                                                           #
        a foaf:OnlineAccount;                                                                                             #
