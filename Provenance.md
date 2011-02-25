@@ -1,8 +1,8 @@
-[[Generating enhancement parameters]] discusses capturing information about the person curating the data, which can be used to calculate impact on subsequent uses.
-
-[[Design Objective: Capturing and Exposing Provenance]] discusses the entire curation workflow.
+[[Design Objective: Capturing and Exposing Provenance]] provides an overview of the entire curation workflow.
 
 [[Script: pcurl.sh]] is the essential first step for capturing provenance in a dataset aggregation, conversion, curation, and re-publishing infrastructure.
+
+[[Generating enhancement parameters]] discusses capturing information about the person curating the data, which can be used to calculate impact on subsequent uses.
 
 ### Proof Markup Language
 
