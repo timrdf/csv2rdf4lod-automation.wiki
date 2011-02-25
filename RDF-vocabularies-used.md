@@ -116,7 +116,7 @@
 
 * __prefix:__: `d2rq`
 * __namespace:__ <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#>
-* __diagram:__ done.
+* __diagram:__ [here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/d2rq-0.1.pdf)
 * __we use:__
 * __see:__
 
