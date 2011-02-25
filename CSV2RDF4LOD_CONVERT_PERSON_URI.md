@@ -1,4 +1,4 @@
-See also [[Provenance]] and [[Installing csv2rdf4lod automation]].
+See also [[Provenance]].
 
 `CSV2RDF4LOD_CONVERT_MACHINE_URI` and `CSV2RDF4LOD_CONVERT_PERSON_URI` are environment variables used to cite yourself for the time and consideration that you spend producing high-quality data from a sea of chaotic ambiguity. 
 
@@ -88,4 +88,5 @@ These values are used to annotate the enhancement parameters (`manual/*.e1.param
 
 ### See also
 
-* [[Generating enhancement parameters]].
+* Setting these environment variables within the context of [[Installing csv2rdf4lod automation]] 
+* [[Generating enhancement parameters]]
