@@ -1,4 +1,4 @@
-[[Provenance]]
+See [[Provenance]].
 
 Introduction 
 ==
