@@ -1,9 +1,7 @@
 ### What datasets use Templates?
 
-query for datasets that use it and show them here (any literal in the conversion parameters named graph that contains a "[").
+Datasets in <http://logd.tw.rpi.edu/sparql> that use templates ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=prefix+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0Aprefix+ov%3A+++++++++%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0A++++%0D%0Aselect+%3Fp+%3Fo+count%28%3Fo%29+as+%3Fcount%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E++{%0D%0A++++%3Fs+ov%3AcsvCol+%3Fcol%3B+%3Fp+%3Fo+.%0D%0A++++filter+%28%3Fp+!%3D+%28conversion%3Alabel%29%29%0D%0A++++filter+%28%3Fp+!%3D+%28conversion%3Acomment%29%29%0D%0A++++filter+%28%3Fp+!%3D+%28conversion%3Adelimits_object%29%29%0D%0A++++filter+regex%28%3Fp%2C+%22^http%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F.*%22%29%0D%0A++++filter+regex%28%3Fo%2C+%22.*\\[.*\\]%22%29+%23+NOTE%3A+markdown+is+not+showing+this+string+correctly.%0D%0A++}%0D%0A}+group+by+%3Fp+%3Fo+order+by+%3Fp+%3Fo+desc%28%3Fcount%29+&service-uri=&output=html&callback=&tqx=&tp=)):
 
-
-    # at http://logd.tw.rpi.edu/sparql
 ```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix ov:         <http://open.vocab.org/terms/>
