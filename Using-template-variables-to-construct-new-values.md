@@ -6,14 +6,17 @@ Datasets in <http://logd.tw.rpi.edu/sparql> that use templates ([results](http:/
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix ov:         <http://open.vocab.org/terms/>
     
-select ?o count(?o) as ?count
+select ?p ?o count(?o) as ?count
 where {
   graph <http://purl.org/twc/vocab/conversion/ConversionProcess>  {
     ?s ov:csvCol ?col; ?p ?o .
+    filter (?p != (conversion:label))           # templates to name predicate are not recognized.
+    filter (?p != (conversion:comment))         # templates in predicate comments are not recognized.
+    filter (?p != (conversion:delimits_object)) # delimits_object specifies a pattern, not template.
     filter regex(?p, "^http://purl.org/twc/vocab/conversion/.*")
     filter regex(?o, ".*\\[.*\\]") # NOTE: markdown is not showing this string correctly.
   }
-} group by ?o order by desc(?count)
+} group by ?p ?o order by ?p ?o desc(?count) 
 ```
 
 ### conversion: predicates that accept templates
