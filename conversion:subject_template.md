@@ -56,3 +56,6 @@ domain_templates can not be [[conversion:bundled_by]] any bundle.
 
 <https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/67>
 
+### See also
+
+* [[Using template variables to construct new values]]
