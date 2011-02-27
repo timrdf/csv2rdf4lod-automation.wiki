@@ -14,11 +14,11 @@ See [[conversion:Enhancement]].
           a conversion:RawConversionProcess;
           conversion:enhancement_identifier "1";
           conversion:enhance [
-             <font color="#FF0000">conversion:domain_template "[#1]-[#3]-[#4]"</font>; # Only one is needed; they are equivalent.
+             conversion:domain_template "[#1]-[#3]-[#4]"; # Only one is needed; they are equivalent.
           ];
           conversion:enhance [
              ov:csvCol         1;
-             <font color="#FF0000">conversion:domain_template "[.]-[#3]-[#4]"</font>;  # Only one is needed; they are equivalent.
+             conversion:domain_template "[.]-[#3]-[#4]";  # Only one is needed; they are equivalent.
           ];
 
     @prefix financial-yahoo: <http://logd.tw.rpi.edu/source/data-gov/dataset/financial-yahoo/version/2009-May-18/> .
