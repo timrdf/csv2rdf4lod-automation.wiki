@@ -1,4 +1,6 @@
-<http://purl.org/twc/vocab/conversion/>
+See [[conversion:Enhancement]].
+
+namespace: <http://purl.org/twc/vocab/conversion/>
 
 DRAFT:
 
