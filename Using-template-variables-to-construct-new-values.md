@@ -13,6 +13,7 @@ where {
     filter (?p != (conversion:label))           # templates to name predicate are not recognized.
     filter (?p != (conversion:comment))         # templates in predicate comments are not recognized.
     filter (?p != (conversion:delimits_object)) # delimits_object specifies a pattern, not template.
+    filter (?p != (conversion:key_template))    # key_template is DEPRECATED; replaced by domain_template.
     filter regex(?p, "^http://purl.org/twc/vocab/conversion/.*")
     filter regex(?o, ".*\\[.*\\]") # NOTE: markdown is not showing this string correctly.
   }
