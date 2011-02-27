@@ -1,7 +1,3 @@
-The comments on `edu.rpi.tw.data.csv.impl.CSVRecordTemplateFiller` list the template variables and their behavior.
-
-<http://code.google.com/p/data-gov-wiki/issues/detail?id=25>
-
 query for datasets that use it and show them here (any literal in the conversion parameters named graph that contains a "[").
 
 
@@ -30,7 +26,14 @@ See also [[Patterns versus Templates]].
 
 ### Java implementation
 
+The comments on `edu.rpi.tw.data.csv.impl.CSVRecordTemplateFiller` list the template variables and their behavior.
+
 The following methods implement the template filling:
 
 * `edu.rpi.tw.data.csv.impl.DefaultEnrichmentParameters#fillTemplate` fills the namespace-type variables `[/]` etc.
 * `edu.rpi.tw.data.csv.impl.CSVRecordTemplateFiller#fillTemplate(String)` fills the row-contextual variables `[@p]`, `[#3]`, `[r]`, `[c]`, etc.
+
+
+### Issues 
+
+<http://code.google.com/p/data-gov-wiki/issues/detail?id=25>
