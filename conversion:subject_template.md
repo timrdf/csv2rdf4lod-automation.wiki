@@ -1,4 +1,4 @@
-See [[Suggested ordering of predicates on a conversion:Enhancement]].
+See [[conversion:Enhancement]].
 
 (NOTE: subject_template will be the new predicate but is not recognized yet; use domain_template for now)
 
