@@ -4,8 +4,9 @@ See [[conversion:Enhancement]].
 
       conversion:enhance [
          ov:csvCol        1;
-         conversion:range rdfs:Literal;
+         ov:csvHeader "Irrelevant Data";
          a conversion:Omitted;
+         conversion:range rdfs:Literal;
       ];
 
 ### Datasets that use this enhancement
