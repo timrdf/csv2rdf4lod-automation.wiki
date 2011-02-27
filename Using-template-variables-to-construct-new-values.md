@@ -15,7 +15,7 @@ where {
     filter (?p != (conversion:delimits_object)) # delimits_object specifies a pattern, not template.
     filter (?p != (conversion:key_template))    # key_template is DEPRECATED; replaced by domain_template.
     filter regex(?p, "^http://purl.org/twc/vocab/conversion/.*")
-    filter regex(?o, ".*\\[.*\\]") # NOTE: GitHub markdown does not render this string correctly.
+    filter regex(?o, ".*\\[.*\\]") # NOTE: This string is not correctly rendered via GitHub's markdown.
   }
 } group by ?p ?o order by ?p ?o desc(?count) 
 ```
