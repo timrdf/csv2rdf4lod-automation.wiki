@@ -28,7 +28,7 @@ e.g. [[Dataset 10030]]
           ];
           conversion:enhance [
              ov:csvCol        "2"^^xsd:integer; 
-             <font color="#FF0000">a conversion:Only_if_column</font>;
+             a conversion:Only_if_column;
              conversion:range xsd:date;
           ];
        ];
