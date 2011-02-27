@@ -1,3 +1,5 @@
+See [[conversion:Enhancement]].
+
 ### What datasets use Templates?
 
 Datasets in <http://logd.tw.rpi.edu/sparql> that use templates ([results](http://bit.ly/hqKosF)):
