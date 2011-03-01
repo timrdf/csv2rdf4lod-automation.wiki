@@ -88,3 +88,6 @@ Although this output might look like a bug with [[conversion:symbol]] and [[conv
 
 * Subsequent enhancement parameters can point to this dataset and get the symbol/interpretation pairings.
 * Subsequent enhancement parameters can also point to this dataset to get dcterms:identifiers during ObjectSameAsLinking.
+
+
+$`CSV2RDF4LOD_HOME/bin/util/symbol-interpretation.awk`
