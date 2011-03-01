@@ -127,3 +127,23 @@ Alvaro is using this query <http://logd.tw.rpi.edu/query/logd-data-list-latest-d
 * <http://code.google.com/p/data-gov-wiki/issues/detail?id=35>
 
 (a few more sprinkled around)
+
+### Provenance queries
+
+Trying to get to the param files (so we can count their triples so quantify effort to create them).
+
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX pmlp: <http://inference-web.org/2.0/pml-provenance.owl#>
+PREFIX pmlj: <http://inference-web.org/2.0/pml-justification.owl#>
+
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?conclusion
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
+    ?versioned rdf:first ?thing .
+    ?thing pmlj:hasConclusion ?conclusion .
+    ?conclusion pmlp:hasFormat <http://inference-web.org/registry/FMT/RDFAbstractSyntax.owl#RDFAbstractSyntax> .
+  }
+}
+```
