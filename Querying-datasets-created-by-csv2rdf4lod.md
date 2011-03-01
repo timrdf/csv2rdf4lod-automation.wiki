@@ -64,6 +64,21 @@ bad sources:
       }
     }
 
+### Latest version of a dataset
+
+[results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+void%3A++++%3Chttp%3A%2F%2Frdfs.org%2Fns%2Fvoid%23%3E%0D%0APREFIX+dcterms%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0A%0D%0ASELECT+%3Fsubset+%3Fmodified%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E+{%0D%0A++++%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F92%3E+void%3Asubset+%3Fsubset+.%0D%0A++++optional+{+%3Fsubset+dcterms%3Amodified+%3Fmodified+}%0D%0A++}%0D%0A}order+by+desc%28%3Fmodified%29&service-uri=&output=html&callback=&tqx=&tp=):
+```
+PREFIX void:    <http://rdfs.org/ns/void#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT ?subset ?modified
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+    <http://logd.tw.rpi.edu/source/data-gov/dataset/92> void:subset ?subset .
+    optional { ?subset dcterms:modified ?modified }
+  }
+}order by desc(?modified)
+```
 
 ### latest dump file
 Alvaro is using this query <http://logd.tw.rpi.edu/query/logd-data-list-latest-dump-file-for-dataset.sql> to obtain the latest dump for a dataset. However they appear only for some datasets (see <http://logd.tw.rpi.edu/datasets>)
