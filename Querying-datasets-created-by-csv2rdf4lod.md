@@ -132,6 +132,8 @@ Alvaro is using this query <http://logd.tw.rpi.edu/query/logd-data-list-latest-d
 
 Trying to get to the param files (so we can count their triples so quantify effort to create them).
 
+Use case: find the parameters used during the conversion. (querying this is now difficult and needs to be eased)
+
 ```
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX pmlp: <http://inference-web.org/2.0/pml-provenance.owl#>
