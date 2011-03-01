@@ -7,3 +7,9 @@ todo
    ];
 ]";
 ```
+
+```
+            for( String baseURI : eParams.getSubjectHumanRedirects() ) {
+               conn2.add(vf.createURI(baseURI+subjectR), FOAF.primaryTopic, subjectR);
+            }
+```
