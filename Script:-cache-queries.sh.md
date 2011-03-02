@@ -17,3 +17,18 @@ __Path:__ `$CSV2RDF4LOD_HOME/bin/util/cache-queries.sh`
 Generalized to handle LOGD's SparqlProxy and DBpedia (they use different att-vars to control output).
 
 ### Example Usage
+
+```
+bash-3.2$ cat types.sparql 
+SELECT distinct ?type
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
+    [] a ?type
+  }
+} order by ?type
+```
+
+```
+cache-queries.sh http://logd.tw.rpi.edu/sparql -o csv -q types.sparql
+```
+
