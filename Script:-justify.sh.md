@@ -2,7 +2,7 @@
 
 <http://logd.tw.rpi.edu/source/data-gov/dataset/1008> provides a zip file with a pdf and csv in it.
 
-Let's say we only want to work with the `WATER` subset of the entire CSV, which is 25 of 46 data entries:
+Let's say we only want to work with the `WATER` subset of the entire CSV, which is 25 of 46 data entries (a real world example of this is discussed in [[frbr: CSHALS 2011 tutorial]], where we are only interested in Human genes and not others):
 ```
 bash-3.2$ wc -l source/STATE_SINGLE_PW.CSV 
       46 source/STATE_SINGLE_PW.CSV
