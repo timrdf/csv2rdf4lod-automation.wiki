@@ -18,6 +18,7 @@ Generalized to handle LOGD's SparqlProxy and DBpedia (they use different att-var
 
 ### Example Usage
 
+Have a SPARQL query in a file:
 ```
 bash-3.2$ cat types.sparql 
 SELECT distinct ?type
@@ -28,12 +29,14 @@ WHERE {
 } order by ?type
 ```
 
+Submit the query to an endpoint, requesting csv results format:
 ```
 bash-3.2$ cache-queries.sh http://logd.tw.rpi.edu/sparql -o csv -q types.sparql
 types.sparql
   csv
 ```
 
+`cache-queries.sh` sets up a results directory with the results for each query (one, here) and result format (one, here). It also stores the provenance of the results.
 ```
 bash-3.2$ l results/
 total 24
@@ -41,6 +44,7 @@ total 24
 -rw-r--r--  1 lebot  staff  2621 Mar  2 09:24 types.sparql.csv.pml.ttl
 ```
 
+See some of the results:
 ```
 bash-3.2$ head results/types.sparql.csv
 "type"
@@ -55,6 +59,7 @@ bash-3.2$ head results/types.sparql.csv
 "http://logd.tw.rpi.edu/source/ars-usda-gov/vocab/Dataset"
 ```
 
+See all of the provenance:
 ```
 bash-3.2$ cat results/types.sparql.csv.pml.ttl 
 @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
@@ -83,7 +88,9 @@ bash-3.2$ cat results/types.sparql.csv.pml.ttl
    pmlp:hasModificationDateTime "2011-03-02T09:24:58-05:00"^^xsd:dateTime;
    pmlp:hasReferenceSourceUsage <sourceusage_79d94ae0-ea25-48f0-a67b-2d7fb4c553b7>;
 .
+```
 
+```
 <sourceusage_79d94ae0-ea25-48f0-a67b-2d7fb4c553b7>
    a pmlp:SourceUsage;
    pmlp:hasSource        <http://logd.tw.rpi.edu/sparql?query=SELECT%20distinct%20%3Ftype%0AWHERE%20%7B%0A%20%20GRAPH%20%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E%20%20%7B%0A%20%20%20%20%5B%5D%20a%20%3Ftype%0A%20%20%7D%0A%7D%20order%20by%20%3Ftype%0A&output=csv>;
@@ -95,7 +102,9 @@ bash-3.2$ cat results/types.sparql.csv.pml.ttl
    pmlj:isFromEngine <http://logd.tw.rpi.edu/sparql>;
    pmlj:hasAnswer    <nodeset_79d94ae0-ea25-48f0-a67b-2d7fb4c553b7>;
 .
+```
 
+```
 <http://logd.tw.rpi.edu/sparql>
    a pmlp:InferenceEngine, pmlp:WebService;
 .
