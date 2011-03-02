@@ -1,3 +1,5 @@
+Our methodology to convert tabular literals to a Resource Description Framework representation enables answers to novel questions that could not previously be answered because it explicitly connects previously disconnected datasets that can and have been queried in a uniform fashion.
+
 (todo :-)
 
 * Provenance-inspired naming of datasets and the entities they describe (using "the essential three": *version, dataset, and version*).
