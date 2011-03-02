@@ -149,3 +149,19 @@ WHERE {
   }
 }
 ```
+
+Finding all of the sources:
+
+```
+PREFIX pmlp: <http://inference-web.org/2.0/pml-provenance.owl#>
+PREFIX irw:  <http://www.ontologydesignpatterns.org/ont/web/irw.owl#>
+
+SELECT ?url
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+               ?url a pmlp:Source .
+    optional { ?url irw:redirectsTo ?none }
+                      filter(!bound(?none))
+  }
+}
+```
