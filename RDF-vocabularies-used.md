@@ -126,3 +126,10 @@
 * __diagram:__ [here](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.pdf)
 * __we use:__
 * __see:__
+
+### Contact: Utility concepts for everyday life
+* __prefix:__ `con`
+* __namespace:__ <http://www.w3.org/2000/10/swap/pim/contact#>
+* __diagram:__ feasible, but not cleaned up yet.
+* __we use:__ `con:preferredURI`
+* __see:__
