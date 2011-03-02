@@ -132,4 +132,4 @@
 * __namespace:__ <http://www.w3.org/2000/10/swap/pim/contact#>
 * __diagram:__ feasible, but not cleaned up yet.
 * __we use:__ `con:preferredURI`
-* __see:__
+* __see:__ [[conversion:domain_name]], [[conversion:domain_template]]
