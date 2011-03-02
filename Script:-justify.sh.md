@@ -26,7 +26,7 @@ usage: justify.sh /path/to/source/a.xls /path/to/destination/a.xls.csv <engine-n
       select_subset, etc.
 ```
 
-`justify.sh` just provided some suggestions for methods that could be applied from one file to the next. We'll choose `select-subset` by adding it to the end of the command and rerunning it:
+`justify.sh` just provided some suggestions for methods that could be applied from one file to the next. We'll choose `select_subset` by adding it to the end of the command and rerunning it:
 
 ```
 bash-3.2$ justify.sh source/STATE_SINGLE_PW.CSV manual/STATE_SINGLE_PW.CSV select_subset
