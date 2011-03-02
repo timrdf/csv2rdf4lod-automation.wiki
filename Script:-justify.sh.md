@@ -6,13 +6,13 @@ Let's say we only want to work with the `WATER` subset of the entire CSV, which 
 ```
 bash-3.2$ wc -l source/STATE_SINGLE_PW.CSV 
       46 source/STATE_SINGLE_PW.CSV
-bash-3.2$ cat source/STATE_SINGLE_PW.CSV  | grep "WATER" | wc -l
+bash-3.2$ cat source/STATE_SINGLE_PW.CSV | grep "WATER" | wc -l
       25
 ```
 
 We make a new file in `manual/` because it is a modified version of the original (from-government) files in `source/`:
 ```
-bash-3.2$ cat source/STATE_SINGLE_PW.CSV  | grep "WATER" > manual/STATE_SINGLE_PW.CSV
+bash-3.2$ cat source/STATE_SINGLE_PW.CSV | grep "WATER" > manual/STATE_SINGLE_PW.CSV
 ```
 
 We want to associate this new file to where it came from:
