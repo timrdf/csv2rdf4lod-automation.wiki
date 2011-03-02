@@ -1,3 +1,5 @@
+See [[Querying datasets created by csv2rdf4lod]].
+
 `$CSV2RDF4LOD_HOME/bin/util/cache-queries.sh`
 
     usage: cache-queries.sh <endpoint> [-p {output,format}] [-o {sparql,gvds,xml,exhibit,csv}+] [-q a.sparql b.sparql ...]*
