@@ -29,6 +29,8 @@ WHERE {
 ```
 
 ```
-cache-queries.sh http://logd.tw.rpi.edu/sparql -o csv -q types.sparql
+bash-3.2$ cache-queries.sh http://logd.tw.rpi.edu/sparql -o csv -q types.sparql
+types.sparql
+  csv
 ```
 
