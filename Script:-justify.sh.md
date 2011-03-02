@@ -88,7 +88,8 @@ bash-3.2$ cat manual/STATE_SINGLE_PW.CSV.pml.ttl
    pmlj:isConsequentOf [
       a pmlj:InferenceStep;
       pmlj:hasIndex 0;
-      pmlj:hasAntecedentList ( <nodeSet_6111cfa9-0179-42c5-a03b-fa7be3fc92cc_antecedent> <nodeSet_6111cfa9-0179-42c5-a03b-fa7be3fc92cc_user> );
+      pmlj:hasAntecedentList ( <nodeSet_6111cfa9-0179-42c5-a03b-fa7be3fc92cc_antecedent> 
+                               <nodeSet_6111cfa9-0179-42c5-a03b-fa7be3fc92cc_user> );
       pmlj:hasInferenceEngine <select_subset_6111cfa9-0179-42c5-a03b-fa7be3fc92cc>;
       pmlj:hasInferenceRule   conv:select_subset_Method;
    ];
