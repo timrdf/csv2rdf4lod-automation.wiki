@@ -1,6 +1,6 @@
 The csv2rdf4lod-automation scripts share common prefixes to facilitate finding the command you need using the command line's auto-complete:
 
-`cr-*.sh`
+`cr-*.sh` - provides functionality when converting CSV to RDF.
 
 ```
 [lebot@sam 2011-Feb-28]$ cr-
@@ -13,7 +13,7 @@ cr-list-enhancement-identifiers.sh       cr-mark-dataset-for-update.sh          
 ```
 
 
-`dg-*.sh`
+`dg-*.sh` - scripts tailored to data.gov. Many of these have been generalized by (and replaced by) `cr-*.sh`.
 
 ```
 [lebot@sam 2011-Feb-28]$ dg-
