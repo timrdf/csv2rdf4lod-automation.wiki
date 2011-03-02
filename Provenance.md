@@ -78,3 +78,9 @@ Make OWL property chain to assert `dcterms:source`:
 ### Crediting data catalog for discovery of a dataset
 
 Can be done by looking at beginning of irw:redirects in pcurl.sh's provenance.
+
+### Using file hashes
+
+Timestamped file hashes are used to describe instances of `pmlp:Information`
+
+By comparing the timehash of the `source/` file at justify.sh time (source -> manual) to pcurl.sh time, we can identify inconsistencies in the `source/` file.
