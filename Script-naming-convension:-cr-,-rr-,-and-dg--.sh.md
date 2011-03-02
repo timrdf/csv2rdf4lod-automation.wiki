@@ -1,7 +1,5 @@
 The csv2rdf4lod-automation scripts share common prefixes to facilitate finding the command you need using the command line's auto-complete:
 
-`rr-*.sh`
-
 `cr-*.sh`
 
 ```
@@ -21,3 +19,6 @@ cr-list-enhancement-identifiers.sh       cr-mark-dataset-for-update.sh          
 [lebot@sam 2011-Feb-28]$ dg-
 dg-create-dataset-dir.sh  dg-get-mod-date.sh        dg-publish-raw.sh         dg-rerun-convert.sh       dg-vars.sh
 ```
+
+
+`rr-*.sh` - provide functionality in the RDF2RDF case, a generalization of the automation where the `source/` data is already in RDF form and we just need to give it metadata and publish it as raw dump files, in the sparql endpoint, and as linked data.
