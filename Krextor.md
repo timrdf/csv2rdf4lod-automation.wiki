@@ -167,5 +167,15 @@ Good to note krextor's namespace:
 ```
 xmlns:krextor="http://kwarc.info/projects/krextor"
 ```
+
+Triples!
+```
+bash-3.2$ krextor krextor-extraction-module-for-social-network-xml..turtle milhouse.xml 
+<file:/Users/me/utilities/krextor/simpsons-eg/milhouse.xml>
+	a	<http://xmlns.com/foaf/0.1/Person> ;
+	<http://xmlns.com/foaf/0.1/knows>	<http://van-houten.name/milhouse> ;
+	<http://xmlns.com/foaf/0.1/name>	"Bart Simpson" .
+```
+
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
 
