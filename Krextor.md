@@ -61,7 +61,7 @@ Not only can RDF help this situation, but so would another flavor of XML! (if yo
 
 ### Getting started
 
-<http://trac.kwarc.info/krextor/> seems to provide the best overview.
+<http://trac.kwarc.info/krextor/> seems to provide the best overview for what Krextor provides.
 
 * Grab the svn
 ```
