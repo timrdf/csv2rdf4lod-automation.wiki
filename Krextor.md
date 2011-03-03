@@ -182,6 +182,8 @@ Given all of what just happened, I'm still not ready for <http://trac.kwarc.info
 
 * Storing extraction templates outside of `svn/krextor/src/xslt/extract`
 
+A temporary fix until I can poke into `krextor.sh`; I need to keep my *extraction modules* organized elsewhere.
+
 ```
 rm ~/utilities/krextor/svn/krextor/src/xslt/extract/krextor-extraction-module-for-social-network-xml.xsl
 cd ~/utilities/krextor/simpsons-eg
