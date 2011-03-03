@@ -198,7 +198,7 @@ ln -s krextor-extraction-module-for-social-network-xml.krx \
 
 Back to the (csv2rdf4lod-automation) [[conversion cockpit]] with `source/Sample_Output_NEMSIS_XML.xml` waiting to become RDF.
 ```
-vi manual/nemsis-v2.2.1.krx.xsl
+vi manual/nemsis-v2.2.1.krx
 ```
 
 and pasted in contents from <http://trac.kwarc.info/krextor/browser/trunk/src/xslt/extract/xml.xsl>
