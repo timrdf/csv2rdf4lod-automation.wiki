@@ -72,7 +72,7 @@ svn co https://svn.kwarc.info/repos/swim/projects/krextor/trunk krextor
 
 * How would I run it?
 
-[ShellScript(http://trac.kwarc.info/krextor/wiki/ShellScript), JavaWrapper, RunViaJAXP
+[ShellScript](http://trac.kwarc.info/krextor/wiki/ShellScript), JavaWrapper, RunViaJAXP
 
 
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
