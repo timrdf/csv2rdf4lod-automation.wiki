@@ -192,6 +192,8 @@ ln -s krextor-extraction-module-for-social-network-xml.krx \
      ~/utilities/krextor/svn/krextor/src/xslt/extract/krextor-extraction-module-for-social-network-xml.xsl
 ```
 
+**NOTE:** I'm going to prepend `.krx` before the `.xsl` (or replace it) so I know it is a *Krextor Extraction Module*. When the stylesheet is not within the context of `krextor/src/xslt/extract/`, it can no longer be easily recognized as a krextor extraction module.
+
 ### Back to NEMSIS
 
 Back to the (csv2rdf4lod-automation) [[conversion cockpit]] with `source/Sample_Output_NEMSIS_XML.xml` waiting to become RDF.
@@ -200,5 +202,3 @@ vi manual/nemsis-v2.2.1.krx.xsl
 ```
 
 and pasted in contents from <http://trac.kwarc.info/krextor/browser/trunk/src/xslt/extract/xml.xsl>
-
-**NOTE:** I'm going to prepend `.krx` before the `.xsl` so I know it is a *Krextor Extraction Module*. When the stylesheet is not within the context of `krextor/src/xslt/extract/`, it can no longer be easily recognized as a krextor extraction module.
