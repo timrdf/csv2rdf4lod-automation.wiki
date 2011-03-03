@@ -61,7 +61,7 @@ Not only can RDF help this situation, but so would another flavor of XML! (if yo
 
 ### Getting started
 
-<http://trac.kwarc.info/krextor/> seems to be the best place to get started.
+<http://trac.kwarc.info/krextor/> seems to provide the best overview.
 
 * Grab the svn
 ```
@@ -69,6 +69,11 @@ mkdir -p ~/utilities/krextor/svn
 cd ~/utilities/krextor/svn
 svn co https://svn.kwarc.info/repos/swim/projects/krextor/trunk krextor
 ```
+
+* How would I run it?
+
+[ShellScript(http://trac.kwarc.info/krextor/wiki/ShellScript), JavaWrapper, RunViaJAXP
+
 
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
 
