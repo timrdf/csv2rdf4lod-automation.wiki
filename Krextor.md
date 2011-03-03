@@ -177,7 +177,7 @@ bash-3.2$ krextor krextor-extraction-module-for-social-network-xml..turtle milho
 	<http://xmlns.com/foaf/0.1/name>	"Bart Simpson" .
 ```
 
-<http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
+Given all of what just happened, I'm still not ready for <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>...
 
 ### Back to NEMSIS
 
