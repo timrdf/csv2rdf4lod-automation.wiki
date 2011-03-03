@@ -74,6 +74,15 @@ svn co https://svn.kwarc.info/repos/swim/projects/krextor/trunk krextor
 
 [ShellScript](http://trac.kwarc.info/krextor/wiki/ShellScript), JavaWrapper, RunViaJAXP
 
+```
+bash-3.2$ krextor
+Syntax: krextor IN..OUT FILE
+Extracts RDF from the XML document FILE.  IN specifies the format of FILE; OUT
+specifies the desired RDF serialization.
+
+  -h, --help	Show this help
+```
+
 
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
 
