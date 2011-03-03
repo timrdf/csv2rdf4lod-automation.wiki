@@ -121,27 +121,29 @@ bash-3.2$ cat krextor-extraction-module-for-social-network-xml.xsl
 
 <xsl:transform version="2.0" 
                xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-	exclude-result-prefixes="">
+               xmlns:krextor="http://kwarc.info/projects/krextor"
+                      exclude-result-prefixes="">
 
-<template match="person" mode="krextor:main">
-  <call-template name="krextor:create-resource">
-    <with-param name="type" select="'&foaf;Person'"/>
-  </call-template>
-</template>
+<xsl:template match="person" mode="krextor:main">
+  <xsl:call-template name="krextor:create-resource">
+    <xsl:with-param name="type" select="'&foaf;Person'"/>
+  </xsl:call-template>
+</xsl:template>
 
-<template match="person/@friends" mode="krextor:main">
-  <call-template name="krextor:add-uri-property">
-    <with-param name="property" select="'&foaf;knows'"/>
-  </call-template>
-</template>
+<xsl:template match="person/@friends" mode="krextor:main">
+  <xsl:call-template name="krextor:add-uri-property">
+    <xsl:with-param name="property" select="'&foaf;knows'"/>
+  </xsl:call-template>
+</xsl:template>
 
-<template match="person/name" mode="krextor:main">
-  <call-template name="krextor:add-literal-property">
-    <with-param name="property" select="'&foaf;name'"/>
-  </call-template>
-</template>
+<xsl:template match="person/name" mode="krextor:main">
+  <xsl:call-template name="krextor:add-literal-property">
+    <xsl:with-param name="property" select="'&foaf;name'"/>
+  </xsl:call-template>
+</xsl:template>
 
 </xsl:transform>
+
 ```
 
 Get "my" extract module to where `krextor.sh` can see it:
@@ -161,5 +163,9 @@ drwxr-xr-x  10 lebot  staff    340 Feb  2 14:07 util
 -rw-r--r--   1 lebot  staff   4214 Feb  2 14:07 xml.xsl
 ```
 
+Good to note krextor's namespace:
+```
+xmlns:krextor="http://kwarc.info/projects/krextor"
+```
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
 
