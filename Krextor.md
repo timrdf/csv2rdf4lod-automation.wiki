@@ -204,5 +204,5 @@ vi manual/nemsis-v2.2.1.krx
 and pasted in contents from <http://trac.kwarc.info/krextor/browser/trunk/src/xslt/extract/xml.xsl>
 
 ```
-ln -s manual/nemsis-v2.2.1.krx ~/utilities/krextor/svn/krextor/src/xslt/extract/nemsis-v2.2.1.krx.xsl
+ln -s `pwd`/manual/nemsis-v2.2.1.krx ~/utilities/krextor/svn/krextor/src/xslt/extract/nemsis-v2.2.1.xsl
 ```
