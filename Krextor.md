@@ -2,17 +2,6 @@
 
 I've been writing XSL for almost a decade and have written plenty of it to transform XML to RDF. But every time I do, it seems like a from-scratch repetitive endeavor that is virtually devoid of excitement and reward. Comparing those experiences to the way that I quickly and concisely transform tabular data to RDF (with [[conversion:Enhancement]]), there is clearly something missing in the XML case. In the tabular case, I'm finding and expressing the patterns I see and let the converter handle the drudgery. In (my) XML case, I have to act upon any patterns I see by writing the code. I'm hoping that Christoph has found the XML magic that I found for tabular (but couldn't for XML!).
 
-<http://trac.kwarc.info/krextor/> seems to be the best place to get started.
-
-* Grab the svn
-```
-mkdir -p ~/utilities/krextor/svn
-cd ~/utilities/krextor/svn
-svn co https://svn.kwarc.info/repos/swim/projects/krextor/trunk krextor
-```
-
-<http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
-
 ### My first input
 
 _EEEEEEEEEEAK!_ Look at *this* bad idea that escaped into the world:
@@ -67,3 +56,17 @@ _EEEEEEEEEEAK!_ Look at *this* bad idea that escaped into the world:
 </EMSDataSet>
 
 ```
+
+Not only RDF can help this situation, but so would another flavor of XML! (if you know what I M`E06_17`AN)
+
+<http://trac.kwarc.info/krextor/> seems to be the best place to get started.
+
+* Grab the svn
+```
+mkdir -p ~/utilities/krextor/svn
+cd ~/utilities/krextor/svn
+svn co https://svn.kwarc.info/repos/swim/projects/krextor/trunk krextor
+```
+
+<http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
+
