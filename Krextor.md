@@ -83,6 +83,8 @@ specifies the desired RDF serialization.
   -h, --help	Show this help
 ```
 
+Looks like `IN` can be `omdoc`, `ocd`, `xhtml-rdfa`, or `hcalendar` -- none of which I care about transforming to RDF. Looks like I can establish [my own](http://trac.kwarc.info/krextor/wiki/YourOwnExtraction) `IN` identifier...
+
 
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
 
