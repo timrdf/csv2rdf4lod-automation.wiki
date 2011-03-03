@@ -93,5 +93,54 @@ An [example](http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#Example) that
 
 Where do I associate the `IN` id with my extraction module? Based on <http://trac.kwarc.info/krextor/browser/trunk/src/xslt/extract>, I'm starting to think `IN` corresponds directly to the file name. Do I have to put the *extraction module* into krextor's `utilities/krextor/svn/krextor/src/xslt/extract`? Not how I'd like to organize my extraction modules because mine will be highly contextualized, but I'll go with it for now. Perhaps I can get past the `krextor.sh` and invoke `saxon.jar` myself.
 
+Going with the Simpson's example:
+
+```
+bash-3.2$ mkdir -p ~/utilities/krextor/simpsons-eg
+```
+
+Look at the input:
+```
+bash-3.2$ cat milhouse.xml 
+<person friends="http://van-houten.name/milhouse">
+  <name>Bart Simpson</name>
+</person>
+```
+
+Look at the extraction module:
+```
+bash-3.2$ cat krextor-extraction-module-for-social-network-xml.xsl 
+<!DOCTYPE rdf:RDF [
+<!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#">
+<!ENTITY dc "http://purl.org/dc/elements/1.1/">
+<!ENTITY foaf "http://xmlns.com/foaf/0.1/">
+]>
+
+<xsl:transform version="2.0" 
+               xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+	exclude-result-prefixes="">
+
+<template match="person" mode="krextor:main">
+  <call-template name="krextor:create-resource">
+    <with-param name="type" select="'&foaf;Person'"/>
+  </call-template>
+</template>
+
+<template match="person/@friends" mode="krextor:main">
+  <call-template name="krextor:add-uri-property">
+    <with-param name="property" select="'&foaf;knows'"/>
+  </call-template>
+</template>
+
+<template match="person/name" mode="krextor:main">
+  <call-template name="krextor:add-literal-property">
+    <with-param name="property" select="'&foaf;name'"/>
+  </call-template>
+</template>
+
+</xsl:transform>
+```
+
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
 
