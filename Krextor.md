@@ -57,7 +57,7 @@ _EEEEEEEEEEAK!_ Look at *this* bad idea that escaped into the world:
 
 ```
 
-Not only RDF can help this situation, but so would another flavor of XML! (if you know what I M`E06_17`AN)
+Not only can RDF help this situation, but so would another flavor of XML! (if you know what I M`E06_17`AN)
 
 <http://trac.kwarc.info/krextor/> seems to be the best place to get started.
 
