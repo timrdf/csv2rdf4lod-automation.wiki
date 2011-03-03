@@ -6,6 +6,8 @@ I've been writing XSL for almost a decade and have written plenty of it to trans
 
 ### My first input
 
+_EEEEEEEEEEAK!_ Look at *this* bad idea that escaped into the world:
+
 ```
 <EMSDataSet xsi:schemaLocation="http://www.nemsis.org http://www.nemsis.org/media/XSD/EMSDataSet.xsd" 
             xmlns="http://www.nemsis.org" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
