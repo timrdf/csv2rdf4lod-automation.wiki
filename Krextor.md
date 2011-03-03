@@ -181,7 +181,7 @@ Given all of what just happened, I'm still not ready for <http://trac.kwarc.info
 
 ### Back to NEMSIS
 
-Back to the [[conversion cockpit]] with `source/Sample_Output_NEMSIS_XML.xml` waiting to become RDF.
+Back to the (csv2rdf4lod-automation) [[conversion cockpit]] with `source/Sample_Output_NEMSIS_XML.xml` waiting to become RDF.
 ```
 vi manual/nemsis-v2.2.1.krx.xsl
 ```
