@@ -89,5 +89,9 @@ Looks like `IN` can be `omdoc`, `ocd`, `xhtml-rdfa`, or `hcalendar` -- none of w
 
 An [example](http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#Example) that uses Milhouse and Bart Simpson! Looks like the interface we get with Krextor is by providing a bucket of our own templates in the `krextor:main` mode, then we have a bucket of XSL templates that we can call (`krextor:create-resource`, `krextor:add-uri-property`, `krextor:add-literal-property`) to assert triples.
 
+<http://trac.kwarc.info/krextor/browser/trunk/src/xslt/extract> shows all of the **Extraction Modules** that come with Krextor.
+
+Where do I associate the `IN` id with my extraction module? Based on <http://trac.kwarc.info/krextor/browser/trunk/src/xslt/extract>, I'm starting to think `IN` corresponds directly to the file name. Do I have to put the *extraction module* into krextor's `utilities/krextor/svn/krextor/src/xslt/extract`?
+
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
 
