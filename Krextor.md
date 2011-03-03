@@ -57,7 +57,9 @@ _EEEEEEEEEEAK!_ Look at *this* bad idea that escaped into the world:
 
 ```
 
-Not only can RDF help this situation, but so would another flavor of XML! (if you know what I MEEEE`E06_17`AN)
+Not only can RDF help this situation, but so would another flavor of XML! (if you know what I MEEEE`E06_17`AN) Regardless, we need the Linkable URI instance naming and OWL ontology that RDF gives us. So lets get started!
+
+### Getting started
 
 <http://trac.kwarc.info/krextor/> seems to be the best place to get started.
 
