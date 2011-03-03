@@ -188,7 +188,7 @@ A temporary fix until I can poke into `krextor.sh`; I need to keep my *extractio
 rm ~/utilities/krextor/svn/krextor/src/xslt/extract/krextor-extraction-module-for-social-network-xml.xsl
 cd ~/utilities/krextor/simpsons-eg
 mv krextor-extraction-module-for-social-network-xml.xsl krextor-extraction-module-for-social-network-xml.krx
-ln -s krextor-extraction-module-for-social-network-xml.krx \
+ln -s `pwd`/krextor-extraction-module-for-social-network-xml.krx \
      ~/utilities/krextor/svn/krextor/src/xslt/extract/krextor-extraction-module-for-social-network-xml.xsl
 ```
 
