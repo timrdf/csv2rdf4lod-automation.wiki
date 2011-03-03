@@ -87,6 +87,7 @@ specifies the desired RDF serialization.
 
 Looks like `IN` can be `omdoc`, `ocd`, `xhtml-rdfa`, or `hcalendar` -- none of which I care about transforming to RDF. Looks like I can establish [my own](http://trac.kwarc.info/krextor/wiki/YourOwnExtraction) `IN` identifier...
 
+An [example](http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#Example) that uses Milhouse and Bart Simpson. Looks like the interface we get with Krextor is to provide a bucket of templates in the `krextor:main` mode, then we have a bucket of XSL templates to call (`krextor:create-resource`, `krextor:add-uri-property`, `krextor:add-literal-property`).
 
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
 
