@@ -142,5 +142,22 @@ bash-3.2$ cat krextor-extraction-module-for-social-network-xml.xsl
 </xsl:transform>
 ```
 
+Get "my" extract module to where `krextor.sh` can see it:
+```
+bash-3.2$ cp krextor-extraction-module-for-social-network-xml.xsl ~/utilities/krextor/svn/krextor/src/xslt/extract
+bash-3.2$ l ~/utilities/krextor/svn/krextor/src/xslt/extract
+total 216
+-rw-r--r--   1 lebot  staff   1247 Mar  3 09:29 krextor-extraction-module-for-social-network-xml.xsl
+drwxr-xr-x  10 lebot  staff    340 Feb  2 14:07 util
+-rw-r--r--   1 lebot  staff   3113 Feb  2 14:07 hcalendar.xsl
+-rw-r--r--   1 lebot  staff  15770 Feb  2 14:07 ocd.xsl
+-rw-r--r--   1 lebot  staff  24833 Feb  2 14:07 omdoc-owl.xsl
+-rw-r--r--   1 lebot  staff  30614 Feb  2 14:07 omdoc.xsl
+-rw-r--r--   1 lebot  staff   2070 Feb  2 14:07 test.xsl
+-rw-r--r--   1 lebot  staff   7664 Feb  2 14:07 xhtml-rdfa.xsl
+-rw-r--r--   1 lebot  staff   4065 Feb  2 14:07 xmath.xsl
+-rw-r--r--   1 lebot  staff   4214 Feb  2 14:07 xml.xsl
+```
+
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
 
