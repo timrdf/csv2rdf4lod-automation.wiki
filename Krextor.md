@@ -98,7 +98,8 @@ Where do I associate the `IN` id with my extraction module? Based on <http://tra
 ### Going with the Simpson's example
 
 ```
-bash-3.2$ mkdir -p ~/utilities/krextor/simpsons-eg
+mkdir -p ~/utilities/krextor/simpsons-eg
+cd ~/utilities/krextor/simpsons-eg
 ```
 
 Look at the input:
@@ -178,6 +179,16 @@ bash-3.2$ krextor krextor-extraction-module-for-social-network-xml..turtle milho
 ```
 
 Given all of what just happened, I'm still not ready for <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>...
+
+* Storing extraction templates outside of `svn/krextor/src/xslt/extract`
+
+```
+rm ~/utilities/krextor/svn/krextor/src/xslt/extract/krextor-extraction-module-for-social-network-xml.xsl
+cd ~/utilities/krextor/simpsons-eg
+mv krextor-extraction-module-for-social-network-xml.xsl krextor-extraction-module-for-social-network-xml.krx
+ln -s krextor-extraction-module-for-social-network-xml.krx \
+     ~/utilities/krextor/svn/krextor/src/xslt/extract/krextor-extraction-module-for-social-network-xml.xsl
+```
 
 ### Back to NEMSIS
 
