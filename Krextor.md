@@ -91,7 +91,7 @@ An [example](http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#Example) that
 
 <http://trac.kwarc.info/krextor/browser/trunk/src/xslt/extract> shows all of the **Extraction Modules** that come with Krextor.
 
-Where do I associate the `IN` id with my extraction module? Based on <http://trac.kwarc.info/krextor/browser/trunk/src/xslt/extract>, I'm starting to think `IN` corresponds directly to the file name. Do I have to put the *extraction module* into krextor's `utilities/krextor/svn/krextor/src/xslt/extract`? Not how I'd like to organize my extraction modules, but I'll go with it for now. Perhaps I can get past the `krextor.sh` and invoke `saxon.jar` myself.
+Where do I associate the `IN` id with my extraction module? Based on <http://trac.kwarc.info/krextor/browser/trunk/src/xslt/extract>, I'm starting to think `IN` corresponds directly to the file name. Do I have to put the *extraction module* into krextor's `utilities/krextor/svn/krextor/src/xslt/extract`? Not how I'd like to organize my extraction modules because mine will be highly contextualized, but I'll go with it for now. Perhaps I can get past the `krextor.sh` and invoke `saxon.jar` myself.
 
 <http://trac.kwarc.info/krextor/wiki/YourOwnExtraction#GettingStarted>
 
