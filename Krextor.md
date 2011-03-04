@@ -211,7 +211,7 @@ ln -s `pwd`/manual/nemsis-v2.2.1.krx ~/utilities/krextor/svn/krextor/src/xslt/ex
 krextor nemsis-v2.2.1..turtle source/Sample_Output_NEMSIS_XML.xml
 ```
 
-```html
+```xslt
 <xsl:transform version="2.0"
    xmlns:xsl="http://www.w3.org/1999/XSL/Transform" 
    xmlns:xs="http://www.w3.org/2001/XMLSchema"
