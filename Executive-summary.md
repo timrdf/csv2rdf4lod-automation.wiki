@@ -11,3 +11,16 @@ Our methodology to convert tabular literals to a Resource Description Framework 
 * Leverages RDF output of previous conversions as enhancement parameters for subsequent conversions.
 * Abbreviated description of resulting structure (no need to dig into custom code).
 * Uniform treatment and results across dataset application .
+* No immediate need to worry about what to name resources with (cmp. Krextor)
+* No immediate concern for where to name vocabulary classes and predicates (really nice defaults). (cmp. Krextor)
+* Nice CURIE handling (slightly easier to read RDF). (cmp Krextor)
+* Correctly oriented paradigm (Looking forward and tweaking end result instead of looking back and picking out; all gets through by default (cmp Krextor)).
+
+### Evidence
+
+* # triples of verbatim interpretation parameters vs # triples of enhanced interpretation parameters.
+* percentage increase from raw to enhanced compared to percentage increase in # triples in raw to enhanced.
+* number of triples in verbatim interpretation vs. number of triples in enhanced interpretation parameters.
+* vocabulary reuse distribution in verbatim vs. vocabulary reuse distribution in enhanced.
+* vocabulary "depth" - dataset scoped is too low. foaf is high.
+* connectivity to other datasets via shared entities, owl:sameAs, common predicates/classes.
