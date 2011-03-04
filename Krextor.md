@@ -257,7 +257,8 @@ Elements_Definitions_v2.2.1.xls.csv.e1.params.ttl'"/>
 
 <xsl:template match="ems:E04" mode="krextor:main">
    <xsl:call-template name="krextor:create-resource">
-      <xsl:with-param name="subject" select="concat(eparams:getURIOfVersionedDataset($eParams),'/typed/crew-member/',ems:E04_01)"/>
+      <xsl:with-param name="subject" select="concat(eparams:getURIOfVersionedDataset($eParams),
+                                                    '/typed/crew-member/',ems:E04_01)"/>
       <xsl:with-param name="type"    select="($foaf:Person, $foaf:Agent)"/>
       <xsl:with-param name="properties">
          <krextor:property uri="{$dcterms:isReferencedBy}" object="{eparams:getURIOfVersionedDataset($eParams)}"/>
@@ -276,7 +277,8 @@ Elements_Definitions_v2.2.1.xls.csv.e1.params.ttl'"/>
       <xsl:number level="any" count="ems:E06"/>
    </xsl:variable>
    <xsl:call-template name="krextor:create-resource">
-      <xsl:with-param name="subject" select="concat(eparams:getURIOfVersionedDataset($eParams),'/typed/person/',$count)"/>
+      <xsl:with-param name="subject" select="concat(eparams:getURIOfVersionedDataset($eParams),
+                                                    '/typed/person/',$count)"/>
       <xsl:with-param name="type"    select="($foaf:Person, $foaf:Agent)"/>
       <xsl:with-param name="properties">
          <krextor:property uri="{$dcterms:isReferencedBy}" object="{eparams:getURIOfVersionedDataset($eParams)}"/>
