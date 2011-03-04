@@ -18,8 +18,8 @@ Our methodology to convert tabular literals to a Resource Description Framework 
 
 ### Evidence
 
-* # triples of verbatim interpretation parameters vs # triples of enhanced interpretation parameters.
-* percentage increase from raw to enhanced compared to percentage increase in # triples in raw to enhanced.
+* number triples of verbatim interpretation parameters vs number triples of enhanced interpretation parameters.
+* percentage increase from raw to enhanced compared to percentage increase in number triples in raw to enhanced.
 * number of triples in verbatim interpretation vs. number of triples in enhanced interpretation parameters.
 * vocabulary reuse distribution in verbatim vs. vocabulary reuse distribution in enhanced.
 * vocabulary "depth" - dataset scoped is too low. foaf is high.
