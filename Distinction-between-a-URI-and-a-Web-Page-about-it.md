@@ -7,6 +7,6 @@ WHERE {
   GRAPH ?graph {
     ?uri foaf:isPrimaryTopicOf ?page
   }
-  filter (?uri != ?page)
+  filter (?uri != ?page) # This is just to make a point, they are never equal.
 } GROUP BY ?graph ORDER BY desc(?count)
 ```
