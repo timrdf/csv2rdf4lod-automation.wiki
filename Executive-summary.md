@@ -24,3 +24,4 @@ Our methodology to convert tabular literals to a Resource Description Framework 
 * vocabulary reuse distribution in verbatim vs. vocabulary reuse distribution in enhanced.
 * vocabulary "depth" - dataset scoped is too low. foaf is high.
 * connectivity to other datasets via shared entities, owl:sameAs, common predicates/classes.
+* histogram at [[conversion:num_invocation_logs]]
