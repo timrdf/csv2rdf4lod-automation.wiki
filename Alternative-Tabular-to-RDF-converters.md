@@ -61,6 +61,13 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 
 * <http://code.google.com/p/court/wiki/COIN>
 * <http://tools.ietf.org/html/draft-gregorio-uritemplate-04>
+
+### Simple Sloppy Semantic Database
+
+S3DB stands for Simple Sloppy Semantic Database. It is a way to represent information on the Semantic Web without the rigidness of relational/XML schema while avoiding the "spaghetti" of unconstrained RDF stores. The critical feature of S3DB is a core datamodel that makes an explicit distinction between domain of discourse and its instantiation. The motivation and basic design is introduced in our publications [Nature Biotechnology - 24, 1070 - 1071 (2006)], [PLoS ONE 3(8) 2008] and [BMC Bioinformatics 11:387 (2010)].
+For a shortcut to the syntax of the REST protocol used to expose S3DB's API click here. For the sprawling list of documents and media describing installation and usage see the documentation page. <https://sites.google.com/a/s3db.org/s3db/> <http://www.biomedcentral.com/content/pdf/1471-2105-11-387.pdf>
+
+
 ### meta
 
 reuse comparison table from <http://www.toodledo.com/info/compare.php>?
