@@ -53,7 +53,13 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * <http://aksw.org/Projects/Triplify>
 * <http://aksw.org/Projects/Stats2RDF>
 * Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
+
+### DataLift
+
 * <http://datalift.org/en/>
+
+### Others
+
 * <http://dataincubator.org/>
 * <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2843%29>, <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2847%29>
 
@@ -61,6 +67,7 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 
 * <http://code.google.com/p/court/wiki/COIN>
 * <http://tools.ietf.org/html/draft-gregorio-uritemplate-04>
+* <http://www.vivoweb.org/blog/2011/02/vivo-release-12-announcement>
 
 ### Simple Sloppy Semantic Database
 
