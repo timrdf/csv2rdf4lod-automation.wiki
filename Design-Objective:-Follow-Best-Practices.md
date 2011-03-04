@@ -4,3 +4,4 @@
 * [http://ontologydesignpatterns.org/wiki/Main_Page](http://ontologydesignpatterns.org/wiki/Main_Page)
 * <http://www.opendatacookbook.net/>
 * <http://opendatamanual.org/>  sponsored by the open knowledge foundation.
+* <http://linkeddatabook.com/editions/1.0/>
