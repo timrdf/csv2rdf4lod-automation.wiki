@@ -1,1 +1,12 @@
 see [[Logging]]
+
+Number of times the converter has been invoked for each dataset ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Fs+%3Fcount%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E+{%0D%0A++++%3Fs+conversion%3Anum_invocation_logs+%3Fcount%0D%0A++}%0D%0A}+ORDER+BY+desc%28%3Fcount%29%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
+```
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT ?s ?count
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+    ?s conversion:num_invocation_logs ?count
+  }
+} ORDER BY desc(?count)
+```
