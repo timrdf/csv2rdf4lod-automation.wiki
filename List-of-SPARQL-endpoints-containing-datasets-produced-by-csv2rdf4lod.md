@@ -1,2 +1,3 @@
 * <http://logd.tw.rpi.edu/sparql>
-* A subset of Jim McCusker's ArrayExpress data. e.g. <http://sparql.tw.rpi.edu/ontowiki/view/?r=http%3A%2F%2Fbio2rdf.org%2Fgeneid%3A6203>
+* <http://sparql.tw.rpi.edu/virtuoso/sparql>
+    * A subset of Jim McCusker's ArrayExpress data. e.g. <http://sparql.tw.rpi.edu/ontowiki/view/?r=http%3A%2F%2Fbio2rdf.org%2Fgeneid%3A6203>
