@@ -208,6 +208,13 @@ and pasted in contents from <http://trac.kwarc.info/krextor/browser/trunk/src/xs
 ln -s `pwd`/manual/nemsis-v2.2.1.krx ~/utilities/krextor/svn/krextor/src/xslt/extract/nemsis-v2.2.1.xsl
 ```
 
+Had to tweak `krextor` to get my classpath included:
+
+```
+#java -jar ${SAXON_JAR:-$KREXTOR_HOME/lib/saxon/saxon9.jar} -s:$infile -xsl:$transformer
+saxon.sh $transformer foo bar $infile
+```
+
 ```
 krextor nemsis-v2.2.1..turtle source/Sample_Output_NEMSIS_XML.xml
 ```
