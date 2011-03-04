@@ -58,7 +58,7 @@
 * __prefix:__ `foaf`
 * __namespace:__ <http://xmlns.com/foaf/0.1/>
 * __diagram:__ Done. IOU.
-* __we use:__ `foaf:OnlineAccount`, `foaf:hasAccount`
+* __we use:__ `foaf:OnlineAccount`, `foaf:hasAccount`, `foaf:isPrimaryTopicOf`
 * __see:__ [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
 
 ----
