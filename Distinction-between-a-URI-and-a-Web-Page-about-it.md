@@ -10,3 +10,7 @@ WHERE {
   filter (?uri != ?page) # This is just to make a point, they are never equal.
 } GROUP BY ?graph ORDER BY desc(?count)
 ```
+
+### Historical notes
+
+* <http://logd.tw.rpi.edu/lab/faq/which_logd_uri_has_web_page>
