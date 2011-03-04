@@ -206,3 +206,95 @@ and pasted in contents from <http://trac.kwarc.info/krextor/browser/trunk/src/xs
 ```
 ln -s `pwd`/manual/nemsis-v2.2.1.krx ~/utilities/krextor/svn/krextor/src/xslt/extract/nemsis-v2.2.1.xsl
 ```
+
+```
+<xsl:transform version="2.0"
+   xmlns:xsl="http://www.w3.org/1999/XSL/Transform" 
+   xmlns:xs="http://www.w3.org/2001/XMLSchema"
+
+   xmlns:xd="http://www.pnp-software.com/XSLTdoc"
+
+   xmlns:krextor="http://kwarc.info/projects/krextor"
+   xmlns:krextor-genuri="http://kwarc.info/projects/krextor/genuri"
+
+   xmlns:ems="http://www.nemsis.org"
+   xmlns:rat="java:edu.rpi.tw.data.rdf.utils.pipes.starts.Cat"
+   xmlns:eparams="java:edu.rpi.tw.data.csv.impl.DefaultEnrichmentParameters"
+
+   xmlns:foaf="http://xmlns.com/foaf/0.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+
+   exclude-result-prefixes="#all">
+
+<xsl:include href="model_integration/rutil/foaf-ns.xsl"/>
+<xsl:include href="model_integration/rutil/dc-ns.xsl"/>
+
+<xd:doc type="stylesheet">
+   <xd:short>Extraction module for NEMSIS v2.1.1</xd:short>
+   <xd:author>Timothy Lebo</xd:author>
+   <xd:copyright></xd:copyright>
+   <xd:svnId></xd:svnId>
+</xd:doc>
+
+<xd:doc>Path to RDF encoding of enhancement parameters.</xd:doc>
+<xsl:param name="eparams-ttl" select="'ems-nemsis/version/2011-Mar-01/manual/NEMSIS_Data_
+Elements_Definitions_v2.2.1.xls.csv.e1.params.ttl'"/>
+
+<xd:doc>Java object representing the RDF encoding of enhancement parameters.</xd:doc>
+<xsl:variable name="eParamsRep" select="rat:load($eparams-ttl)"/>
+
+<xd:doc>Java object that calculates namespaces.</xd:doc>
+<xsl:variable name="eParams" select="eparams:new($eParamsRep)"/>
+
+<!-- Note that this is not the global default; actually the 
+   concrete way of URI generation is decided on element level -->
+<!--
+<param name="autogenerate-fragment-uris" select="'pseudo-xpath', 'generate-id'"/>
+-->
+<xsl:param name="autogenerate-fragment-uris" select="'generate-id'"/>
+
+<xsl:strip-space elements="*"/>
+
+<xsl:template match="ems:E04" mode="krextor:main">
+   <xsl:call-template name="krextor:create-resource">
+      <xsl:with-param name="subject" select="concat(eparams:getURIOfVersionedDataset($eParams),'/typed/crew-member/',ems:E04_01)"/>
+      <xsl:with-param name="type"    select="($foaf:Person, $foaf:Agent)"/>
+      <xsl:with-param name="properties">
+         <krextor:property uri="{$dcterms:isReferencedBy}" object="{eparams:getURIOfVersionedDataset($eParams)}"/>
+      </xsl:with-param>
+   </xsl:call-template>
+</xsl:template>
+
+<xsl:template match="ems:E04_02" mode="krextor:main">
+   <xsl:call-template name="krextor:add-uri-property">
+      <xsl:with-param name="property" select="$foaf:firstName"/>
+   </xsl:call-template>
+</xsl:template>
+
+<xsl:template match="ems:E06" mode="krextor:main">
+   <xsl:variable name="count">
+      <xsl:number level="any" count="ems:E06"/>
+   </xsl:variable>
+   <xsl:call-template name="krextor:create-resource">
+      <xsl:with-param name="subject" select="concat(eparams:getURIOfVersionedDataset($eParams),'/typed/person/',$count)"/>
+      <xsl:with-param name="type"    select="($foaf:Person, $foaf:Agent)"/>
+      <xsl:with-param name="properties">
+         <krextor:property uri="{$dcterms:isReferencedBy}" object="{eparams:getURIOfVersionedDataset($eParams)}"/>
+      </xsl:with-param>
+   </xsl:call-template>
+</xsl:template>
+
+<xsl:template match="ems:E06_02" mode="krextor:main">
+   <xsl:call-template name="krextor:add-literal-property">
+      <xsl:with-param name="property" select="$foaf:firstName"/>
+   </xsl:call-template>
+</xsl:template>
+
+<xsl:template match="ems:E06_01" mode="krextor:main">
+   <xsl:call-template name="krextor:add-literal-property">
+      <xsl:with-param name="property" select="$foaf:family_name"/>
+   </xsl:call-template>
+</xsl:template>
+
+</xsl:transform>
+```
