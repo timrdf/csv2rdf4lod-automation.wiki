@@ -8,7 +8,7 @@
 
 ----
 
-### [Vocabulary of Interlinked Datasets (VoID)](http://vocab.deri.ie/void)
+### [Vocabulary of Interlinked Datasets (VoID)](http://www.w3.org/TR/void/)
 
 * __prefix:__ `void`
 * __namespace:__
