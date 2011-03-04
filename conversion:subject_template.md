@@ -4,7 +4,8 @@ See [[conversion:Enhancement]].
 
 ```
 @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
-@prefix : <http://logd.tw.rpi.edu/source/data-gov/dataset/financial-yahoo/version/2009-May-18/params/enhancement/1/> .
+@prefix : 
+<http://logd.tw.rpi.edu/source/data-gov/dataset/financial-yahoo/version/2009-May-18/params/enhancement/1/> .
  
 :dataset a void:Dataset;
    conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
