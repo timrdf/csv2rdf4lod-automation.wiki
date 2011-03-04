@@ -2,8 +2,7 @@ See [[conversion:Enhancement]].
 
 (NOTE: subject_template will be the new predicate but is not recognized yet; use domain_template for now)
 
-```
-@prefix conversion: <http://purl.org/twc/vocab/conversion/> .
+```@prefix conversion: <http://purl.org/twc/vocab/conversion/> .
 @prefix : 
 <http://logd.tw.rpi.edu/source/data-gov/dataset/financial-yahoo/version/2009-May-18/params/enhancement/1/> .
  
