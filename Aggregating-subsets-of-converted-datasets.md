@@ -134,7 +134,7 @@ Some datasets are actually describing other datasets. For example, data.gov's 92
        filter(!bound(?row))
     } order by ?source_id ?dataset_id ?version_id
 
-TODO: 
+TODO: replace directory processing with query in `logd-load-metadata-graph.sh`:
 
 ```
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
