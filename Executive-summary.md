@@ -1,6 +1,6 @@
 Our methodology to convert tabular literals to the Resource Description Framework enables answers to novel questions by establishing explicit connections among previously disconnected datasets. We provide a simple, minimal-effort entry path to "just getting it done", so that applications can be rapidly developed without concern for a wealth of information design considerations that our system solves without user effort. 
 
-The benefits of our initial lightweight organizational structure becomes invaluable for managing the number and heterogeneity of the datasets that one may accumulate.
+The benefits of our initial lightweight organizational structure becomes invaluable for managing the number and heterogeneity of the datasets that one may accumulate. To incorporate an additional dataset, the only information required from a human curator are three local identifiers for the `source` from which the obtained it, the `dataset` by which the source refers to their data, and the `version` of the concrete artifacts obtained from the source.
 
 (todo :-)
 
