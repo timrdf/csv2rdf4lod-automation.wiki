@@ -134,3 +134,15 @@
 * __diagram:__ feasible, but not cleaned up yet.
 * __we use:__ `con:preferredURI`
 * __see:__ [[conversion:domain_name]], [[conversion:domain_template]]
+
+### Provenir
+
+* __we use:__ `obo-ro:has_agent`, `provenir:agent`
+
+### PML (oprov)
+
+* __we use:__ `oprov:WasControlledBy`, `oprov:cause`, `oprov:effect`, `oprov:endTime`
+
+### Hartig's Provenance Vocabulary
+
+* __we use:__ `hartigprov:involvedActor`
