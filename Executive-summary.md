@@ -1,4 +1,4 @@
-Our methodology to convert tabular literals to Resource Description Framework enables answers to novel questions by establishing explicit connections among previously disconnected datasets.
+Our methodology to convert tabular literals to the Resource Description Framework enables answers to novel questions by establishing explicit connections among previously disconnected datasets.
 
 (todo :-)
 
