@@ -9,7 +9,7 @@
       a sd:Dataset;
       sd:namedGraph [
          a sd:NamedGraph;
-         sd:name <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/data-pointer-http-headers/version/2011-Mar-02>;
+         sd:name <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph>;
       ];
 .
 ```
