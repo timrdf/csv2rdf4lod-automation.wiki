@@ -21,16 +21,16 @@ PREFIX sd: <http://www.w3.org/ns/sparql-service-description#>
 
 CONSTRUCT { ?endpoints_named_graph ?p ?o }
 WHERE {
-   GRAPH <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph> {
-      [] sd:url <http://logd.tw.rpi.edu:8890/sparql>;
-         sd:defaultDatasetDescription [
-            sd:namedGraph ?endpoints_named_graph
-         ]
-      .
-      ?endpoints_named_graph 
-         sd:name <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph>;
-         ?p ?o .
-   }
+ GRAPH <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph> {
+  [] sd:url <http://logd.tw.rpi.edu:8890/sparql>;
+     sd:defaultDatasetDescription [
+      sd:namedGraph ?endpoints_named_graph
+     ]
+  .
+  ?endpoints_named_graph 
+   sd:name <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph>;
+   ?p ?o .
+ }
 }
 ```
 
