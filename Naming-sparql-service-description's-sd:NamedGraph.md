@@ -1,5 +1,7 @@
 `sparql-service-descriptions.xsl` queries a SPARQL endpoint for all named graphs and returns a [SPARQL Service Description](http://www.w3.org/TR/2010/WD-sparql11-service-description-20100126/)
 
+Loading the following RDF into <http://logd.tw.rpi.edu:8890/sparql>'s named graph <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph>:
+
 ```
 @prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
 
@@ -16,6 +18,7 @@
 .
 ```
 
+We can query it using:
 
 ```
 PREFIX sd: <http://www.w3.org/ns/sparql-service-description#>
@@ -36,5 +39,3 @@ WHERE {
    }
 }
 ```
-
-<http://logd.tw.rpi.edu:8890/sparql?default-graph-uri=&query=PREFIX+sd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fsparql-service-description%23%3E%0D%0A%0D%0ACONSTRUCT+%7B+%3Fendpoints_named_graph+%3Fp+%3Fo+%7D%0D%0AWHERE+%7B%0D%0A+++GRAPH+%3Chttps%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2FNaming-sparql-service-description%2527s-sd%253ANamedGraph%3E+%7B%0D%0A++++++%5B%5D+sd%3Aurl+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%3A8890%2Fsparql%3E%3B%0D%0A+++++++++sd%3AdefaultDatasetDescription+%5B%0D%0A++++++++++++sd%3AnamedGraph+%3Fendpoints_named_graph%0D%0A+++++++++%5D%0D%0A++++++.%0D%0A++++++%3Fendpoints_named_graph+%0D%0A+++++++++sd%3Aname+%3Chttps%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2FNaming-sparql-service-description%2527s-sd%253ANamedGraph%3E%3B%0D%0A+++++++++%3Fp+%3Fo+.%0D%0A+++%7D%0D%0A%7D&format=application%2Frdf%2Bxml&debug=on&timeout=>
