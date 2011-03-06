@@ -122,10 +122,10 @@
 * __see:__
 
 ### [SPARQL Service Description](http://www.w3.org/TR/2010/WD-sparql11-service-description-20100126/)
-* __prefix:__: `sparqlserv`
+* __prefix:__: `sd`
 * __namespace:__ <http://www.w3.org/ns/sparql-service-description#>
 * __diagram:__ [here](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.pdf)
-* __we use:__
+* __we use:__ `service:Service`, `service:url`, `service:defaultDatasetDescription`, `service:Dataset`, `service:namedGraph`, `sparqlserv:NamedGraph`, `service:name`
 * __see:__
 
 ### Contact: Utility concepts for everyday life
