@@ -125,7 +125,7 @@
 * __prefix:__: `sd`
 * __namespace:__ <http://www.w3.org/ns/sparql-service-description#>
 * __diagram:__ [here](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.pdf)
-* __we use:__ `service:Service`, `service:url`, `service:defaultDatasetDescription`, `service:Dataset`, `service:namedGraph`, `sparqlserv:NamedGraph`, `service:name`
+* __we use:__ `sd:Service`, `sd:url`, `sd:defaultDatasetDescription`, `sd:Dataset`, `sd:namedGraph`, `sd:NamedGraph`, `sd:name`
 * __see:__
 
 ### Contact: Utility concepts for everyday life
