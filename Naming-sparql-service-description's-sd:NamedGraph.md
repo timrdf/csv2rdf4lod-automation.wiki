@@ -1,3 +1,5 @@
+`sparql-service-descriptions.xsl` queries a SPARQL endpoint for all named graphs and returns a [SPARQL Service Description](http://www.w3.org/TR/2010/WD-sparql11-service-description-20100126/)
+
 ```
 @prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
 
