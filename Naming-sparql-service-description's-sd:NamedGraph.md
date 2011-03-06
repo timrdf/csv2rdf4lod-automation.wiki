@@ -11,5 +11,27 @@
          a sd:NamedGraph;
          sd:name <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/data-pointer-http-headers/version/2011-Mar-02>;
       ];
+  ]
 .
 ```
+
+
+```
+PREFIX sd: <http://www.w3.org/ns/sparql-service-description#>
+
+CONSTRUCT { ?endpoints_named_graph ?p ?o }
+WHERE {
+   GRAPH <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph> {
+      [] sd:url <http://logd.tw.rpi.edu:8890/sparql>;
+         sd:defaultDatasetDescription [
+            sd:namedGraph ?endpoints_named_graph
+         ]
+      .
+      ?endpoints_named_graph 
+         sd:name <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph>;
+         ?p ?o .
+   }
+}
+```
+
+<http://logd.tw.rpi.edu:8890/sparql?default-graph-uri=&query=PREFIX+sd%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fsparql-service-description%23%3E%0D%0A%0D%0ACONSTRUCT+%7B+%3Fendpoints_named_graph+%3Fp+%3Fo+%7D%0D%0AWHERE+%7B%0D%0A+++GRAPH+%3Chttps%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2FNaming-sparql-service-description%2527s-sd%253ANamedGraph%3E+%7B%0D%0A++++++%5B%5D+sd%3Aurl+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%3A8890%2Fsparql%3E%3B%0D%0A+++++++++sd%3AdefaultDatasetDescription+%5B%0D%0A++++++++++++sd%3AnamedGraph+%3Fendpoints_named_graph%0D%0A+++++++++%5D%0D%0A++++++.%0D%0A++++++%3Fendpoints_named_graph+%0D%0A+++++++++sd%3Aname+%3Chttps%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2FNaming-sparql-service-description%2527s-sd%253ANamedGraph%3E%3B%0D%0A+++++++++%3Fp+%3Fo+.%0D%0A+++%7D%0D%0A%7D&format=application%2Frdf%2Bxml&debug=on&timeout=>
