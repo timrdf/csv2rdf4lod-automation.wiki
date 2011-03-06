@@ -10,7 +10,7 @@
       sd:namedGraph [
          a sd:NamedGraph;
          sd:name 
-         <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph>;
+      <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph>;
       ];
   ]
 .
