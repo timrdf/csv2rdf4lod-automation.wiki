@@ -4,6 +4,7 @@
 * [[Namespace prefix handling]]
 * [[Aggregating subsets of converted datasets]]
 * [[Dataset composition resulting from naming by source, dataset, and version]]
+* [[Querying HTTP redirect provenance to find new dataset versions]]
 
 ### What version of the converter was used?
 
