@@ -25,6 +25,7 @@ WHERE {
     union
     { ?b irw:redirectsTo ?redirected }
   }
-  filter(regex(str(?a),'1554') || regex(str(?b),'1554') || regex(str(?referred),'1554') || regex(str(?redirected),'1554'))
+  filter(regex(str(?a),'1554') || regex(str(?b),'1554') || 
+         regex(str(?referred),'1554') || regex(str(?redirected),'1554'))
 }
 ```
