@@ -5,7 +5,6 @@ SELECT distinct(?versioned)
 WHERE {
   GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
     <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/data-pointer-http-headers> void:subset ?versioned .
-    ?versioned ?p ?o
     optional { ?versioned dcterms:modified ?modified }
   }
 } order by desc(?modified) limit 2
