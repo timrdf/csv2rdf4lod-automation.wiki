@@ -1,4 +1,4 @@
-Find the latest two HTTP redirect crawls:
+Find the latest two versions of the [HTTP redirect crawls](<http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/data-pointer-http-headers>):
 
 ```
 PREFIX dcterms:    <http://purl.org/dc/terms/>
