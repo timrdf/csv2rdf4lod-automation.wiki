@@ -81,7 +81,8 @@ WHERE {
 
 ```
 PREFIX dcterms:        <http://purl.org/dc/terms/>
-PREFIX ebiquity_vocab: <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/>
+PREFIX ebiquity_vocab: 
+<http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/>
 PREFIX e1:             
 <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/enhancement/1/>
 
