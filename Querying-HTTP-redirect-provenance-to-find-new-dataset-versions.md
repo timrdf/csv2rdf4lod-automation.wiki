@@ -48,6 +48,7 @@ WHERE {
 ```
 
 Dataset URIs and their final data file source ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+ov%3A+++++++++%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0APREFIX+irw%3A++++++++%3Chttp%3A%2F%2Fwww.ontologydesignpatterns.org%2Font%2Fweb%2Firw.owl%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0ASELECT+%3Fdataset+%3Factual_source%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FMetaDataset%3E+{%0D%0A++++%3Fdataset+foaf%3Ahomepage+%3Fdetails+.%0D%0A++}%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Ftwc-rpi-edu%2Fdataset%2Fdata-pointer-http-headers%2Fversion%2F2011-Mar-05%3E+{%0D%0A++++%3Fdetails++irw%3AredirectsTo+%3Fraw+.%0D%0A++++%3Fraw++++++irw%3ArefersTo++++%3Fdownload+.%0D%0A++++%3Fdownload+irw%3AredirectsTo+%3Factual_source+.%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=)):
+
 NOTE: It would be VERY beneficial to have a transitive/chained property to get from `?details` to `?actual_source` - we should **not** be hard-coding this path.
 
 ```
