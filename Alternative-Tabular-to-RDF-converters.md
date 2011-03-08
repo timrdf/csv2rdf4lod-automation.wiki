@@ -27,7 +27,7 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 
 ### OWL spreadsheets
 
-The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/doc/bibs/kwarc.bib)] is to enrich spreadsheets with an ontology that makes the semantics of the spreadsheet cells, particularly of derived/computed values, more explicit, and using that information to provide user assistance. -Christoph
+The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/doc/bibs/kwarc.bib) is to enrich spreadsheets with an ontology that makes the semantics of the spreadsheet cells, particularly of derived/computed values, more explicit, and using that information to provide user assistance. -Christoph
 
 ### Spain I-SEM submission
 * <http://portal.acm.org/citation.cfm?id=1839753>
