@@ -36,6 +36,10 @@ __Step 5:__ Create a clean, enhanced interpretation:
 
 __Step 6:__ Load data into a SPARQL endpoint:
 
+```
+publish/bin/virtuoso-load-ebiquity-umbc-edu-from-tables-to-5-star-linked-data-2011-Mar-08.sh
+```
+
 __Step 7:__ Materialize so the URIs are dereferencable:
 
 __Step 8:__ Query the SPARQL endpoint:
