@@ -77,7 +77,7 @@ WHERE {
 
 ### Another source!
 
-<a href="http://images4.cpcache.com/product/480759174v0_480x480_Back.jpg"><img src="http://images4.cpcache.com/product/480759174v0_480x480_Back.jpg" alt="Mug featuring TBL's 5-star Linked Data ratings" width="20%"/></a>
+<a href="http://images4.cpcache.com/product/480759174v0_480x480_Back.jpg"><img src="http://images4.cpcache.com/product/480759174v0_480x480_Back.jpg" alt="Mug featuring TBL's 5-star Linked Data ratings" width="30%"/></a>
 
 ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+ebiquity_vocab%3A+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Febiquity-umbc-edu%2Fdataset%2Ffrom-tables-to-5-star-linked-data%2Fvocab%2F%3E%0D%0APREFIX+e1%3A+++++++++++++%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Febiquity-umbc-edu%2Fdataset%2Ffrom-tables-to-5-star-linked-data%2Fvocab%2Fenhancement%2F1%2F%3E%0D%0A%0D%0ASELECT+%3Frating+%3Fdescription+%3Fterse%0D%0AWHERE+{%0D%0A+++{GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Febiquity-umbc-edu%2Fdataset%2Ffrom-tables-to-5-star-linked-data%2Fversion%2F2011-Mar-08%3E+{%0D%0A++++++[]+e1%3Arule+[+dcterms%3Adescription+%3Fdescription+]%3B%0D%0A+++++++++e1%3Arating+%3Frating+.%0D%0A+++}}union{%0D%0A+++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fcafepress-com%2Fdataset%2Fw3c-shop-480759174%2Fversion%2F2011-Mar-08%3E+{%0D%0A++++++[]+e1%3Arule+[+dcterms%3Adescription+%3Fterse+]%3B%0D%0A+++++++++e1%3Arating+%3Frating+.%0D%0A+++}}%0D%0A}+order+by+%3Frating+desc%28%3Fdescription%29+desc%28%3Fterse%29&service-uri=&output=html&callback=&tqx=&tp=)):
 
