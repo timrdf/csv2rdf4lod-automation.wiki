@@ -146,3 +146,12 @@
 ### Hartig's Provenance Vocabulary
 
 * __we use:__ `hartigprov:involvedActor`
+
+### [CoIN: Composition of Identifier Names](http://www.mail-archive.com/public-lod@w3.org/msg05048.html)
+
+* __prefix:__ `coin`
+* __namespace:__ <http://purl.org/court/def/2009/coin#>
+* __diagram:__ [diagram](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/coin-2010-10-06.pdf)
+* __we use:__ (need to use :-)
+* __see:__
+
