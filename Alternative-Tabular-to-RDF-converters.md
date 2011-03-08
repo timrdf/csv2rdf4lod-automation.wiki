@@ -52,7 +52,6 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * Stanford's [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
 * <http://www.mindawap.org/~mhgoeve/convert/>
 * <http://www.mindswap.org/~rreck/excel2rdf.shtml>
-* Christopher Gutteridge's <http://graphite.ecs.soton.ac.uk/stuff2rdf/>
 * <http://aksw.org/Projects/Triplify>
 * <http://aksw.org/Projects/Stats2RDF>
 * Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
@@ -69,7 +68,8 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 
 ### Grinder
 
-<https://github.com/cgutteridge/Grinder>
+* <https://github.com/cgutteridge/Grinder>
+* Christopher Gutteridge's <http://graphite.ecs.soton.ac.uk/stuff2rdf/>
 
 ### Other (non-converter) related work
 
