@@ -64,6 +64,9 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2843%29>, <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2847%29>
 * VIVO slurps their csvs into a relational database and uses the JDBC or d2r widgets to produce RDF.
 
+### Grinder
+
+<https://github.com/cgutteridge/Grinder>
 
 ### Other (non-converter) related work
 
