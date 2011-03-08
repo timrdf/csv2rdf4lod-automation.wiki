@@ -82,15 +82,18 @@ WHERE {
 ```
 PREFIX dcterms:        <http://purl.org/dc/terms/>
 PREFIX ebiquity_vocab: <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/>
-PREFIX e1:             <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/enhancement/1/>
+PREFIX e1:             
+<http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/enhancement/1/>
 
 SELECT ?rating ?description ?terse
 WHERE {
-   {GRAPH <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/version/2011-Mar-08> {
+   {GRAPH 
+    <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/version/2011-Mar-08> {
       [] e1:rule [ dcterms:description ?description ];
          e1:rating ?rating .
    }}union{
-   GRAPH <http://logd.tw.rpi.edu/source/cafepress-com/dataset/w3c-shop-480759174/version/2011-Mar-08> {
+   GRAPH
+   <http://logd.tw.rpi.edu/source/cafepress-com/dataset/w3c-shop-480759174/version/2011-Mar-08> {
       [] e1:rule [ dcterms:description ?terse ];
          e1:rating ?rating .
    }}
