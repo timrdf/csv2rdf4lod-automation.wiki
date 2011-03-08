@@ -56,7 +56,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * <http://aksw.org/Projects/Stats2RDF>
 * Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
 * H2R Michael Krauthammer
-
+* Cambridge Semantics Anzo
 
 
 ### DataLift
