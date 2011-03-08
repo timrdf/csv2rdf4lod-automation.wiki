@@ -82,9 +82,12 @@ WHERE {
 ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+ebiquity_vocab%3A+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Febiquity-umbc-edu%2Fdataset%2Ffrom-tables-to-5-star-linked-data%2Fvocab%2F%3E%0D%0APREFIX+e1%3A+++++++++++++%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Febiquity-umbc-edu%2Fdataset%2Ffrom-tables-to-5-star-linked-data%2Fvocab%2Fenhancement%2F1%2F%3E%0D%0A%0D%0ASELECT+%3Frating+%3Fdescription+%3Fterse%0D%0AWHERE+{%0D%0A+++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Febiquity-umbc-edu%2Fdataset%2Ffrom-tables-to-5-star-linked-data%2Fversion%2F2011-Mar-08%3E+{%0D%0A++++++[]+e1%3Arule+[+dcterms%3Adescription+%3Fdescription+]%3B%0D%0A+++++++++e1%3Arating+%3Frating+.%0D%0A+++}%0D%0A+++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fcafepress-com%2Fdataset%2Fw3c-shop-480759174%2Fversion%2F2011-Mar-08%3E+{%0D%0A++++++[]+e1%3Arule+[+dcterms%3Adescription+%3Fterse+]%3B%0D%0A+++++++++e1%3Arating+%3Frating+.%0D%0A+++}%0D%0A}+order+by+%3Frating+desc%28%3Fdescription%29+desc%28%3Fterse%29&service-uri=&output=html&callback=&tqx=&tp=)):
 
 ```
-PREFIX dcterms:        <http://purl.org/dc/terms/>
-PREFIX ebiquity_vocab: <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/>
-PREFIX e1:             <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/enhancement/1/>
+PREFIX dcterms:        
+<http://purl.org/dc/terms/>
+PREFIX ebiquity_vocab: 
+<http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/>
+PREFIX e1:             
+<http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/enhancement/1/>
 
 SELECT ?rating ?description ?terse
 WHERE {
