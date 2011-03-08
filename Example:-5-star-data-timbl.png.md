@@ -41,7 +41,7 @@ __Step 5:__ Create a clean, enhanced interpretation:
 ./convert-from-tables-to-5-star-linked-data.sh
 ```
 
-__Step 6:__ Load data into a SPARQL endpoint:
+__Step 6:__ Load [the void:dataDump](http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/file/from-tables-to-5-star-linked-data/version/2011-Mar-08/conversion/ebiquity-umbc-edu-from-tables-to-5-star-linked-data-2011-Mar-08.e1.sample.ttl) into [a SPARQL endpoint](http://logd.tw.rpi.edu/sparql):
 
 ```
 publish/bin/virtuoso-load-ebiquity-umbc-edu-from-tables-to-5-star-linked-data-2011-Mar-08.sh
