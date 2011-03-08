@@ -72,4 +72,5 @@ WHERE {
 
 ### Acknowledgments
 
-Joanne Luciano wants her foaf URI here.
+* J.W. Marriott and their beautiful hotel
+* [Joanne Luciano](http://tw.rpi.edu/web/person/JoanneLuciano) wants her foaf URI here, but her document is currently a foaf:Person!
