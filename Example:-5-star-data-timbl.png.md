@@ -47,7 +47,8 @@ __Step 8:__ Query the SPARQL endpoint:
 ```
 PREFIX dcterms:    <http://purl.org/dc/terms/>
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-PREFIX e1: <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/enhancement/1/>
+PREFIX e1: 
+<http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/vocab/enhancement/1/>
 
 SELECT ?rating ?description
 WHERE {
