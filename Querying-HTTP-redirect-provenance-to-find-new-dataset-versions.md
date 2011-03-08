@@ -21,12 +21,12 @@ PREFIX irw:        <http://www.ontologydesignpatterns.org/ont/web/irw.owl#>
 SELECT *
 WHERE {
   GRAPH <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/data-pointer-http-headers/version/2011-Mar-05> {
-    { ?a irw:refersTo ?referred }
+    { ?a irw:refersTo ?refersTo }
     union
-    { ?b irw:redirectsTo ?redirected }
+    { ?b irw:redirectsTo ?redirectsTo }
   }
   filter(regex(str(?a),'1554') || regex(str(?b),'1554') || 
-         regex(str(?referred),'1554') || regex(str(?redirected),'1554'))
+         regex(str(?refersTo),'1554') || regex(str(?redirectsTo),'1554'))
 }
 ```
 
