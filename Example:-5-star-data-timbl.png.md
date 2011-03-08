@@ -18,7 +18,7 @@ __Step 2:__ Transcribe it into *machine-readable structured data*.
 
 <https://spreadsheets.google.com/ccc?hl=en&key=tO0FEKaui02L9vAXsAZcZ8A&hl=en#gid=0>
 
-(next, a CSV)
+(next, [a CSV](http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/provenance_file/from-tables-to-5-star-linked-data/version/2011-Mar-08/source/5-star-data-timbl.csv))
 
 ```
 pcurl.sh 'http://spreadsheets.google.com/tq?tqx=out:csv&tq=select%20*&key=tO0FEKaui02L9vAXsAZcZ8A' -n 5-star-data-timbl -e csv
