@@ -47,7 +47,7 @@ __Step 6:__ Load [the void:dataDump](http://logd.tw.rpi.edu/source/ebiquity-umbc
 publish/bin/virtuoso-load-ebiquity-umbc-edu-from-tables-to-5-star-linked-data-2011-Mar-08.sh
 ```
 
-__Step 7:__ Materialize so the URIs are dereferencable:
+__Step 7:__ Make sure the URIs are dereferencable with HTTP 303 redirects:
 
 Dereference <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/version/2011-Mar-08/rule_rating_2>, then dereference <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/version/2011-Mar-08/rule/rule_2>.
 
