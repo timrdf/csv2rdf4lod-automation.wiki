@@ -105,3 +105,5 @@ WHERE {
 ### Notes
 
 _@cygri - Indirectly, with [dcat](http://www.w3.org/egov/wiki/Data_Catalog_Vocabulary). You can state license and available formats. For the star #5 you can use [VoID](http://www.w3.org/TR/void/) to state what it's linking to_
+
+Ratings also enumerated in <http://linkeddatabook.com/editions/1.0/> (another source).
