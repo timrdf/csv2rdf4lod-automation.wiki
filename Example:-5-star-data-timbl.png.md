@@ -28,6 +28,7 @@ __Step 3:__ Create an RDF encoding using the (brain-dead) vertabim interpretatio
 
 ```
 cr-create-convert-sh.sh -w source/5-star-data-timbl.csv
+./convert-from-tables-to-5-star-linked-data.sh
 ```
 
 __Step 4:__ Specify interpretation parameters for a clean, enhanced interpretation:
@@ -35,6 +36,10 @@ __Step 4:__ Specify interpretation parameters for a clean, enhanced interpretati
 Check out the conversion parameters [in this github repository](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/ebiquity-umbc-edu/from-tables-to-5-star-linked-data/version/2011-Mar-08/manual/5-star-data-timbl.csv.e1.params.ttl).
 
 __Step 5:__ Create a clean, enhanced interpretation:
+
+```
+./convert-from-tables-to-5-star-linked-data.sh
+```
 
 __Step 6:__ Load data into a SPARQL endpoint:
 
