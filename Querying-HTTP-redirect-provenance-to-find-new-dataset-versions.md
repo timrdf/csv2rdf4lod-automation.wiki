@@ -41,9 +41,9 @@ PREFIX irw:        <http://www.ontologydesignpatterns.org/ont/web/irw.owl#>
 SELECT *
 WHERE {
   GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset> {
-    { ?s ov:csvRow []; ?p ?o }
+    { ?dataset ov:csvRow []; ?p ?url }
   }
-  filter(regex(str(?s),'1554') || regex(str(?o),'1554'))
+  filter(regex(str(?dataset),'1554') || regex(str(?url),'1554'))
 }
 ```
 
