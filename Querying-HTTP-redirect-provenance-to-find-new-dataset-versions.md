@@ -66,3 +66,25 @@ WHERE {
   }
 }
 ```
+
+Pulling in claimed sources ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+ov%3A+++++++++%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0APREFIX+irw%3A++++++++%3Chttp%3A%2F%2Fwww.ontologydesignpatterns.org%2Font%2Fweb%2Firw.owl%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0APREFIX+e1%3A+++++++++%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F92%2Fvocab%2Fenhancement%2F1%2F%3E%0D%0A%0D%0ASELECT+%3Fdataset+%3Fclaimed_source+%3Factual_source%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FMetaDataset%3E+{%0D%0A++++%3Fdataset+foaf%3Ahomepage+%3Fdetails%3B+e1%3Aagency+%3Fclaimed_source+.%0D%0A++}%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Ftwc-rpi-edu%2Fdataset%2Fdata-pointer-http-headers%2Fversion%2F2011-Mar-05%3E+{%0D%0A++++%3Fdetails++irw%3AredirectsTo+%3Fraw+.%0D%0A++++%3Fraw++++++irw%3ArefersTo++++%3Fdownload+.%0D%0A++++%3Fdownload+irw%3AredirectsTo+%3Factual_source+.%0D%0A++}%0D%0A}+order+by+%3Fclaimed_source+%3Factual_source&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX ov:         <http://open.vocab.org/terms/>
+PREFIX irw:        <http://www.ontologydesignpatterns.org/ont/web/irw.owl#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+PREFIX e1:         <http://logd.tw.rpi.edu/source/data-gov/dataset/92/vocab/enhancement/1/>
+
+SELECT ?dataset ?claimed_source ?actual_source
+WHERE {
+  GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset> {
+    ?dataset foaf:homepage ?details; e1:agency ?claimed_source .
+  }
+  GRAPH <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/data-pointer-http-headers/version/2011-Mar-05> {
+    ?details  irw:redirectsTo ?raw .
+    ?raw      irw:refersTo    ?download .
+    ?download irw:redirectsTo ?actual_source .
+  }
+} order by ?claimed_source ?actual_source
+```
