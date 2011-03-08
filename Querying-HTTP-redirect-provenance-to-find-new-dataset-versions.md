@@ -33,7 +33,7 @@ WHERE {
 Where we started the chain ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+ov%3A+%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0APREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0APREFIX+irw%3A++++++++%3Chttp%3A%2F%2Fwww.ontologydesignpatterns.org%2Font%2Fweb%2Firw.owl%23%3E%0D%0A%0D%0ASELECT+*%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FMetaDataset%3E+{%0D%0A++++{+%3Fs+ov%3AcsvRow+[]%3B+%3Fp+%3Fo+}%0D%0A++}%0D%0A++filter%28regex%28str%28%3Fs%29%2C%271554%27%29+||+regex%28str%28%3Fo%29%2C%271554%27%29%29%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=)):
 
 ```
-PREFIX ov: <http://open.vocab.org/terms/>
+PREFIX ov:         <http://open.vocab.org/terms/>
 PREFIX dcterms:    <http://purl.org/dc/terms/>
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
 PREFIX irw:        <http://www.ontologydesignpatterns.org/ont/web/irw.owl#>
