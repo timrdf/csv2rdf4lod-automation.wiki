@@ -1,6 +1,6 @@
 The following content is featured at <http://my.umbc.edu/news/4146>:
 
-<img src="http://ebiquity.umbc.edu/blogger/wp-content/uploads/2010/12/5-star-data-timbl.png" alt="5 star rating for linked data"/>
+<a href="http://ebiquity.umbc.edu/blogger/wp-content/uploads/2010/12/5-star-data-timbl-e1293294319499.png"><img src="http://ebiquity.umbc.edu/blogger/wp-content/uploads/2010/12/5-star-data-timbl.png" alt="5 star rating for linked data"/></a>
 
 Sadly, the content deserves a "1-star" Linked Data rating (it is an *image scan of a table*).
 
