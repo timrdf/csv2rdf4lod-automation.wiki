@@ -91,11 +91,11 @@ WHERE {
     <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/version/2011-Mar-08> {
       [] e1:rule [ dcterms:description ?description ];
          e1:rating ?rating .
-   }}union{
+   }}UNION{
    GRAPH
    <http://logd.tw.rpi.edu/source/cafepress-com/dataset/w3c-shop-480759174/version/2011-Mar-08> {
       [] e1:rule [ dcterms:description ?terse ];
          e1:rating ?rating .
    }}
-} order by ?rating desc(?description) desc(?terse)
+} ORDER BY ?rating DESC(?description) DESC(?terse)
 ```
