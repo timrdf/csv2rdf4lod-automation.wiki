@@ -22,7 +22,7 @@ __Step 2:__ Transcribe it into *machine-readable structured data*.
 pcurl.sh 'http://spreadsheets.google.com/tq?tqx=out:csv&tq=select%20*&key=tO0FEKaui02L9vAXsAZcZ8A' -n 5-star-data-timbl -e csv
 ```
 
-__Step 3:__ Create an RDF encoding using the (brain-dead) vertabim interpretation:
+__Step 3:__ Create an RDF encoding using the (brain-dead) verbatim interpretation:
 
 ```
 cr-create-convert-sh.sh -w source/5-star-data-timbl.csv
