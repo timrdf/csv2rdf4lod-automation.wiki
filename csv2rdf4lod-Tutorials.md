@@ -1,5 +1,9 @@
 The latest and greatest is [[Conversion process phases]].
 
+### Related
+
+* <http://www.semanticoverflow.com/questions/2848/how-do-you-explain-the-semantic-web-to-people/3265>
+
 ### Historical notes
 
 * The original: http://data-gov.tw.rpi.edu/wiki/Csv2rdf4lod
