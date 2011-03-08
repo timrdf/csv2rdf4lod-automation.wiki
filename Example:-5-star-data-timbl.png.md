@@ -14,7 +14,7 @@ pcurl.sh http://ebiquity.umbc.edu/blogger/wp-content/uploads/2010/12/5-star-data
 
 __Step 2:__ Transcribe it into *machine-readable structured data*.
 
-(first, a [Google Spreadsheet](https://spreadsheets.google.com/ccc?hl=en&key=tO0FEKaui02L9vAXsAZcZ8A&hl=en#gid=0))
+(first, a [Google Spreadsheet](https://spreadsheets.google.com/ccc?hl=en&key=tO0FEKaui02L9vAXsAZcZ8A&hl=en#gid=0) - by typing like a monkey)
 
 (next, [a CSV](http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/provenance_file/from-tables-to-5-star-linked-data/version/2011-Mar-08/source/5-star-data-timbl.csv))
 
