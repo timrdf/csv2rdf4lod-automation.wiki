@@ -46,3 +46,23 @@ WHERE {
   filter(regex(str(?s),'1554') || regex(str(?o),'1554'))
 }
 ```
+
+Dataset URIs and their final data file source ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+ov%3A+++++++++%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0APREFIX+irw%3A++++++++%3Chttp%3A%2F%2Fwww.ontologydesignpatterns.org%2Font%2Fweb%2Firw.owl%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0ASELECT+%3Fdataset+%3Factual_source%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FMetaDataset%3E+{%0D%0A++++%3Fdataset+foaf%3Ahomepage+%3Fdetails+.%0D%0A++}%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Ftwc-rpi-edu%2Fdataset%2Fdata-pointer-http-headers%2Fversion%2F2011-Mar-05%3E+{%0D%0A++++%3Fdetails++irw%3AredirectsTo+%3Fraw+.%0D%0A++++%3Fraw++++++irw%3ArefersTo++++%3Fdownload+.%0D%0A++++%3Fdownload+irw%3AredirectsTo+%3Factual_source+.%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=)):
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX ov:         <http://open.vocab.org/terms/>
+PREFIX irw:        <http://www.ontologydesignpatterns.org/ont/web/irw.owl#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+SELECT ?dataset ?actual_source
+WHERE {
+  GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset> {
+    ?dataset foaf:homepage ?details .
+  }
+  GRAPH <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/data-pointer-http-headers/version/2011-Mar-05> {
+    ?details  irw:redirectsTo ?raw .
+    ?raw      irw:refersTo    ?download .
+    ?download irw:redirectsTo ?actual_source .
+  }
+}
+```
