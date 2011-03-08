@@ -80,6 +80,10 @@ S3DB stands for Simple Sloppy Semantic Database. It is a way to represent inform
 For a shortcut to the syntax of the REST protocol used to expose S3DB's API click here. For the sprawling list of documents and media describing installation and usage see the documentation page. <https://sites.google.com/a/s3db.org/s3db/> <http://www.biomedcentral.com/content/pdf/1471-2105-11-387.pdf>
 
 
+### lod-apps
+
+<http://code.google.com/p/lod-apps/wiki/phpLod#phpCsv2Rdf>
+
 ### meta
 
 reuse comparison table from <http://www.toodledo.com/info/compare.php>?
