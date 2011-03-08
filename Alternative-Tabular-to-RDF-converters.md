@@ -65,6 +65,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * <http://dataincubator.org/>
 * <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2843%29>, <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2847%29>
 * VIVO slurps their csvs into a relational database and uses the JDBC or d2r widgets to produce RDF.
+* Hibernate to map SPARQL to object-relational model.
 
 ### Grinder
 
