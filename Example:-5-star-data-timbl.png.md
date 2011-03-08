@@ -49,7 +49,7 @@ __Step 7:__ [Make sure](http://validator.linkeddata.org/vapour?vocabUri=http%3A%
 
 Dereference <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/version/2011-Mar-08/rule_rating_2>, then dereference <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/version/2011-Mar-08/rule/rule_2>.
 
-__Step 8:__ Query the SPARQL endpoint:
+__Step 8:__ Query [the SPARQL endpoint](http://logd.tw.rpi.edu/sparql):
 
 ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0APREFIX+e1%3A+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Febiquity-umbc-edu%2Fdataset%2Ffrom-tables-to-5-star-linked-data%2Fvocab%2Fenhancement%2F1%2F%3E%0D%0A%0D%0ASELECT+%3Frating+%3Fdescription%0D%0AWHERE+{%0D%0A++GRAPH+%0D%0A++%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Febiquity-umbc-edu%2Fdataset%2Ffrom-tables-to-5-star-linked-data%2Fversion%2F2011-Mar-08%3E+{%0D%0A++++%3Frule_rating+e1%3Arule+[+dcterms%3Adescription+%3Fdescription+]%3B%0D%0A+++++++++++++++++e1%3Arating+%3Frating+.%0D%0A++++++++++++++++%0D%0A++}%0D%0A}+order+by+%3Frating%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
 
@@ -70,6 +70,6 @@ WHERE {
 } order by ?rating
 ```
 
-### Acknowledgements
+### Acknowledgments
 
 Joanne Luciano wants her foaf URI here.
