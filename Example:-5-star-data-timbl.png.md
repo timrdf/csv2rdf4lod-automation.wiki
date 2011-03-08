@@ -69,3 +69,7 @@ WHERE {
   }
 } order by ?rating
 ```
+
+### Acknowledgements
+
+Joanne Luciano wants her foaf URI here.
