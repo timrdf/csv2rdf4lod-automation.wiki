@@ -70,6 +70,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * VIVO slurps their csvs into a relational database and uses the JDBC or d2r widgets to produce RDF.
 * Hibernate to map SPARQL to object-relational model.
 * RDB-RDF
+* <http://www.cambridgesemantics.com/products/anzo_for_excel>
 
 
 ### Grinder
