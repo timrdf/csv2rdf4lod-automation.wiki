@@ -45,7 +45,7 @@ __Step 6:__ Load [the void:dataDump](http://logd.tw.rpi.edu/source/ebiquity-umbc
 publish/bin/virtuoso-load-ebiquity-umbc-edu-from-tables-to-5-star-linked-data-2011-Mar-08.sh
 ```
 
-__Step 7:__ Make sure the URIs are dereferencable with [HTTP 303](http://httpstat.us/303) redirects:
+__Step 7:__ [Make sure](http://validator.linkeddata.org/vapour?vocabUri=http%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Febiquity-umbc-edu%2Fdataset%2Ffrom-tables-to-5-star-linked-data%2Fversion%2F2011-Mar-08%2Frule_rating_2&classUri=http%3A%2F%2F&propertyUri=http%3A%2F%2F&instanceUri=http%3A%2F%2F&defaultResponse=dontmind&userAgent=vapour.sourceforge.net) the URIs are dereferencable with [HTTP 303](http://httpstat.us/303) redirects:
 
 Dereference <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/version/2011-Mar-08/rule_rating_2>, then dereference <http://logd.tw.rpi.edu/source/ebiquity-umbc-edu/dataset/from-tables-to-5-star-linked-data/version/2011-Mar-08/rule/rule_2>.
 
