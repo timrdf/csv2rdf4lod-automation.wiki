@@ -27,6 +27,10 @@ A [PDF copy](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A
 </table>
 </center>
 
+### Feedback
+
+* Suggestion: Tally Surveillance events within geographic region \cross year.
+
 ### Meta: Using this poster as a use case for SPAR / FRBR
 
 The poster (an frbr:Work) has frbr:Expression in my graffle file, as a pdf [on the web](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf) and on my laptop, and as a printed pdf.
