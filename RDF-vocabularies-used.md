@@ -155,3 +155,7 @@
 * __we use:__ (need to use :-)
 * __see:__
 
+
+### DOAP
+
+* __we use:__ `doap:developer` and others
