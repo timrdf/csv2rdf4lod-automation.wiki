@@ -1,3 +1,12 @@
+<http://www.w3.org/TR/sparql11-service-description> is a draft document describing how to describe what a SPARQL endpoint "is or can do". For example "do you accept SPARQL 1.1 queries?", and "what named graphs do you have"? This page is about the latter. The examples they show use blank nodes for the instance of `sd:NamedGraph` that pairs the named graph in a SPARQL service with the SPARQL endpoint itself (note that a named graph within two different endpoints ARE DISTINCT). 
+
+However, I need to give the `sd:NamedGraph` a URI so that I can refer to it when describing the provenance of data loaded into the named graph. Is there a "good" URI we can use? **YES**! This page describes how to create a canonical URI for a `sd:NamedGraph` that conforms to Linked Data principles and nicely uses the SPARQL service itself to provide the functionality.
+
+approach I put together to reuse the sparql endpoints namespace to provide a nice canonical method do name an endpoint's named graph.
+
+
+### Getting started
+
 `sparql-service-descriptions.xsl` queries a SPARQL endpoint for all named graphs and returns a [SPARQL Service Description](http://www.w3.org/TR/2010/WD-sparql11-service-description-20100126/)
 
 Loading the following RDF into <http://logd.tw.rpi.edu:8890/sparql>'s named graph <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph>:
