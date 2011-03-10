@@ -6,7 +6,7 @@ However, I need to give the `sd:NamedGraph` a URI so that I can refer to it when
 
 `sparql-service-descriptions.xsl` queries a SPARQL endpoint for all named graphs and returns a [SPARQL Service Description](http://www.w3.org/TR/2010/WD-sparql11-service-description-20100126/)
 
-Loading the following RDF into <http://logd.tw.rpi.edu:8890/sparql>'s named graph <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph>:
+Loading the following RDF into <http://logd.tw.rpi.edu:8890/sparql>'s named graph <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Naming-sparql-service-description%27s-sd%3ANamedGraph> (Apologies for this endpoint not [abstracting away from implementation details](http://linkeddatabook.com/editions/1.0/#htoc38) (ports)):
 
 ```
 @prefix sd: <http://www.w3.org/ns/sparql-service-description#> .
