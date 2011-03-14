@@ -71,7 +71,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * Hibernate to map SPARQL to object-relational model.
 * RDB-RDF
 * <http://www.cambridgesemantics.com/products/anzo_for_excel>
-
+* <http://www.w3.org/2001/sw/rdb2rdf/>
 
 ### Grinder
 
