@@ -2,7 +2,8 @@
 
 ```
 [lebot@sam data-gov]$ cr-rerun-convert-sh.sh 
-usage: cr-rerun-convert-sh.sh [-n] [-con {raw,e1,e2...,cr:ALL}] [-sourceDir {source,manual}] [[cr:ALL] | datasetIdentifier [datasetIdentifier] ...]
+usage: cr-rerun-convert-sh.sh [-n] [-con {raw,e1,e2...,cr:ALL}] [-sourceDir {source,manual}] \
+       [[cr:ALL] | datasetIdentifier [datasetIdentifier] ...]
 
 Remove everything in:
  source/SSS/DDD/version/VVV/automatic/* and
