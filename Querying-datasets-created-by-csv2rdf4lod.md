@@ -170,3 +170,24 @@ WHERE {
   }
 }
 ```
+
+
+Finding datasets from their conversion parameters:
+
+```
+prefix conversion: <http://purl.org/twc/vocab/conversion/>
+
+select ?dataset
+where {
+  graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+    ?dataset conversion:conversion_process [
+    ] 
+  }
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+    ?dataset a []
+  }
+  #GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset> {
+  #  ?dataset a []
+  #}
+}
+```
