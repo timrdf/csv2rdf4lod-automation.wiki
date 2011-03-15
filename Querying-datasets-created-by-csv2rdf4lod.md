@@ -1,9 +1,9 @@
 ### Other pages showing queries
 
-* [[Querying HTTP redirect provenance to find new dataset versions]]
 * [[Namespace prefix handling]]
 * [[Dataset composition resulting from naming by source, dataset, and version]]
 * [[Aggregating subsets of converted datasets]]
+* [[Querying HTTP redirect provenance to find new dataset versions]]
 * [[Provenance]]
 
 ### What version of the converter was used?
