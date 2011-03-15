@@ -8,30 +8,33 @@
 
 ### What version of the converter was used?
 
-    PREFIX dcterms:    <http://purl.org/dc/terms/>
-    PREFIX doap:       <http://usefulinc.com/ns/doap#>
-    PREFIX pmlp:       <http://inference-web.org/2.0/pml-provenance.owl#>
-    PREFIX pmlj:       <http://inference-web.org/2.0/pml-justification.owl#>
-    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+Show a time line of which version of the converter was used, how many datasets converted with it [results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+doap%3A+++++++%3Chttp%3A%2F%2Fusefulinc.com%2Fns%2Fdoap%23%3E%0D%0APREFIX+pmlp%3A+++++++%3Chttp%3A%2F%2Finference-web.org%2F2.0%2Fpml-provenance.owl%23%3E%0D%0APREFIX+pmlj%3A+++++++%3Chttp%3A%2F%2Finference-web.org%2F2.0%2Fpml-justification.owl%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0ASELECT+distinct+max%28%3Fdate%29+as+%3Fmodified+%3Fengine+%3Frevision+count%28%3Fdataset%29+as+%3Fcount++%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E++{%0D%0A%0D%0A++++%3Fdataset+a+conversion%3AVersionedDataset%3B+%0D%0A+++++++++++++void%3AdataDump+%3FdumpFile+.%0D%0A++++optional+{+%3Fdataset+dcterms%3Amodified+%3Fdate+}%0D%0A%0D%0A++++%3Fns+pmlj%3AhasConclusion+%3FdumpFile%3B%0D%0A++++++++pmlj%3AisConsequentOf+[%0D%0A+++++++++++a+pmlj%3AInferenceStep%3B%0D%0A+++++++++++pmlj%3AhasInferenceEngine+%3Fengine%0D%0A++++++++]%0D%0A++++.%0D%0A++++optional+{+%3Fengine+doap%3Arevision++++++%3Frevision+++}%0D%0A++}%0D%0A}+group+by+%3Fengine+%3Frevision+order+by+%3Fmodified+%3Fcount%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
 
-    SELECT distinct ?dataset ?engine ?revision ?identifier
-    WHERE {
-      GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX doap:       <http://usefulinc.com/ns/doap#>
+PREFIX pmlp:       <http://inference-web.org/2.0/pml-provenance.owl#>
+PREFIX pmlj:       <http://inference-web.org/2.0/pml-justification.owl#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
 
-        ?dataset a conversion:VersionedDataset; 
-                 void:dataDump ?dumpFile .
+SELECT distinct max(?date) as ?modified ?engine ?revision count(?dataset) as ?count  
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
 
-        ?ns pmlj:hasConclusion ?dumpFile;
-            pmlj:isConsequentOf [
-               a pmlj:InferenceStep;
-               pmlj:hasInferenceEngine ?engine
-            ]
-        .
-        optional { ?engine doap:revision      ?revision   }
-        optional { ?engine dcterms:identifier ?identifier }
-      }
-    } order by ?engine
+    ?dataset a conversion:VersionedDataset; 
+             void:dataDump ?dumpFile .
+    optional { ?dataset dcterms:modified ?date }
 
+    ?ns pmlj:hasConclusion ?dumpFile;
+        pmlj:isConsequentOf [
+           a pmlj:InferenceStep;
+           pmlj:hasInferenceEngine ?engine
+        ]
+    .
+    optional { ?engine doap:revision      ?revision   }
+  }
+} group by ?engine ?revision order by ?modified ?count
+```
 
 ### Drafts
 
