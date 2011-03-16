@@ -191,3 +191,49 @@ where {
   #}
 }
 ```
+
+### Datasets that have been converted, but do not have the "minimal metadata"
+
+Modifying [LOGD's dataset listing query](http://logd.tw.rpi.edu/query/logd-data-list-unversioned-dataset3.sparql) with negation (er.. OPTIONAL{}+!BOUND()..) shows datasets that have been converted but do not have metadata ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+foaf%3A+++++++%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%2F%3E%0D%0APREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0APREFIX+catalog%3A++++%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Ftwc-rpi-edu%2Fdataset%2Fdataset-catalog%2Fvocab%2Fenhancement%2F1%2F%3E%0D%0APREFIX+ds92%3A+++++++%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F92%2Fvocab%2Fenhancement%2F1%2F%3E%0D%0ASELECT+DISTINCT+%3Fdataset+%3FDataset_Identifier+%3FPage+%3FTitle+%3FAgency+%3FDescription+%3Fhomepage+SUM%28%3Ftriples%29+as+%3FNumber_of_Triples%0D%0AWHERE+{%0D%0A%09GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E+{%0D%0A%09%09%3Fdataset%0D%0A%09%09%09a+conversion%3ADataset%3B%0D%0A%09%09%09foaf%3AisPrimaryTopicOf+%3FPage+%3B%0D%0A%09%09%09dcterms%3Aidentifier+%3FDataset_Identifier+%3B%0D%0A%09%09%09void%3Asubset+%3Fversion+.%0D%0A%09%09%3Fversion+a+conversion%3AVersionedDataset+.%0D%0A%09%09%3Fversion+void%3Asubset+%3Flayer+.%0D%0A%09%09{%0D%0A%09%09%09%3Flayer+conversion%3Anum_triples+%3Ftriples+.%0D%0A%09%09%09%3Flayer+void%3AdataDump+%3Fdump_file.%0D%0A%09%09}+UNION+{%0D%0A%09%09%09%3Flayer+void%3Asubset+%3Fdescriminator+.%0D%0A%09%09%09%3Fdescriminator+conversion%3Anum_triples+%3Ftriples+.%0D%0A%09%09%09%3Flayer+void%3AdataDump+%3Fdump_file.%0D%0A%09%09}%0D%0A%09}%0D%0A%0D%0A%09OPTIONAL+{+%0D%0A%0D%0A++++++++GRAPH+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FMetaDataset%3E+{%0D%0A%09%09%3Fdataset+dcterms%3Atitle+%3FTitle+.%0D%0A%09%09%3Fdataset+dcterms%3Adescription+%3FDescription.%0D%0A%09%09%3Fdataset+catalog%3Asource_agency+[+rdfs%3Alabel+%3FAgency+]%0D%0A%09%09OPTIONAL+{%0D%0A%09%09%09%3Fdataset+foaf%3Ahomepage+%3Fhomepage+.%0D%0A%09%09}%0D%0A%09}+%0D%0A+++++++}%0D%0A+++++++FILTER%28!BOUND%28%3FTitle%29%29%0D%0A}%0D%0AORDER+BY+%3FDataset_Identifier%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+PREFIX foaf:       <http://xmlns.com/foaf/0.1/>
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+PREFIX catalog:    <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/dataset-catalog/vocab/enhancement/1/>
+PREFIX ds92:       <http://logd.tw.rpi.edu/source/data-gov/dataset/92/vocab/enhancement/1/>
+SELECT DISTINCT ?dataset ?Dataset_Identifier ?Page ?Title ?Agency ?Description ?homepage SUM(?triples) as ?Number_of_Triples
+WHERE {
+	GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+		?dataset
+			a conversion:Dataset;
+			foaf:isPrimaryTopicOf ?Page ;
+			dcterms:identifier ?Dataset_Identifier ;
+			void:subset ?version .
+		?version a conversion:VersionedDataset .
+		?version void:subset ?layer .
+		{
+			?layer conversion:num_triples ?triples .
+			?layer void:dataDump ?dump_file.
+		} UNION {
+			?layer void:subset ?descriminator .
+			?descriminator conversion:num_triples ?triples .
+			?layer void:dataDump ?dump_file.
+		}
+	}
+
+	OPTIONAL { 
+
+        GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset> {
+		?dataset dcterms:title ?Title .
+		?dataset dcterms:description ?Description.
+		?dataset catalog:source_agency [ rdfs:label ?Agency ]
+		OPTIONAL {
+			?dataset foaf:homepage ?homepage .
+		}
+	} 
+       }
+       FILTER(!BOUND(?Title))
+}
+ORDER BY ?Dataset_Identifier
+```
