@@ -39,4 +39,4 @@ This only occurs in enhanced conversions; not raw.
 
 ### "But where's the RDF/XML?"
 
-The converter only outputs Turtle. Any standard tool (jena, rapper) can be used on your system to decimate the readability of Turtle. Li Ding provides a web service [lodcx](http://data-gov.tw.rpi.edu/ws/lodcx.php) that will grab a Turtle file on the web and return RDF/XML.
+The converter only outputs Turtle. Any standard tool (Jena, rapper) can be used on your system to decimate the readability of Turtle. Li Ding provides a web service [lodcx](http://data-gov.tw.rpi.edu/ws/lodcx.php) that will grab a Turtle file on the web and return RDF/XML.
