@@ -89,3 +89,30 @@ Can be done by looking at beginning of irw:redirects in pcurl.sh's provenance.
 Timestamped file hashes are used to describe instances of `pmlp:Information`
 
 By comparing the timehash of the `source/` file at justify.sh time (source -> manual) to pcurl.sh time, we can identify inconsistencies in the `source/` file.
+
+### Data "freshness"
+
+(from [Andrea Splendiani on public-semweb-lifesci@w3.org](http://www.mail-archive.com/public-semweb-lifesci@w3.org/msg06748.html))
+
+we would need an extra information: how fresh the information is.
+
+Do you know if there is any standard metadata to indicate the last refresh
+of the endpoint content ?
+Technically speaking this kind of information should be associated to data
+as provenance. In practice however, 90% of utility can be reached by  having
+some state information for each big graph in the endpoint, corresponding to
+major data sources.
+
+In practice it would be nice to have a standard dictionary so that we can
+ask to the triplestore:
+list of graphs/datasets.
+
+for each of these (or for endpoint itself if this holds information which is
+"coherent" source-wise):
+- update frequency
+- last update
+- data source (type and in case link).
+
+
+
+Matthew Gamble mentions the myriad of proposals for capturing this metadata <http://www.w3.org/wiki/DatasetDynamics>.
