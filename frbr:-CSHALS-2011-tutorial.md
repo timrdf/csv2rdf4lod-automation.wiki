@@ -1,10 +1,12 @@
-## http://bitly.com/hfQTNE
+## http://bitly.com/hfQTNE (this page)
 
 If you have questions, please email <http://tw.rpi.edu/instances/TimLebo>.
 
 ### In-depth conversion for Jim's tutorial
 
 [Jim McCusker](http://tw.rpi.edu/instances/JamesMcCusker) used csv2rdf4lod to incorporate some data for his [Semantic Healthcare and Life Sciences Tutorial](http://sparql.tw.rpi.edu/?page_id=66). This (on-the-fly!) tutorial provides some more detail on how he did it. I am piecing it together from the [[Provenance]] captured by csv2rdf4lod while Jim originally used it for his demo.
+
+Blog about our tutorials: <http://www.genomeweb.com/informatics/semantic-technologies-bear-fruit-spite-development-challenges>.
 
 ### Source files on GitHub
 
