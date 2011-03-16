@@ -202,7 +202,8 @@ PREFIX dcterms:    <http://purl.org/dc/terms/>
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
 PREFIX catalog:    <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/dataset-catalog/vocab/enhancement/1/>
 PREFIX ds92:       <http://logd.tw.rpi.edu/source/data-gov/dataset/92/vocab/enhancement/1/>
-SELECT DISTINCT ?dataset ?Dataset_Identifier ?Page ?Title ?Agency ?Description ?homepage SUM(?triples) as ?Number_of_Triples
+SELECT DISTINCT ?dataset ?Dataset_Identifier ?Page ?Title ?Agency 
+                ?Description ?homepage SUM(?triples) as ?Number_of_Triples
 WHERE {
 	GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
 		?dataset
