@@ -82,4 +82,4 @@ WHERE {
 
 ### See also
 
-* [[Using template variables to construct new values]]
+* For more descriptions on template variables (e.g. `[/sd]`), see [[Using template variables to construct new values]]
