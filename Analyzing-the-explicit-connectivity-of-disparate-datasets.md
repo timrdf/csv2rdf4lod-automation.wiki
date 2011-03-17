@@ -25,3 +25,28 @@ WHERE {
   }
 } ORDER BY ?lod_link ?dataset ?property
 ```
+
+DRAFT:
+
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX ov:         <http://open.vocab.org/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?lod_link ?dataset ?property
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+    ?dataset conversion:conversion_process [
+       conversion:enhance [
+          conversion:links_via ?lod_link;
+          ov:csvCol            ?col;
+       ];
+    ] .
+    ?property a rdf:Property; 
+              dcterms:isReferencedBy ?dataset;
+              ov:csvCol              ?col .
+  }
+  graph <http://purl.org/twc/vocab/conversion/SameAsDataset> {
+    ?a ?property ?link .
+  }
+} ORDER BY ?lod_link ?dataset ?property
+```
