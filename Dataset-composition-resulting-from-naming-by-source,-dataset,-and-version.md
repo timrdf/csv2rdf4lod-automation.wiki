@@ -20,6 +20,27 @@ In addition to these special named graphs, there are many named graphs that fall
 
 The following queries can be used at <a href="http://logd.tw.rpi.edu/sparql">http://logd.tw.rpi.edu/sparql</a> to find and describe datasets.
 
+### What Dataset Samples are loaded in the triple store?
+
+[results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0ASELECT+distinct+max%28%3Fmodified%29+as+%3Flast_modified+%0D%0A+++++++count%28%3Fsample%29+as+%3Fnum_modifications+%0D%0A+++++++%3Fsample+%0D%0AWHERE+{%0D%0A++GRAPH+%3Fsample+{%0D%0A++++%3Fsample+a+conversion%3ADatasetSample%3B+%0D%0A++++++++++++dcterms%3Amodified+%3Fmodified+.%0D%0A++}%0D%0A}%0D%0AGROUP+BY+%3Fsample+%0D%0AORDER+BY+DESC%28%3Flast_modified%29+DESC%28%3Fnum_modifications%29&service-uri=&output=html&callback=&tqx=&tp=):
+
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+SELECT distinct max(?modified) as ?last_modified 
+       count(?sample) as ?num_modifications 
+       ?sample 
+WHERE {
+  GRAPH ?sample {
+    ?sample a conversion:DatasetSample; 
+            dcterms:modified ?modified .
+  }
+}
+GROUP BY ?sample 
+ORDER BY DESC(?last_modified) DESC(?num_modifications)
+```
+
 ### How up to date are the dataset descriptions?
 
 ```
