@@ -20,8 +20,8 @@ In addition to these special named graphs, there are many named graphs that fall
 
 The following queries can be used at <a href="http://logd.tw.rpi.edu/sparql">http://logd.tw.rpi.edu/sparql</a> to find and describe datasets.
 
-How up to date are the dataset descriptions?
-==
+### How up to date are the dataset descriptions?
+
 ```
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:       <http://rdfs.org/ns/void#>
@@ -36,8 +36,8 @@ WHERE {
 }
 ```
  
-How do the datasets fit into the void:subset hierarchy?
-==
+### How do the datasets fit into the void:subset hierarchy?
+
 ```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix void:          <http://rdfs.org/ns/void#>
@@ -53,8 +53,8 @@ where {
 } order by ?dataset ?subdataset 
 ```
 
-What (unversioned) datasets are at the roots of the void:subset hierarchies?
-==
+### What (unversioned) datasets are at the roots of the void:subset hierarchies?
+
 ```
 prefix foaf:       <http://xmlns.com/foaf/0.1/>
 prefix dcterms:    <http://purl.org/dc/terms/>
@@ -80,8 +80,8 @@ WHERE {
 } ORDER BY ?dataset
 ```
 
-How many verbatim conversions are there?
-==
+### How many verbatim conversions are there?
+
 ```
 prefix foaf:       <http://xmlns.com/foaf/0.1/>
 prefix dcterms:    <http://purl.org/dc/terms/>
@@ -97,8 +97,8 @@ WHERE {
 }
 ```
 
-What datasets are part of the LOD cloud?  
-==
+### What datasets are part of the LOD cloud?  
+
 ```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -113,8 +113,8 @@ WHERE {
 }   
 ```
 
-What dataset samples are there, and which are loaded in the triple store?
-==
+### What dataset samples are there, and which are loaded in the triple store?
+
 ```
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:       <http://rdfs.org/ns/void#>
@@ -149,8 +149,8 @@ WHERE {
 ```
 
 
-What datasets are from "data-gov"?  
-==
+### What datasets are from "data-gov"?  
+
 ```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -164,8 +164,8 @@ where {
 }
 ```
 
-What Datasets are at the root of the void:subset hierarchy?  
-==
+### What Datasets are at the root of the void:subset hierarchy?  
+
 ```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -179,8 +179,8 @@ WHERE {
 }
 ```
 
-What VoID data subsets are within data-gov's dataset 1008?
-==
+### What VoID data subsets are within data-gov's dataset 1008?
+
 ```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix void:       <http://rdfs.org/ns/void#>
@@ -198,8 +198,8 @@ where {
 } order by ?dataset ?subdataset 
 ```
 
-Is data.gov's dataset 8 loaded in the sparql endpoint?
-==
+### Is data.gov's dataset 8 loaded in the sparql endpoint?
+
 ```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -221,8 +221,8 @@ WHERE {
 } 
 ```
 
-Is the raw sample loaded?
-==
+### Is the raw sample loaded?
+
 ```
 prefix ov:         <http://open.vocab.org/terms/>
 
@@ -234,8 +234,8 @@ WHERE {
 }
 ```
 
-Is the first enhancement sample loaded?
-==
+### Is the first enhancement sample loaded?
+
 ```
 prefix ov:         <http://open.vocab.org/terms/>
 
@@ -247,8 +247,8 @@ WHERE {
 }
 ```
 
-What predicates do the datasets use?
-== 
+### What predicates do the datasets use?
+
 ```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 
@@ -260,8 +260,8 @@ where {
 }
 ```
 
-Datasets with wgs:lat
-==
+### Datasets with wgs:lat
+
 ```
 prefix wgs:        <http://www.w3.org/2003/01/geo/wgs84_pos#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -276,8 +276,8 @@ where {
 ```
 
 
-3-level vs. 4-level void:subset hierarchy (cf. single vs. multiple CSVs)
-==
+### 3-level vs. 4-level void:subset hierarchy (cf. single vs. multiple CSVs)
+
 Datasets comprising only one CSV create a 3-level hierarchy, while datasets comprising more than one CSV create a 4-level hierarchy.
 Query for all unversioned datasets
 
@@ -308,8 +308,8 @@ where {
 } order by ?unversioned 
 ```
 
- Same as above:
-===
+### Same as above:
+
 
 ```
 prefix void:       <http://rdfs.org/ns/void#>
@@ -342,8 +342,8 @@ where {
 ```
 (see http://data-gov.tw.rpi.edu/wiki/URI_design_for_RDF_conversion_of_CSV-based_data#VoID_descriptions  for a diagram illustrating the different VoID hierarchies between single- and multi-CSV datasets.)  
 
-A 3-level example with explicit names
-==
+### A 3-level example with explicit names
+
 ```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -361,8 +361,8 @@ where {
 }
 ```
 
-A 4-level example with explicit names
-==
+### A 4-level example with explicit names
+
 ```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -380,8 +380,8 @@ where {
 }   
 ```
 
-All dump files and their triple counts of an (unversioned) Dataset
-==
+### All dump files and their triple counts of an (unversioned) Dataset
+
 ```
 prefix void:       <http://rdfs.org/ns/void#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -409,8 +409,9 @@ WHERE {
   }
 }
 ```
-Getting a dump file of a sample subset of a dataset
-==
+
+
+### Getting a dump file of a sample subset of a dataset
 
 ```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
@@ -429,8 +430,8 @@ where {
 } order by ?dataset ?versionedDataset ?layerDataset ?sample
 ```
  
-Getting a dump file of a sample subset of a dataset (#2)
-==
+### Getting a dump file of a sample subset of a dataset (#2)
+
 ```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix void:       <http://rdfs.org/ns/void#>
@@ -445,8 +446,9 @@ WHERE {
   }
 } ORDER BY ?sample
 ```
-Attributes on Datasets with void:dataDumps
-==
+
+### Attributes on Datasets with void:dataDumps
+
 ```
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:          <http://rdfs.org/ns/void#>
@@ -463,8 +465,8 @@ WHERE {
 }
 ```
 
-Counts of datasets with different sets of attributes
-==
+### Counts of datasets with different sets of attributes
+
 ```
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:          <http://rdfs.org/ns/void#>
@@ -490,8 +492,8 @@ WHERE {
 }
 ```
 
-Datasets (intentionally) without a version
-==
+### Datasets (intentionally) without a version
+
 ```
 prefix dcterms:    <http://purl.org/dc/terms/>
 prefix void:          <http://rdfs.org/ns/void#>
@@ -510,8 +512,8 @@ WHERE {
 
 
 
-What types are instances of void:Dataset?
-==
+### What types are instances of void:Dataset?
+
 ```
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 prefix void:          <http://rdfs.org/ns/void#>
