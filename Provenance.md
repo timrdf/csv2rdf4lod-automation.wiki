@@ -38,6 +38,27 @@ WHERE {
 }GROUP BY ?contributor ORDER BY DESC(?logs)
 ```
 
+### Named graphs that know from where they came
+
+([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+sd%3A+++++++++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fsparql-service-description%23%3E%0D%0APREFIX+sioc%3A+++++++%3Chttp%3A%2F%2Frdfs.org%2Fsioc%2Fns%23%3E%0D%0APREFIX+pmlj%3A+++++++%3Chttp%3A%2F%2Finference-web.org%2F2.0%2Fpml-justification.owl%23%3E%0D%0APREFIX+hartigprov%3A+%3Chttp%3A%2F%2Fpurl.org%2Fnet%2Fprovenance%2Fns%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Fgraph+%3Fperson%0D%0AWHERE+{%0D%0A++GRAPH+%3Fgraph+{%0D%0A++++[]+pmlj%3AhasConclusion+[+sd%3Aname+%3Fgraph+]%3B%0D%0A+++++++pmlj%3AisConsequentOf+%3Finfstep+.%0D%0A++++OPTIONAL+{+%3Finfstep+hartigprov%3AinvolvedActor+%3Fuser+++}%0D%0A++++OPTIONAL+{+%3Fuser++++sioc%3Aaccount_of++++++++++%3Fperson+}%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+PREFIX sd:         <http://www.w3.org/ns/sparql-service-description#>
+PREFIX sioc:       <http://rdfs.org/sioc/ns#>
+PREFIX pmlj:       <http://inference-web.org/2.0/pml-justification.owl#>
+PREFIX hartigprov: <http://purl.org/net/provenance/ns#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT ?graph ?person
+WHERE {
+  GRAPH ?graph {
+    [] pmlj:hasConclusion [ sd:name ?graph ];
+       pmlj:isConsequentOf ?infstep .
+    OPTIONAL { ?infstep hartigprov:involvedActor ?user   }
+    OPTIONAL { ?user    sioc:account_of          ?person }
+  }
+}
+```
+
 ### Proof Markup Language
 
 PML predicate use distribution ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Fp+count%28*%29+as+%3Fcount%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E+{%0D%0A++++[]+%3Fp+[]%0D%0A++}%0D%0A++filter%28regex%28%3Fp%2C%27^http%3A%2F%2Finference-web.org%2F2.0.*%27%29%29%0D%0A}+group+by+%3Fp+order+by+desc%28%3Fcount%29&service-uri=&output=html&callback=&tqx=&tp=)):
