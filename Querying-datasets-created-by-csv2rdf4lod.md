@@ -6,6 +6,7 @@
 * [[Provenance]]
     * [[Querying HTTP redirect provenance to find new dataset versions]]
     * [[Named graphs that know where they came from]]
+    * [[Wake of conversion: a temporal profile]]
 * [[Analyzing the explicit connectivity of disparate datasets]]
 
 ### What version of the converter was used?
