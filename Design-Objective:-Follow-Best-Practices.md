@@ -6,3 +6,4 @@
 * <http://opendatamanual.org/>  sponsored by the open knowledge foundation.
 * <http://linkeddatabook.com/editions/1.0/>
 * <http://csarven.ca/how-to-create-a-linked-data-site>
+* <http://pedantic-web.org/>
