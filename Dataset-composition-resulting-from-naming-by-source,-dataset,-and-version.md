@@ -41,6 +41,31 @@ GROUP BY ?sample
 ORDER BY DESC(?last_modified) DESC(?num_modifications)
 ```
 
+### Of the Dataset Samples that are loaded in the triplestore, which have their Sampled datasets loaded?
+
+(IOU: doesn't return anything...)
+
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX void:       <http://rdfs.org/ns/void#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+SELECT distinct max(?modified) as ?last_modified 
+       count(?sample) as ?num_modifications 
+       ?sample ?sampled
+WHERE {
+  GRAPH ?sample {
+    ?sample a conversion:DatasetSample; 
+            dcterms:modified ?modified .
+    ?sampled void:subset ?sample .
+  }
+  GRAPH ?sampled {
+    ?sampled a []
+  }
+}
+GROUP BY ?sample ?sampled
+ORDER BY DESC(?last_modified) DESC(?num_modifications)
+```
 ### How up to date are the dataset descriptions?
 
 ```
