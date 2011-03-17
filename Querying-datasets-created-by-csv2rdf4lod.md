@@ -3,8 +3,8 @@
 * [[Namespace prefix handling]]
 * [[Dataset composition resulting from naming by source, dataset, and version]]
 * [[Aggregating subsets of converted datasets]]
-* [[Querying HTTP redirect provenance to find new dataset versions]]
 * [[Provenance]]
+    * [[Querying HTTP redirect provenance to find new dataset versions]]
     * [[Named graphs that know where they came from]]
 * [[Analyzing the explicit connectivity of disparate datasets]]
 
