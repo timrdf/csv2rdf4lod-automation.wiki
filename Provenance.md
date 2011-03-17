@@ -24,6 +24,21 @@ WHERE {
 }ORDER BY DESC(?logs)
 ```
 
+Grouping the previous results by the source ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fcontributor+count%28*%29+as+%3Flogs%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E++{%0D%0A++++%3Fversion+conversion%3Anum_invocation_logs+%3Flogs%3B+%0D%0A+++++++++++++dcterms%3Acontributor++++++++++++%3Fcontributor+.%0D%0A++}%0D%0A}GROUP+BY+%3Fcontributor+ORDER+BY+DESC%28%3Flogs%29%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
+
+(note: nitrd is missing for some reason)
+
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?contributor count(*) as ?logs
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
+    ?version conversion:num_invocation_logs ?logs; 
+             dcterms:contributor            ?contributor .
+  }
+}GROUP BY ?contributor ORDER BY DESC(?logs)
+```
 
 ### Proof Markup Language
 
