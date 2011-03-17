@@ -36,6 +36,30 @@ WHERE {
 } group by ?converter ?converter_doap_revision order by desc(?modified) ?count
 ```
 
+###
+
+What datasets reference resources that are `owl:sameAs` other resources ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+ov%3A+++++++++%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Flayer+%3Fcol+%3Flabel+%3Flod_link%0D%0AWHERE+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Flayer%0D%0A+++++++conversion%3Aconversion_process+[%0D%0A++++++++++conversion%3Aenhance+[%0D%0A+++++++++++++ov%3AcsvCol+%3Fcol%3B%0D%0A+++++++++++++conversion%3Alabel+%3Flabel%3B%0D%0A+++++++++++++conversion%3Alinks_via+%3Flod_link%3B%0D%0A++++++++++]%3B%0D%0A+++++++]%0D%0A++++.%0D%0A++}%0D%0A}&service-uri=&output=html&reset-cache=on&callback=&tqx=&tp=))?
+
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX ov:         <http://open.vocab.org/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?layer ?col ?label ?lod_link
+WHERE {
+  graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+    ?layer
+       conversion:conversion_process [
+          conversion:enhance [
+             ov:csvCol ?col;
+             conversion:label ?label;
+             conversion:links_via ?lod_link;
+          ];
+       ]
+    .
+  }
+}
+```
+
 ### Drafts
 
 Is there a way to know which datasets are fully loaded in the sparql endpoint? 
