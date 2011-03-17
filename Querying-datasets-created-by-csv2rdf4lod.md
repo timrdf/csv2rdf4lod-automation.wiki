@@ -5,6 +5,7 @@
 * [[Aggregating subsets of converted datasets]]
 * [[Querying HTTP redirect provenance to find new dataset versions]]
 * [[Provenance]]
+    * [[Named graphs that know where they came from]]
 * [[Analyzing the explicit connectivity of disparate datasets]]
 
 ### What version of the converter was used?
