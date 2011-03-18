@@ -7,3 +7,7 @@ Why was the table (indentified by `conversion:subject_discriminator`) tucked bet
 * individual tables are also more of a part of the dataset than a part of the version.
 * We assume that the tables (i.e., the individual csv files) will persist across multiple versions. 
 * This design was guided by logical organization and NOT physical organization of the data.
+
+### If I have multiple CSVs, should I always keep the subject_discriminator?
+
+Keeping it or removing it affects the URIs for the entities named during conversion.
