@@ -70,11 +70,11 @@ See
 
 ```
 conversion:enhance [
-   ov:csvCol         10;
-   ov:csvHeader     "MSTREE09";
+   ov:csvCol            10;
+   ov:csvHeader         "MSTREE09";
    conversion:bundled_by :mailing_address_bundle;
-   conversion:label "MSTREE09";
-   conversion:range  todo:Literal;
+   conversion:label     "MSTREE09";
+   conversion:range     rdfs:Literal;
 ];
 ```
 
