@@ -1,4 +1,4 @@
-After installing, be sure to step through the [[Conversion process phases]].
+After installing, be sure to check out [[A quick and easy conversion]] by stepping through the [[Conversion process phases]].
 
 ### What you need
 
