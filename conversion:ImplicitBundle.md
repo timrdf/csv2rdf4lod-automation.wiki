@@ -7,10 +7,10 @@ The type created from conversion:type_name (e.g., "Person"") can be subclassed t
     @prefix conversion: <http://purl.org/twc/vocab/conversion/> .
     @prefix :           <http://logd.tw.rpi.edu/whitehouse-gov/dataset/visitor-records/params/enhancement/1/> .
   
-    <font color="#FF0000">:visitor_bundle</font>
+    :visitor_bundle
        a conversion:ImplicitBundle;
-       conversion:property_name "<font color="#FF0000">visitor</font>";
-       conversion:type_name     "<font color="#FF0000">Person</font>";
+       conversion:property_name "visitor";
+       conversion:type_name     "Person";
     .
  
     :dataset a void:Dataset;
@@ -26,21 +26,21 @@ The type created from conversion:type_name (e.g., "Person"") can be subclassed t
              ov:csvHeader     "NAMELAST";
              conversion:range  rdfs:Literal;
              conversion:label "Last name";
-             <font color="#FF0000">conversion:bundled_by :visitor_bundle;</font>
+             conversion:bundled_by :visitor_bundle;
           ];
           conversion:enhance [
              ov:csvCol         2;
              ov:csvHeader     "NAMEFIRST";
              conversion:range  rdfs:Literal;
              conversion:label "First name";
-             <font color="#FF0000">conversion:bundled_by :visitor_bundle;</font>
+             conversion:bundled_by :visitor_bundle;
           ];
           conversion:enhance [
              ov:csvCol         3;
              ov:csvHeader     "NAMEMID";
              conversion:range  rdfs:Literal;
              conversion:label "Middle name";
-             <font color="#FF0000">conversion:bundled_by :visitor_bundle;</font>
+             conversion:bundled_by :visitor_bundle;
           ];
        ];
     .
@@ -59,11 +59,11 @@ with input:
  
 __becomes__
  
-    visitor-records:<font color="#0000FF">thing_1</font>
-       e1:<font color="#FF0000">visitor</font> visitor-records:<font color="#FF0000">implicit_visitor_1</font>;
+    visitor-records:thing_1
+       e1:visitor visitor-records:implicit_visitor_1;
     .
-    visitor-records:<font color="#FF0000">implicit_visitor_1</font> 
-       rdf:type        vocab:<font color="#FF0000">Person</font>;
+    visitor-records:implicit_visitor_1
+       rdf:type        vocab:Person;
        e1:last_name   "AABY";
        e1:first_name  "DONETT";
        e1:middle_name "L"
