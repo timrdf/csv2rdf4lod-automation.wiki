@@ -22,3 +22,18 @@ WHERE {
 	FILTER(!BOUND(?o))
 }
 ```
+
+
+([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+rdf%3A++++++++%3Chttp%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%3E%0D%0APREFIX+rdfs%3A+++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fs%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E+{%0D%0A++++{+%3Fs+a+rdf%3AProperty+}+union+{+%3Fs+a+rdfs%3AClass+}%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+PREFIX rdf:        <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?s
+WHERE {
+  GRAPH <http://purl.org/twc/vocab/conversion/> {
+    { ?s a rdf:Property } union { ?s a rdfs:Class }
+  }
+}
+```
