@@ -68,14 +68,25 @@ Other datasets that benefit from this enhancement include [[Dataset 1492]].
 
 See 
 
+```
+      conversion:enhance [
+         ov:csvCol         10;
+         ov:csvHeader     "MSTREE09";
 	conversion:bundled_by :mailing_address_bundle;
+         conversion:label "MSTREE09";
+         conversion:range  todo:Literal;
+      ];
+```
+
 and
 
+```
     :mailing_address_bundle
        a conversion:ImplicitBundle;
        conversion:property_name "mailing_address";
        conversion:type_name     "Address";
     .
+```
 
 at
 
