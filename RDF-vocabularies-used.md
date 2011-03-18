@@ -13,7 +13,7 @@
 * __prefix:__ `void`
 * __namespace:__
 * __diagram:__ Not needed; their web page is awesome enough.
-* __we use:__ `void:Dataset`, `void:subset`, `void:dataDump`, `void:vocabulary`
+* __we use:__ `void:Dataset`, `void:subset`, `void:dataDump`, `void:vocabulary`, `void:exampleResource`
 * __see:__ [[Dataset composition resulting from naming by source, dataset, and version]]
 * __historical:__ <http://vocab.deri.ie/void>
 
