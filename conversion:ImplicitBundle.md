@@ -47,15 +47,17 @@ The type created from conversion:type_name (e.g., "Person"") can be subclassed t
 
 with input:
 
-    @prefix visitor-records: <http://logd.tw.rpi.edu/source/whitehouse-gov/dataset/visitor-records/version/2010-Mar-26/> .
-    @prefix raw:             <http://logd.tw.rpi.edu/source/whitehouse-gov/dataset/visitor-records/vocab/raw/> .
-    @prefix e1:              <http://logd.tw.rpi.edu/source/whitehouse-gov/dataset/visitor-records/vocab/enhancement/1/> .
+```
+@prefix visitor-records: <http://logd.tw.rpi.edu/source/whitehouse-gov/dataset/visitor-records/version/2010-Mar-26/>.
+@prefix raw:             <http://logd.tw.rpi.edu/source/whitehouse-gov/dataset/visitor-records/vocab/raw/> .
+@prefix e1:              <http://logd.tw.rpi.edu/source/whitehouse-gov/dataset/visitor-records/vocab/enhancement/1/> .
  
-    visitor-records:<font color="#0000FF">thing_1</font> 
-      raw:last_name   "AABY";
-      raw:first_name  "DONETT";
-      raw:middle_name "L";
-    .
+visitor-records:thing_1
+  raw:last_name   "AABY";
+  raw:first_name  "DONETT";
+  raw:middle_name "L";
+.
+```
  
 __becomes__
  
