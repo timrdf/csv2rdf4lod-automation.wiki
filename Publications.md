@@ -13,4 +13,5 @@ Publications and [[Presentations]]
 Dominic DiFranzo, Li Ding, John S. Erickson, Xian Li, Tim Lebo, James Michaelis, Alvaro Graves, Gregory Todd Williams, Jin Guang Zheng, Johanna Flores, Zhenning Shangguan, Gino Gervasio, Deborah L. McGuinness and Jim Hendler (2010). TWC [LOGD: A Portal for Linking Open Government Data](http://logd.tw.rpi.edu/files/swc2010_submission_16.pdf). In: Semantic Web Challenge, International Semantic Web Conference 2010
 
 ### I-SEMANTICS Triplification Challenge 2010
-* [ACM listing](http://portal.acm.org.libproxy.rpi.edu/citation.cfm?id=1839755) and [pdf](http://portal.acm.org/ft_gateway.cfm?id=1839755&type=pdf&CFID=8744054&CFTOKEN=59224333) ([our copy](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/lebo2010converting.pdf))
+
+Timothy Lebo and Gregory Todd Williams. 2010. Converting governmental datasets into linked data. In Proceedings of the 6th International Conference on Semantic Systems (I-SEMANTICS '10), Adrian Paschke, Nicola Henze, and Tassilo Pellegrini (Eds.). ACM, New York, NY, USA, , Article 38 , 3 pages. DOI=10.1145/1839707.1839755 http://doi.acm.org/10.1145/1839707.1839755 ([our copy](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/lebo2010converting.pdf))
