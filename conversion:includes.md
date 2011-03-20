@@ -1,6 +1,6 @@
 See [[conversion:Enhancement]].
 
-The most extensive use of conversion:includes was for dataset <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology>; see the enhancement parameters in it's [provenance directory](http://logd.tw.rpi.edu/source/nitrd-gov/provenance_file/federal_research_and_development_budget_for_networking_and_information_technology/version/2011-Jan-27/manual/).
+The most extensive use of conversion:includes was for [NITRD's dataset](http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology/version/2011-Jan-27); see the enhancement parameters in it's [provenance directory](http://logd.tw.rpi.edu/source/nitrd-gov/provenance_file/federal_research_and_development_budget_for_networking_and_information_technology/version/2011-Jan-27/manual/).
 
 
       conversion:enhance [
