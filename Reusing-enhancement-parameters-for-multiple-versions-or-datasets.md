@@ -11,7 +11,7 @@
 
 So, for example, if the CSV is `source/my.csv`, the enhancement parameters will be at `manual/my.csv.e1.params.ttl`. Although the enhancement parameters [are created automatically](Generating enhancement parameters), they are placed in `manual/` because they will be edited **by a human** (see [[Conversion process phase: retrieve]] for the distinction among `source/`, `manual/`, `automatic/`, and `publish/`). Subsequently, additional layers can be created by [generating](Generating enhancement parameters) and tweaking additional enhancement parameters, e.g., `manual/my.csv.e2.params.ttl`, `manual/my.csv.e3.params.ttl`, and so on.
 
-Although a "one enhancement file for each CSV" clearly establishes which parameters should be used, it becomes tedious to maintain so many when there are many CSVs that share similar structure. Thus, there are three ways to apply enhancement parameters outside of the one `manual/*.e1.params.ttl` file that is used by default.
+Although a "one enhancement file for each CSV" clearly establishes which parameters will be (and were) used, it becomes tedious to maintain so many when there are many CSVs that share similar structure. Thus, there are three ways to apply enhancement parameters outside of the one `manual/*.e1.params.ttl` file that is used by default.
 
 * Create Global enhancement parameters `../my.csv.e1.params.ttl`
 * Create Global enhancement parameters `../e1.params.ttl`
