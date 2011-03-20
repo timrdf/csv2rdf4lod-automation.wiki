@@ -1,4 +1,4 @@
-This is the landing page for [Tim Lebo]()'s 2011 talk at [Issues in Cognitive Science](http://www.cogsci.rpi.edu/pl/issues-cognitive-science).
+This is the landing page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s 2011 talk at [Issues in Cognitive Science](http://www.cogsci.rpi.edu/pl/issues-cognitive-science).
 
 ### Abstract
 
