@@ -4,6 +4,8 @@
 
 ### Introduction 
 
+(Paths are relative to the "conversion cockpit"; see [[Directory Conventions]])
+
 `csv2rdf4lod-automation` looks for the enhancement parameters within the `manual/` directory using the following convention:
 
 * To determine the local name of the enhancement parameters, append `e1.params.ttl` to the local name of the CSV.
@@ -18,8 +20,6 @@ Although a "one enhancement file for each CSV" clearly establishes which paramet
 * Pull the common enhancement parameters into a separate file and use [[conversion:includes]].
 
 ### Applying "Global" enhancement parameters
-
-(Paths are relative to the "conversion cockpit"; see [[Directory Conventions]])
 
 When attempting to convert `source/foo.csv`, `csv2rdf4lod-automation` looks for:
 
