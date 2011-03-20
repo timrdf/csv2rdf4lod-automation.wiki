@@ -13,8 +13,8 @@ So, for example, if the CSV is `source/my.csv`, the enhancement parameters will 
 
 Although a "one enhancement file for each CSV" clearly establishes which parameters will be (and were) used, it becomes tedious to maintain many enhancement files when there are many CSVs that share similar structure. Thus, there are three ways to apply enhancement parameters outside of the one `manual/*.e1.params.ttl` file that is used by default.
 
-* Create Global enhancement parameters `../my.csv.e1.params.ttl`
-* Create Global enhancement parameters `../e1.params.ttl`
+* Create file-dependent global enhancement parameters `../my.csv.e1.params.ttl`
+* Create file-independent global enhancement parameters `../e1.params.ttl`
 * Pull the common enhancement parameters into a separate file and use [[conversion:includes]].
 
 ### Applying "Global" enhancement parameters
