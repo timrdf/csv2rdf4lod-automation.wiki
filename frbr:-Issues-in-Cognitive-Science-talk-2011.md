@@ -1,3 +1,3 @@
 ### Abstract
 
-<img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-Issues-in-Cognitive-Science-talk-2011" alt="qrcode"  />
+<center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-Issues-in-Cognitive-Science-talk-2011" alt="qrcode for this web page"  /></center>
