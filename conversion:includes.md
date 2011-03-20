@@ -2,7 +2,9 @@ See [[conversion:Enhancement]] and [[Reusing enhancement parameters for multiple
 
 ### Definition
 
-If the converter uses conversion parameters `CP` with a triple `conversion:includes E`, then `CP = CP union E`.
+If the converter uses conversion parameters represented in an [RDF Model](http://www.w3.org/TR/REC-rdf-syntax/) `CP`, and `CP` contains a triple `?s conversion:includes E`, then `CP = CP union E`.
+
+In other words, if the conversion parameters use `conversion:include E`, then retrieve `E` (a web resource) and include it into the rest of the conversion parameters. Although this should work transitively/recursively, the implementation currently performs a single step (if you want it, go vote for [issue 91](https://github.com/timrdf/csv2rdf4lod-automation/issues/91)).
 
 ### Example
 
