@@ -50,3 +50,26 @@ WHERE {
   }
 } ORDER BY ?lod_link ?dataset ?property
 ```
+
+### Finding enhancement parameters that `conversion:includes` common enhancement parameters
+
+TODO: included parameters should preserve their local reference and resolve to the web-accessible HTTP URI.
+
+([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+rdfs%3A+++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0D%0APREFIX+xsd%3A++++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0D%0APREFIX+dcterms%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+ov%3A+++++++++%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0ASELECT+distinct+%3Fparams+%3Flayer%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E+{%0D%0A++++%3Flayer+conversion%3Aconversion_process+[%0D%0A++++++conversion%3Aincludes+%3Fparams%0D%0A++++]%0D%0A++}%0D%0A}order+by+%3Fparams+%3Flayer&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+PREFIX rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:        <http://www.w3.org/2001/XMLSchema#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX ov:         <http://open.vocab.org/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+SELECT distinct ?params ?layer
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+    ?layer conversion:conversion_process [
+      conversion:includes ?params
+    ]
+  }
+}order by ?params ?layer
+```
