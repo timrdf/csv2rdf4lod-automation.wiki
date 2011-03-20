@@ -31,7 +31,7 @@ if not there, it looks for
 
 if not there, it looks for:
 
-`../foo.csv.e1.params.ttl`
+`../e1.params.ttl`
 
 
 (for the actual implementation, see `$CSV2RDF4LOD_HOME/bin/convert.sh`)
