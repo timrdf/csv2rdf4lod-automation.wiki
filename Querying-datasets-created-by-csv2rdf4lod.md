@@ -265,3 +265,23 @@ WHERE {
 }
 ORDER BY ?Dataset_Identifier
 ```
+
+### Debugging: dataset pages for layers and sub-layers
+
+```
+PREFIX rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:        <http://www.w3.org/2001/XMLSchema#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX ov:         <http://open.vocab.org/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+SELECT distinct *
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/federal_research_and_development_budget_for_networking_and_information_technology/version/2011-Jan-27> {
+     ?d foaf:isPrimaryTopicOf ?p .
+     FILTER(ISURI(?d))
+     optional { ?d dcterms:contributor ?c }
+  }
+}
+order by ?d
+```
