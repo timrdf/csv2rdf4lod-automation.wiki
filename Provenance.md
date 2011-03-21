@@ -1,14 +1,9 @@
-[[Design Objective: Capturing and Exposing Provenance]] provides an overview of the entire curation workflow.
-
-Provenance and attribution should be [[Considerations for choosing an identifier for conversion:source_identifier]].
-
-[[Script: pcurl.sh]] is the essential first step for capturing provenance in a dataset aggregation, conversion, curation, and re-publishing infrastructure.
-
-[[Generating enhancement parameters]] discusses capturing information about the person curating the data, which can be used to calculate impact on subsequent uses.
-
-(todo) document provenance when executing sparql queries using cache-queries.sh
-
-[[Naming sparql service description's sd:NamedGraph]] is needed for encoding the provenance for data loaded into a named graph.
+* [[Design Objective: Capturing and Exposing Provenance]] provides an overview of the entire curation workflow.
+* Provenance and attribution should be [[Considerations for choosing an identifier for conversion:source_identifier]].
+* [[Script: pcurl.sh]] is the essential first step for capturing provenance in a dataset aggregation, conversion, curation, and re-publishing infrastructure.
+* [[Generating enhancement parameters]] discusses capturing information about the person curating the data, which can be used to calculate impact on subsequent uses.
+* (todo) document provenance when executing sparql queries using cache-queries.sh
+* [[Naming sparql service description's sd:NamedGraph]] is needed for encoding the provenance for data loaded into a named graph.
 
 ### Measure of care and attention
 
