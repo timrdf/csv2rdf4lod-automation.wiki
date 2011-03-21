@@ -22,23 +22,9 @@ conversion:interpret [
 ]
 ```
 
-### Cleaning up some values
-
-NITRD added some footnotes when mentioning some agencies. We can tidy them up. This obviously only makes sense for a small number of values.
-
-      conversion:enhance [
-         ov:csvCol         1;
-         conversion:interpret [
-            conversion:symbol "NIH 2";
-            conversion:interpretation "NIH";
-         ];
-         conversion:interpret [
-            conversion:symbol "DOE 2";
-            conversion:interpretation "DOE";
-         ];
-
-
 ### Interpret as null (global)
+
+The most popular use for this enhancement is to omit empty string values for a cell of a table. They are left there in the naive interpretation to be as faithful to the original data as possible, but they often mean nothing and clutter things up.
 
 Certain values are used to express that there is no value for a relationship. These can be ignored by setting the "interpret as null" enhancement parameter, so that the null values do not interfere with the actual values. Triples are not asserted for values that should be interpreted as null. The null value can be interpreted for all columns or for a specific column.
 
@@ -109,6 +95,23 @@ Although this output might look like a bug with [[conversion:symbol]] and [[conv
 
 
 $`CSV2RDF4LOD_HOME/bin/util/symbol-interpretation.awk`
+
+### Cleaning up some values
+
+A not-so elegant use of this enhancement is to tweak a handful of values into other values.
+
+For example, NITRD added some footnotes when mentioning some agencies. We can tidy them up. This obviously only makes sense for a small number of values, and begs for a more generic value-tweaking mechanism (we just haven't seen enough need for it, yet).
+
+      conversion:enhance [
+         ov:csvCol         1;
+         conversion:interpret [
+            conversion:symbol "NIH 2";
+            conversion:interpretation "NIH";
+         ];
+         conversion:interpret [
+            conversion:symbol "DOE 2";
+            conversion:interpretation "DOE";
+         ];
 
 ### Queries
 
