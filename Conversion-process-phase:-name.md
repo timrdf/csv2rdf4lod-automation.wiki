@@ -40,7 +40,7 @@ Here, `source` indicates a person, organization, or other agent providing you th
 
 #### Step 2 of 3: Establish an identifier for the dataset
 
-    The source identifier will be encoded in the conversion parameter: `conversion:dataset_identifier`
+    The dataset identifier will be encoded in the conversion parameter: `conversion:dataset_identifier`
 
 * Reuse the source organization's identifier for the dataset whenever possible.
 * If none given, construct a clear descriptive name based on the web pages' descriptions of the dataset.
@@ -51,7 +51,7 @@ For several examples, see the [list of dataset identifiers](http://logd.tw.rpi.e
 
 It is almost certain that any dataset you retrieved from another organization has been updated since that last time you grabbed it. For example, <http://www.uniprot.org/downloads> releases every four weeks. So, when you tell a colleague that your analysis results showed X, they might want to know *which* data you analyzed. The **version identifier** handles this situation.
 
-    The source identifier will be encoded in the conversion parameter: `conversion:version_identifier`
+    The version identifier will be encoded in the conversion parameter: `conversion:version_identifier`
 
 * It is highly recommended to REUSE the source organization's name for the version.
 * Next, the Last Modified date as reported by the URLs should be used
