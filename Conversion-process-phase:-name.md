@@ -11,7 +11,7 @@ Consistent naming conventions makes working with our data easier.
 For all identifiers, we highly recommend that you:
 
 * Use lower case
-* Replace spaces with underscores
+* Replace spaces and underscores with dashes
 * Avoid acronyms; try to expand them
 
 Establishing identifiers for *source, dataset, and version* affects the naming of directories used to organize all of the aggregated data (see [[Directory Conventions]]), the [[Enhancement parameters]] given to the converter, the URI naming of the resulting RDF datasets, and the URI naming of instances within the RDF datasets. Therefore, **thought, care, and consideration** should be taken when establishing these identifiers. Keep in mind that any single URI created could end up in someone else's hands in isolation and it is incredibly useful to humans if they have a good guess as to what it is *before* dereferencing it and starting to crawl it as linked data.
