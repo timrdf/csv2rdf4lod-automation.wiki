@@ -1,8 +1,8 @@
 See [[conversion:Enhancement]].
 
-### Decipher codes
+### Deciphering codes
 
-todo: P, S, H -> president, senate, house example.
+TODO: Some dataset uses "P", "S", and "H" to stand for "President", "Senate", and "House".
 
 ### Cleaning up some values
 
@@ -91,3 +91,24 @@ Although this output might look like a bug with [[conversion:symbol]] and [[conv
 
 
 $`CSV2RDF4LOD_HOME/bin/util/symbol-interpretation.awk`
+
+### Queries
+
+([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+*%0D%0AWHERE+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Flayer%0D%0A+++++++conversion%3Aconversion_process+[%0D%0A++++++++++conversion%3Ainterpret+[%0D%0A++++++++++++conversion%3Asymbol+++++++++%3Fsymbol%3B%0D%0A++++++++++++conversion%3Ainterpretation+%3Finterp%0D%0A++++++++++]%3B%0D%0A+++++++]%0D%0A++++.%0D%0A++}%0D%0A}%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct *
+WHERE {
+  graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+    ?layer
+       conversion:conversion_process [
+          conversion:interpret [
+            conversion:symbol         ?symbol;
+            conversion:interpretation ?interp
+          ];
+       ]
+    .
+  }
+}
+```
