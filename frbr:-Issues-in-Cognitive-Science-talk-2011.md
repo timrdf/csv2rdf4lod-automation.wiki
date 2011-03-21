@@ -6,6 +6,11 @@ Title: A Methodological Approach to Incorporating Data-On-The-Web: Sociological 
 
 For those wishing to construct an effective visualization, an understanding of human cognition is essential. This understanding must be even more comprehensive -- and detailed -- when striving to develop an automated system to produce visualizations of a disparate body of data, for a diverse set of audiences viewing the resulting visual messages with a variety of goals within a variety of contexts. After a brief review of the ongoing objectives for such a system and why it should be based on the Resource Description Framework and Linked Data principles, I will present the data aggregation and incorporation methodology developed over the past year to address practical concerns for a wealth of real-life data. The remainder of the talk will reflect upon the sociological and psychological cognitive factors of the challenges we faced, the solutions we established, and the remaining concerns we have yet to address. http://bitly.com/lebo-cogsci-issues-2011 will be used to share additional resources for this talk.
 
+### Questions at the talk
+
 ### Misc.
+
+The homepage for the tool implementing the methodology discussed in this talk is <https://github.com/timrdf/csv2rdf4lod-automation/wiki>.
+
 
 <center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-Issues-in-Cognitive-Science-talk-2011" alt="qrcode for this web page"  /><p><a href="http://en.wikipedia.org/wiki/QR_code">QR Code</a> for this web page</center>
