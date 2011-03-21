@@ -45,6 +45,8 @@ Here, `source` indicates a person, organization, or other agent providing you th
 * Reuse the source organization's identifier for the dataset whenever possible.
 * If none given, construct a clear descriptive name based on the web pages' descriptions of the dataset.
 
+For several examples, see the [list of source identifiers](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fid%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E++{%0D%0A++++[]+conversion%3Adataset_identifier+%3Fid%0D%0A++}%0D%0A}+order+by+desc%28%3Fid%29%0D%0A&service-uri=&output=html&callback=&tqx=&tp=) that LOGD has used. Note that most of the identifiers at the bottom are reused from data.gov's numeric convention.
+
 #### Step 3 of 3: Establish an identifier for the version
 
 e.g. <http://www.uniprot.org/downloads> releases every four weeks.
