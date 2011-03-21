@@ -2,7 +2,7 @@ See [[conversion:Enhancement]].
 
 ### Deciphering codes
 
-TODO: Some dataset uses "P", "S", and "H" to stand for "President", "Senate", and "House".
+Some dataset uses "P", "S", and "H" to stand for "President", "Senate", and "House". (TODO: find the dataset again)
 
 ```
 conversion:interpret [
