@@ -1,6 +1,7 @@
 This is the landing page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s 2011 talk at RPI's [Issues in Cognitive Science](http://www.cogsci.rpi.edu/pl/issues-cognitive-science) series.
 
-Title: A Methodological Approach to Incorporating Data-On-The-Web: Sociological and Psychological Considerations
+* Title: A Methodological Approach to Incorporating Data-On-The-Web: Sociological and Psychological Considerations
+* Date: 23 March, 2011
 
 ### Abstract
 
