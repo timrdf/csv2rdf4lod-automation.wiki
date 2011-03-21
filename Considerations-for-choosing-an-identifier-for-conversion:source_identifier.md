@@ -1,3 +1,7 @@
+[[Conversion process phase: name]] provides suggestions and best practices for how to choose identifiers for a datasets's source, identifier, and version.
+
+This page is a stub for less straightforward situations where the "source" is not clear.
+
 ### SEC
 
 The agency is U.S. Securities & Exchange Commission, and the non-gov site I showed is http://viewerprototype1.com/viewer . It's for SEC's testing purpose, and it links to SEC's official site where you can download reporting data in XBRL format. 
