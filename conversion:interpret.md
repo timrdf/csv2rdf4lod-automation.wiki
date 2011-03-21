@@ -18,7 +18,7 @@ conversion:interpret [
 conversion:interpret [
   ov:csvCol 1;
   conversion:symbol         "P";
-  conversion:interpretation <http://dbpedia.org/resource/Potus>;
+  conversion:interpretation <http://en.wikipedia.org/wiki/President_of_the_United_States>;
 ]
 ```
 
