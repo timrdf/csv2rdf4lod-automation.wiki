@@ -23,3 +23,23 @@ The one special case is to apply a `conversion:predicate`/[[conversion:object]] 
     ];
 
 see [[Enhancement pattern: adding units to measurements]] for an example. 
+
+### Querying for examples
+
+still draft:
+
+```
+PREFIX ov: <http://open.vocab.org/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?p ?o ?col
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
+     []
+       conversion:enhance [
+          conversion:predicate ?p;
+          conversion:object    ?o;
+       ]
+
+  }
+} order by ?p ?o ?col
+```
