@@ -19,4 +19,15 @@ Turning logging on is parameterized by the [[CSV2RDF4LOD_CONVERT_DEBUG_LEVEL]] e
     javaprops="-Djava.util.logging.config.file=$CSV2RDF4LOD_HOME/bin/logging/finest.properties"
     #javaprops=""
 
+So,
+
+```
+$ export CSV2RDF4LOD_CONVERT_DEBUG_LEVEL=finer
+```
+
+other valid values include `fine`, `finer`, and `finest`.
+
 `CSV2RDF4LOD_HOME/bin/logging/` contains `fine`, `finer`, and `finest.properties`.
+
+(If you REALLY wanna get your hands dirty, add `your.properties` in `CSV2RDF4LOD_HOME/bin/logging/` and set your DEBUG_LEVEL to `your`.)
+
