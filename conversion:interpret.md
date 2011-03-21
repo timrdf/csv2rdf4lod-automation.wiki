@@ -6,18 +6,18 @@ TODO: Some dataset uses "P", "S", and "H" to stand for "President", "Senate", an
 
 ```
 conversion:interpret [
-  ov:csvCol         1;
-  conversion:symbol "S";
+  ov:csvCol 1;
+  conversion:symbol         "S";
   conversion:interpretation <http://dbpedia.org/resource/United_States_Senate>;
 ]
 conversion:interpret [
-  ov:csvCol         1;
-  conversion:symbol "H";
+  ov:csvCol 1;
+  conversion:symbol         "H";
   conversion:interpretation <http://dbpedia.org/resource/United_States_House_of_Representatives>;
 ]
 conversion:interpret [
-  ov:csvCol         1;
-  conversion:symbol "P";
+  ov:csvCol 1;
+  conversion:symbol         "P";
   conversion:interpretation <http://dbpedia.org/resource/Potus>;
 ]
 ```
