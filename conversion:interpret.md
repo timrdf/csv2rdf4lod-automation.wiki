@@ -4,6 +4,24 @@ See [[conversion:Enhancement]].
 
 TODO: Some dataset uses "P", "S", and "H" to stand for "President", "Senate", and "House".
 
+```
+conversion:interpret [
+  ov:csvCol         1;
+  conversion:symbol "S";
+  conversion:interpretation <http://dbpedia.org/resource/United_States_Senate>;
+]
+conversion:interpret [
+  ov:csvCol         1;
+  conversion:symbol "H";
+  conversion:interpretation <http://dbpedia.org/resource/United_States_House_of_Representatives>;
+]
+conversion:interpret [
+  ov:csvCol         1;
+  conversion:symbol "P";
+  conversion:interpretation <http://dbpedia.org/resource/Potus>;
+]
+```
+
 ### Cleaning up some values
 
 NITRD added some footnotes when mentioning some agencies. We can tidy them up. This obviously only makes sense for a small number of values.
