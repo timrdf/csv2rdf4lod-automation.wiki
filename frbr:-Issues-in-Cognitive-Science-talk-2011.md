@@ -10,6 +10,9 @@ For those wishing to construct an effective visualization, an understanding of h
 
 ### Questions at the talk
 
+* [] :in :HLIL - What happens if there become inconsistencies from multiple interpretations?
+* J.R. - It appears that the value of f and G comes from repeated use of G; is there benefit if it is only used once? A: Yes. Because the first team needs to establish K(ey) to do their job. Fortunately, our experiences with using the f and G methodology is that it leads us to ask better questions more quickly -- so we can get through the "archeological stage" faster.
+
 ### Misc.
 
 * This presentation continues [last year's talk](http://www.cogsci.rpi.edu/pl/issues-cognitive-science-archive/aaron-fathtime-leboxian-li-rpi-grad-student-presentations?category=2010&item=Spring) (@ 36:30)
