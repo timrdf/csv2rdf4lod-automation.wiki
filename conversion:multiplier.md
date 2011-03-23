@@ -26,3 +26,21 @@ Would result in:
            ov:csvRow         1;
     .
  }
+
+### Queries
+
+[results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fdataset+%3Fmult%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E++{%0D%0A++++%3Fdataset+conversion%3Aconversion_process+[%0D%0A+++++++conversion%3Aenhance+[%0D%0A++++++++++conversion%3Amultiplier+%3Fmult%0D%0A+++++++]%0D%0A++++]%0D%0A++}%0D%0A}order+by+desc%28%3Fmult%29&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?dataset ?mult
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
+    ?dataset conversion:conversion_process [
+       conversion:enhance [
+          conversion:multiplier ?mult
+       ]
+    ]
+  }
+}order by desc(?mult)
+```
