@@ -1,6 +1,6 @@
 [[Publications]] and Presentations
 
-* [blah](frbr: Issues in Cognitive Science talk 2011)
+* [blah](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:-Issues-in-Cognitive-Science-talk-2011)
 
 ### Tutorial at Conference on Semantics in Healthcare and Life Sciences 2011
 
