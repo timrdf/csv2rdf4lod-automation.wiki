@@ -15,7 +15,7 @@ For those wishing to construct an effective visualization, an understanding of h
 
 ### Misc.
 
-* This presentation continues [last year's talk](http://www.cogsci.rpi.edu/pl/issues-cognitive-science-archive/aaron-fathtime-leboxian-li-rpi-grad-student-presentations?category=2010&item=Spring) (@ 36:30)
+* This presentation continues last year's talk ([streaming video](http://www.cogsci.rpi.edu/pl/issues-cognitive-science-archive/aaron-fathtime-leboxian-li-rpi-grad-student-presentations?category=2010&item=Spring) (@ 36:30), [12 MB pdf slides](http://tw.rpi.edu/wiki.tw/images/a/a9/Lebo-issues-2010-v2.pptx.pdf))
 * The homepage for the tool implementing the methodology discussed in this talk is <https://github.com/timrdf/csv2rdf4lod-automation/wiki>.
 * A *somewhat* complete list of publications relating to this work is at [[Publications]].
 
