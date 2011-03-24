@@ -1,5 +1,7 @@
 [[Publications]] and Presentations
 
+* [blah](frbr: Issues in Cognitive Science talk 2011)
+
 ### Tutorial at Conference on Semantics in Healthcare and Life Sciences 2011
 
 * [[frbr: CSHALS 2011 tutorial]]
