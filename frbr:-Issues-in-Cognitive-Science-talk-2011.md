@@ -5,6 +5,8 @@ This is the landing page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s 2
 * Slides: [7 MB pdf](http://tw.rpi.edu/wiki.tw/images/3/38/Lebo-issues-2011.ppt.pdf)
 * [Department's Talk Series page](http://www.cogsci.rpi.edu/pl/issues-cognitive-science-archive/ryan-hopetim-lebo-graduate-students?category=2011&item=Spring) (video archive to arrive soon?)
 
+<img src="http://tw.rpi.edu/wiki.tw/images/1/11/Tim-via-joanne-cropped-sm.png" alt="Tim Lebo giving talk at Issues in Cognitive Science at RPI in 2011"/>
+
 ### Abstract
 
 For those wishing to construct an effective visualization, an understanding of human cognition is essential. This understanding must be even more comprehensive -- and detailed -- when striving to develop an automated system to produce visualizations of a disparate body of data, for a diverse set of audiences viewing the resulting visual messages with a variety of goals within a variety of contexts. After a brief review of the ongoing objectives for such a system and why it should be based on the Resource Description Framework and Linked Data principles, I will present the data aggregation and incorporation methodology developed over the past year to address practical concerns for a wealth of real-life data. The remainder of the talk will reflect upon the sociological and psychological cognitive factors of the challenges we faced, the solutions we established, and the remaining concerns we have yet to address. <http://bitly.com/lebo-cogsci-issues-2011> will be used to share additional resources for this talk.
