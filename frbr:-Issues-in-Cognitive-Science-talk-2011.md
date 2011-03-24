@@ -5,7 +5,7 @@ This is the landing page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s 2
 * Slides: [7 MB pdf](http://tw.rpi.edu/wiki.tw/images/3/38/Lebo-issues-2011.ppt.pdf)
 * [Department's Talk Series page](http://www.cogsci.rpi.edu/pl/issues-cognitive-science-archive/ryan-hopetim-lebo-graduate-students?category=2011&item=Spring) (video archive to arrive soon?)
 
-<img src="http://tw.rpi.edu/wiki.tw/images/1/11/Tim-via-joanne-cropped-sm.png" alt="Tim Lebo giving talk at Issues in Cognitive Science at RPI in 2011"/>
+<center.<img src="http://tw.rpi.edu/wiki.tw/images/1/11/Tim-via-joanne-cropped-sm.png" alt="Tim Lebo giving talk at Issues in Cognitive Science at RPI in 2011"/></center>
 
 ### Abstract
 
