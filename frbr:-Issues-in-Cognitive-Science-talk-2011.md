@@ -3,6 +3,7 @@ This is the landing page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s 2
 * Title: A Methodological Approach to Incorporating Data-On-The-Web: Sociological and Psychological Considerations
 * Date: 23 March, 2011
 * Slides: [7 MB pdf](http://tw.rpi.edu/wiki.tw/images/3/38/Lebo-issues-2011.ppt.pdf)
+* [Department's Talk Series page](http://www.cogsci.rpi.edu/pl/issues-cognitive-science-archive/ryan-hopetim-lebo-graduate-students?category=2011&item=Spring) (video archive to arrive soon?)
 
 ### Abstract
 
