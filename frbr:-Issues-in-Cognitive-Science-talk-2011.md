@@ -13,7 +13,7 @@ For those wishing to construct an effective visualization, an understanding of h
 Both questions came from students in Nick Cassimatis' [Human-Level Intelligence Laboratory](http://www.cassimatis.com/hlil.html).
 
 * Richard Caneba - What happens if there become inconsistencies from multiple interpretations?
-* J.R. Scally - It appears that the value of f and G comes from repeated use of G; is there benefit if it is only used once? A: Yes. Because the first team needs to establish K(ey) to do their job. Fortunately, our experiences with using the f and G methodology is that it leads us to ask better questions more quickly -- so we can get through the "archeological stage" faster.
+* J.R. Scally - It appears that the value of f and G comes from repeated use of G; is there benefit if it is only used once? A: Yes. Because the first team needs to establish K(ey) to do their job. From our experiences with using f and G, we have found that it leads us to good interpretations (i.e., getting through the "archeological stage") more quickly because it forces us to ask more insightful questions of the data.
 
 ### Misc.
 
