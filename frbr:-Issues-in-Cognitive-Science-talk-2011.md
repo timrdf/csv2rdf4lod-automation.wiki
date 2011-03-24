@@ -12,7 +12,7 @@ For those wishing to construct an effective visualization, an understanding of h
 
 Both questions came from students in Nick Cassimatis' [Human-Level Intelligence Laboratory](http://www.cassimatis.com/hlil.html).
 
-* Richard Caneba - Do the subsequent teams have the original data available to them? A: Yes; the original data is actually part of the context (the variable *), because the implementer of F tends to use it to guide the encoding of K(ey).
+* Richard Caneba - Do the subsequent teams have the original data available to them? A: Yes; the original data is actually part of the context (the variable *), because the implementor of F tends to use it to guide the encoding of K(ey).
 * Richard Caneba - What happens if there become inconsistencies from multiple interpretations? Would humans or systems have to identify the inconsistencies? A: Multiple interpretations are acceptable and distinguishable, so a consumer 
 * J.R. Scally - It appears that the value of f and G comes from repeated use of G; is there benefit if it is only used once? A: Yes. Because the first team needs to establish K(ey) to do their job. From our experiences with using f and G, we have found that it leads us to good interpretations (i.e., getting through the "archeological stage") more quickly because it forces us to ask more insightful questions of the data.
 
