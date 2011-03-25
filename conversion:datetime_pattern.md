@@ -2,6 +2,10 @@ See [[conversion:Enhancement]]. See also [[conversion:date_pattern]].
 
 Patterns are processed by Java's [SimpleDateFormat](http://download.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html).
 
+```
+Tue 14 Dec 2010 01:49:21 +000
+```
+
 ### Step 1: Change the conversion:range to xsd:dateTime
 
 ```
@@ -19,7 +23,7 @@ If you run the conversion without following Step 2 (below), you will see somethi
 ```
 bash-3.2$ ./convert-uk-offshore-oil-wells.sh 
 ...
-DATE FAILED: "1989-10-02" !~ 0 patterns @ :thing_2 :completion_date
+DATETIME FAILED: "Tue 14 Dec 2010 01:49:21 +000" !~ 0 patterns @ :thing_2 :completion_date
 ...
 ```
 
@@ -34,8 +38,8 @@ This tells the converter how to parse the date.
      ov:csvCol         4;
      ov:csvHeader     "Completion_Date";
      conversion:label "Completion_Date";
-     conversion:eg           "1989-10-02";
-     conversion:datetime_pattern "yyyy-mm-dd";
+     conversion:eg           "Tue 14 Dec 2010 01:49:21 +000";
+     conversion:datetime_pattern "TODO";
      conversion:comment "";
      conversion:range  xsd:dateTime;
   ];
