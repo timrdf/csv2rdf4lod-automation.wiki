@@ -6,8 +6,6 @@ Patterns are processed by Java's [SimpleDateFormat](http://download.oracle.com/j
 Tue 14 Dec 2010 01:49:21 +000
 ```
 
-<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/java-SimpleDateFormat-table.png" alt="snapshot of Java's SimpleDateFormat patterns"/>
-
 ### Step 1: Change the conversion:range to xsd:dateTime
 
 ```
@@ -46,6 +44,8 @@ This tells the converter how to parse the date.
      conversion:range  xsd:dateTime;
   ];
 ```
+
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/java-SimpleDateFormat-table.png" alt="snapshot of Java's SimpleDateFormat patterns"/>
 
 ### Queries
 
