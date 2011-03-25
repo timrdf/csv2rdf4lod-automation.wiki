@@ -2,34 +2,41 @@ See [[conversion:Enhancement]]. See also [[conversion:datetime_pattern]].
 
 conversion:date_pattern specifies how to parse a cell's literal value into a date. The pattern is specified by Java's [date patterns](http://download.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html). This only has effect when [[conversion:range]] is xsd:date.
 
-### DATE FAILED ?!
+### Step 1: Change the conversion:range to xsd:date
 
-    bash-3.2$ ./convert-uk-offshore-oil-wells.sh 
-    ...
-    DATE FAILED: "1989-10-02" !~ 0 templates @ :thing_2 :completion_date
-    ...
+```
+  conversion:enhance [
+     ov:csvCol         4;
+     ov:csvHeader     "Completion_Date";
+     conversion:label "Completion_Date";
+     conversion:comment "";
+     conversion:range  xsd:date;
+  ];
+```
 
-Change the parameters from:
 
-      conversion:enhance [
-         ov:csvCol         4;
-         ov:csvHeader     "Completion_Date";
-         conversion:label "Completion_Date";
-         conversion:comment "";
-         conversion:range  xsd:date;
-      ];
+```
+bash-3.2$ ./convert-uk-offshore-oil-wells.sh 
+...
+DATE FAILED: "1989-10-02" !~ 0 templates @ :thing_2 :completion_date
+...
+```
 
-to: 
+### Step 2: Add the conversion:date_pattern
 
-      conversion:enhance [
-         ov:csvCol         4;
-         ov:csvHeader     "Completion_Date";
-         conversion:label "Completion_Date";
-         conversion:eg           "1989-10-02";
-         conversion:date_pattern "yyyy-mm-dd";
-         conversion:comment "";
-         conversion:range  xsd:date;
-      ];
+This tells the converter how to parse the date.
+
+```
+  conversion:enhance [
+     ov:csvCol         4;
+     ov:csvHeader     "Completion_Date";
+     conversion:label "Completion_Date";
+     conversion:eg           "1989-10-02";
+     conversion:date_pattern "yyyy-mm-dd";
+     conversion:comment "";
+     conversion:range  xsd:date;
+  ];
+```
 
 ### What patterns have been used in the wild?
 
