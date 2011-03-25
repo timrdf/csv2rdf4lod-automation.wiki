@@ -14,13 +14,15 @@ conversion:date_pattern specifies how to parse a cell's literal value into a dat
   ];
 ```
 
+If you run the conversion without following Step 2 (below), you will see something like this in the stderr log:
 
 ```
 bash-3.2$ ./convert-uk-offshore-oil-wells.sh 
 ...
-DATE FAILED: "1989-10-02" !~ 0 templates @ :thing_2 :completion_date
+DATE FAILED: "1989-10-02" !~ 0 patterns @ :thing_2 :completion_date
 ...
 ```
+This is telling you that the string did not match any of the zero patterns provided. So let's add some patterns!
 
 ### Step 2: Add the conversion:date_pattern
 
