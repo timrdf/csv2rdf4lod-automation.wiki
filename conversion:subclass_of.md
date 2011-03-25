@@ -105,22 +105,26 @@ Other datasets that benefit from this enhancement include [[Dataset 1530]] (Requ
 
 ### Queries
 
-([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=prefix+geonames%3A+++%3Chttp%3A%2F%2Fwww.geonames.org%2Fontology%23%3E%0D%0Aprefix+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0Aselect+distinct+%3Flocal+%3Fsuper%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Fdataset+conversion%3Aconversion_process+[%0D%0A++++++conversion%3Aenhancement_identifier+%3Fe%3B%0D%0A++++++conversion%3Aenhance+[+%0D%0A++++++++conversion%3Aclass_name++%3Flocal%3B%0D%0A++++++++conversion%3Asubclass_of+%3Fsuper%0D%0A++++++]%0D%0A++++]+%0D%0A++}%0D%0A}%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
+([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=prefix+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0Aselect+distinct+%3Fsource+%3Fdataset+%3Fversion+%3Flocal+%3Fsuper%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Flayer%0D%0A++++++conversion%3Asource_identifier++%3Fsource%3B%0D%0A++++++conversion%3Adataset_identifier+%3Fdataset%3B%0D%0A++++++conversion%3Aconversion_process+[%0D%0A++++++++conversion%3Aenhancement_identifier+%3Fe%3B%0D%0A++++++++conversion%3Aenhance+[+%0D%0A++++++++++conversion%3Aclass_name++%3Flocal%3B%0D%0A++++++++++conversion%3Asubclass_of+%3Fsuper%0D%0A++++++++]%0D%0A++++++]+%0D%0A++++optional+{%3Flayer+conversion%3Adataset_version++++%3Fversion}%0D%0A++++optional+{%3Flayer+conversion%3Aversion_identifier+%3Fversion}%0D%0A++}%0D%0A}+order+by+%3Fsuper+%3Flocal+%3Fsource+%3Fdataset+%3Fversion%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
 
 ```
-prefix geonames:   <http://www.geonames.org/ontology#>
 prefix conversion: <http://purl.org/twc/vocab/conversion/>
 
-select distinct ?local ?super
+select distinct ?source ?dataset ?version ?local ?super
 where {
   graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
-    ?dataset conversion:conversion_process [
-      conversion:enhancement_identifier ?e;
-      conversion:enhance [ 
-        conversion:class_name  ?local;
-        conversion:subclass_of ?super
-      ]
-    ] 
+    ?layer
+      conversion:source_identifier  ?source;
+      conversion:dataset_identifier ?dataset;
+      conversion:conversion_process [
+        conversion:enhancement_identifier ?e;
+        conversion:enhance [ 
+          conversion:class_name  ?local;
+          conversion:subclass_of ?super
+        ]
+      ] 
+    optional {?layer conversion:dataset_version    ?version}
+    optional {?layer conversion:version_identifier ?version}
   }
-}
+} order by ?super ?local ?source ?dataset ?version
 ```
