@@ -38,8 +38,8 @@ This tells the converter how to parse the date.
      ov:csvCol         4;
      ov:csvHeader     "Completion_Date";
      conversion:label "Completion_Date";
-     conversion:eg           "Tue 14 Dec 2010 01:49:21 +000";
-     conversion:datetime_pattern "TODO";
+     conversion:eg           "Tue 14 Dec 2010 01:49:21 +0000";
+     conversion:datetime_pattern "EEE dd MMM yyyy HH:mm:ss Z";
      conversion:comment "";
      conversion:range  xsd:dateTime;
   ];
