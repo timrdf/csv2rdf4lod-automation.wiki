@@ -49,6 +49,9 @@ The namespace for the [[Conversion vocabulary]] is <http://purl.org/twc/vocab/co
 
 ---
 
+* [[conversion:class_name]] - 
+* [[conversion:subclass_of]] - 
+
 ### Notes
 
 [[conversion:includes]] should be placed in the position corresponding to the types of enhancements it is including. For example, if it is including [[conversion:symbol]]/[[conversion:interpretation]] pairs, place it at the position that [[conversion:interpret]] would go.
