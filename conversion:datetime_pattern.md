@@ -3,7 +3,7 @@ See [[conversion:Enhancement]]. See also [[conversion:date_pattern]].
 Patterns are processed by Java's [SimpleDateFormat](http://download.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html).
 
 ```
-Tue 14 Dec 2010 01:49:21 +000
+Tue 14 Dec 2010 01:49:21 +0000
 ```
 
 ### Step 1: Change the conversion:range to xsd:dateTime
@@ -23,7 +23,7 @@ If you run the conversion without following Step 2 (below), you will see somethi
 ```
 bash-3.2$ ./convert-uk-offshore-oil-wells.sh 
 ...
-DATETIME FAILED: "Tue 14 Dec 2010 01:49:21 +000" !~ 0 patterns @ :thing_2 :completion_date
+DATETIME FAILED: "Tue 14 Dec 2010 01:49:21 +0000" !~ 0 patterns @ :thing_2 :completion_date
 ...
 ```
 
