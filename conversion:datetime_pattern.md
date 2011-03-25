@@ -45,6 +45,8 @@ This tells the converter how to parse the date.
   ];
 ```
 
+Patterns should be specified using Java's SimpleDateFormat, whose table of variables is reproduced here:
+
 <a href="http://download.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/java-SimpleDateFormat-table.png" alt="snapshot of Java's SimpleDateFormat patterns"/></a>
 
 ### Queries
