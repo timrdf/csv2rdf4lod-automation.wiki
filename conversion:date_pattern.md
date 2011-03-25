@@ -22,6 +22,7 @@ bash-3.2$ ./convert-uk-offshore-oil-wells.sh
 DATE FAILED: "1989-10-02" !~ 0 patterns @ :thing_2 :completion_date
 ...
 ```
+
 This is telling you that the string did not match any of the zero patterns provided. So let's add some patterns!
 
 ### Step 2: Add the conversion:date_pattern
