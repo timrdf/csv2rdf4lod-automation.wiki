@@ -2,6 +2,45 @@ See [[conversion:Enhancement]]. See also [[conversion:date_pattern]].
 
 Patterns are processed by Java's [SimpleDateFormat](http://download.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html).
 
+### Step 1: Change the conversion:range to xsd:dateTime
+
+```
+  conversion:enhance [
+     ov:csvCol         4;
+     ov:csvHeader     "Completion_Date";
+     conversion:label "Completion_Date";
+     conversion:comment "";
+     conversion:range  xsd:dateTime;
+  ];
+```
+
+If you run the conversion without following Step 2 (below), you will see something like this in the stderr log:
+
+```
+bash-3.2$ ./convert-uk-offshore-oil-wells.sh 
+...
+DATE FAILED: "1989-10-02" !~ 0 patterns @ :thing_2 :completion_date
+...
+```
+
+This is telling you that the string did not match any of the zero patterns provided. So let's add some patterns!
+
+### Step 2: Add the conversion:datetime_pattern
+
+This tells the converter how to parse the date.
+
+```
+  conversion:enhance [
+     ov:csvCol         4;
+     ov:csvHeader     "Completion_Date";
+     conversion:label "Completion_Date";
+     conversion:eg           "1989-10-02";
+     conversion:datetime_pattern "yyyy-mm-dd";
+     conversion:comment "";
+     conversion:range  xsd:dateTime;
+  ];
+```
+
 ### Queries
 
 What kinds of patterns have been applied ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=prefix+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0Aselect+distinct+%3Fdatetime%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Fdataset+conversion%3Aconversion_process+[%0D%0A++++++conversion%3Aenhancement_identifier+%3Fe%3B%0D%0A++++++conversion%3Aenhance+[+%0D%0A++++++++conversion%3Adatetime_pattern+%3Fdatetime%0D%0A++++++]%0D%0A++++]+%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=))?:
