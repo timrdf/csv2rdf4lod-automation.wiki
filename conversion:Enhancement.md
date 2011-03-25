@@ -49,7 +49,7 @@ The namespace for the [[Conversion vocabulary]] is <http://purl.org/twc/vocab/co
 
 ---
 
-* [[conversion:class_name]] - cites label of a local class created by another enhancement to become an rdfs:subClassOf that cited by [subclass_of](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of).
+* [[conversion:class_name]] - cites label of a local class created by another enhancement to become rdfs:subClassOf of that cited by [subclass_of](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of).
 * [[conversion:subclass_of]] - 
 
 ### Notes
