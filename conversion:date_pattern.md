@@ -1,6 +1,6 @@
 See [[conversion:Enhancement]]. See also [[conversion:datetime_pattern]].
 
-conversion:date_pattern specifies how to parse the literal value into a date. The value uses Java's date patterns. This only has effect when [[conversion:range]] is xsd:date.
+conversion:date_pattern specifies how to parse a cell's literal value into a date. The value uses Java's date patterns. This only has effect when [[conversion:range]] is xsd:date.
 
 ### DATE FAILED ?!
 
