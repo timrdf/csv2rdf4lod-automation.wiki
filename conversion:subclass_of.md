@@ -81,8 +81,6 @@ Classes present in the internal dataset namespace are created using when using t
     conv:range_name  (via [[#Typed resource promotion parameter]])
     conv:type_name   (via [[#Implicit column bundle resource promotion parameter]])
 
-Other datasets that benefit from this enhancement include [[Dataset 1530]] (Requester->foaf:Person), and [[Dataset 1492]] (Applicant->foaf:Agent).
-
 ### Querying for datasets that use this enhancement?
 
 Datasets with enhancements that subclass their local classes to more commonly acknowledged classes
