@@ -31,7 +31,7 @@ This is telling you that the string did not match any of the zero patterns provi
 
 ### Step 2: Add the conversion:datetime_pattern
 
-This tells the converter how to parse the date.
+This tells the converter how to parse the date. It is also very helpful to include a sample value using [[conversion:eg]], so you can see an example while you determine the pattern. It is also helpful for documentation in the future.
 
 ```
   conversion:enhance [
