@@ -102,3 +102,25 @@ Other datasets that benefit from this enhancement include [[Dataset 1530]] (Requ
         ?enhancement conversion:subclass_of ?super .
       }
     }
+
+### Queries
+
+([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=prefix+geonames%3A+++%3Chttp%3A%2F%2Fwww.geonames.org%2Fontology%23%3E%0D%0Aprefix+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0Aselect+distinct+%3Flocal+%3Fsuper%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Fdataset+conversion%3Aconversion_process+[%0D%0A++++++conversion%3Aenhancement_identifier+%3Fe%3B%0D%0A++++++conversion%3Aenhance+[+%0D%0A++++++++conversion%3Aclass_name++%3Flocal%3B%0D%0A++++++++conversion%3Asubclass_of+%3Fsuper%0D%0A++++++]%0D%0A++++]+%0D%0A++}%0D%0A}%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+prefix geonames:   <http://www.geonames.org/ontology#>
+prefix conversion: <http://purl.org/twc/vocab/conversion/>
+
+select distinct ?local ?super
+where {
+  graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+    ?dataset conversion:conversion_process [
+      conversion:enhancement_identifier ?e;
+      conversion:enhance [ 
+        conversion:class_name  ?local;
+        conversion:subclass_of ?super
+      ]
+    ] 
+  }
+}
+```
