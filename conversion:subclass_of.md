@@ -1,4 +1,4 @@
-See [[Suggested ordering of predicates on a conversion:Enhancement]].
+See [[conversion:Enhancement]].
 
 ### Example
 The URIs for classes created for during conversion are "internal" to the dataset's vocabulary. This is done to avoid premature collisions with other similar terms with different meanings and representation intentions. A Subclass enhancement types instances to classes from more popular ontologies in addition to the default typing to an internal class.
