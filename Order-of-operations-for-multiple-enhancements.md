@@ -1,0 +1,5 @@
+For most enhancements, one does not need to be concerned about order of operations. This is because order does not matter, just as in RDFS and OWL.
+
+However, ordering does need to be considered in a few situations. This page describes those.
+
+* [[conversion:interpret]] is applied before [[conversion:domain_template]]
