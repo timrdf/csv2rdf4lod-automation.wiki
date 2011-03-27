@@ -51,7 +51,7 @@ But we'd like to not have to regex a tweet to find which stocks it mentions; we'
       ];
 ```
 
-becomes:
+adds the following triples to those shown above:
 
 ```
 stocks:tweet_14522987982098432
