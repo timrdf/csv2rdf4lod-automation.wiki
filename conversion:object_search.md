@@ -11,11 +11,13 @@ High Volume Stock: stock analysis website - $ABC - http://www.dojispace.com/stoc
 can become:
 
 ```
-stocks:tweet_14522987982098432 dcterms:identifier "tweet_14522987982098432" ;
-   dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/twapperkeeper-com/dataset/stocks/version/2011-Mar-26> ;
+stocks:tweet_14522987982098432 
+   dcterms:identifier "tweet_14522987982098432" ;
+   dcterms:isReferencedBy 
+   <http://logd.tw.rpi.edu/source/twapperkeeper-com/dataset/stocks/version/2011-Mar-26> ;
    a stocks_vocab:Tweet , sioctypes:MicroblogPost ;
    sioc:content 
-   "High Volume Stock: stock analysis website - $ABC - http://www.dojispace.com/stock-picks/amerisourcebergen-stock-price-ABC.aspx" ;
+"High Volume Stock: stock analysis website - $ABC - http://www.dojispace.com/stock-picks/amerisourcebergen-stock-price-ABC.aspx" ;
 ```
 
 But we'd like to not have to regex a tweet to find which stocks it mentions; we'd like to precompute it so we can query it as triples. This can be done with **conversion:object_search**, which specifies a regex to search the object of a triple, and -- for each match -- the predicate and object to assert on the original subject.
