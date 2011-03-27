@@ -33,7 +33,8 @@ See [[conversion:Enhancement]].
 stocks:tweet_14522987982098432 dcterms:identifier "tweet_14522987982098432" ;
    dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/twapperkeeper-com/dataset/stocks/version/2011-Mar-26> ;
    a stocks_vocab:Tweet , sioctypes:MicroblogPost ;
-   sioc:content "High Volume Stock: stock analysis website - $ABC - http://www.dojispace.com/stock-picks/amerisourcebergen-stock-price-ABC.aspx" ;
+   sioc:content 
+   "High Volume Stock: stock analysis website - $ABC - http://www.dojispace.com/stock-picks/amerisourcebergen-stock-price-ABC.aspx" ;
 ```
 
 becomes:
