@@ -54,11 +54,7 @@ But we'd like to not have to regex a tweet to find which stocks it mentions; we'
 becomes:
 
 ```
-stocks:tweet_14522987982098432 dcterms:identifier "tweet_14522987982098432" ;
-   dcterms:isReferencedBy 
-   <http://logd.tw.rpi.edu/source/twapperkeeper-com/dataset/stocks/version/2011-Mar-26> ;
-   a stocks_vocab:Tweet , sioctypes:MicroblogPost ;
-   sioc:content "High Volume Stock: stock analysis website - $ABC - http://www.dojispace.com/stock-picks/amerisourcebergen-stock-price-ABC.aspx" ;
+stocks:tweet_14522987982098432
    foaf:topic   "$ABC" ;
    foaf:homepage stocks_global_value:ABC ;
    sioc:topic    dbpedia:ABC ;
