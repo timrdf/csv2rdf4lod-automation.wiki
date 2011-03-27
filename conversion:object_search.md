@@ -2,13 +2,13 @@ See [[conversion:Enhancement]].
 
 ### Example
 
-The CSV row:
+After some initial enhancements, [twapperkeeper](http://twapperkeeper.com/)'s CSV row:
 
 ```
 High Volume Stock: stock analysis website - $ABC - http://www.dojispace.com/stock-picks/amerisourcebergen-stock-price-ABC.aspx,,timlisten27,14522987982098432,130595362,en,&lt;a href=&quot;http://www.dojispace.com&quot; rel=&quot;nofollow&quot;&gt;Stock Screener&lt;/a&gt;,http://s.twimg.com/a/1291760612/images/default_profile_0_normal.png,,0,0,Tue 14 Dec 2010 03:32:04 +0000,1292297524
 ```
 
-becomes:
+can become:
 
 ```
 stocks:tweet_14522987982098432 dcterms:identifier "tweet_14522987982098432" ;
