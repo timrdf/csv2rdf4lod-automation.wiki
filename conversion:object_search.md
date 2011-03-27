@@ -54,6 +54,8 @@ But we'd like to not have to regex a tweet to find which stocks it mentions; we'
 adds the following triples to those shown above:
 
 ```
+@prefix stocks_global_value: <http://logd.tw.rpi.edu/source/twapperkeeper-com/dataset/stocks/> .
+
 stocks:tweet_14522987982098432
    foaf:topic   "$ABC" ;
    foaf:homepage stocks_global_value:ABC ;
