@@ -62,4 +62,4 @@ stocks:tweet_14522987982098432
    sioc:topic    dbpedia:ABC ;
 ```
 
-Note that the enhancements are [[Using template variables to construct new values]].
+Note that the enhancements are [[Using template variables to construct new values]], with additional ```[\1]``` variables that result from captured groups in the regex.
