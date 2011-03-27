@@ -20,7 +20,7 @@ stocks:tweet_14522987982098432
 "High Volume Stock: stock analysis website - $ABC - http://www.dojispace.com/stock-picks/amerisourcebergen-stock-price-ABC.aspx" ;
 ```
 
-But we'd like to not have to regex a tweet to find which stocks it mentions; we'd like to precompute it so we can query it as triples. This can be done with **conversion:object_search**, which specifies a regex to search the object of a triple, and -- for each match -- the predicate and object to assert on the original subject.
+But we'd like to not have to regex a tweet to find which stocks it mentions; we'd like to precompute it so we can query it as triples. This can be done with **conversion:object_search**, which specifies a regex to search the object of a triple, and -- for each match -- the predicate and object to assert on the original subject. (full enhancements file [here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/twapperkeeper-com/stocks/version/e1.params.ttl).)
 
 ```
       conversion:enhance [
