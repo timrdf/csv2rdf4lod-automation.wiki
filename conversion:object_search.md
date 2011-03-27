@@ -2,7 +2,7 @@ See [[conversion:Enhancement]].
 
 ### Example
 
-After some initial enhancements, [twapperkeeper](http://twapperkeeper.com/)'s CSV row:
+After some initial enhancements, [twapperkeeper](http://twapperkeeper.com/)'s CSV row (full input file [here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/twapperkeeper-com/stocks/version/2011-Mar-26/source/20602-4d84870120001-1)):
 
 ```
 High Volume Stock: stock analysis website - $ABC - http://www.dojispace.com/stock-picks/amerisourcebergen-stock-price-ABC.aspx,,timlisten27,14522987982098432,130595362,en,&lt;a href=&quot;http://www.dojispace.com&quot; rel=&quot;nofollow&quot;&gt;Stock Screener&lt;/a&gt;,http://s.twimg.com/a/1291760612/images/default_profile_0_normal.png,,0,0,Tue 14 Dec 2010 03:32:04 +0000,1292297524
@@ -51,7 +51,7 @@ But we'd like to not have to regex a tweet to find which stocks it mentions; we'
       ];
 ```
 
-adds the following triples to those shown above:
+adds the following triples to those shown above (full output file [here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/twapperkeeper-com/stocks/version/2011-Mar-26/automatic/20602-4d84870120001-1.e1.ttl)):
 
 ```
 @prefix stocks_global_value: <http://logd.tw.rpi.edu/source/twapperkeeper-com/dataset/stocks/> .
