@@ -34,19 +34,19 @@ But we'd like to not have to regex a tweet to find which stocks it mentions; we'
          conversion:range   rdfs:Literal;
          conversion:object_search [
             conversion:eg        "is website - $ABC - http:";
-            conversion:regex     "\\$([^\\s]*)";
+            conversion:regex     "\\\\$([^\\\\s]*)";
             conversion:predicate foaf:topic;
             conversion:object    "$[\\1]";
          ];
          conversion:object_search [
-            conversion:regex     "\\$([^\\s]*)";
+            conversion:regex     "\\\\$([^\\\\s]*)";
             conversion:predicate sioc:topic;
             conversion:object    "http://dbpedia.org/resource/[\\1]";
          ];
          conversion:object_search [
-            conversion:regex     "\\$([^\\s]*)";
+            conversion:regex     "\\\\$([^\\\\s]*)";
             conversion:predicate foaf:homepage;
-            conversion:object    "[/sd][\\1]";
+            conversion:object    "[/sd][\\\\1]";
          ];
       ];
 ```
