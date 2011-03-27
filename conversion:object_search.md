@@ -61,3 +61,5 @@ stocks:tweet_14522987982098432
    foaf:homepage stocks_global_value:ABC ;
    sioc:topic    dbpedia:ABC ;
 ```
+
+Note that the enhancements are [[Using template variables to construct new values]].
