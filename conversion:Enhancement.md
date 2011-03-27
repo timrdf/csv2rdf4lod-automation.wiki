@@ -19,7 +19,7 @@ The namespace for the [[Conversion vocabulary]] is <http://purl.org/twc/vocab/co
 * [[conversion:domain_name]] - names the rdfs:label of the rdf:type of the subject; the class URI is constructed from this label.
 * [[conversion:predicate]] - (when `ov:csvCol 0`) provides an arbitrary _predicate_ for an additional description of the resource **subject** created.
 * [[conversion:object]] - (when `ov:csvCol 0`) provides an arbitrary _object_ for an additional description of the resource **subject** created.
-
+* [[conversion:object_search]] - annotates the subject by searching the object literal.
 ---
 
 * [[conversion:equivalent_property]] - used to specify an external URI for this column, without the local-external redundancy of [subproperty_of](conversion:subproperty_of).
