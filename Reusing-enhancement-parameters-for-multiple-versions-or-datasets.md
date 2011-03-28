@@ -47,7 +47,19 @@ ln ../yesterday/source/B.csv ../B.csv.e1.params.ttl
 
 with these file-dependent global enhancement parameters in place, the automation will use them instead of those in `manual/`: `manual/A.csv.e1.params.ttl` and `manual/B.csv.e1.params.ttl`, making a cached copy at `manual/A.csv.e1.global.params.ttl` and `manual/B.csv.e1.global.params.ttl`.
 
+When constructing the `manual/*.global.params.ttl`, the value of `conversion:version_identifier` in the file-dependent global enhancement parameters is replaced with the appropriate value for the current version.
+
 ### Create file-independent global enhancement parameters `../e1.params.ttl`
+
+If all files in all versions share the same structure (and thus, the same enhancements), a file-**in**dependent global enhancement parameters can be applied to all of them:
+
+```
+ln ../yesterday/source/A.csv ../e1.params.ttl
+```
+
+with these file-**in**dependent global enhancement parameters in place, the automation will use them instead of those in `manual/`: `manual/A.csv.e1.params.ttl` and `manual/B.csv.e1.params.ttl`, making a cached copy at `manual/A.csv.e1.global.params.ttl` and `manual/B.csv.e1.global.params.ttl`.
+
+When constructing the `manual/*.global.params.ttl`, the values of `conversion:version_identifier` and `conversion:subject_discriminator` in the file-dependent global enhancement parameters are replaced with the appropriate value for the current version and file.
 
 ### Pull the common enhancement parameters into a separate file and use [[conversion:includes]].
 
