@@ -6,7 +6,7 @@
 
 (Paths are relative to the "conversion cockpit"; see [[Directory Conventions]])
 
-`csv2rdf4lod-automation` looks for the enhancement parameters within the `manual/` directory using the following convention:
+When pulling the [[conversion trigger]], `csv2rdf4lod-automation` looks for the enhancement parameters within the `manual/` directory using the following convention:
 
 * To determine the local name of the enhancement parameters, append `e1.params.ttl` to the local name of the CSV.
 * Look for the enhancement parameters relative to the `manual/` directory.
