@@ -12,7 +12,7 @@ When pulling the [[conversion trigger]], `csv2rdf4lod-automation` looks for enha
 * Append `e1.params.ttl` to the local name of the CSV (e.g., `my.csv.e1.params.ttl`).
 * Look for the enhancement parameters relative to the `manual/` directory (e.g., `manual/my.csv.e1.params.ttl`).
 
-So, for example, if the CSV is `source/my.csv`, the enhancement parameters will be at `manual/my.csv.e1.params.ttl`. Although the enhancement parameters [are created automatically](Generating enhancement parameters), they are placed in `manual/` because they will be edited **by a human** (see [[Conversion process phase: retrieve]] for the distinction among `source/`, `manual/`, `automatic/`, and `publish/`). Subsequently, additional layers can be created by [generating](Generating enhancement parameters) and tweaking additional enhancement parameters, e.g., `manual/my.csv.e2.params.ttl`, `manual/my.csv.e3.params.ttl`, and so on.
+So, for example, if the CSV is `source/my.csv`, the enhancement parameters will be at `manual/my.csv.e1.params.ttl`. Although the enhancement parameters [are created automatically](Generating enhancement parameters), they are placed in `manual/` because they will be edited **by a human**. (see [[Conversion process phase: retrieve]] for the distinction among `source/`, `manual/`, `automatic/`, and `publish/`) Subsequently, additional layers can be created by [generating](Generating enhancement parameters) and tweaking additional enhancement parameters, e.g., `manual/my.csv.e2.params.ttl`, `manual/my.csv.e3.params.ttl`, and so on.
 
 ### Reusing enhancement parameters
 
