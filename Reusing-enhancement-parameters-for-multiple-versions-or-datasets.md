@@ -24,6 +24,27 @@ Although a "one enhancement file for each CSV" clearly establishes which paramet
 
 ### Create file-dependent global enhancement parameters `../my.csv.e1.params.ttl`
 
+If yesterday's version of a dataset has two files:
+
+```
+../yesterday/source/A.csv
+../yesterday/source/B.csv
+```
+
+and today's version has similarly-structured files:
+
+```
+source/A.csv
+source/B.csv
+```
+
+we don't want to spend time enhancing a structure that we have already enhanced.
+
+```
+ln ../yesterday/source/A.csv ../A.csv.e1.params.ttl
+ln ../yesterday/source/B.csv ../B.csv.e1.params.ttl
+```
+
 ### Create file-independent global enhancement parameters `../e1.params.ttl`
 
 ### Pull the common enhancement parameters into a separate file and use [[conversion:includes]].
