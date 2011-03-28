@@ -8,7 +8,7 @@ _EEEEEEEEEEAK!_
 
 Look at *this* bad idea that escaped into the world:
 
-```
+```xml
 <EMSDataSet xsi:schemaLocation="http://www.nemsis.org http://www.nemsis.org/media/XSD/EMSDataSet.xsd" 
             xmlns="http://www.nemsis.org" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
    <Header>
@@ -112,8 +112,11 @@ bash-3.2$ cat milhouse.xml
 ```
 
 Look at the extraction module:
+
 ```
 bash-3.2$ cat krextor-extraction-module-for-social-network-xml.xsl 
+```
+```xslt
 <!DOCTYPE rdf:RDF [
 <!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#">
 <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#">
