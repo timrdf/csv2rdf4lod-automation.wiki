@@ -38,4 +38,8 @@ Perhaps the most concise illustration of the import of context is shown in the f
 
 In short, the objective of the visualization process is to change the behavior of some protagonist by using the visual medium to inform the observer about the world. Because an abundance of world-describing data exist, data themselves cannot be directly observed, and the visual modality is a predominant method of human consumption, the need for efficient and effective visualization is paramount. Phrasing visualization as a behavior controlling process where animated light is an independent variable and human behavior is a dependent variable, every frame of a visualization can -- and should -- be considered an experiment. As an experiment, a visualization embodies a design selected to test a hypothesis that can -- and should -- be evaluated for correctness.
 
+#### test 
+
+Before exploring the consequences of visualization-as-experiment, one must deal with the practical issues of how a visual artifact is constructed in the first place. Here, we offer the design of a hypothetical race that highlights the shortcoming of a large mass of data.
+
 <center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-Issues-in-Cognitive-Science-talk-2011" alt="qrcode for this web page"  /><p><a href="http://en.wikipedia.org/wiki/QR_code">QR Code</a> for this web page</center>
