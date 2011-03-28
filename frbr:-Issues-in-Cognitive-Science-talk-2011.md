@@ -24,6 +24,6 @@ Both questions came from students in Nick Cassimatis' [Human-Level Intelligence 
 * This presentation continues last year's talk ([streaming video](http://www.cogsci.rpi.edu/pl/issues-cognitive-science-archive/aaron-fathtime-leboxian-li-rpi-grad-student-presentations?category=2010&item=Spring) @ 36'30"; [12 MB pdf slides](http://tw.rpi.edu/wiki.tw/images/a/a9/Lebo-issues-2010-v2.pptx.pdf))
 * The homepage for the tool implementing the methodology discussed in this talk is <https://github.com/timrdf/csv2rdf4lod-automation/wiki>.
 * A *somewhat* complete list of publications relating to this work is at [[Publications]].
-
+* The Mayan 2012 Calendar cartoon is copyright 2007 by Leigh Rubin ([a blog post](http://comicsecomics.blogspot.com/2009/08/mayan-calendar.html)).
 
 <center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-Issues-in-Cognitive-Science-talk-2011" alt="qrcode for this web page"  /><p><a href="http://en.wikipedia.org/wiki/QR_code">QR Code</a> for this web page</center>
