@@ -22,7 +22,15 @@ Although a "one enhancement file for each CSV" clearly establishes which paramet
 * Create file-independent global enhancement parameters `../e1.params.ttl`
 * Pull the common enhancement parameters into a separate file and use [[conversion:includes]].
 
-### Applying "Global" enhancement parameters
+### Create file-dependent global enhancement parameters `../my.csv.e1.params.ttl`
+
+### Create file-independent global enhancement parameters `../e1.params.ttl`
+
+### Pull the common enhancement parameters into a separate file and use [[conversion:includes]].
+
+[[conversion:includes]]
+
+### Precedence order
 
 When attempting to convert `source/foo.csv`, `csv2rdf4lod-automation` looks for:
 
@@ -38,7 +46,3 @@ if not there, it looks for:
 
 
 (for the actual implementation, see `$CSV2RDF4LOD_HOME/bin/convert.sh`)
-
-### Using `conversion:includes`
-
-[[conversion:includes]]
