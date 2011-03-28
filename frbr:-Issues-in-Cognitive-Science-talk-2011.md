@@ -27,3 +27,7 @@ Both questions came from students in Nick Cassimatis' [Human-Level Intelligence 
 * The Mayan 2012 Calendar cartoon is copyright 2007 by Leigh Rubin ([a blog post](http://comicsecomics.blogspot.com/2009/08/mayan-calendar.html)).
 
 <center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-Issues-in-Cognitive-Science-talk-2011" alt="qrcode for this web page"  /><p><a href="http://en.wikipedia.org/wiki/QR_code">QR Code</a> for this web page</center>
+
+### Talk Narrative
+
+Whether observing "low-level" data or one of its "higher-level" visual portrayals, the cognitive tasks an human must perform to observe, decipher, and understand any sort of message are profoundly similar. We argue that context plays the single most important role in our unceasing endeavor to understand the barrage of information artifacts that enter our environment. Using a hypothetical "relay race" of visualization development teams, we highlight the importance of context and the essential need for data -- and visuals -- to explicitly embody the appropriate associations to maximize understanding and minimizing the time and resources used to achieve that understanding.
