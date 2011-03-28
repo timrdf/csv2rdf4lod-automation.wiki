@@ -32,4 +32,8 @@ Whether observing "low-level" data or one of its "higher-level" visual portrayal
 
 Further, we propose and describe the function *G* that can provide the appropriate context for any data element, given that it has the output *key* from the function *f*. While *G* is and should be implemented mechanically, *f*, on the other hand, is not and will not be in the foreseeable future. *f* is an intensely complex cognitive process that spans both agent (psychological) and inter-agent (sociological) factors that need to be understood at the intra-agent (componential) and substrate (physiological) levels. While *G* and *f* are currently defined and broadly understood as a data-processing phenomena, we draw analogy to the functions *h* and *i* to create and interpret visual artifacts, respectively, for human consumption. It is our hope that a detailed understanding of the functions *G* and *f* will lead naturally to an understanding of their *h* and *i* analogues.
 
+Perhaps the most concise illustration of 
+
+<center><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/2012-running-out-of-rock-and-context.png"/><p>Running out of rock -- and context.</p></center>
+
 <center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-Issues-in-Cognitive-Science-talk-2011" alt="qrcode for this web page"  /><p><a href="http://en.wikipedia.org/wiki/QR_code">QR Code</a> for this web page</center>
