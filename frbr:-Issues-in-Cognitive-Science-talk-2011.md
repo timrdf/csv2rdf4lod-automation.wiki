@@ -22,7 +22,7 @@ Both questions came from students in Nick Cassimatis' [Human-Level Intelligence 
 ### Misc.
 
 * This presentation continues last year's talk ([streaming video](http://www.cogsci.rpi.edu/pl/issues-cognitive-science-archive/aaron-fathtime-leboxian-li-rpi-grad-student-presentations?category=2010&item=Spring) @ 36'30"; [12 MB pdf slides](http://tw.rpi.edu/wiki.tw/images/a/a9/Lebo-issues-2010-v2.pptx.pdf))
-* The homepage for the tool implementing the methodology discussed in this talk (function *G* and knowledge structure *key*) is <https://github.com/timrdf/csv2rdf4lod-automation/wiki>.
+* The [homepage](https://github.com/timrdf/csv2rdf4lod-automation/wiki) for the tool implementing the methodology discussed in this talk (function *G* and knowledge structure *key*).
 * A *somewhat* complete list of publications relating to this work is at [[Publications]].
 * The Mayan 2012 Calendar cartoon is copyright 2007 by Leigh Rubin ([a blog post](http://comicsecomics.blogspot.com/2009/08/mayan-calendar.html)).
 
