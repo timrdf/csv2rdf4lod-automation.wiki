@@ -45,7 +45,7 @@ ln ../yesterday/source/A.csv ../A.csv.e1.params.ttl
 ln ../yesterday/source/B.csv ../B.csv.e1.params.ttl
 ```
 
-with these file-dependent global enhancement parameters in place, the automation will use these instead of those in `manual/`: `manual/A.csv.e1.params.ttl` and `manual/B.csv.e1.params.ttl`, making a cached copy at `manual/A.csv.e1.global.params.ttl` and `manual/B.csv.e1.global.params.ttl`.
+with these file-dependent global enhancement parameters in place, the automation will use them instead of those in `manual/`: `manual/A.csv.e1.params.ttl` and `manual/B.csv.e1.params.ttl`, making a cached copy at `manual/A.csv.e1.global.params.ttl` and `manual/B.csv.e1.global.params.ttl`.
 
 ### Create file-independent global enhancement parameters `../e1.params.ttl`
 
