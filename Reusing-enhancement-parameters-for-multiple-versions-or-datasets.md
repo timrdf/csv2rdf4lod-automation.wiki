@@ -2,7 +2,7 @@
 
 * [[Generating enhancement parameters]]
 
-### Finding the enhancement parameters for each input file
+### Finding an input file's enhancement parameters
 
 (Paths are relative to the "conversion cockpit"; see [[Directory Conventions]])
 
