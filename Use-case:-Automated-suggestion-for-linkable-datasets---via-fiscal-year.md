@@ -142,3 +142,36 @@ where {
   }
 }
 ```
+
+What recipients got money from both US and UK [results](http://logd.tw.rpi.edu/sparql?default-graph-uri=&query=prefix+base_vocab%3A+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2F%3E%0D%0Aprefix+muo%3A++++++++%3Chttp%3A%2F%2Fpurl.oclc.org%2FNET%2Fmuo%2Fmuo%23%3E%0D%0Aprefix+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0Aprefix+owl%3A++++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%0D%0Aprefix+rdf%3A++++++++%3Chttp%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%3E%0D%0Aselect+distinct+%3Frecipient%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdfid-gov-uk%2Fdataset%2Fstatistics-on-international-development-2009%2Fversion%2F2009-Nov-10%3E+{%0D%0A++++%3FforeignAid+%0D%0A+++++++a+base_vocab%3ATransaction+%3B%0D%0A+++++++muo%3AmeasuredIn+++++++%3Funits%3B%0D%0A+++++++base_vocab%3Aprovider++%3Fprovider%3B%0D%0A+++++++base_vocab%3Arecipient+[+owl%3AsameAs+%3Frecipient+]+%3B%0D%0A+++++++base_vocab%3Apurpose+++%3Fpurpose%3B%0D%0A+++++++dcterms%3Atemporal+++++%3Ffy+%3B%0D%0A+++++++rdf%3Avalue++++++++++++%3Fvalue%0D%0A++}%0D%0A++graph+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F1554%2Fversion%2F2011-Jan-12%3E+{%0D%0A++++%3FforeignAid2%0D%0A+++++++a+base_vocab%3ATransaction+%3B%0D%0A+++++++%23muo%3AmeasuredIn+++++++%3Funits+%3B%0D%0A+++++++%23base_vocab%3Aprovider++%3Fprovider%3B%0D%0A+++++++base_vocab%3Arecipient+[+owl%3AsameAs+%3Frecipient+]+%0D%0A+++++++%23base_vocab%3Apurpose+++%3Fpurpose+%3B%0D%0A+++++++%23dcterms%3Atemporal+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Finstance-hub%2Ffinancial%2Ffiscal-year%2Funited-states%2FFY_2002%3E+%3B%0D%0A+++++++%23rdf%3Avalue+%3Fvalue%0D%0A++}%0D%0A}&format=text%2Fhtml&debug=on&timeout=)?
+
+```
+prefix base_vocab: <http://logd.tw.rpi.edu/vocab/>
+prefix muo:        <http://purl.oclc.org/NET/muo/muo#>
+prefix dcterms:    <http://purl.org/dc/terms/>
+prefix owl:        <http://www.w3.org/2002/07/owl#>
+prefix rdf:        <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+select distinct ?recipient
+where {
+  graph <http://logd.tw.rpi.edu/source/dfid-gov-uk/dataset/statistics-on-international-development-2009/version/2009-Nov-10> {
+    ?foreignAid 
+       a base_vocab:Transaction ;
+       muo:measuredIn       ?units;
+       base_vocab:provider  ?provider;
+       base_vocab:recipient [ owl:sameAs ?recipient ] ;
+       base_vocab:purpose   ?purpose;
+       dcterms:temporal     ?fy ;
+       rdf:value            ?value
+  }
+  graph <http://logd.tw.rpi.edu/source/data-gov/dataset/1554/version/2011-Jan-12> {
+    ?foreignAid2
+       a base_vocab:Transaction ;
+       #muo:measuredIn       ?units ;
+       #base_vocab:provider  ?provider;
+       base_vocab:recipient [ owl:sameAs ?recipient ] 
+       #base_vocab:purpose   ?purpose ;
+       #dcterms:temporal <http://logd.tw.rpi.edu/instance-hub/financial/fiscal-year/united-states/FY_2002> ;
+       #rdf:value ?value
+  }
+}
+```
