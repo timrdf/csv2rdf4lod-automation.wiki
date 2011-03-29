@@ -98,3 +98,26 @@ The following diagram shows how different agents were informed about a particula
 This section lists the set of resources (data, services, systems that offer them) required to support the capabilities described in this use case.
 
 <img src="http://inference-web.org/w/images/4/48/Nitrd-usaid-dfid-suggest-via-fiscal-year-2.png" alt="diagram showing flow from original data providers to principle actor" width="800px"/>
+
+### Follow-up queries
+
+```
+prefix base_vocab: <http://logd.tw.rpi.edu/vocab/>
+prefix muo:        <http://purl.oclc.org/NET/muo/muo#>
+prefix dcterms:    <http://purl.org/dc/terms/>
+prefix owl:        <http://www.w3.org/2002/07/owl#>
+prefix rdf:        <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+select ?provider ?value ?units ?purpose
+where {
+  graph <http://logd.tw.rpi.edu/source/data-gov/dataset/1554/version/2011-Jan-12> {
+    ?foreignAid 
+       a base_vocab:Transaction ;
+       muo:measuredIn       ?units ;
+       base_vocab:provider  ?provider;
+       base_vocab:recipient [ owl:sameAs <http://dbpedia.org/resource/Afghanistan> ] ;
+       base_vocab:purpose   ?purpose ;
+       dcterms:temporal <http://logd.tw.rpi.edu/instance-hub/financial/fiscal-year/united-states/FY_2002> ;
+       rdf:value ?value
+  }
+}
+```
