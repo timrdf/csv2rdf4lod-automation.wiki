@@ -3,6 +3,7 @@
 * [[Generating enhancement parameters]] discusses capturing information about the person curating the data, which can be used to calculate impact on subsequent uses.
 * (todo) document provenance when executing sparql queries using cache-queries.sh
 * [[Naming sparql service description's sd:NamedGraph]] is needed for encoding the provenance for data loaded into a named graph.
+* [[Named graphs that know where they came from]]
 * Provenance and attribution should be [[Considerations for choosing an identifier for conversion:source_identifier]].
 
 ### Measure of care and attention
