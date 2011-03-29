@@ -121,3 +121,24 @@ where {
   }
 }
 ```
+
+```
+prefix base_vocab: <http://logd.tw.rpi.edu/vocab/>
+prefix muo:        <http://purl.oclc.org/NET/muo/muo#>
+prefix dcterms:    <http://purl.org/dc/terms/>
+prefix owl:        <http://www.w3.org/2002/07/owl#>
+prefix rdf:        <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+select *
+where {
+  graph <http://logd.tw.rpi.edu/source/dfid-gov-uk/dataset/statistics-on-international-development-2009/version/2009-Nov-10> {
+    ?foreignAid 
+       a base_vocab:Transaction ;
+       muo:measuredIn       ?units;
+       base_vocab:provider  ?provider;
+       base_vocab:recipient [ owl:sameAs ?recipient ] ;
+       base_vocab:purpose   ?purpose;
+       dcterms:temporal     ?fy ;
+       rdf:value            ?value
+  }
+}
+```
