@@ -2,7 +2,7 @@ In its __simplest form__, csv2rdf4lod is a quick and easy way to produce an RDF 
 
 In its __advanced form__, csv2rdf4lod is a custom reasoner tailored for some heavy-duty data integration. Although csv2rdf4lod can handle tabular data from well-structured RDBMS dumps, its _forte_ is in handling "messier" tabular data created manually or using less rigorous information modeling strategies -- perfect for handling real data that evolved ''in the wild''.
 
-__In either case__, csv2rdf4lod is designed to aggregate and integrate multiple versions of multiple datasets of multiple source organizations in an incremental and backward-compatible way. 
+__In either case__, csv2rdf4lod is designed to aggregate and integrate multiple versions of multiple datasets of multiple source organizations in an incremental and backward-compatible way. - [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)
 
 
 <center>''Where to go from here?''</center>
