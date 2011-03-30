@@ -144,3 +144,23 @@ for each of these (or for endpoint itself if this holds information which is
 
 
 Matthew Gamble mentions the myriad of proposals for capturing this metadata <http://www.w3.org/wiki/DatasetDynamics>.
+
+
+### Heterogenious provenance
+
+Incorporating first-party provenance into the csv2rdf4lod workflow - how do they connect?
+
+Examples of first-parties that provide some provenance (or could, with an email, some hot cocoa, and perhaps a puppy).
+
+* NCBI eg 20 row example
+* Flu db is aggregating
+* CHSI aggregating
+* Impact teen
+
+Day dictionary mentions it came from a sensor, something was aggregates. Etc.
+
+Questions to answer:
+
+*How does a publisher express it?
+* How would a third patty annotate isolated data to claim its Source?
+
