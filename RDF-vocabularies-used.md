@@ -160,3 +160,8 @@
 ### DOAP
 
 * __we use:__ `doap:developer` and others
+
+
+### Misc.
+
+[LOD2's URI](http://validator.linkeddata.org/vapour?vocabUri=http%3A%2F%2Fdata.lod2.eu%2F2011%2Ftools%2FCSV2RDF4LOD&classUri=http%3A%2F%2F&propertyUri=http%3A%2F%2F&instanceUri=http%3A%2F%2F&defaultResponse=dontmind&userAgent=vapour.sourceforge.net) for csv2rdf4lod.
