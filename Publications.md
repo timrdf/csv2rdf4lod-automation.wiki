@@ -2,7 +2,7 @@ Publications and [[Presentations]]
 
 ### FLU
 
-* Poster accepted to [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/TBI/overview).
+* [Poster](frbr: AMIA 148 T2011 Lebo FLU) presented at [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/TBI/overview).
 
 ### JSW
 
