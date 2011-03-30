@@ -23,6 +23,10 @@ Please cite this work as:
 } 
 ```
 
+### Springer Book Chapter
+
+TWC LOGD: A Portal for Linked Open Government Data Ecosystems
+
 ### FLU
 
 * [Poster](frbr: AMIA 148 T2011 Lebo FLU) presented at [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/TBI/overview).
