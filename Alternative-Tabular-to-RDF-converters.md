@@ -41,6 +41,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * [http://esw.w3.org/ConverterToRdf](http://esw.w3.org/ConverterToRdf)
 * [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
 * <http://simile.mit.edu/wiki/RDFizers>
+* [LOD2 survey](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 
 ### RDBToOnto
 * <http://www.tao-project.eu/researchanddevelopment/demosanddownloads/RDBToOnto.html>
