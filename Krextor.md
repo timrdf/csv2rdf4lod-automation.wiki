@@ -315,3 +315,7 @@ Elements_Definitions_v2.2.1.xls.csv.e1.params.ttl'"/>
 
 </xsl:transform>
 ```
+
+### Notes
+
+<https://trac.kwarc.info/krextor/wiki/Publications>
