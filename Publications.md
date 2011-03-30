@@ -1,5 +1,28 @@
 Publications and [[Presentations]]
 
+Please cite this work as:
+
+```
+@inproceedings{Lebo:2010:CGD:1839707.1839755,
+ author = {Lebo, Timothy and Williams, Gregory Todd},
+ title = {Converting governmental datasets into linked data},
+ booktitle = {Proceedings of the 6th International Conference on Semantic Systems},
+ series = {I-SEMANTICS '10},
+ year = {2010},
+ isbn = {978-1-4503-0014-8},
+ location = {Graz, Austria},
+ pages = {38:1--38:3},
+ articleno = {38},
+ numpages = {3},
+ url = {http://doi.acm.org/10.1145/1839707.1839755},
+ doi = {http://doi.acm.org/10.1145/1839707.1839755},
+ acmid = {1839755},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {government data, incremental enhancement, interpretation, linked data},
+} 
+```
+
 ### FLU
 
 * [Poster](frbr: AMIA 148 T2011 Lebo FLU) presented at [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/TBI/overview).
