@@ -2,6 +2,16 @@ See [[conversion:Enhancement]].
 
 ### What variables can be used in templates?
 
+Global variables:
+
+* ```[/]```    - base_uri/
+* ```[/s]```   - base_uri/source/source_identifier
+* ```[/sd]```  - base_uri/source/source_identifier/dataset/dataset_identifier
+* ```[/sdv]``` - base_uri/source/source_identifier/dataset/dataset_identifier/version/dataset_version
+* ```[e]```    - the dataset's enhancement_identifier
+* ```[/sD]```  - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]
+* ```[/sDv]``` - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]/version/dataset_version
+
 Contextual:
 
 * ```[r]```              - the row of this value
@@ -18,15 +28,7 @@ Contextual (not implemented yet):
 * ```[D]```    - domain of this property
 * ```[R]```    - range of this property
 
-Global variables:
 
-* ```[/]```    - base_uri/
-* ```[/s]```   - base_uri/source/source_identifier
-* ```[/sd]```  - base_uri/source/source_identifier/dataset/dataset_identifier
-* ```[/sdv]``` - base_uri/source/source_identifier/dataset/dataset_identifier/version/dataset_version
-* ```[e]```    - the dataset's enhancement_identifier
-* ```[/sD]```  - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]
-* ```[/sDv]``` - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]/version/dataset_version
 
 ### What datasets use Templates?
 
