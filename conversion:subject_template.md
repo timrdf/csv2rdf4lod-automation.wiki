@@ -16,11 +16,11 @@ See [[conversion:Enhancement]].
       a conversion:RawConversionProcess;
       conversion:enhancement_identifier "1";
       conversion:enhance [
-         conversion:domain_template "[#1]-[#3]-[#4]"; # Only one is needed; they are equivalent.
+         conversion:domain_template "[#1]-[#3]-[#4]"; # Only one domain_template is needed; they are equivalent.
       ];
       conversion:enhance [
          ov:csvCol         1;
-         conversion:domain_template "[.]-[#3]-[#4]";  # Only one is needed; they are equivalent.
+         conversion:domain_template "[.]-[#3]-[#4]";  # Only one domain_template is needed; they are equivalent.
       ];
 ```
 
