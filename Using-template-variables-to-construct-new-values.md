@@ -4,8 +4,8 @@ See [[conversion:Enhancement]].
 
 Contextual:
 
-* ```[r]```              - the row of this value
-* ```[c]```              - the column of this value
+* ```[r]              -``` the row of this value
+* ```[c]              -``` the column of this value
 * ```[#N]```             - the value of this row at column N
 * ```[@PROPERTY_NAME]``` - the value of this row at column whose output property will be PROPERTY_NAME (undefined when multiple columns are consolidated to a single predicate).
 
