@@ -2,30 +2,31 @@ See [[conversion:Enhancement]].
 
 ### What variables can be used in templates?
 
- * [r]              - the row of this value
- * [c]              - the column of this value
- * [#N]             - the value of this row at column N
- * [@PROPERTY_NAME] - the value of this row at column whose output property will be PROPERTY_NAME
- * 
- * Not implemented yet:
- * 
+Contextual:
+
+* [r]              - the row of this value
+* [c]              - the column of this value
+* [#N]             - the value of this row at column N
+* [@PROPERTY_NAME] - the value of this row at column whose output property will be PROPERTY_NAME
+
+
+Contextual (not implemented yet):
+
  * [H]    - the original header
  * [L]    - the conversion:label of this property
  * [@]    - the local name of this property
  * [D]    - domain of this property
  * [R]    - range of this property
- * 
- * 
- * {@link DefaultEnrichmentParameters#fillTemplate(String)} fills the following cell-independent variables:
- * [/]    - base_uri/
- * [/s]   - base_uri/source/source_identifier
- * [/sd]  - base_uri/source/source_identifier/dataset/dataset_identifier
- * [/sdv] - base_uri/source/source_identifier/dataset/dataset_identifier/version/dataset_version
- * [e]    - the dataset's enhancement_identifier
- * 
- * 
- * [/sD]  - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]
- * [/sDv] - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]/version/dataset_version
+
+Global variables:
+
+* ```[/]```    - base_uri/
+* ```[/s]```   - base_uri/source/source_identifier
+* [/sd]  - base_uri/source/source_identifier/dataset/dataset_identifier
+* [/sdv] - base_uri/source/source_identifier/dataset/dataset_identifier/version/dataset_version
+* [e]    - the dataset's enhancement_identifier
+* [/sD]  - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]
+* [/sDv] - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]/version/dataset_version
 
 ### What datasets use Templates?
 
