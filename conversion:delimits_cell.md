@@ -14,5 +14,5 @@
       dcterms:creator <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>;
       dcterms:created "2011-03-31T20:40:31-04:00"^^xsd:dateTime;
 
-      conversion:delimits_cell "\\t";
+      conversion:delimits_cell "\\\\t";
 ```
