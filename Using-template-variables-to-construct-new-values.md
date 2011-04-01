@@ -73,5 +73,4 @@ The following methods implement the template filling:
 
 ### Issues 
 
-<https://github.com/timrdf/csv2rdf4lod-automation/issues/issue/13
->
+<https://github.com/timrdf/csv2rdf4lod-automation/issues/issue/13>
