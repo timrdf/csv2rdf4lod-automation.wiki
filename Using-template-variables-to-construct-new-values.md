@@ -73,4 +73,5 @@ The following methods implement the template filling:
 
 ### Issues 
 
-<http://code.google.com/p/data-gov-wiki/issues/detail?id=25>
+<https://github.com/timrdf/csv2rdf4lod-automation/issues/issue/13
+>
