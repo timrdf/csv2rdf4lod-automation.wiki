@@ -1,3 +1,5 @@
+See [[conversion:Enhancement]].
+
 ```
 <http://logd.tw.rpi.edu/source/ncbi-gov/dataset/gene2pubmed/version/today/conversion/enhancement/1>
    a conversion:LayerDataset, void:Dataset;
