@@ -20,4 +20,4 @@ See [[conversion:Enhancement]].
 ```
 
 
-```ctr-v <tab>```
+BTW, to get a tab character in, use ```ctr-v <tab>```.
