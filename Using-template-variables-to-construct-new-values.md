@@ -4,13 +4,13 @@ See [[conversion:Enhancement]].
 
 Global variables:
 
-* ```[/]```    - base_uri/
-* ```[/s]```   - base_uri/source/source_identifier
-* ```[/sd]```  - base_uri/source/source_identifier/dataset/dataset_identifier
-* ```[/sdv]``` - base_uri/source/source_identifier/dataset/dataset_identifier/version/dataset_version
-* ```[e]```    - the dataset's enhancement_identifier
-* ```[/sD]```  - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]
-* ```[/sDv]``` - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]/version/dataset_version
+* `[/]`    - base_uri/
+* `[/s]`   - base_uri/source/source_identifier
+* `[/sd]`  - base_uri/source/source_identifier/dataset/dataset_identifier
+* `[/sdv]` - base_uri/source/source_identifier/dataset/dataset_identifier/version/dataset_version
+* `[e]`    - the dataset's enhancement_identifier
+* `[/sD]`  - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]
+* `[/sDv]` - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]/version/dataset_version
 
 Contextual:
 
@@ -22,15 +22,15 @@ Contextual:
 
 Regex Contextual:
 
-* ```[\\1]```            - first capture group of the [[conversion:regex]] on an [[conversion:object_search]].
+* `[\\1]`            - first capture group of the [[conversion:regex]] on an [[conversion:object_search]].
 
 Contextual (not implemented yet):
 
-* ```[H]```    - the original header
-* ```[L]```    - the conversion:label of this property
-* ```[@]```    - the local name of this property
-* ```[D]```    - domain of this property
-* ```[R]```    - range of this property
+* `[H]`    - the original header
+* `[L]`    - the conversion:label of this property
+* `[@]`    - the local name of this property
+* `[D]`    - domain of this property
+* `[R]`    - range of this property
 
 
 
@@ -73,7 +73,7 @@ The following methods implement the template filling:
 
 * `edu.rpi.tw.data.csv.impl.DefaultEnrichmentParameters#fillTemplate` fills the namespace-type variables `[/]` etc.
 * `edu.rpi.tw.data.csv.impl.CSVRecordTemplateFiller#fillTemplate(String)` fills the row-contextual variables `[@p]`, `[#3]`, `[r]`, `[c]`, etc.
-* ``` edu.rpi.tw.data.csv.valuehandlers;```
+* `edu.rpi.tw.data.csv.valuehandlers.LiteralCodebookValueHandler`
 
 
 ### Issues 
