@@ -50,3 +50,6 @@ WHERE {
   }
 } group by ?layerD order by desc(?count)
 ```
+
+### Related 
+* <http://semanticweb.com/measuring-success-with-the-right-numbers_b18827>
