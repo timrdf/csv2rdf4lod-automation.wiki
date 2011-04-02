@@ -71,6 +71,13 @@ See [[conversion:date_pattern]].
 * Please let us know if you know of any other adoptions.
 * See [[List of SPARQL endpoints containing datasets produced by csv2rdf4lod]]
 
+### __Q__: *What version of the converter am I using?*
+
+```
+bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
+CSVtoRDF: version 2011-Apr-02
+```
+
 ### Historical note
 FAQs elsewhere that should be consolidated to this page:
 
