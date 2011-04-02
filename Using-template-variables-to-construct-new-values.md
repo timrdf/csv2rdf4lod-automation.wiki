@@ -14,11 +14,12 @@ Global variables:
 
 Contextual:
 
-* ```[r]```              - the row of this value
-* ```[c]```              - the column of this value
-* ```[.]```              - the value
-* ```[#N]```             - the value of this row at column N
-* ```[@PROPERTY_NAME]``` - the value of this row at column whose output property will be PROPERTY_NAME (undefined when multiple columns are consolidated to a single predicate).
+* `[@]`              - the local name of this property
+* `[r]`              - the row of this value
+* `[c]`              - the column of this value
+* `[.]`              - the value
+* `[#N]`             - the value of this row at column N
+* `[@PROPERTY_NAME]` - the value of this row at column whose output property will be PROPERTY_NAME (undefined when multiple columns are consolidated to a single predicate).
 
 Regex Contextual:
 
@@ -28,7 +29,6 @@ Contextual (not implemented yet):
 
 * `[H]`    - the original header
 * `[L]`    - the conversion:label of this property
-* `[@]`    - the local name of this property
 * `[D]`    - domain of this property
 * `[R]`    - range of this property
 
