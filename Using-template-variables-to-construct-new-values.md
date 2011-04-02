@@ -21,6 +21,11 @@ Contextual:
 * `[#N]`             - the value of this row at column N
 * `[@PROPERTY_NAME]` - the value of this row at column whose output property will be PROPERTY_NAME (undefined when multiple columns are consolidated to a single predicate).
 
+Operators:
+
+* `^`                - upper case a value; e.g. `[^.^]` and `[^#1^]`
+* `_`                - lower case a value; e.g. `[_._]` and `[_#1_]`
+
 Regex Contextual:
 
 * `[\\1]`            - first capture group of the [[conversion:regex]] on an [[conversion:object_search]].
