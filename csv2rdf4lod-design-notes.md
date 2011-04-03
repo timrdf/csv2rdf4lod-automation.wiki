@@ -1,3 +1,5 @@
+When visiting a row:
+
 ```
 for each subject (1 if row-based; 1 or more if cell-based)
   for each column
