@@ -4,7 +4,8 @@ When visiting a row:
 for each subject (1 if row-based; 1 or more if cell-based)
   for each column 1..C
      for each value (1 if no object delimiter; 1 or more if object delimiter)
-        case: implicit bundle
-        case: explicit bundle
+        if: cell based
+        if: implicit bundle
+        else if : explicit bundle
         else: handle value
 ```
