@@ -73,9 +73,9 @@ When facing many cell-based columns, the [[Script: cell ify params.awk]] can hel
              ov:csvCol         3;
              ov:csvHeader     "2000"; 
  
-             <font color="#FF0000">a scovo:Item;</font>
-             conversion:label "<font color="#FF0000">Year</font>";            # Property from cell URI to "2000"^^xsd:gYear
-             <font color="#FF0000">conversion:object "2000"^^xsd:gYear;</font>
+             a scovo:Item;
+             conversion:label "Year";            # Property from cell URI to "2000"^^xsd:gYear
+             conversion:object "2000"^^xsd:gYear;
  
              conversion:range  xsd:decimal; # Range of property "out of page"
           ];
