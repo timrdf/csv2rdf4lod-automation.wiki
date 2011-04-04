@@ -1,6 +1,6 @@
 Actual use case involving [Rhode Island](http://dbpedia.org/resource/Rhode_Island) having sick people in area. [Initial prototype](http://was.tw.rpi.edu/water) Fall 2010 by [Evan Patton](http://tw.rpi.edu/web/person/EvanPatton), [Ping Wang](http://tw.rpi.edu/web/person/PingWang), and [Jin Zheng](http://tw.rpi.edu/web/person/JinZheng). Scoped data to Rhode Island and used custom converter. Developed an [ontology](http://tw2.tw.rpi.edu/zhengj3/owl/epa.owl). Extended Spring 2011 by Ping Wang, [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo), and Jin Zheng to include more regions and adoption of [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
-### Identifying the source organization
+### Step D1.1: Identifying the source organization
 
 (see [naming phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name))
 
@@ -10,7 +10,7 @@ Given nothing but a web page for the data (<http://www.epa-echo.gov/echo/>), we 
 epa-gov
 ```
 
-### Identifying the source organization's dataset identifiers
+### Step D1.2: Identifying the source organization's dataset identifiers
 
 
 (see [naming phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name))
@@ -22,7 +22,7 @@ enforcement-and-compliance-history-online-echo-sites
 
 Following [naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name), including acronym expansion as well as acronym. Implicit sub-dataset for different structures (done to apply two global interpretations to their corresponding structures -- artifact of global params application by automation) -- can be encoded explicitly with [skos:broader](http://www.w3.org/2004/02/skos/core#broader) later and when needed.
 
-### Identifying the dataset version
+### Step D1.3: Identifying the dataset version
 
 (see [naming phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name))
 
@@ -33,7 +33,7 @@ bash-3.2$ urldate.sh http://www.epa-echo.gov/ideadownloads/2010/ICIS_NPDES.zip
 2010-Sep-09
 ```
 
-### Retrieving the source data
+### Step D1.4: Retrieving the source data
 
 (see [retrieving phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve))
 
@@ -44,7 +44,7 @@ bash-3.2$ cd version/2010-Sep-09/source/
 bash-3.2$ pcurl.sh http://www.epa-echo.gov/ideadownloads/2010/ICIS_NPDES.zip
 ```
 
-### Uncompressing with [[provenance]]
+### Step D1.5: Uncompressing with [[provenance]]
 
 ```
 bash-3.2$ punzip.sh ICIS_NPDES.zip
@@ -64,13 +64,13 @@ ICP09.TXT came from ICIS_NPDES.zip
 --------------------------------------------------------------------------------
 ```
 
-### Getting (*and staying*) in the [[conversion cockpit]]
+### Step D1.6: Getting (*and staying*) in the [[conversion cockpit]]
 
 ```
 cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/version/2010-Sep-09
 ```
 
-### Creating the [[conversion trigger]]
+### Step D1.7: Creating the [[conversion trigger]]
 
 ```
 bash-3.2$ ls
