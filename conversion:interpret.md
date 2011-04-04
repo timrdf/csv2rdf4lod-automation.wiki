@@ -86,22 +86,6 @@ The above example showed how to interpret a symbol as null for all columns. This
 
 Other datasets that benefit from this enhancement includes [[Dataset 1491]].
 
-### Why does the output RDF have conversion:symbol and conversion:interpretation?
-
-Although this output might look like a bug with [[conversion:symbol]] and [[conversion:interpretation]], it is actually intended:
-
-    typed_agency:NIH 
-        dcterms:identifier "NIH 2" ;
-        a federal_research_and_development_budget_for_networking_and_information_technology_vocab:Agency ;
-        conversion:symbol "NIH 2" ;
-        conversion:interpretation "NIH" ;
-
-* Subsequent enhancement parameters can point to this dataset and get the symbol/interpretation pairings.
-* Subsequent enhancement parameters can also point to this dataset to get dcterms:identifiers during ObjectSameAsLinking.
-
-
-$`CSV2RDF4LOD_HOME/bin/util/symbol-interpretation.awk`
-
 ### Cleaning up some values
 
 A not-so elegant use of this enhancement is to tweak a handful of values into other values.
@@ -118,6 +102,22 @@ For example, NITRD added some footnotes when mentioning some agencies. We can ti
             conversion:symbol "DOE 2";
             conversion:interpretation "DOE";
          ];
+
+### Why does the output RDF have conversion:symbol and conversion:interpretation?
+
+Although this output might look like a bug with [[conversion:symbol]] and [[conversion:interpretation]], it is actually intended:
+
+    typed_agency:NIH 
+        dcterms:identifier "NIH 2" ;
+        a federal_research_and_development_budget_for_networking_and_information_technology_vocab:Agency ;
+        conversion:symbol "NIH 2" ;
+        conversion:interpretation "NIH" ;
+
+* Subsequent enhancement parameters can point to this dataset and get the symbol/interpretation pairings.
+* Subsequent enhancement parameters can also point to this dataset to get dcterms:identifiers during ObjectSameAsLinking.
+
+
+$`CSV2RDF4LOD_HOME/bin/util/symbol-interpretation.awk`
 
 ### Queries
 
