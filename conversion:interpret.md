@@ -4,7 +4,7 @@ __conversion:interpret__ can be used to override input values with predetermined
 
 * Deciphering codes
 * Ignoring certain values
-* "cleaning up" values
+* *Cleaning up* values
 
 ### Deciphering codes
 
