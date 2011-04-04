@@ -28,7 +28,7 @@ conversion:interpret [
 ]
 ```
 
-### Interpret as null (global)
+### Interpret as null (in all columns)
 
 The most popular use for this enhancement is to omit empty string values for a cell of a table. They are left there in the naive interpretation to be as faithful to the original data as possible, but they often mean nothing and clutter things up.
 
