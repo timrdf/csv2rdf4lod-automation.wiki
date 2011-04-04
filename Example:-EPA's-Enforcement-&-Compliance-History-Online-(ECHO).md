@@ -20,8 +20,7 @@ enforcement-and-compliance-history-online-echo-measurements
 enforcement-and-compliance-history-online-echo-sites
 ```
 
-Including acronym expansion as well as acronym. Following [naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name).
-Implicit sub-dataset for different structures (done to apply two global interpretations to their corresponding structures -- artifact of global params application by automation) -- can be encoded explicitly with [skos:broader](http://www.w3.org/2004/02/skos/core#broader) later and when needed.
+Following [naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name), including acronym expansion as well as acronym. Implicit sub-dataset for different structures (done to apply two global interpretations to their corresponding structures -- artifact of global params application by automation) -- can be encoded explicitly with [skos:broader](http://www.w3.org/2004/02/skos/core#broader) later and when needed.
 
 ### Identifying the dataset version
 
