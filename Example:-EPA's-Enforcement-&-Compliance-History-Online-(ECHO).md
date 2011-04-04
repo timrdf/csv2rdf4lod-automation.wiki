@@ -6,6 +6,8 @@ Extended Spring 2011 by Ping Wang, [Tim Lebo](http://tw.rpi.edu/web/person/TimLe
 
 ### Identifying the source organization
 
+(see [naming phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name))
+
 <http://www.epa-echo.gov/echo/>
 
 ```
@@ -13,6 +15,9 @@ epa-gov
 ```
 
 ### Identifying the source organization's dataset identifiers
+
+
+(see [naming phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name))
 
 ```
 enforcement-and-compliance-history-online-echo-measurements
@@ -24,6 +29,8 @@ Implicit sub-dataset for different structures (done to apply two global interpre
 
 ### Identifying the dataset version
 
+(see [naming phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name))
+
 ```
 bash-3.2$ mkdir -p source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/
 bash-3.2$ cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/
@@ -32,6 +39,9 @@ bash-3.2$ urldate.sh http://www.epa-echo.gov/ideadownloads/2010/ICIS_NPDES.zip
 ```
 
 ### Retrieving the source data
+
+(see [retrieving](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve))
+
 
 ```
 bash-3.2$ mkdir -p version/2010-Sep-09/source/
