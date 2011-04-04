@@ -16,8 +16,7 @@ epa-gov
 (see [naming phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name))
 
 ```
-enforcement-and-compliance-history-online-echo-measurements
-enforcement-and-compliance-history-online-echo-sites
+enforcement-and-compliance-history-online-echo-facilities
 ```
 
 Following [naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name), including acronym expansion as well as acronym. Implicit sub-dataset for different structures (done to apply two global interpretations to their corresponding structures -- artifact of global params application by automation) -- can be encoded explicitly with [skos:broader](http://www.w3.org/2004/02/skos/core#broader) later and when needed.
@@ -94,4 +93,14 @@ drwxr-xr-x  26 lebot  staff   884 Apr  4 15:04 source
 
 ```
 bash-3.2$ ./convert-enforcement-and-compliance-history-online-echo-facilities.sh
+```
+
+### Step D2.1: Identifying the source organization
+
+Same as D1.1; ```epa-gov```.
+
+### Step D2.2: Identifying the source organization's dataset identifiers
+
+```
+enforcement-and-compliance-history-online-echo-measurements
 ```
