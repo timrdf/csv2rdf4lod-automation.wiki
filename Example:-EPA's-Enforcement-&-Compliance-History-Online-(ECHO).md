@@ -69,3 +69,18 @@ ICP09.TXT came from ICIS_NPDES.zip
 ```
 cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/version/2010-Sep-09
 ```
+
+### Creating the [[conversion trigger]]
+
+```
+bash-3.2$ ls
+source
+
+bash-3.2$ cr-create-convert-sh.sh -w source/ICP01.TXT
+
+bash-3.2$ ls -lt
+total 8
+-rwxr-xr-x   1 lebot  staff  2164 Apr  4 15:04 convert-enforcement-and-compliance-history-online-echo-facilities.sh
+drwxr-xr-x  26 lebot  staff   884 Apr  4 15:04 source
+```
+
