@@ -76,7 +76,7 @@ cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/ve
 bash-3.2$ ls
 source
 
-bash-3.2$ cr-create-convert-sh.sh -w source/ICP01.TXT
+bash-3.2$ cr-create-convert-sh.sh -w -d \| source/ICP01.TXT
 
 bash-3.2$ ls -lt
 total 8
