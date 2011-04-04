@@ -21,3 +21,14 @@ enforcement-and-compliance-history-online-echo-sites
 
 Including acronym expansion as well as acronym. Following [naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name).
 Sub-dataset for different structures (done to apply two global interpretations to their corresponding structures -- artifact of global params application by automation).
+
+### Identifying the dataset version
+
+```
+bash-3.2$ mkdir -p source/epa-gov/enforcement-and-compliance-history-online-echo-measurements
+bash-3.2$ urldate.sh http://www.epa-echo.gov/ideadownloads/2010/ICIS_NPDES.zip
+2010-Sep-09
+bash-3.2$ mkdir -p source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/version/2010-Sep-09/source/
+bash-3.2$ cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/version/2010-Sep-09/source/
+bash-3.2$ pcurl.sh http://www.epa-echo.gov/ideadownloads/2010/ICIS_NPDES.zip
+```
