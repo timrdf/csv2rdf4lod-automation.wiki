@@ -4,4 +4,19 @@ Actual use case involving Rhode Island having sick people in area.
 
 Extended Spring 2011 by Ping Wang, Jin Zhang, and [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) to include more regions and adoption of [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
+### Identifying the source organization
+
 <http://www.epa-echo.gov/echo/>
+
+```
+epa-gov
+```
+
+### Identifying the source organization's dataset identifiers
+
+```
+enforcement-and-compliance-history-online-echo-measurements
+enforcement-and-compliance-history-online-echo-sites
+```
+
+(going with two datasets to apply two global interpretations to their corresponding structures)
