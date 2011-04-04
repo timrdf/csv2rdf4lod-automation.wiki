@@ -1,6 +1,6 @@
 Actual use case involving Rhode Island having sick people in area.
 
-[Initial prototype](http://was.tw.rpi.edu/water) Fall 2010 by [Evan Patton](http://tw.rpi.edu/web/person/EvanPatton), [Ping Wang](http://tw.rpi.edu/web/person/PingWang), and [Jin Zheng](http://tw.rpi.edu/web/person/JinZheng).
+[Initial prototype](http://was.tw.rpi.edu/water) Fall 2010 by [Evan Patton](http://tw.rpi.edu/web/person/EvanPatton), [Ping Wang](http://tw.rpi.edu/web/person/PingWang), and [Jin Zheng](http://tw.rpi.edu/web/person/JinZheng). Scoped data to Rhode Island and used custom converter. Developed an [ontology](http://tw2.tw.rpi.edu/zhengj3/owl/epa.owl).
 
 Extended Spring 2011 by Ping Wang, Jin Zhang, and [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) to include more regions and adoption of [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
