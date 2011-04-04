@@ -57,7 +57,12 @@ See the descriptions at [[conversion:Enhancement]] and [[conversion:predicate]].
     bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
     CSVtoRDF: version 2011-Jan-23
 
+### __Q__: *What version of the converter am I using?*
 
+```
+bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
+CSVtoRDF: version 2011-Apr-02
+```
 
 ### __Q:__ *The date failed*
 
@@ -71,12 +76,23 @@ See [[conversion:date_pattern]].
 * Please let us know if you know of any other adoptions.
 * See [[List of SPARQL endpoints containing datasets produced by csv2rdf4lod]]
 
-### __Q__: *What version of the converter am I using?*
+### How do I grab the headers of a file?
 
 ```
-bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
-CSVtoRDF: version 2011-Apr-02
+$ java edu.rpi.tw.data.csv.impl.CSVHeaders
+usage: CSVHeaders <file> [--header-line headerLineNumber] [--delimiter delimiter]
 ```
+
+```
+java edu.rpi.tw.data.csv.impl.CSVHeaders manual/current.csv
+```
+
+If the headers are the second line and the file is pipe delimited:
+
+```
+java edu.rpi.tw.data.csv.impl.CSVHeaders manual/current.csv --header-line 2 --delimiter \|
+```
+
 
 ### Historical note
 FAQs elsewhere that should be consolidated to this page:
