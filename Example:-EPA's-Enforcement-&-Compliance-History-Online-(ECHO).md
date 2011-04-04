@@ -38,3 +38,9 @@ bash-3.2$ mkdir -p version/2010-Sep-09/source/
 bash-3.2$ cd version/2010-Sep-09/source/
 bash-3.2$ pcurl.sh http://www.epa-echo.gov/ideadownloads/2010/ICIS_NPDES.zip
 ```
+
+### Uncompressing with [[provenance]]
+
+```
+bash-3.2$ punzip.sh ICIS_NPDES.zip
+```
