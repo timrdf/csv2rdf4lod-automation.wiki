@@ -104,3 +104,24 @@ Same as D1.1; ```epa-gov```.
 ```
 enforcement-and-compliance-history-online-echo-measurements
 ```
+
+```
+bash-3.2$ mkdir -p source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/
+bash-3.2$ cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/
+```
+
+### Step D2.3: Identifying the dataset version
+
+Following [naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name), using retrieval date: ```2011-Apr-04```.
+
+```
+bash-3.2$ mkdir version/2011-Apr-04/
+bash-3.2$ cd 2011-Apr-04
+```
+
+### Step D2.4: Retrieving the source data
+
+```
+bash-3.2$ cd source/
+bash-3.2$ pcurl.sh http://www.epa-echo.gov/cgi-bin/effluentdata.cgi -F "permit=NY0261343" -F "hits=1" -n source//NY/NY0261343 -e csv
+```
