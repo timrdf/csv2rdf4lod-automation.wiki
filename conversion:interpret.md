@@ -64,7 +64,7 @@ Other datasets that benefit from this enhancement include [[Health Information N
 
 An interesting extension to this enhancement would be to add a pattern for what to interpret as null.
 
-### Interpret as null (column-specific)
+### Interpret as null (in a specific column-specific)
 
 The above example showed how to interpret a symbol as null for all columns. This behavior can be set for a specific column by moving the interpretation to a single enhancement.
 
