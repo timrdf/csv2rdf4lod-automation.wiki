@@ -124,5 +124,5 @@ bash-3.2$ cd 2011-Apr-04
 ```
 bash-3.2$ cd source/
 bash-3.2$ pcurl.sh http://www.epa-echo.gov/cgi-bin/effluentdata.cgi \
-         -F "permit=NY0261343" -F "hits=1" -n source//NY/NY0261343 -e csv
+         -F "permit=NY0261343" -F "hits=1" -n NY0261343 -e csv
 ```
