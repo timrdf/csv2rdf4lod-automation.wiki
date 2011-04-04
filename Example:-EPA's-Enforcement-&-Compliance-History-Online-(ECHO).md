@@ -59,7 +59,7 @@ ICP09.TXT came from ICIS_NPDES.zip
 --------------------------------------------------------------------------------
 ```
 
-### Getting (and *staying*) in the [[conversion cockpit]]
+### Getting (*and staying*) in the [[conversion cockpit]]
 
 ```
 cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/version/2010-Sep-09
