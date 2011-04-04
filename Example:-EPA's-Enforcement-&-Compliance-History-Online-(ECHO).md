@@ -78,9 +78,18 @@ source
 
 bash-3.2$ cr-create-convert-sh.sh -w --delimiter \| source/ICP01.TXT
 
+(see [create trigger phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-create-conversion-trigger)) 
+
 bash-3.2$ ls -lt
 total 8
 -rwxr-xr-x   1 lebot  staff  2164 Apr  4 15:04 convert-enforcement-and-compliance-history-online-echo-facilities.sh
 drwxr-xr-x  26 lebot  staff   884 Apr  4 15:04 source
 ```
 
+### Step D1.8: Pulling the [[conversion trigger]]
+
+(see [pull trigger phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-pull-conversion-trigger))
+
+```
+bash-3.2$ ./convert-enforcement-and-compliance-history-online-echo-facilities.sh
+```
