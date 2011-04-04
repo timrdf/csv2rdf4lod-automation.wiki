@@ -6,7 +6,7 @@ Actual use case involving [Rhode Island](http://dbpedia.org/resource/Rhode_Islan
 
 (see [naming phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name))
 
-<http://www.epa-echo.gov/echo/>
+Given nothing but a web page for the data (<http://www.epa-echo.gov/echo/>), we need to figure out who is proving it.
 
 ```
 epa-gov
