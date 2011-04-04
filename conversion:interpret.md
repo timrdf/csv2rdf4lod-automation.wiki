@@ -1,6 +1,6 @@
 See [[conversion:Enhancement]].
 
-__conversion:interpret__ can be used to override input values with predetermined replacements. This has a variety of uses:
+__conversion:interpret__ can be used to override input values with predetermined replacements, which has a variety of uses:
 
 * Deciphering codes
 * Ignoring certain values
