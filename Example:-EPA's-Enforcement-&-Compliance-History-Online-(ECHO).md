@@ -2,6 +2,6 @@ Actual use case involving Rhode Island having sick people in area.
 
 Initial prototype by [Evan Patton](http://tw.rpi.edu/web/person/EvanPatton), [Ping Wang](http://tw.rpi.edu/web/person/PingWang), and [Jin Zheng](http://tw.rpi.edu/web/person/JinZheng).
 
-Extended by Ping Wang, Jin Zhang, and [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) to include more regions and adoption of csv2rdf4lod.
+Extended by Ping Wang, Jin Zhang, and [Tim Lebo](http://tw.rpi.edu/web/person/TimLebo) to include more regions and adoption of [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
 <http://www.epa-echo.gov/echo/>
