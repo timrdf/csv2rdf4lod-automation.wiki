@@ -121,7 +121,7 @@ $`CSV2RDF4LOD_HOME/bin/util/symbol-interpretation.awk`
 
 ### Queries
 
-([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+*%0D%0AWHERE+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Flayer%0D%0A+++++++conversion%3Aconversion_process+[%0D%0A++++++++++conversion%3Ainterpret+[%0D%0A++++++++++++conversion%3Asymbol+++++++++%3Fsymbol%3B%0D%0A++++++++++++conversion%3Ainterpretation+%3Finterp%0D%0A++++++++++]%3B%0D%0A+++++++]%0D%0A++++.%0D%0A++}%0D%0A}%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
+See which input values are interpreted differently according to enhancement parameters ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+*%0D%0AWHERE+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Flayer%0D%0A+++++++conversion%3Aconversion_process+[%0D%0A++++++++++conversion%3Ainterpret+[%0D%0A++++++++++++conversion%3Asymbol+++++++++%3Fsymbol%3B%0D%0A++++++++++++conversion%3Ainterpretation+%3Finterp%0D%0A++++++++++]%3B%0D%0A+++++++]%0D%0A++++.%0D%0A++}%0D%0A}%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
 
 ```
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
