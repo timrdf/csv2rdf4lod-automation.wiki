@@ -72,13 +72,15 @@ cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/ve
 
 ### Step D1.7: Creating the [[conversion trigger]]
 
+(see [create trigger phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-create-conversion-trigger)) 
+
+Setting the [cell delimiter](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:delimits_cell) to pipes (`|`).
+
 ```
 bash-3.2$ ls
 source
 
 bash-3.2$ cr-create-convert-sh.sh -w --delimiter \| source/ICP01.TXT
-
-(see [create trigger phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-create-conversion-trigger)) 
 
 bash-3.2$ ls -lt
 total 8
