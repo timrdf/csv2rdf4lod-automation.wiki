@@ -43,4 +43,18 @@ bash-3.2$ pcurl.sh http://www.epa-echo.gov/ideadownloads/2010/ICIS_NPDES.zip
 
 ```
 bash-3.2$ punzip.sh ICIS_NPDES.zip
+
+---------------------------------- punzip ---------------------------------------
+ICP10.TXT came from ICIS_NPDES.zip
+ICP01.TXT came from ICIS_NPDES.zip
+ICP01A.TXT came from ICIS_NPDES.zip
+ICP02.TXT came from ICIS_NPDES.zip
+ICP03.TXT came from ICIS_NPDES.zip
+ICP04.TXT came from ICIS_NPDES.zip
+ICP05.TXT came from ICIS_NPDES.zip
+ICP06.TXT came from ICIS_NPDES.zip
+ICP07.TXT came from ICIS_NPDES.zip
+ICP08.TXT came from ICIS_NPDES.zip
+ICP09.TXT came from ICIS_NPDES.zip
+--------------------------------------------------------------------------------
 ```
