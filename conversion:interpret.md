@@ -1,5 +1,11 @@
 See [[conversion:Enhancement]].
 
+__conversion:interpret__ can be used to override input values with predetermined replacements. This has a variety of uses:
+
+* Deciphering codes
+* Ignoring certain values
+* "cleaning up" values
+
 ### Deciphering codes
 
 Some dataset uses "P", "S", and "H" to stand for "President", "Senate", and "House". (TODO: find the dataset again)
