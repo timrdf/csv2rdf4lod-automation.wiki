@@ -25,10 +25,11 @@ Sub-dataset for different structures (done to apply two global interpretations t
 ### Identifying the dataset version
 
 ```
-bash-3.2$ mkdir -p source/epa-gov/enforcement-and-compliance-history-online-echo-measurements
+bash-3.2$ mkdir -p source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/
+bash-3.2$ cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/
 bash-3.2$ urldate.sh http://www.epa-echo.gov/ideadownloads/2010/ICIS_NPDES.zip
 2010-Sep-09
-bash-3.2$ mkdir -p source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/version/2010-Sep-09/source/
-bash-3.2$ cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/version/2010-Sep-09/source/
+bash-3.2$ mkdir -p version/2010-Sep-09/source/
+bash-3.2$ cd version/2010-Sep-09/source/
 bash-3.2$ pcurl.sh http://www.epa-echo.gov/ideadownloads/2010/ICIS_NPDES.zip
 ```
