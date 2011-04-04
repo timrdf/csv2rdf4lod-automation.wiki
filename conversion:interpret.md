@@ -8,7 +8,7 @@ __conversion:interpret__ can be used to override input values with predetermined
 
 ### Deciphering codes
 
-Some dataset uses "P", "S", and "H" to stand for "President", "Senate", and "House". (TODO: find the dataset again)
+Some dataset uses "P", "S", and "H" to stand for "President", "Senate", and "House". (TODO: find the dataset again) Though this might be useful for those that intimately know the dataset, it makes it more difficult for for the rest of the world. The following enhancements can make these myopic identifiers understandable by a much larger world-wide community:
 
 ```
 conversion:interpret [
