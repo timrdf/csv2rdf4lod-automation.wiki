@@ -19,4 +19,5 @@ enforcement-and-compliance-history-online-echo-measurements
 enforcement-and-compliance-history-online-echo-sites
 ```
 
-(going with two datasets to apply two global interpretations to their corresponding structures)
+Including acronym expansion as well as acronym.
+Sub-dataset for different structures (done to apply two global interpretations to their corresponding structures -- artifact of global params application by automation).
