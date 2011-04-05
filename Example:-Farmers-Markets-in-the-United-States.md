@@ -34,8 +34,15 @@ Provenance for the [xsl](http://logd.tw.rpi.edu/source/data-gov/provenance_file/
 ### TODO: query the provenance to show how long it took to do this.
 
 ```
-<sourceUsage_d159b3fc-7c38-44e1-b68d-b1d591385d68_content>
-   a pmlp:SourceUsage;
-   pmlp:hasSource        <http://www.epa-echo.gov/cgi-bin/effluentdata.cgi>;
-   pmlp:hasUsageDateTime "2011-04-04T22:36:52-04:00"^^xsd:dateTime;
+<sourceUsage_d7c1aa8c-3162-4b7d-a76e-a39804ba5e85_content>
+   a pmlp:SourceUsage;   
+   pmlp:hasSource        <http://www.ams.usda.gov/AMSv1.0/getfile?dDocName=STELPRDC5087258>;
+   pmlp:hasUsageDateTime "2011-04-05T02:22:48-04:00"^^xsd:dateTime;
+.
+
+<wasControlledBy_d7c1aa8c-3162-4b7d-a76e-a39804ba5e85_content>
+   a oprov:WasControlledBy;
+   oprov:cause  <http://tw.rpi.edu/web/inside/machine/sam#lebot>;
+   oprov:effect <inferenceStep_d7c1aa8c-3162-4b7d-a76e-a39804ba5e85_content>;
+   oprov:endTime "2011-04-05T02:22:48-04:00"^^xsd:dateTime;
 ```
