@@ -46,3 +46,23 @@ Provenance for the [xsl](http://logd.tw.rpi.edu/source/data-gov/provenance_file/
    oprov:effect <inferenceStep_d7c1aa8c-3162-4b7d-a76e-a39804ba5e85_content>;
    oprov:endTime "2011-04-05T02:22:48-04:00"^^xsd:dateTime;
 ```
+
+
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX sd:         <http://www.w3.org/ns/sparql-service-description#>
+PREFIX sioc:       <http://rdfs.org/sioc/ns#>
+PREFIX pmlj:       <http://inference-web.org/2.0/pml-justification.owl#>
+PREFIX hartigprov: <http://purl.org/net/provenance/ns#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT ?person ?when
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2010-Oct-22> {
+    [] pmlj:hasConclusion [ sd:name <http://logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2010-Oct-22> ];
+       pmlj:isConsequentOf ?infstep .
+    OPTIONAL { ?infstep hartigprov:involvedActor ?user   }
+    OPTIONAL { ?infstep dcterms:date             ?when   }
+    OPTIONAL { ?user    sioc:account_of          ?person }
+  }
+} ORDER BY DESC(?when)
+```
