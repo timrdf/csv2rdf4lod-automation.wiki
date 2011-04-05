@@ -22,7 +22,7 @@ The default interpretation just described creates **binary relations** from the 
 * An [[conversion:object]] value of `"[/sd]/value-of/[@]/[.]"` will omit the subject discriminator when naming the Resource.
 * The [[conversion:object]] can be a template, e.g. `conversion:object "[/sd]typed/council/[H]";` will type-promote the header outside of the subjectDiscrimiator.
 
-When facing many cell-based columns, the [[Script: cell ify params.awk]] can help automate to modify the enhancement parameters.
+When facing many cell-based subjects, the [[Script: cell ify params.awk]] can help automate to modify the enhancement parameters.
 
 ### Examples
 
