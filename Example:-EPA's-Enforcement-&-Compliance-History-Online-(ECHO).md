@@ -227,6 +227,8 @@ typed_permit:NY0261343 dcterms:identifier "NY0261343" ;
 
 Got: 
 
+`@prefix typed_database: <http://logd.tw.rpi.edu/source/epa-gov/dataset/enforcement-and-compliance-history-online-echo-measurements/typed/database/> .`
+
 ```
 :thing_2
    e1:db typed_database:ICIS-NPDES .
