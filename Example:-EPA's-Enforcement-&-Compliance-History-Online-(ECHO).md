@@ -166,12 +166,7 @@ drwxr-xr-x  4 lebot  staff   136 Apr  4 22:58 source
 bash-3.2$ ./convert-enforcement-and-compliance-history-online-echo-measurements.sh
 ```
 
-### Step D1.8 Enhance facilities
-
-TODO
-
-
-### Step D2.9: Enhance measurements at facilities
+### Step D1.9 Enhance facilities
 
 ----
 
@@ -549,3 +544,9 @@ Got:
 **Added:**
 
 Got:
+
+
+### Step D2.9: Enhance measurements at facilities
+
+
+TODO
