@@ -131,3 +131,21 @@ bash-3.2$ cd source/
 bash-3.2$ pcurl.sh http://www.epa-echo.gov/cgi-bin/effluentdata.cgi \
          -F "permit=NY0261343" -F "hits=1" -n NY0261343 -e csv
 ```
+
+### Step D2.5: Getting (*and staying*) in the [[conversion cockpit]]
+
+```
+bash-3.2$ cd source/epa-gov/enforcement-and-compliance-history-online-echo-measurements/version/2011-Apr-04/
+```
+
+### Step D2.6: Creating the [[conversion trigger]]
+
+```
+bash-3.2$ ls
+source
+bash-3.2$ cr-create-convert-sh.sh -w source/NY0261343.csv
+bash-3.2$ ls -lt
+total 8
+-rwxr-xr-x  1 lebot  staff  2178 Apr  4 23:00 convert-enforcement-and-compliance-history-online-echo-measurements.sh
+drwxr-xr-x  4 lebot  staff   136 Apr  4 22:58 source
+```
