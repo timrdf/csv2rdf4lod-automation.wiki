@@ -1951,9 +1951,9 @@ When multiple csvs are in a dataset and share the same parameters (e.g., datatyp
 
 e.g. [[Dataset 1330]] (not really, the two tabs are just reorderings)
 
-=== Cell-based conversion ===
+=== Cell-based subjects conversion ===
 
-[[Cell based conversion]]
+[[Converting with cell-based subjects.]]
 
 ==== Multi-dimensional ====
 
