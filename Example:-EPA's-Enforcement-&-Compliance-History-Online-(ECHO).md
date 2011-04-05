@@ -337,7 +337,12 @@ implicit_address:address_2 a local_vocab:Address ;
 
 Got:
 
+`@prefix local_vocab: <http://logd.tw.rpi.edu/source/epa-gov/dataset/enforcement-and-compliance-history-online-echo-measurements/vocab/> .`
+
 ```
+@prefix govtrackusgov: <http://www.rdfabout.com/rdf/usgov/geo/us/> .
+@prefix dbpedia: <http://dbpedia.org/resource/> .
+
 implicit_address:address_2 
    a local_vocab:Address ;
    con:street "3992 NY ROUTE 2" ;
