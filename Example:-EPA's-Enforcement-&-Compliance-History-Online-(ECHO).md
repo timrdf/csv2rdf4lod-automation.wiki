@@ -182,6 +182,8 @@ Added:
       ];
 ```
 
+(Got rid of triples with empty string object value "").
+
 Added:
 
 ```
