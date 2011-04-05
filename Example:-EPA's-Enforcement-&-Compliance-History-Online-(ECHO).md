@@ -490,6 +490,30 @@ Got:
 Got:
 
 ```
+:thing_2_53
+   e1:checks_conformance_of typed_permit:NY0261343 ;
+   e1:db typed_database:ICIS-NPDES ;
+   dcterms:source typed_database:ICIS-NPDES ;
+   e1:name "BRUNSWICK CENTRAL SCHOOL DIST" ;
+   con:address implicit_address:address_2 ;
+   e1:status "Effective" ;
+   e1:ownership "City government" ;
+   e1:pipe "001" ;
+   e1:paramtr "00056" ;
+   e1:name_2 "Flow rate" ;
+   e1:monlocn "1" ;
+   e1:name_3 "Effluent gross" ;
+   e1:period "1" ;
+   dcterms:date "2007-10-31"^^xsd:date ;
+   e1:test_type <http://logd.tw.rpi.edu/source/epa-gov/.../typed/test/Q1> ;
+   rdf:value "5794"^^xsd:decimal ;
+   ov:csvRow "2"^^xsd:integer ;
+   ov:csvCol "53"^^xsd:integer ;
+   e1:unit "GPD" ;
+   e1:lsense "<=" ;
+   e1:lval "11220" ;
+   e1:lunit "GPD" ;
+   e1:ltype "avg" .
 ```
 
 TODO: no triples should be produced for `:thing_2_20 :thing_2_31 :thing_2_42 :thing_2_64` (but how to specify that?).
