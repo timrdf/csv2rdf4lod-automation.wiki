@@ -512,7 +512,7 @@ Got:
    ov:csvRow "2"^^xsd:integer ;
    ov:csvCol "53"^^xsd:integer ;
    e1:unit "GPD" ;
-   e1:lsense "<=" ;
+   e1:lsense "\<=" ;
    e1:lval "11220" ;
    e1:lunit "GPD" ;
    e1:ltype "avg" .
