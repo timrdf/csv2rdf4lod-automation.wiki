@@ -344,7 +344,8 @@ implicit_address:address_2
    con:city   "TROY" ;
    con:stateOrProvince typed_state:NY .
 
-typed_state:NY dcterms:identifier "NY" ;
+typed_state:NY 
+   dcterms:identifier "NY" ;
    a local_vocab:State ;
    rdfs:label "NY" ;
    owl:sameAs <http://sws.geonames.org/5128638/> , 
