@@ -2,8 +2,8 @@ Actual use case involving [Rhode Island](http://dbpedia.org/resource/Rhode_Islan
 
 * Steps **D1.1** through **D1.8** name, retrieve, and perform naive conversion for the ECHO facilities. 
 * Steps **D2.1** through **D2.7** name, retrieve, and perform naive conversion for the ECHO measurements at the facilities. 
-* Steps **D1.9** through ?? enhance the naive conversion of ECHO facilities to a [cell-based subjects conversion](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Converting-with-cell-based-subjects).
-* Steps **D2.8** through ?? enhance the naive conversion of measurements at ECHO facilities to a [cell-based subjects conversion](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Converting-with-cell-based-subjects).
+* Steps **D1.9** through ?? enhance the naive conversion of ECHO facilities with a [cell-based subjects conversion](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Converting-with-cell-based-subjects).
+* Steps **D2.8** through ?? enhance the naive conversion of measurements at ECHO facilities with a [cell-based subjects conversion](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Converting-with-cell-based-subjects).
 
 ### Step D1.1: Identifying the source organization
 
