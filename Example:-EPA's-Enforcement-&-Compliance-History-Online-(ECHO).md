@@ -173,7 +173,7 @@ TODO
 
 ### Step D2.9: Enhance measurements at facilities
 
-Added:
+**Added:**
 
 ```
    conversion:conversion_process [
@@ -185,7 +185,7 @@ Added:
 
 (Got rid of triples with empty string object value "").
 
-Added:
+**Added:**
 
 ```
       conversion:enhance [
@@ -207,7 +207,7 @@ typed_permit:NY0261343 dcterms:identifier "NY0261343" ;
    rdfs:label "NY0261343" .
 ```
 
-Added:
+**Added:**
 
 ```
       conversion:enhance [
