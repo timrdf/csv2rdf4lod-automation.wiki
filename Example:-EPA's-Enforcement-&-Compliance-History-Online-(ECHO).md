@@ -543,7 +543,27 @@ Got:
 
 **Added:**
 
+```
+      conversion:enhance [
+         ov:csvCol          2;
+         ov:csvHeader       "DB";
+         conversion:predicate rdfs:seeAlso;
+         conversion:object    <http://www.epa-echo.gov/echo/compliance_report_water.html>;
+      ];
+```
+
 Got:
+
+```
+typed_database:ICIS-NPDES dcterms:identifier "ICIS-NPDES" ;
+   a local_vocab:Database ;
+   rdfs:label "ICIS-NPDES" ;
+   rdfs:seeAlso <http://www.epa-echo.gov/echo/compliance_report_water.html> .
+```
+
+----
+
+
 
 
 ### Step D2.9: Enhance measurements at facilities
