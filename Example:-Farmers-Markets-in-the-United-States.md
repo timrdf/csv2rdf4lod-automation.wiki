@@ -3,6 +3,7 @@ What farmers markets are in Alabama? ([results](http://logd.tw.rpi.edu/sparql?qu
 ```
 PREFIX con:          <http://www.w3.org/2000/10/swap/pim/contact#>
 PREFIX dcterms:      <http://purl.org/dc/terms/>
+PREFIX owl:          <http://www.w3.org/2002/07/owl#>
 PREFIX wgs:          <http://www.w3.org/2003/01/geo/wgs84_pos#>
 PREFIX dbpedia:      <http://dbpedia.org/resource/> 
 PREFIX conversion:   <http://purl.org/twc/vocab/conversion/>
