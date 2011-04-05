@@ -6,9 +6,11 @@ __conversion:interpret__ can be used to override input values with predetermined
 * Ignoring certain values
 * *Cleaning up* values
 
+This is done to avoid modifying the input file.
+
 ### Deciphering codes
 
-Some dataset uses "P", "S", and "H" to stand for "President", "Senate", and "House". Though this might be useful for those that intimately know the dataset, it makes it more difficult for for the rest of the world. The following enhancements can make these myopic identifiers understandable by a much larger world-wide community:
+Often, codes are used to abbreviate longer, more meaningful, values. For example, one dataset uses "P", "S", and "H" to stand for "President", "Senate", and "House". Though this might be useful for those that intimately know the dataset, it makes it more difficult for for the rest of the world. The following enhancements can make these myopic identifiers understandable by a much larger world-wide community:
 
 ```
 conversion:interpret [
