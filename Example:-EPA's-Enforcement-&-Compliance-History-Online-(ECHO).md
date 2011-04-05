@@ -229,3 +229,53 @@ Got:
    e1:db "ICIS-NPDES" ;
    dcterms:source "ICIS-NPDES" ;
 ```
+
+----
+
+```
+:mailing_address_bundle
+   a conversion:ImplicitBundle;
+   conversion:property_name "address";
+   conversion:type_name     "Address";
+.
+
+   conversion:conversion_process [
+      conversion:enhance [
+         ov:csvCol          4;
+         ov:csvHeader       "Address";
+         conversion:bundled_by :address_bundle;
+         conversion:range   todo:Literal;
+      ];
+      conversion:enhance [
+         ov:csvCol          5;
+         ov:csvHeader       "City";
+         conversion:bundled_by :address_bundle;
+         conversion:range   todo:Literal;
+      ];
+      conversion:enhance [
+         ov:csvCol          6;
+         ov:csvHeader       "State";
+         conversion:bundled_by :address_bundle;
+         conversion:range   todo:Literal;
+      ];
+      conversion:enhance [
+         ov:csvCol          7;
+         ov:csvHeader       "ZIP";
+         conversion:bundled_by :address_bundle;
+```
+
+Got:
+
+```
+:thing_2
+   e1:address implicit_address:address_2 .
+
+implicit_address:address_2 a local_vocab:Address ;
+   e1:address "3992 NY ROUTE 2" ;
+   e1:city "TROY" ;
+   e1:state "NY" ;
+   e1:zip "12180" .
+```
+
+----
+
