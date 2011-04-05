@@ -281,3 +281,38 @@ implicit_address:address_2 a local_vocab:Address ;
 
 ----
 
+**Added:**
+
+```
+@prefix con:        <http://www.w3.org/2000/10/swap/pim/contact#> .
+
+      conversion:enhance [
+         ov:csvCol          4;
+         ov:csvHeader       "Address";
+         conversion:equivalent_property con:street;
+      ];
+      conversion:enhance [
+         ov:csvCol          5;
+         ov:csvHeader       "City";
+         conversion:equivalent_property con:city;
+      ];
+      conversion:enhance [
+         ov:csvCol          6;
+         ov:csvHeader       "State";
+         conversion:equivalent_property con:stateOrProvince;
+      ];
+      conversion:enhance [
+         ov:csvCol          7;
+         ov:csvHeader       "ZIP";
+         conversion:equivalent_property con:zip;
+```
+
+Got:
+
+```
+implicit_address:address_2 a local_vocab:Address ;
+   con:street          "3992 NY ROUTE 2" ;
+   con:city            "TROY" ;
+   con:stateOrProvince "NY" ;
+   con:zip             "12180" .
+```
