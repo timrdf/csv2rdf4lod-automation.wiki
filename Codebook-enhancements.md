@@ -8,6 +8,10 @@ The rest of this page discusses details not necessary for normal use.
 
 [Script: distinct-values-2-symbol-interps.pl](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-distinct-values-2-symbol-interps.pl)
 
+### Doing the above, but less elegantly 
+
+[[Script: symbol interpretation.awk]]
+
 ### Java implementation
 
 `edu.rpi.tw.data.csv.querylets.column.CodebookQuerylet` is used to obtain any codes that should be applied according to the input parameters (it returns a hashmap of java:String to sesame:Value). When processing bindings, the `CodebookQuerylet` prints something similar to stderr (using the example at [[Enhancing a CSV that describes another CSV's headers]]):
