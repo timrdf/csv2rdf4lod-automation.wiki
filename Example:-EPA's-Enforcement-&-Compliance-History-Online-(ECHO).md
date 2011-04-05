@@ -384,3 +384,25 @@ Got:
 :thing_2 
    e1:checks_conformance_of typed_permit:NY0261343 ;
 ```
+
+----
+
+**Added:**
+
+```
+      conversion:enhance [
+         ov:csvCol          18;
+         ov:csvHeader       "DATE";
+         conversion:equivalent_property dcterms:date;
+         conversion:eg           "20071031";
+         conversion:date_pattern "yyyyMMdd";
+         conversion:range        xsd:date;
+      ];
+```
+
+Got:
+
+```
+:thing_2
+   dcterms:date "2007-10-31"^^xsd:date ;
+```
