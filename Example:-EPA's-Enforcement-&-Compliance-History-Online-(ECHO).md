@@ -187,6 +187,8 @@ Added:
 Added:
 
 ```
+      conversion:enhance [
+         ov:csvCol          1;
          conversion:range   rdfs:Resource;
          conversion:range_name "Permit";
 ```
