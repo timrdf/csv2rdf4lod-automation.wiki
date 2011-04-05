@@ -232,6 +232,8 @@ Got:
 
 ----
 
+**Added:**
+
 ```
 :mailing_address_bundle
    a conversion:ImplicitBundle;
