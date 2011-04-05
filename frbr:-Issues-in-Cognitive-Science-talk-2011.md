@@ -13,7 +13,7 @@ For those wishing to construct an effective visualization, an understanding of h
 
 ### Questions at the talk
 
-Both questions came from students in Nick Cassimatis' [Human-Level Intelligence Laboratory](http://www.cassimatis.com/hlil.html).
+All questions came from students in Nick Cassimatis' [Human-Level Intelligence Laboratory](http://www.cassimatis.com/hlil.html).
 
 * Richard Caneba - **Q:** Do the subsequent teams have the original data available to them? **A:** Yes; the original data is actually part of the context (the variable *), because the implementor of F tends to use it to guide the encoding of K(ey).
 * Richard Caneba - **Q:** What happens if there become inconsistencies from multiple interpretations? Would humans or systems have to identify the inconsistencies? **A:** Multiple interpretations are acceptable and distinguishable, so a consumer is free to use (or not use) one or more of the elements that contribute to the inconsistency. Currently, there is no automated way to detect inconsistencies (i.e., it is up to the humans working with the results), but a system operating over the results of the current work would be reasonable.
