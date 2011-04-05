@@ -1,6 +1,6 @@
 See [[conversion:interpret]]; see also [[Codebook enhancements]].
 
-Distinct-values-2-symbol-interps.pl queries a [[SPARQL]] endpoint for all distinct values of a predicate within a certain named graph and creates a fragment of the enhancement parameters needed to use [[csv2rdf4lod]]'s [[URI_design_for_RDF_conversion_of_CSV-based_data#Codebook_Resource_Promotion_parameter| codebook enhancement]].
+Distinct-values-2-symbol-interps.pl queries a SPARQL endpoint for all distinct values of a predicate within a certain named graph and creates a fragment of the enhancement parameters needed to use [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki)'s [[Codebook enhancements]].
 
     $ distinct-values-2-symbol-interps.pl \
      --endpoint  http://localhost:2020/sparql \
