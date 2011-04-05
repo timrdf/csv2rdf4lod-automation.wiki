@@ -503,7 +503,7 @@ Got:
    e1:name_3 "Effluent gross" ;
    e1:period "1" ;
    dcterms:date "2007-10-31"^^xsd:date ;
-   e1:test_type <http://logd.tw.rpi.edu/source/epa-gov/dataset/enforcement-and-compliance-history-online-echo-measurements/typed/test/Q1> ;
+   e1:test_type <http://logd.tw.rpi.edu/source/epa-gov/dataset/enforcement...-echo-measurements/typed/test/Q1> ;
    rdf:value "5794"^^xsd:decimal ;
    ov:csvRow "2"^^xsd:integer ;
    ov:csvCol "53"^^xsd:integer ;
