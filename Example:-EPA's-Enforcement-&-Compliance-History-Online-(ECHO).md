@@ -244,10 +244,10 @@ typed_database:ICIS-NPDES
 **Added:**
 
 ```
-:mailing_address_bundle
+:address_bundle
    a conversion:ImplicitBundle;
-   conversion:property_name "address";
-   conversion:type_name     "Address";
+   conversion:property_name con:address;
+   conversion:type_name     con:Address;
 .
 
    conversion:conversion_process [
@@ -279,7 +279,7 @@ Got:
 
 ```
 :thing_2
-   e1:address implicit_address:address_2 .
+   con:address implicit_address:address_2 ;
 
 implicit_address:address_2 a local_vocab:Address ;
    e1:address "3992 NY ROUTE 2" ;
