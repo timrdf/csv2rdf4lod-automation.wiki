@@ -489,7 +489,9 @@ Got:
 
 Got:
 
+
 ```
+
 :thing_2_53
    e1:checks_conformance_of typed_permit:NY0261343 ;
    e1:db typed_database:ICIS-NPDES ;
@@ -514,6 +516,7 @@ Got:
    e1:lval "11220" ;
    e1:lunit "GPD" ;
    e1:ltype "avg" .
+
 ```
 
 TODO: no triples should be produced for `:thing_2_20 :thing_2_31 :thing_2_42 :thing_2_64` (but how to specify that?).
