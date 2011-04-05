@@ -206,3 +206,20 @@ typed_permit:NY0261343 dcterms:identifier "NY0261343" ;
    a local_vocab:Permit ;
    rdfs:label "NY0261343" .
 ```
+
+Added:
+
+```
+      conversion:enhance [
+         ov:csvCol          2;
+         ov:csvHeader       "DB";
+         conversion:subproperty_of dcterms:source;
+```
+
+Got: 
+
+```
+:thing_2
+   e1:db "ICIS-NPDES" ;
+   dcterms:source "ICIS-NPDES" ;
+```
