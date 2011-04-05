@@ -519,3 +519,31 @@ TODO: no triples should be produced for `:thing_2_20 :thing_2_31 :thing_2_42 :th
 
 ----
 
+**Added:**
+
+```
+      conversion:enhance [
+         ov:csvCol          21;
+         ov:csvHeader       "C1_UNIT";
+         conversion:equivalent_property muo:measuredIn;
+         conversion:range   rdfs:Resource;
+         conversion:range_name   "Unit";
+      ];
+```
+
+(and similar for all other *_UNIT)
+
+Got:
+
+```
+:thing_2_53
+   rdf:value "5794"^^xsd:decimal ;
+   muo:measuredIn typed_unit:GPD .
+```
+
+
+----
+
+**Added:**
+
+Got:
