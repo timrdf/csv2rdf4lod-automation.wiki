@@ -185,6 +185,8 @@ TODO
 
 (Got rid of triples with empty string object value "").
 
+----
+
 **Added:**
 
 ```
@@ -206,6 +208,8 @@ typed_permit:NY0261343 dcterms:identifier "NY0261343" ;
    a local_vocab:Permit ;
    rdfs:label "NY0261343" .
 ```
+
+----
 
 **Added:**
 
