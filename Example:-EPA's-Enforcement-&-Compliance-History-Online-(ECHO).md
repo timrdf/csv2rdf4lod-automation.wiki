@@ -316,3 +316,38 @@ implicit_address:address_2 a local_vocab:Address ;
    con:stateOrProvince "NY" ;
    con:zip             "12180" .
 ```
+
+----
+
+**Added:**
+
+```
+      conversion:enhance [
+         ov:csvCol          6;
+         ov:csvHeader       "State";
+         conversion:bundled_by :address_bundle;
+         conversion:equivalent_property con:stateOrProvince;
+         conversion:links_via <http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>,
+                              <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>,
+                              <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>;
+         conversion:subject_of dcterms:identifier;
+         conversion:range   rdfs:Resource;
+      ];
+```
+
+Got:
+
+```
+implicit_address:address_2 
+   a local_vocab:Address ;
+   con:street "3992 NY ROUTE 2" ;
+   con:city   "TROY" ;
+   con:stateOrProvince typed_state:NY .
+
+typed_state:NY dcterms:identifier "NY" ;
+   a local_vocab:State ;
+   rdfs:label "NY" ;
+   owl:sameAs <http://sws.geonames.org/5128638/> , 
+              govtrackusgov:NY , 
+              dbpedia:New_York .
+```
