@@ -184,14 +184,17 @@ The `curl` command:
 
 ```
 curl http://www.epa-echo.gov/cgi-bin/effluentdata.cgi \
-         -F "permit=NY0261343" -F "hits=1"
+         -F "permit=NY0261343" -F "hits=1" > NY0261343.csv
 ```
 
+can be performed using pcurl.sh:
 
 ```
 pcurl.sh http://www.epa-echo.gov/cgi-bin/effluentdata.cgi \
          -F "permit=NY0261343" -F "hits=1" -n NY0261343 -e csv
 ```
+
+and captures the POST fields and values at pmlj:hasVariableMapping:
 
 ```
 <inferenceStep_d159b3fc-7c38-44e1-b68d-b1d591385d68_content>
