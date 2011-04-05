@@ -366,3 +366,21 @@ typed_state:NY
               govtrackusgov:NY , 
               dbpedia:New_York .
 ```
+
+----
+
+**Added:**
+
+```
+      conversion:enhance [
+         ov:csvCol          1;
+         ov:csvHeader       "PermitID";
+         conversion:label   "Checks conformance of";
+```
+
+Got:
+
+```
+:thing_2 
+   e1:checks_conformance_of typed_permit:NY0261343 ;
+```
