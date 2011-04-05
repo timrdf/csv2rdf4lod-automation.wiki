@@ -193,8 +193,6 @@ Got:
 
 ```
 :thing_2 
-  dcterms:isReferencedBy 
-  <http://logd.tw.rpi.edu/source/epa-gov/dataset/enforcement-and-compliance-history-online-echo-measurements/version/2011-Apr-04> ;
   e1:permitid typed_permit:NY0261343 .
 
 typed_permit:NY0261343 dcterms:identifier "NY0261343" ;
