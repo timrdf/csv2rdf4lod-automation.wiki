@@ -36,26 +36,26 @@ e.g. [data-gov's 1147 dataset](http://logd.tw.rpi.edu/source/data-gov/dataset/11
  
 :dataset a void:Dataset;
  
-   conv:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
-   conv:source_identifier  "data-gov";
-   conv:dataset_identifier "1147";
-   conv:dataset_version    "2009-Oct-08";
-   conv:conversion_process [
-      a conv:RawConversionProcess;
-      conv:enhancement_identifier "1";
-      conv:enhance [
+   conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+   conversion:source_identifier  "data-gov";
+   conversion:dataset_identifier "1147";
+   conversion:dataset_version    "2009-Oct-08";
+   conversion:conversion_process [
+      a conversion:RawConversionProcess;
+      conversion:enhancement_identifier "1";
+      conversion:enhance [
          ov:csvCol           1;
          ov:csvHeader       "State_Code_Origin";
-         conv:property_name "state_code_origin";
-         conv:range          rdfs:Resource;
-         <font color="#FF0000">a conv:TypedResourcePromotionEnhancement;
-         conv:range_name    "state";
+         conversion:property_name "state_code_origin";
+         conversion:range          rdfs:Resource;
+         a conversion:TypedResourcePromotionEnhancement;
+         conversion:range_name    "state";
  
-         a conv:ObjectSameAsEnhancement;
-         conv:links_via <http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>,
-                        <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>,
-                        <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>;
-         conv:subject_of dcterms:identifier;</font>
+         a conversion:ObjectSameAsEnhancement;
+         conversion:links_via <http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>,
+                              <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>,
+                              <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>;
+         conversion:subject_of dcterms:identifier;</font>
       ];
    ];
 .
@@ -193,14 +193,14 @@ Although it is much more common that an object will need to link to an external 
 
 ```
 conversion:enhance [
-   a conv:SubjectSameAsEnhancement, conv:TypedResourcePromotionEnhancement;
+   a conversion:SubjectSameAsEnhancement, conversion:TypedResourcePromotionEnhancement;
    ov:csvCol           7;
-   conv:property_name "state";
-   conv:range          rdfs:Resource;
-   conv:links_via      <http://url.to/my_mappings.rdf>;
-   conv:subject_of      dcterms:identifier;
+   conversion:property_name "state";
+   conversion:range          rdfs:Resource;
+   conversion:links_via      <http://url.to/my_mappings.rdf>;
+   conversion:subject_of      dcterms:identifier;
    # For TypedResourcePromotionEnhancement
-   conv:type          "state";
+   conversion:type          "state";
 ];
 ```
 
