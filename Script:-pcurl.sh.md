@@ -177,3 +177,33 @@ Note the `provenir:`, `hartigprov:` and `oprov:` attributes associating the Infe
 ```
 pcurl.sh `vsr-query-redirect-beginning-sources.sh ../../2010-10-31/source/sparql-service-description.ttl.pml.ttl` -e ttl
 ```
+
+### Provenance of HTTP POSTs
+
+The `curl` command:
+
+```
+curl http://www.epa-echo.gov/cgi-bin/effluentdata.cgi \
+         -F "permit=NY0261343" -F "hits=1"
+```
+
+
+```
+pcurl.sh http://www.epa-echo.gov/cgi-bin/effluentdata.cgi \
+         -F "permit=NY0261343" -F "hits=1" -n NY0261343 -e csv
+```
+
+```
+<inferenceStep_d159b3fc-7c38-44e1-b68d-b1d591385d68_content>
+   a pmlj:InferenceStep;
+   pmlj:hasIndex 0;
+   pmlj:hasAntecedentList ();
+   pmlj:hasSourceUsage     <sourceUsage_d159b3fc-7c38-44e1-b68d-b1d591385d68_content>;
+   pmlj:hasInferenceEngine conv:curl_md5_5670dffdc5533a4c57243fc97b19a654;
+   pmlj:hasInferenceRule   httppost:HTTP_1_1_POST;
+   oboro:has_agent          <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>;
+   hartigprov:involvedActor <http://tw.rpi.edu/web/inside/machine/lebot_macbook#lebot>;
+   pmlj:hasVariableMapping [ pmlj:mapFrom "permit"; pmlj:mapTo "NY0261343"; ];
+   pmlj:hasVariableMapping [ pmlj:mapFrom "hits"; pmlj:mapTo "1"; ];
+.
+```
