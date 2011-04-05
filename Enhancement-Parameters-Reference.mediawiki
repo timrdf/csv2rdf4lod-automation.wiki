@@ -1590,7 +1590,7 @@ NOTE: This is not completed.
 
 ==== Annotation triple enhancement ====
 
-Note: Annotation triples typed to scovo:Item become [[#Cell-based conversion|cell-based conversions]].
+Note: Annotation triples typed to scovo:Item become [Converting with cell-based subjects].
 
 ===== Annotating all columns =====
 e.g., [[Dataset 10030]] has implicit giving country of UK, [[Dataset 1554]] has implicit giving country of US.
@@ -1953,7 +1953,7 @@ e.g. [[Dataset 1330]] (not really, the two tabs are just reorderings)
 
 === Cell-based subjects conversion ===
 
-[[Converting with cell-based subjects.]]
+[[Converting with cell-based subjects]]
 
 ==== Multi-dimensional ====
 
