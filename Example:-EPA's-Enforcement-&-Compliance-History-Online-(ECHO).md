@@ -217,17 +217,24 @@ typed_permit:NY0261343 dcterms:identifier "NY0261343" ;
 
 ```
       conversion:enhance [
-         ov:csvCol          2;
+         ov:csvCol          2;  
          ov:csvHeader       "DB";
          conversion:subproperty_of dcterms:source;
+         conversion:range   rdfs:Resource;
+         conversion:range_name "Database";
+      ];
 ```
 
 Got: 
 
 ```
 :thing_2
-   e1:db "ICIS-NPDES" ;
-   dcterms:source "ICIS-NPDES" ;
+   e1:db typed_database:ICIS-NPDES .
+
+typed_database:ICIS-NPDES 
+   dcterms:identifier "ICIS-NPDES" ;
+   a local_vocab:Database ;
+   rdfs:label "ICIS-NPDES" .
 ```
 
 ----
