@@ -121,6 +121,8 @@ bash-3.2$ cd 2011-Apr-04
 
 ### Step D2.4: Retrieving the source data
 
+(see [retrieving phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve) and [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh))
+
 ```
 bash-3.2$ cd source/
 bash-3.2$ pcurl.sh http://www.epa-echo.gov/cgi-bin/effluentdata.cgi \
