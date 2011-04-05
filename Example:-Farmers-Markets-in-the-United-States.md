@@ -20,8 +20,8 @@ WHERE {
     ?address a con:Address .
     ?address con:stateOrProvince [ owl:sameAs dbpedia:Alabama ] .
     ?address con:street ?street . 
-    ?address con:city ?city .
-    ?address con:zip ?zip .
+    ?address con:city   ?city .
+    ?address con:zip    ?zip .
   }
 }
 ```
