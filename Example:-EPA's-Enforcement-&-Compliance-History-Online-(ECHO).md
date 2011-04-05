@@ -564,6 +564,25 @@ typed_database:ICIS-NPDES
 
 ----
 
+**Added:**
+
+```
+<http://logd.tw.rpi.edu/source/epa-gov/dataset/enforcement-and-compliance-history-online-echo-measurements/version/2011-Apr-04/conversion/enhancement/1>
+   a conversion:LayerDataset, void:Dataset;
+
+   rdfs:seeAlso  <http://www.epa-echo.gov/echo/effluents_help.html>;
+   foaf:homepage <http://www.epa-echo.gov/echo/>;
+```
+
+Got:
+
+```
+<http://logd.tw.rpi.edu/source/epa-gov/dataset/enforcement-and-compliance-history-online-echo-measurements/version/2011-Apr-04/conversion/enhancement/1> 
+   a epa-gov_vocab:Dataset , conversion:Dataset , conversion:LayerDataset , void:Dataset ;
+   dcterms:modified "2011-04-05T11:17:44.343-05:00"^^xsd:dateTime ;
+   rdfs:seeAlso <http://www.epa-echo.gov/echo/effluents_help.html> ;
+   foaf:homepage <http://www.epa-echo.gov/echo/> ;
+```
 
 
 
