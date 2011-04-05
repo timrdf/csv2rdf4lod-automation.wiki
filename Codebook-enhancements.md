@@ -1,4 +1,4 @@
-Codebook enhancements are specified by [[conversion:interpret]], see that for an introduction and discussion.
+Codebook enhancements are specified by [[conversion:interpret]], see that for an introduction, discussion, and examples.
 
 See also [[conversion:Enhancement]] and [[Enhancement parameters]].
 
