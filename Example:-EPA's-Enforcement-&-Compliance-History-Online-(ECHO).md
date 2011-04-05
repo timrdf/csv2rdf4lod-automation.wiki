@@ -548,6 +548,6 @@ Got:
 
 ### Step D2.9: Enhance measurements at facilities
 
-<http://www.epa-echo.gov/echo/effluents_help.html>
+Table 1: Contents of Effluent Data Download Records at <http://www.epa-echo.gov/echo/effluents_help.html> (bottom)
 
 TODO
