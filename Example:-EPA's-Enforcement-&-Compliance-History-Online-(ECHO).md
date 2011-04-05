@@ -197,6 +197,10 @@ Added:
 Got: 
 
 ```
+@prefix 
+typed_permit: 
+<http://logd.tw.rpi.edu/source/epa-gov/dataset/enforcement-and-compliance-history-online-echo-measurements/typed/permit/> .
+
 :thing_2 
   e1:permitid typed_permit:NY0261343 .
 
