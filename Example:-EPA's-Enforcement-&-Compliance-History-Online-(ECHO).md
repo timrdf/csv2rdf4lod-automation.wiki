@@ -151,3 +151,11 @@ total 8
 -rwxr-xr-x  1 lebot  staff  2178 Apr  4 23:00 convert-enforcement-and-compliance-history-online-echo-measurements.sh
 drwxr-xr-x  4 lebot  staff   136 Apr  4 22:58 source
 ```
+
+### Step D2.7: Pulling the [[conversion trigger]]
+
+(see [pull trigger phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-pull-conversion-trigger))
+
+```
+bash-3.2$ ./convert-enforcement-and-compliance-history-online-echo-measurements.sh
+```
