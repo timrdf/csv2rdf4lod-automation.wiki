@@ -44,3 +44,8 @@ Dominic DiFranzo, Li Ding, John S. Erickson, Xian Li, Tim Lebo, James Michaelis,
 ### I-SEMANTICS Triplification Challenge 2010
 
 Timothy Lebo and Gregory Todd Williams. 2010. Converting governmental datasets into linked data. In Proceedings of the 6th International Conference on Semantic Systems (I-SEMANTICS '10), Adrian Paschke, Nicola Henze, and Tassilo Pellegrini (Eds.). ACM, New York, NY, USA, , Article 38 , 3 pages. DOI=10.1145/1839707.1839755 http://doi.acm.org/10.1145/1839707.1839755 ([our copy](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/lebo2010converting.pdf))
+
+### Cited by
+
+* Xian's Financial paper
+* Alvaro's Crime article
