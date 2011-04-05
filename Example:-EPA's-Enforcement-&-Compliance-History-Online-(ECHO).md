@@ -406,3 +406,94 @@ Got:
 :thing_2
    dcterms:date "2007-10-31"^^xsd:date ;
 ```
+
+----
+
+**Added:**
+
+```
+      conversion:enhance [
+         ov:csvCol          20;
+         ov:csvHeader       "C1_VALUE";
+
+         a scovo:Item;
+         conversion:label   "Test Type";
+         conversion:object "[/sd]typed/test/C1";
+
+         conversion:comment "";
+         conversion:range   xsd:decimal;
+      ];
+
+      conversion:enhance [
+         ov:csvCol          31;
+         ov:csvHeader       "C2_VALUE";
+         
+         a scovo:Item;
+         conversion:label   "Test Type";
+         conversion:object "[/sd]typed/test/C2";
+
+         conversion:comment "";
+         conversion:range   xsd:decimal;
+      ];
+
+      conversion:enhance [
+         ov:csvCol          42;
+         ov:csvHeader       "C3_VALUE";
+
+         a scovo:Item;
+         conversion:label   "Test Type";
+         conversion:object "[/sd]typed/test/C3";
+         
+         conversion:comment "";
+         conversion:range   xsd:decimal;
+      ];
+
+      conversion:enhance [
+         ov:csvCol          53;
+         ov:csvHeader       "Q1_VALUE";
+
+         a scovo:Item;
+         conversion:label   "Test Type";
+         conversion:object "[/sd]typed/test/Q1";
+         
+         conversion:comment "";
+         conversion:range   xsd:decimal;
+      ];
+
+      conversion:enhance [
+         ov:csvCol          64;
+         ov:csvHeader       "Q2_VALUE";
+
+         a scovo:Item;
+         conversion:label   "Test Type";
+         conversion:object "[/sd]typed/test/Q2";
+
+         conversion:comment "";
+         conversion:range   xsd:decimal;
+      ];
+
+
+```
+
+Got:
+
+```
+
+```
+
+----
+
+**Added:**
+
+(the bundled_bys)
+
+Got:
+
+```
+```
+
+TODO: `rdf:value` not on `:thing_2_20`.
+
+
+----
+
