@@ -555,7 +555,8 @@ Got:
 Got:
 
 ```
-typed_database:ICIS-NPDES dcterms:identifier "ICIS-NPDES" ;
+typed_database:ICIS-NPDES 
+   dcterms:identifier "ICIS-NPDES" ;
    a local_vocab:Database ;
    rdfs:label "ICIS-NPDES" ;
    rdfs:seeAlso <http://www.epa-echo.gov/echo/compliance_report_water.html> .
