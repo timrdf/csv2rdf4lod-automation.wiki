@@ -51,5 +51,7 @@ WHERE {
 } group by ?layerD order by desc(?count)
 ```
 
+TODO: from download time to last conversion time.
+
 ### Related 
 * <http://semanticweb.com/measuring-success-with-the-right-numbers_b18827>
