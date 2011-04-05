@@ -492,7 +492,7 @@ Got:
 ```
 ```
 
-TODO: `rdf:value` not on `:thing_2_20`.
+TODO: no triples should be produced for `:thing_2_20 :thing_2_31 :thing_2_42 :thing_2_64` (but how to specify that?).
 
 
 ----
