@@ -173,6 +173,8 @@ TODO
 
 ### Step D2.9: Enhance measurements at facilities
 
+----
+
 **Added:**
 
 ```
