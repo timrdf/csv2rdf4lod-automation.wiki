@@ -100,9 +100,13 @@ bash-3.2$ ./convert-enforcement-and-compliance-history-online-echo-facilities.sh
 
 ### Step D2.1: Identifying the source organization
 
+(see [naming phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name))
+
 Same as D1.1; ```epa-gov```.
 
 ### Step D2.2: Identifying the source organization's dataset identifiers
+
+(see [naming phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-name))
 
 ```
 enforcement-and-compliance-history-online-echo-measurements
