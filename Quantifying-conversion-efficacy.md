@@ -55,3 +55,4 @@ TODO: from download time to last conversion time (or last publish to full named 
 
 ### Related 
 * <http://semanticweb.com/measuring-success-with-the-right-numbers_b18827>
+* <http://www.slideshare.net/cygri/investigating-community-implementation-of-the-goodrelations-ontology>
