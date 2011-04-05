@@ -165,3 +165,39 @@ drwxr-xr-x  4 lebot  staff   136 Apr  4 22:58 source
 ```
 bash-3.2$ ./convert-enforcement-and-compliance-history-online-echo-measurements.sh
 ```
+
+### Step D1.8 Enhance facilities
+
+TODO
+
+
+### Step D2.9: Enhance measurements at facilities
+
+Added:
+
+```
+      conversion:interpret [          
+         conversion:symbol        "";
+         conversion:interpretation conversion:null; 
+      ];
+```
+
+Added:
+
+```
+         conversion:range   rdfs:Resource;
+         conversion:range_name "Permit";
+```
+
+Got: 
+
+```
+:thing_2 
+  dcterms:isReferencedBy 
+  <http://logd.tw.rpi.edu/source/epa-gov/dataset/enforcement-and-compliance-history-online-echo-measurements/version/2011-Apr-04> ;
+  e1:permitid typed_permit:NY0261343 .
+
+typed_permit:NY0261343 dcterms:identifier "NY0261343" ;
+   a local_vocab:Permit ;
+   rdfs:label "NY0261343" .
+```
