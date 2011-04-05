@@ -535,6 +535,8 @@ TODO: no triples should be produced for `:thing_2_20 :thing_2_31 :thing_2_42 :th
 
 Got:
 
+`@prefix value_of_unit: <http://logd.tw.rpi.edu/source/epa-gov/dataset/enforcement-and-compliance-history-online-echo-measurements/value-of/unit/> .`
+
 ```
 :thing_2_53
    rdf:value "5794"^^xsd:decimal ;
