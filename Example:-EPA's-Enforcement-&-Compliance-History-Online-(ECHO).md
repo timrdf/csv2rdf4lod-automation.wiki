@@ -140,6 +140,8 @@ bash-3.2$ cd source/epa-gov/enforcement-and-compliance-history-online-echo-measu
 
 ### Step D2.6: Creating the [[conversion trigger]]
 
+(see [create trigger phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-create-conversion-trigger)) 
+
 ```
 bash-3.2$ ls
 source
