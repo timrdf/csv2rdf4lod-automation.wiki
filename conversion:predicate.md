@@ -31,10 +31,10 @@ Note this DOES NOT (and should not and cannot) work:
 ```
 conversion:enhance [
    ov:csvCol 0;
-   conversion:predicate "";
-   conversion:object    "";
-   conversion:predicate "";
-   conversion:object    "";
+   conversion:predicate ""; # DO NOT DO THIS
+   conversion:object    ""; # DO NOT DO THIS
+   conversion:predicate ""; # DO NOT DO THIS
+   conversion:object    ""; # DO NOT DO THIS
 ];
 ```
 
