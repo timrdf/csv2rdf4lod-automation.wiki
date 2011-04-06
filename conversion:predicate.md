@@ -24,6 +24,36 @@ The one special case is to apply a `conversion:predicate`/[[conversion:object]] 
 
 see [[Enhancement pattern: adding units to measurements]] for an example. 
 
+### Multiple Annotations
+
+Note this DOES NOT (and should not and cannot) work:
+
+```
+conversion:enhance [
+   ov:csvCol 0;
+   conversion:predicate "";
+   conversion:object    "";
+   conversion:predicate "";
+   conversion:object    "";
+];
+```
+
+How would we know which object goes with which predicate?
+
+Use:
+
+```
+conversion:enhance [
+   ov:csvCol 0;
+   conversion:predicate "";
+   conversion:object    "";
+conversion:enhance [
+   ov:csvCol 0;
+   conversion:predicate "";
+   conversion:object    "";
+];
+```
+
 ### Querying for examples
 
 still draft:
