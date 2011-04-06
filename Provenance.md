@@ -195,3 +195,13 @@ In order for the Health Information National Trends Survey (HINTS) to provide a 
 ### DFID moving example
 
 Sure, the first provenance broke. But subsequent versions of the same dataset retrieved using the newer URL. TODO: figure out how to recognize this and recover from it. <http://logd.tw.rpi.edu/source/dfid-gov-uk/dataset_page/statistics-on-international-development-2009>
+
+### Formerly known as
+
+<http://oas.samhsa.gov/WebOnly.htm#NSDUHtabs>
+
+```
+Detailed Tables
+National Survey on Drug Use & Health
+formerly called the Household Survey on Drug Abuse (NHSDA) 
+```
