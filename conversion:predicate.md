@@ -26,7 +26,7 @@ see [[Enhancement pattern: adding units to measurements]] for an example.
 
 ### Multiple Annotations
 
-Note this DOES NOT (and should not and cannot) work:
+Note this **DOES NOT** (and should not and cannot) work:
 
 ```
 conversion:enhance [
