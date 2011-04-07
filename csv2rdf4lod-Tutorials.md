@@ -3,6 +3,7 @@ The latest and greatest is [[Conversion process phases]].
 ### Related
 
 * <http://www.semanticoverflow.com/questions/2848/how-do-you-explain-the-semantic-web-to-people/3265>
+* Li's IN PROGRESSS notes <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/README>
 
 ### Historical notes
 
