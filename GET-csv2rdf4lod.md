@@ -2,4 +2,6 @@
 
 Another set of wrappers, `get-csv2rdf4lod`, should be created to expose the same `csv2rdf4lod` capabilities as a REST-ful web service.
 
+I just need to wrap the jar :-/
+
 * [SADI](https://groups.google.com/forum/#!topic/sadi-discuss/pdPPPOYAz1o)
