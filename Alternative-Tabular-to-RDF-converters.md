@@ -74,7 +74,6 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * <http://www.cambridgesemantics.com/products/anzo_for_excel>
 * <http://www.w3.org/2001/sw/rdb2rdf/>
 * <http://tiree.snipit.org/talis/tables/>
-* <https://groups.google.com/forum/#!topic/sadi-discuss/pdPPPOYAz1o>
 
 ### Grinder
 
