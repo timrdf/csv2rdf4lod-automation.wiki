@@ -2,4 +2,4 @@
 
 Another set of wrappers, `csv2rdf4lod-get`, should be created to expose the same `csv2rdf4lod` capabilities as a web service.
 
-* [SADI](https://groups.google.com/forum/#!topic/sadi-discuss/pdPPPOYAz1o]
+* [SADI](https://groups.google.com/forum/#!topic/sadi-discuss/pdPPPOYAz1o)
