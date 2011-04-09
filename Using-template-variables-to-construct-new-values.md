@@ -37,6 +37,10 @@ Contextual (not implemented yet):
 * `[D]`    - domain of this property
 * `[R]`    - range of this property
 
+Experimental:
+
+* `[#H+1]` - the value of the cell one below the header of the current column
+* `[#H+2]` - the value of the cell two below the header of the current column
 
 
 ### What datasets use Templates?
