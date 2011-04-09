@@ -36,6 +36,28 @@ __NOTE:__ If you had to [csv-ify](Conversion process phase: csv ify) the files i
 
     bash-3-2$ cr-create-convert-sh.sh -w manual/*.csv
 
+### Can I provide the delimiter when I create the conversion trigger?
+
+Yup:
+
+An example from [Example: EPA's Enforcement & Compliance History Online (ECHO)](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Example:-EPA%27s-Enforcement-&-Compliance-History-Online-%28ECHO%29):
+
+```
+cr-create-convert-sh.sh -w --delimiter \| source/ICP01.TXT
+```
+
+will include:
+
+```
+cellDelimiter=\|
+```
+
+which is used to populate the [[conversion:delimits_cell]] triple during the raw and enhancement template construction:
+
+```
+    conversion:delimits_cell "|";
+```
+
 ### What's next?
 
 * [[Conversion process phase: pull conversion trigger]]
