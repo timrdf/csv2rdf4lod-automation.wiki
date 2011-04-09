@@ -49,13 +49,19 @@ cr-create-convert-sh.sh -w --delimiter \| source/ICP01.TXT
 will include:
 
 ```
+#/bin/bash
+...
 cellDelimiter=\|
 ```
 
 which is used to populate the [[conversion:delimits_cell]] triple during the raw and enhancement template construction:
 
 ```
-    conversion:delimits_cell "|";
+@prefix conversion: <http://purl.org/twc/vocab/conversion/>
+...
+   conversion:conversion_process [
+    ...
+      conversion:delimits_cell "|";
 ```
 
 ### What's next?
