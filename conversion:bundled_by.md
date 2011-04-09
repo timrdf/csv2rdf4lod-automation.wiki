@@ -24,7 +24,7 @@ e.g., [[Dataset 1147]]
  
             conversion:range rdfs:Resource; # Inline bundles must be promoted to resources.
  
-            a conversion:TypedResourcePromotionEnhancement; # This is not required for inline bundling.
+            a conversion:TypedResourcePromotionEnhancement; # This rdf:type is not required for inline bundling.
             conversion:range_name "state";
          ];
          conv:enhance [
