@@ -6,6 +6,8 @@
 * [[Conversion process phase: name]]
 * [[Conversion process phase: retrieve]]
 
+**NOTE** changing cell delimiters can be done with enhancement parameters and should **NOT** be done manually. See [[Conversion process phase: create conversion trigger]].
+
 ### `source/` vs. `manual/`
 
 As discussed in [[Conversion process phase: retrieve]], a  [[conversion cockpit]]'s `source/` directory holds an unmodified copy of the data that you received from the `source` (e.g. `rpi-edu-lebot`, `whitehouse-gov`). If you used [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh), then you also captured the provenance justifying the file on disk by citing the authoritative URL from which it came. You __SHOULD NOT__ modify any of the files you get from your `source`. If you need to, make a modified copy in `manual/`.
