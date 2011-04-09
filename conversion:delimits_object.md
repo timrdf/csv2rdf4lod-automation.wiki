@@ -76,4 +76,4 @@ order by ?count
 
 ### See also
 
-* [[conversion:delimits_cell]]
+* [[conversion:delimits_cell]] - to specify the cell delimiter within a row.
