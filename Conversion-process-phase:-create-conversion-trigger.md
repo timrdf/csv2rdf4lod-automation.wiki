@@ -64,7 +64,7 @@ which is used to populate the [[conversion:delimits_cell]] triple during the raw
       conversion:delimits_cell "|";
 ```
 
-(Note: tab delimiters are easier to specify by NOT using `--delimiter` and just typing it in after [cr-create-convert-sh.sh](Script: cr-create-convert-sh.sh) creates the trigger for you.
+(Note: tab delimiters are easier to specify by NOT using `--delimiter` and just typing it in after `cr-create-convert-sh.sh` creates the trigger for you.
 
 ### What's next?
 
