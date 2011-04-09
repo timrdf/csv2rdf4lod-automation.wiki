@@ -91,6 +91,7 @@ If the headers are the second line and the file is pipe delimited:
 
 ```
 java edu.rpi.tw.data.csv.impl.CSVHeaders manual/current.csv --header-line 2 --delimiter \|
+java edu.rpi.tw.data.csv.impl.CSVHeaders source/gene2ensembl --header-line 1 --delimiter '\t'
 ```
 
 
