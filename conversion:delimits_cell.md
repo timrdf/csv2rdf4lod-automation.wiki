@@ -21,3 +21,7 @@ See [[conversion:Enhancement]].
 
 
 BTW, to get a tab character in, use ```ctr-v <tab>```.
+
+### See also
+
+* [[conversion:delimits_object]] to construct multiple objects from a single cell by tokenizing it.
