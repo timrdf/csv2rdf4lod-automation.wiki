@@ -12,3 +12,26 @@ See [[conversion:HeaderRow]].
 ```
 
 See also [[conversion:DataEndRow]].
+
+### Queries
+
+Which datasets have headers at positions other than at row 1 [results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+ov%3A+%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0Aprefix+geonames%3A+++%3Chttp%3A%2F%2Fwww.geonames.org%2Fontology%23%3E%0D%0Aprefix+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0Aselect+distinct+%3Fdataset+%3Frow%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Fdataset+conversion%3Aconversion_process+[%0D%0A++++++conversion%3Aenhancement_identifier+%3Fe%3B%0D%0A++++++conversion%3Aenhance+[+%0D%0A++++++++ov%3AcsvRow+%3Frow%3B%0D%0A++++++++a+conversion%3ADataStartRow%3B%0D%0A++++++]%0D%0A++++]+%0D%0A++}%0D%0A}%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+PREFIX ov: <http://open.vocab.org/terms/>
+prefix geonames:   <http://www.geonames.org/ontology#>
+prefix conversion: <http://purl.org/twc/vocab/conversion/>
+
+select distinct ?dataset ?row
+where {
+  graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+    ?dataset conversion:conversion_process [
+      conversion:enhancement_identifier ?e;
+      conversion:enhance [ 
+        ov:csvRow ?row;
+        a conversion:DataStartRow;
+      ]
+    ] 
+  }
+}
+```
