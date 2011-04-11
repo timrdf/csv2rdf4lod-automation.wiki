@@ -31,7 +31,16 @@ sally,sad,B
 ```
 
 result:
-    :thing_1 a :d
+
+```
+@prefix local_vocab: <http://logd.tw.rpi.edu/source/lebot/dataset/enhancement-pattern-type-from-cell/vocab/> .
+
+:thing_2
+   dcterms:title "joe" ;
+   e1:mood "happy" ;
+   a local_vocab:Apple ;
+   ov:csvRow "2"^^xsd:integer .
+```
 
 
 ### Typing another cell
