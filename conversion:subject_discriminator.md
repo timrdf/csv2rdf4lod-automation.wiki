@@ -11,3 +11,11 @@ Why was the table (indentified by `conversion:subject_discriminator`) tucked bet
 ### If I have multiple CSVs, should I always keep the subject_discriminator?
 
 Keeping it or removing it affects the URIs for the entities named during conversion.
+
+### Automated creation of subject_discriminator when creating the conversion trigger
+
+When [creating the conversion trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-create-conversion-trigger), `cr-create-convert-sh.sh` will create a subject_discriminator for each file if multiple files are listed:
+
+```
+todo
+```
