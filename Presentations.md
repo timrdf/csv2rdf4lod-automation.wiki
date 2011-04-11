@@ -1,6 +1,6 @@
 [[Publications]] and Presentations
 
-* April 2011 - [Krauthammer Lab - Yale Pathology Informatics](http://krauthammerlab.med.yale.edu/) [slides](http://tw.rpi.edu/media/latest/2011.04.08_lebo-csv2rdf4lod-krauthammer.pdf)
+* April 2011 - [Krauthammer Lab - Yale Pathology Informatics](http://krauthammerlab.med.yale.edu/) ([slides](http://tw.rpi.edu/media/latest/2011.04.08_lebo-csv2rdf4lod-krauthammer.pdf))
 * March 2011 - [A Methodological Approach to Incorporating Data-On-The-Web: Sociological and Psychological Considerations](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:-Issues-in-Cognitive-Science-talk-2011)
 * February 2011 - [Tutorial at Conference on Semantics in Healthcare and Life Sciences 2011](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr%3A-CSHALS-2011-tutorial)
 * October 2010 - [Provenance in csv2rdf4lod](http://tw.rpi.edu/portal/Lebo_8_oct_2010_csv2rdf4lod_pres)
