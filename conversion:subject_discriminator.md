@@ -19,3 +19,9 @@ When [creating the conversion trigger](https://github.com/timrdf/csv2rdf4lod-aut
 ```
 cr-create-convert-sh.sh -w source/PA/pa-0001.csv source/NY/ny-0001.csv
 ```
+
+Looking into the conversion trigger shell script:
+
+```
+subjectDiscriminator="pa-0001"
+```
