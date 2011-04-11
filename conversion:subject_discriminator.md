@@ -17,5 +17,5 @@ Keeping it or removing it affects the URIs for the entities named during convers
 When [creating the conversion trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-create-conversion-trigger), `cr-create-convert-sh.sh` will create a subject_discriminator for each file if multiple files are listed:
 
 ```
-todo
+cr-create-convert-sh.sh -w source/PA/pa-0001.csv source/NY/ny-0001.csv
 ```
