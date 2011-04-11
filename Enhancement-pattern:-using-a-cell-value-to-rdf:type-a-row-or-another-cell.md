@@ -1,7 +1,3 @@
-### Template within range_name
-
-todo
-
 ### Typing a row
 
 ```
@@ -45,3 +41,6 @@ result:
 
 ### Typing another cell
 
+### Template within range_name
+
+todo
