@@ -11,6 +11,7 @@
     * Another cell-based subject conversion.
     * Motivated development of [[conversion:includes]] to reuse existing enhancements.
 * [[Example: Reports on the Environment (ROE) for the EPA]] `*`
+    * Use of two enhancement layers that map into one.
 * [[Example: linking animal surveillance from fludb.org]] `*`
     * An *open your data!* example. 
     * Queries to find datasets that serendipitously support a geographic hierarchy use case.
