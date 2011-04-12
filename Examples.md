@@ -8,11 +8,12 @@
     * Canonical cell-based subject conversion and disparate dataset alignment.
 * [[Example: EPA's Enforcement & Compliance History Online (ECHO)]]
     * Motivated support for "sparse" cell-based subject conversion.
-* [[Example: Network and IT R and D Budget from NITRD.gov]]
-    * Example done in cooperation with the NITRD.
+* [[Example: Network and IT R and D Budget from NITRD.gov]] *
     * Another cell-based subject conversion.
-* [[Example: Reports on the Environment (ROE) for the EPA]]
-    * Example done in cooperation with the EPA.
-* [[Example: linking animal surveillance from fludb.org]]
+* [[Example: Reports on the Environment (ROE) for the EPA]] *
+* [[Example: linking animal surveillance from fludb.org]] *
     * An *open your data!* example. 
     * Queries to find datasets that serendipitously support a geographic hierarchy use case.
+
+
+* := Example done in cooperation with the data provider.
