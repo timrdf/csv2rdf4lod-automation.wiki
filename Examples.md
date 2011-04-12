@@ -9,6 +9,7 @@
     * Motivated support for "sparse" cell-based subject conversion.
 * [[Example: Network and IT R and D Budget from NITRD.gov]] `*`
     * Another cell-based subject conversion.
+    * Motivated development of [[conversion:includes]] to reuse existing enhancements.
 * [[Example: Reports on the Environment (ROE) for the EPA]] `*`
 * [[Example: linking animal surveillance from fludb.org]] `*`
     * An *open your data!* example. 
