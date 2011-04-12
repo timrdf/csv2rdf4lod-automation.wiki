@@ -1,3 +1,5 @@
+See [[Examples]].
+
 The following content is featured at <http://my.umbc.edu/news/4146>:
 
 <a href="http://ebiquity.umbc.edu/blogger/wp-content/uploads/2010/12/5-star-data-timbl-e1293294319499.png"><img src="http://ebiquity.umbc.edu/blogger/wp-content/uploads/2010/12/5-star-data-timbl.png" alt="5 star rating for linked data"/></a>
