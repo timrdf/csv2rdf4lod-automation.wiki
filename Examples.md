@@ -5,7 +5,7 @@
 * [[Example: EPA's Enforcement & Compliance History Online (ECHO)]]
     * Motivated support for "sparse" cell-based subject conversion.
 * [[Example: Farmers Markets in the United States]]
-    * Zero to enhanced in < 22 minutes; provenance says so!
+    * Zero to enhanced in < 22 minutes; [[provenance]] says so!
 * [[Example: Foreign Aid and R&D Budgets]]
 * [[Example: linking animal surveillance from fludb.org]]
 * [[Example: Network and IT R and D Budget from NITRD.gov]]
