@@ -1,0 +1,5 @@
+See [[Examples]].
+
+<http://www.mged.org/mage-tab/index.html>
+
+[example in this github](<https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/mged-org/examples/version/2010-Jul-14) enhances <http://www.mged.org/mage-tab/e-mexp-428data_v1.0.txt>
