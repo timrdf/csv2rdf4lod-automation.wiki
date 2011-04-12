@@ -1,6 +1,7 @@
 * [[Example: 5 star data timbl.png]]
     * A relatively straight forward example that transcribes an image into a Google spreadsheet and enhances its CSV export.
 * [[Example: DNA Microarray Data in MAGE TAB]]
+    * Motivated addition of `[#H+1]` templates. This demonstrates their use.
 * [[Example: EPA's Enforcement & Compliance History Online (ECHO)]]
 * [[Example: Farmers Markets in the United States]]
 * [[Example: Foreign Aid and R&D Budgets]]
