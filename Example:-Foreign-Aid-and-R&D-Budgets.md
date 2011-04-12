@@ -1,8 +1,8 @@
 ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=prefix+muo%3A++++++++%3Chttp%3A%2F%2Fpurl.oclc.org%2FNET%2Fmuo%2Fmuo%23%3E%0D%0Aprefix+base_vocab%3A+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2F%3E%0D%0Aprefix+rdf%3A++++++++%3Chttp%3A%2F%2Fwww.w3.org%2F1999%2F02%2F22-rdf-syntax-ns%23%3E%0D%0A%0D%0Aselect+%3Fprovider+%3Fquantity+%3Funits+%3Frecipient+%3Fpurpose%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fdata-gov%2Fdataset%2F1554%2Fversion%2F2011-Jan-12%3E+{%0D%0A++++%3Faid+%0D%0A++++++a++++++++++++++++++++base_vocab%3ATransaction+%3B%0D%0A++++++base_vocab%3Aprovider++%3Fprovider+%3B%0D%0A++++++rdf%3Avalue++++++++++++%3Fquantity%3B%0D%0A++++++muo%3AmeasuredIn+++++++%3Funits%3B%0D%0A++++++base_vocab%3Arecipient+%3Frecipient%3B%0D%0A++++++base_vocab%3Apurpose+++%3Fpurpose%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=)):
 ```
+prefix rdf:        <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 prefix muo:        <http://purl.oclc.org/NET/muo/muo#>
 prefix base_vocab: <http://logd.tw.rpi.edu/vocab/>
-prefix rdf:        <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 
 select ?provider ?quantity ?units ?recipient ?purpose
 where {
