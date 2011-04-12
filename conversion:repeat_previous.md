@@ -1,5 +1,7 @@
 ### For all columns
 
+<a href="https://spreadsheets.google.com/ccc?key=0Al9lLCZTXJQ2dGxLd1dTNkdGNUxQWlY2OW1fazAyWkE&hl=en#gid=0"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/lebot/repeat-previous-symbol/version/2011-Apr-12/doc/japan-example.png" alt="screenshot of google spreadsheet"/></a>
+
 ```
    conversion:conversion_process [
       a conversion:EnhancementConversionProcess;
