@@ -2,7 +2,7 @@
     * A relatively straight forward example that transcribes an image into a Google spreadsheet and enhances its CSV export.
 * [[Example: Farmers Markets in the United States]]
     * Zero to enhanced in < 22 minutes; [[provenance]] says so!
-    * Everything (but `:FarmersMarket`) described in popular vocabularies.
+    * Everything (but `:FarmersMarket`) described using popular vocabularies.
 * [[Example: Foreign Aid and R&D Budgets]]
     * Canonical cell-based subject conversion and disparate dataset alignment.
 * [[Example: EPA's Enforcement & Compliance History Online (ECHO)]]
