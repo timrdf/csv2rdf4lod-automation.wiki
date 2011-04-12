@@ -34,9 +34,9 @@ This tells the converter how to parse the date.
      ov:csvCol         4;
      ov:csvHeader     "Completion_Date";
      conversion:label "Completion_Date";
+     conversion:comment "";
      conversion:eg           "1989-10-02";
      conversion:date_pattern "yyyy-mm-dd";
-     conversion:comment "";
      conversion:range  xsd:date;
   ];
 ```
