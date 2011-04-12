@@ -4,6 +4,7 @@
     * Motivated addition of `[#H+1]` templates. This demonstrates their use.
 * [[Example: Farmers Markets in the United States]]
     * Zero to enhanced in < 22 minutes; [[provenance]] says so!
+    * Everything (but `:FarmersMarket`) described in popular vocabularies
 * [[Example: Foreign Aid and R&D Budgets]]
     * Canonical cell-based subject conversion and disparate dataset alignment.
 * [[Example: EPA's Enforcement & Compliance History Online (ECHO)]]
