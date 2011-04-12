@@ -1,3 +1,5 @@
+See [[Examples]].
+
 The website [fludb.org](http://fludb.org) offers data about animal surveillance via a [search user interface](http://www.fludb.org/brc/influenza_surveillanceRecord_search.do?method=ShowCleanSearch&decorator=influenza). "Animal surveillance" involves some person going out, finding a bird, and swabbing it at "both ends" to take a biological sample (i.e., some "goop") for further analysis.
 
 Although the search user interface allows some filtering of data stored in an Oracle RDBMS, it does not allow for programmatic access. The site does offer search results as a tab-delimited file that a human can manually download, but the references within this "export" are limited in scope to their own dataset and isolated from others. This prevents more elaborate search and analysis of the data provided.
