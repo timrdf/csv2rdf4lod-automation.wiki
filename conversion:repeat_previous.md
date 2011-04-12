@@ -14,9 +14,9 @@
 ```
 
 ```
-:thing_12 
+:thing_13 
    raw:country             "|" ;
-   raw:purpose             "corporate" ;
+   raw:purpose             "personal" ;
    raw:year                "2011" ;
    raw:start_month         "" ;
    raw:end_month           "" ;
