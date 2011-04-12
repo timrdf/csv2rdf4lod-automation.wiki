@@ -1,7 +1,5 @@
 * [[Example: 5 star data timbl.png]]
     * A relatively straight forward example that transcribes an image into a Google spreadsheet and enhances its CSV export.
-* [[Example: DNA Microarray Data in MAGE TAB]]
-    * Motivated addition of `[#H+1]` templates. This demonstrates their use.
 * [[Example: Farmers Markets in the United States]]
     * Zero to enhanced in < 22 minutes; [[provenance]] says so!
     * Everything (but `:FarmersMarket`) described in popular vocabularies.
@@ -15,6 +13,7 @@
 * [[Example: linking animal surveillance from fludb.org]] `*`
     * An *open your data!* example. 
     * Queries to find datasets that serendipitously support a geographic hierarchy use case.
-
+* [[Example: DNA Microarray Data in MAGE TAB]]
+    * Motivated addition of `[#H+1]` templates. This demonstrates their use.
 
 `*` := Example done in cooperation with the data provider.
