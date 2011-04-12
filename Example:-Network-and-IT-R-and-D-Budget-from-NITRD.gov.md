@@ -1,3 +1,5 @@
+See [[Examples]].
+
 In January 2011, we spent a day showing NITRD how to promote some of their data to RDF using csv2rdf4lod so we could integrate it with other existing datasets. During their visit, we worked with some row-based data from NSF, but the other dataset that they were interested in is available at <http://nitrd.gov/open/>, which requires [[cell-based conversion]] because it represents 4-ary statistical data.
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod-interpretations-row-vs-cell.png" alt="diagram comparing row and cell based interpretations" width="50%"/>
