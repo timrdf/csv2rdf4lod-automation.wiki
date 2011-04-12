@@ -38,7 +38,7 @@
 ```
 ### For a specific column
 
-(not implemented)
+(not implemented; [go vote](https://github.com/timrdf/csv2rdf4lod-automation/issues/110))
 
 ```
    conversion:conversion_process [
