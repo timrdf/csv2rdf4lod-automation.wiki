@@ -7,7 +7,7 @@
 
 ### What we'll cover here
 
-* Creating a data directory (done once)
+* Creating a data directory (`/source/`, done once)
 * Creating the [[conversion cockpit]] (by naming the `source`, `dataset`, and `version`)
 * Setting up the conversion cockpit (by creating `source/` and `manual/`)
 * Retrieving the data into the conversion cockpit's `source/` (using [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script: pcurl.sh))
