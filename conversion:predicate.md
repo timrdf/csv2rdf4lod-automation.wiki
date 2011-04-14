@@ -40,7 +40,7 @@ conversion:enhance [
 
 How would we know which object goes with which predicate?
 
-Use:
+Instead, use:
 
 ```
 conversion:enhance [
