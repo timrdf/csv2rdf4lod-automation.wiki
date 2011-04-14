@@ -116,6 +116,8 @@ Source code for example reproducing [RDF Data Cube's example](http://publishing-
 
 `rdf:value conversion:equivalent_property obo:IAO_0000004 .`
 
+(implemented, but [not optimal parameter design](https://github.com/timrdf/csv2rdf4lod-automation/issues/111))
+
 ### Historical note
 
 * This topic was previously discussed at <http://data-gov.tw.rpi.edu/wiki/Row-based_vs_Cell-based_csv2rdf4lod_conversions>.
