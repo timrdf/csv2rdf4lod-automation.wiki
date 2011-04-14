@@ -112,6 +112,10 @@ Candidates for cell-based conversion: [[Dataset 1612]], [[Dataset 10030]], [[Dat
 
 Source code for example reproducing [RDF Data Cube's example](http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html) is at <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/publishing-statistical-data-googlecode-com/example-statwales-003311/version/2011-Feb-10>.
 
+### Overriding rdf:value as "out predicate"
+
+`rdf:value conversion:equivalent_property obo:IAO_0000004 .`
+
 ### Historical note
 
 * This topic was previously discussed at <http://data-gov.tw.rpi.edu/wiki/Row-based_vs_Cell-based_csv2rdf4lod_conversions>.
