@@ -8,6 +8,16 @@ Directory structure as described in [[Conversion process phase: retrieve]].
 
 ### Creating a new Versioned Dataset from a Google spreadsheet
 
+```
+/source/twc-rpi-edu/instance-hub-us-states-and-territories/version/
+```
+
+```
+2011-Apr-01/
+2011-Apr-09/
+2011-Mar-31/
+```
+
 ### Creating a new Versioned Dataset from any URL
 
 ### See also
