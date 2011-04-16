@@ -42,11 +42,15 @@ whenever you want to create a new versioned dataset by retrieving another copy o
 
 ### Creating a new Versioned Dataset from any URL
 
-
-From [twc-lobd](http://code.google.com/p/twc-lobd/) svn going into a dataset's `version/` directory:
+In the [twc-lobd](http://code.google.com/p/twc-lobd/) svn, going to a dataset's `version/` directory:
 
 ```
 $ cd /source/ncbi-nlm-nih-gov/gene2ensembl/version
+```
+
+```
+#!/bin/bash
+$CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh cr:auto 'ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2ensembl.gz' --header-line 0 --comment-character '#' --delimiter '\t'
 ```
 
 ### See also
