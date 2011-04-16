@@ -11,6 +11,8 @@ usage: google2source.sh [-{w,f}] google-key local-name
 
 ### Correct Google sharing settings
 
+The following settings need to be set to access the spreadsheet as a CSV via a URL request:
+
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/google2source-sharing-settings.png" alt="illustrating operations to set correct sharing settings"/>
 
 ### See
