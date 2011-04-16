@@ -23,6 +23,14 @@ we see a directory for each version of abstract dataset <http://logd.tw.rpi.edu/
 2011-Mar-31/
 ```
 
+create script `2source.sh` with contents:
+
+```
+#!/bin/bash
+google2source.sh -w t9QH44S-_D6-4FQPOCM81BA auto
+```
+
+[[Script: google2source.sh]]
 
 
 ### Creating a new Versioned Dataset from any URL
