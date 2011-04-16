@@ -38,7 +38,7 @@ Remember to `chmod +x 2source.sh` the first time, then run:
 ./2source.sh
 ```
 
-whenever you want to create a new versioned dataset by retrieving another copy of the Google spreadsheet. When doing so, the initial raw conversion will be run automatically and any enhancement conversions will be run if the global enhancement parameters are in place in, e.g., `/source/twc-rpi-edu/instance-hub-us-states-and-territories/version/`.
+whenever you want to create a new versioned dataset by retrieving another copy of the Google spreadsheet. When doing so, the initial raw conversion will be run automatically and any enhancement conversions will be run if the [global enhancement parameters are in place](Reusing enhancement parameters for multiple versions or datasets) in, e.g., `/source/twc-rpi-edu/instance-hub-us-states-and-territories/version/`.
 
 ### Creating a new Versioned Dataset from any URL
 
