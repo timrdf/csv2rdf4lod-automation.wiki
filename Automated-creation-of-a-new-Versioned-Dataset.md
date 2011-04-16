@@ -45,7 +45,7 @@ whenever you want to create a new versioned dataset by retrieving another copy o
 In the [twc-lobd](http://code.google.com/p/twc-lobd/) svn, going to a dataset's `version/` directory:
 
 ```
-$ cd /source/ncbi-nlm-nih-gov/gene2ensembl/version
+$ cd /source/ncbi-nlm-nih-gov/gene2ensembl/version/
 ```
 
 ```
