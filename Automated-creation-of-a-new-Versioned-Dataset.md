@@ -46,7 +46,16 @@ In the [twc-lobd](http://code.google.com/p/twc-lobd/) svn, going to a dataset's 
 
 ```
 $ cd /source/ncbi-nlm-nih-gov/gene2ensembl/version/
+$ ls
 ```
+
+we see a directory for each version of abstract dataset <http://health.tw.rpi.edu/source/ncbi-nlm-nih-gov/dataset/gene2ensembl>:
+
+```
+todo
+```
+
+We can set up future versions by creating a script `2source.sh` with contents:
 
 ```
 #!/bin/bash
@@ -54,6 +63,16 @@ $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh         \
   cr:auto 'ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2ensembl.gz' \
   --header-line 0 --comment-character '#' --delimiter '\t'
 ```
+
+Running [cr-create-versioned-dataset-dir.sh](Script: cr-create-versioned-dataset-dir.sh) will describe it's usage. ...
+
+Remember to `chmod +x 2source.sh` the first time, then run:
+
+```
+./2source.sh
+```
+
+whenever you want to create a new versioned dataset by retrieving another copy of the Google spreadsheet. When doing so, the initial raw conversion will be run automatically and any enhancement conversions will be run if the [global enhancement parameters are in place](Reusing enhancement parameters for multiple versions or datasets) (e.g., `/source/twc-rpi-edu/instance-hub-us-states-and-territories/version/`).
 
 ### See also
 
