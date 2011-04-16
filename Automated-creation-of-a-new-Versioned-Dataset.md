@@ -42,7 +42,8 @@ whenever you want to create a new versioned dataset by retrieving another copy o
 
 ### Creating a new Versioned Dataset from any URL
 
-Going into a dataset's `version/` directory:
+
+From [twc-lobd](http://code.google.com/p/twc-lobd/) svn going into a dataset's `version/` directory:
 
 ```
 $ cd /source/ncbi-nlm-nih-gov/gene2ensembl/version
