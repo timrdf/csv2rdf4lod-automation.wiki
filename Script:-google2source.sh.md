@@ -1,6 +1,6 @@
-$[CSV2RDF4LOD_HOME/bin/util/google2code.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/google2source.sh)
-
 ### Usage
+
+Source location: $[CSV2RDF4LOD_HOME/bin/util/google2code.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/google2source.sh)
 
 ```
 $ google2source.sh 
