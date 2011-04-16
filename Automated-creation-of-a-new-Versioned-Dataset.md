@@ -2,6 +2,8 @@
 
 (for distinction among Abstract Dataset, Versioned Dataset, and Layer Dataset, see Springer LOGD book chapter (in press)).
 
+Directory structure as described in [[Conversion process phase: retrieve]].
+
 ### Introduction
 
 ### Creating a new Versioned Dataset from a Google spreadsheet
