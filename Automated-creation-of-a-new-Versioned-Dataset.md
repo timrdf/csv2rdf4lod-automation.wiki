@@ -62,8 +62,8 @@ We can set up future versions by creating a script `2source.sh` with contents:
 $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh cr:auto                                               \
                                                         'ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2ensembl.gz' \
                                                        --comment-character '#'                                 \
-                                                       --header-line 0                                         \
-                                                       --delimiter '\t'
+                                                       --header-line        0                                  \
+                                                       --delimiter         '\t'
 ```
 
 Running [cr-create-versioned-dataset-dir.sh](Script: cr-create-versioned-dataset-dir.sh) will describe it's usage:
