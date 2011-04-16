@@ -23,14 +23,14 @@ we see a directory for each version of abstract dataset <http://logd.tw.rpi.edu/
 2011-Mar-31/
 ```
 
-create script `2source.sh` with contents:
+We can set up future versions by creating a script `2source.sh` with contents:
 
 ```
 #!/bin/bash
 google2source.sh -w t9QH44S-_D6-4FQPOCM81BA auto
 ```
 
-[[Script: google2source.sh]]
+Running [google2source.sh](Script: google2source.sh) will describe it's usage. The `-w` indicates to *actually* create the version directory (instead of a dry run), `t9QH44S-_D6-4FQPOCM81BA` is the Google spreadsheet key that can be copied from the URL when viewing it, and `auto` says to use a default name for the local file created when retrieving the spreadsheet.
 
 
 ### Creating a new Versioned Dataset from any URL
