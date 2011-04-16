@@ -50,7 +50,8 @@ $ cd /source/ncbi-nlm-nih-gov/gene2ensembl/version
 
 ```
 #!/bin/bash
-$CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh cr:auto 'ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2ensembl.gz' 
+$CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh         \
+  cr:auto 'ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2ensembl.gz' \
   --header-line 0 --comment-character '#' --delimiter '\t'
 ```
 
