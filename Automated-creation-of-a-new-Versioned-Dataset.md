@@ -9,14 +9,19 @@ Directory structure as described in [[Conversion process phase: retrieve]].
 ### Creating a new Versioned Dataset from a Google spreadsheet
 
 ```
-/source/twc-rpi-edu/instance-hub-us-states-and-territories/version/
+$ cd /source/twc-rpi-edu/instance-hub-us-states-and-territories/version/
+$ ls
 ```
+
+directory for each version of abstract dataset <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/instance-hub-us-states-and-territories>:
 
 ```
 2011-Apr-01/
 2011-Apr-09/
 2011-Mar-31/
 ```
+
+
 
 ### Creating a new Versioned Dataset from any URL
 
