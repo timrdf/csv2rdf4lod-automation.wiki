@@ -8,12 +8,14 @@ Directory structure as described in [[Conversion process phase: retrieve]].
 
 ### Creating a new Versioned Dataset from a Google spreadsheet
 
+Going into a dataset's `version/` directory:
+
 ```
 $ cd /source/twc-rpi-edu/instance-hub-us-states-and-territories/version/
 $ ls
 ```
 
-directory for each version of abstract dataset <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/instance-hub-us-states-and-territories>:
+we see a directory for each version of abstract dataset <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/instance-hub-us-states-and-territories>:
 
 ```
 2011-Apr-01/
