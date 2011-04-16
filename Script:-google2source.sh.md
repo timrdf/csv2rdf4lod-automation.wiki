@@ -9,14 +9,10 @@ usage: google2source.sh [-{w,f}] google-key local-name
     local-name - local name within source/
 ```
 
-### Wrapping ```google2source.sh`` to automatically create new versions of a dataset
+### Correct Google sharing settings
 
-Example:
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/google2source-sharing-settings.png" alt="illustrating operations to set correct sharing settings"/>
 
-```source/twc-rpi-edu/instance-hub-us-states-and-territories/version/2source.sh```:
+### See
 
-```
-#!/bin/bash
-
-google2source.sh -w t9QH44S-_D6-4FQPOCM81BA auto
-```
+* [[Automated creation of a new Versioned Dataset]]
