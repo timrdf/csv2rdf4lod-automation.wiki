@@ -1,5 +1,9 @@
 (for distinction among Abstract Dataset, Versioned Dataset, and Layer Dataset, see Springer LOGD book chapter (in press)).
 
+### Creating a new Versioned Dataset from a Google spreadsheet
+
+### Creating a new Versioned Dataset from any URL
+
 ### See also
 
 * [[Reusing enhancement parameters for multiple versions or datasets]]
