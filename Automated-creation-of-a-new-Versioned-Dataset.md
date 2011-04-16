@@ -69,8 +69,8 @@ Running [cr-create-versioned-dataset-dir.sh](Script: cr-create-versioned-dataset
 ```
 $ cr-create-versioned-dataset-dir.sh 
 usage: cr-create-versioned-dataset-dir.sh version-identifier URL [--comment-character char]
-                                                                 [--header-line row]       
-                                                                 [--delimiter char]
+                                                                 [--header-line        row]
+                                                                 [--delimiter         char]
    version-identifier: conversion:version_identifier for the VersionedDataset to create (use cr:auto for default)
    URL               : URL to retrieve the data file.
 ```
