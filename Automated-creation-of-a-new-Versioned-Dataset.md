@@ -83,7 +83,7 @@ Remember to `chmod +x 2source.sh` the first time, then run:
 ./2source.sh
 ```
 
-whenever you want to create a new versioned dataset by retrieving the data file URL. When doing so, the initial raw conversion will be run automatically and any enhancement conversions will be run if the [global enhancement parameters are in place](Reusing enhancement parameters for multiple versions or datasets) (e.g., `/source/ncbi-nlm-nih-gov/gene2ensembl/version/gene2ensembl.e1.params.ttl`).
+whenever you want to create a new versioned dataset by retrieving the data file URL. When doing so, the initial raw conversion will be run automatically and any enhancement conversions will be run if the [global enhancement parameters are in place](Reusing enhancement parameters for multiple versions or datasets) (e.g., [/source/ncbi-nlm-nih-gov/gene2ensembl/version/gene2ensembl.e1.params.ttl](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/data/source/ncbi-nlm-nih-gov/gene2ensembl/version/gene2ensembl.e1.params.ttl)).
 
 ### See also
 
