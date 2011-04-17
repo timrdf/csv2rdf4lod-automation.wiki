@@ -52,7 +52,7 @@ $ ls
 we see a directory for each version of abstract dataset <http://health.tw.rpi.edu/source/ncbi-nlm-nih-gov/dataset/gene2ensembl>:
 
 ```
-todo
+2011-Apr-16/
 ```
 
 We can set up future versions by creating a script `2source.sh` with contents:
