@@ -50,5 +50,7 @@ Up until this point, both teams have performed identically. The one difference b
 ### Subsequent questions
 
 * 1) How/what is f and G coded in?
-* 2) Really like the contextual depth so my question regarding who chooses the context was the reason for my interest. Especially if it can be driven by user/task/question/etc.
+* 2) Really like the contextual depth so my question regarding who chooses the context was the reason for my interest. Especially if it can be driven by user/task/question/etc. [varying contextual depths]
+    * [shallowest depth suggests] Country is of greatest import and therefore is driving the querying of the system (i.e., country questions are the task - How much does each country spend on X?) Which makes the query: Country, Quantity and Agency
+    * But if one asked the question in regard to Purpose "How much does each country spend on doing X" then it is Country, Quantity, and Purpose so I figure Purpose moves up to the -1 level.
 * 3) So......how do you thing h comes out of f and G?
