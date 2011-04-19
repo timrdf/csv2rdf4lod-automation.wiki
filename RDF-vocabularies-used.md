@@ -148,7 +148,7 @@
 * __we use:__ `hartigprov:involvedActor`
 * <http://sourceforge.net/apps/mediawiki/trdf/index.php?title=Provenance_Vocabulary>
 
-### [CoIN: Composition of Identifier Names](http://www.mail-archive.com/public-lod@w3.org/msg05048.html)
+### [[CoIN: Composition of Identifier Names]]
 
 * __prefix:__ `coin`
 * __namespace:__ <http://purl.org/court/def/2009/coin#>
