@@ -38,3 +38,8 @@ The most extensive use of `conversion:includes` was for [NITRD's dataset](http:/
 ### Ontology definition
 
     conversion:includes rdfs:domain [ owl:unionOf ( conversion:ConversionProcess conversion:Enhancement ) ] .
+
+
+### See also
+
+* [[conversion:i18n]] for how it uses `conversion:includes`.
