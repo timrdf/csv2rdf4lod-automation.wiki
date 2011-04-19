@@ -6,7 +6,7 @@
 ### Specifications / Overviews
 
 * <http://code.google.com/p/court/wiki/COIN>
-* <http://court.googlecode.com/hg/resources/docs/coin/spec.html>
+* 2011 March <http://court.googlecode.com/hg/resources/docs/coin/spec.html>
 
 ### Discussions
 
