@@ -46,3 +46,9 @@ Before exploring the consequences of visualization-as-experiment, one must deal 
 Up until this point, both teams have performed identically. The one difference between Teams A and B is their treatment of data during and after the first sub-team performs their *archeological endeavor*. Although both teams accumulated and applied context to gain an understanding of the original data artifacts, only Team A codified these results and provided augmented alternatives (*data'*) to the originals (*data*). The cascading effects of this small act can be seen when sub-teams 2 and 5 begin their leg of the relay, when sub-team 2 moves directly to creating a visual with *data'* while sub-team 5 falls behind while trying to figure out *data*. The same delay can be seen when Team 6 finally starts and would continue to accumulate with the initiation of every new visualization effort not taking advantage of data augmented with explicit context.
 
 <center><img src="http://qrcode.kaywa.com/img.php?s=8&d=https%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2Ffrbr%3A-Issues-in-Cognitive-Science-talk-2011" alt="qrcode for this web page"  /><p><a href="http://en.wikipedia.org/wiki/QR_code">QR Code</a> for this web page</center>
+
+### Subsequent questions
+
+* 1) How/what is f and G coded in?
+* 2) Really like the contextual depth so my question regarding who chooses the context was the reason for my interest. Especially if it can be driven by user/task/question/etc.
+* 3) So......how do you thing h comes out of f and G?
