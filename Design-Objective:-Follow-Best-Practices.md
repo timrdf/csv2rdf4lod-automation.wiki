@@ -7,3 +7,4 @@
 * <http://linkeddatabook.com/editions/1.0/>
 * <http://csarven.ca/how-to-create-a-linked-data-site>
 * <http://pedantic-web.org/>
+* <http://allinthehead.com/retro/245/>
