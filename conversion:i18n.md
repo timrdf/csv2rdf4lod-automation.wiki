@@ -30,7 +30,8 @@ results in:
 
 ```
 <http://logd.tw.rpi.edu/source/lebot/dataset/i18n/version/2011-Apr-19/conversion/enhancement/1> 
-   foaf:isPrimaryTopicOf <http://logd.tw.rpi.edu/source/lebot/dataset_pagina/i18n/version/2011-Apr-19/conversion/enhancement/1> ;
+   foaf:isPrimaryTopicOf 
+   <http://logd.tw.rpi.edu/source/lebot/dataset_pagina/i18n/version/2011-Apr-19/conversion/enhancement/1> ;
 ```
 
 ### Reducing copy/paste with conversion:includes
