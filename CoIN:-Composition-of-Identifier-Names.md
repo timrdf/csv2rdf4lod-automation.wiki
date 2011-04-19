@@ -1,0 +1,18 @@
+### Details
+
+* namespace: <http://purl.org/court/def/2009/coin#> 
+* [diagram](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/coin-2010-10-06.pdf)
+
+### Specifications / Overviews
+
+* <http://code.google.com/p/court/wiki/COIN>
+
+* <http://court.googlecode.com/hg/resources/docs/coin/spec.html>
+
+### Discussions
+
+* <http://www.mail-archive.com/public-lod@w3.org/msg05048.html>
+
+### Glossary
+
+* [slug](http://codex.wordpress.org/Glossary#Slug)
