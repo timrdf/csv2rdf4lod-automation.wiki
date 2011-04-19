@@ -8,3 +8,4 @@
 * <http://csarven.ca/how-to-create-a-linked-data-site>
 * <http://pedantic-web.org/>
 * <http://allinthehead.com/retro/245/>
+* <http://tools.ietf.org/html/draft-gregorio-uritemplate-04>
