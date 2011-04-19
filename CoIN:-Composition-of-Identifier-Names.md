@@ -12,6 +12,7 @@
 ### Discussions
 
 * <http://www.mail-archive.com/public-lod@w3.org/msg05048.html>
+* [on twitter](http://twitter.com/#!/search/CoIN%20%40niklasl)
 
 ### Glossary
 
