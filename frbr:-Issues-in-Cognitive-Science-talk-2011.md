@@ -49,6 +49,7 @@ Up until this point, both teams have performed identically. The one difference b
 
 ### Subsequent questions
 
+Paul H:
 * 1) How/what is f and G coded in?
 * 2) Really like the contextual depth so my question regarding who chooses the context was the reason for my interest. Especially if it can be driven by user/task/question/etc. [varying contextual depths]
     * [shallowest depth suggests] Country is of greatest import and therefore is driving the querying of the system (i.e., country questions are the task - How much does each country spend on X?) Which makes the query: Country, Quantity and Agency
