@@ -1,3 +1,5 @@
+csv2rdf4lod constructs URIs by concatenating "attribute-value" pairs to the end of a base URI, which is what CoIN is intended to describe. So, it'd be great to reconcile our design with theirs.
+
 ### Details
 
 * namespace: <http://purl.org/court/def/2009/coin#> 
