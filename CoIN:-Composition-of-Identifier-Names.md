@@ -1,4 +1,4 @@
-csv2rdf4lod constructs URIs by concatenating "attribute-value" pairs to the end of a base URI, which is what CoIN is intended to describe. So, it'd be great to reconcile our design with theirs.
+[csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) constructs URIs by concatenating "attribute-value" pairs to the end of a base URI, which is what CoIN is intended to describe. So, it'd be great to reconcile our design with theirs.
 
 ### Details
 
