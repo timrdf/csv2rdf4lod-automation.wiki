@@ -1,4 +1,4 @@
-Publications and [[Presentations]]
+Publications and [[Presentations]] for [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
 Please cite this work as:
 
