@@ -1,4 +1,4 @@
-[[Publications]] and Presentations
+[[Publications]] and Presentations for [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
 * April 2011 - [slides](http://tw.rpi.edu/media/latest/2011.04.08_lebo-csv2rdf4lod-krauthammer.pdf) presented to [Krauthammer Lab, Pathology Informatics](http://krauthammerlab.med.yale.edu/) 
 * March 2011 - [A Methodological Approach to Incorporating Data-On-The-Web: Sociological and Psychological Considerations](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:-Issues-in-Cognitive-Science-talk-2011) ([slides](http://tw.rpi.edu/wiki.tw/images/3/38/Lebo-issues-2011.ppt.pdf))
