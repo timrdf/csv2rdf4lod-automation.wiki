@@ -1,6 +1,6 @@
 __pcurl.sh__ is one of the most essential scripts in csv2rdf4lod.
 
-`$CSV2RDF4LOD_HOME/bin/`[pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh)
+Script location: $[CSV2RDF4LOD_HOME/bin/pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh)
 
 It is our ticket to accountability, repeatability, and attribution because it captures the association between your file on disk and the URL from which you obtained it -- encoded in the Proof Markup Language. `pcurl.sh` helps us fulfill our [[Design Objective: Capturing and Exposing Provenance]].
 
