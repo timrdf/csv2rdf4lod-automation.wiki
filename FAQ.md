@@ -76,7 +76,7 @@ See [[conversion:date_pattern]].
 * Please let us know if you know of any other adoptions.
 * See [[List of SPARQL endpoints containing datasets produced by csv2rdf4lod]]
 
-### How do I grab the headers of a file?
+### __Q__: *How do I grab the headers of a file?*
 
 ```
 $ java edu.rpi.tw.data.csv.impl.CSVHeaders
@@ -94,6 +94,12 @@ java edu.rpi.tw.data.csv.impl.CSVHeaders manual/current.csv --header-line 2 --de
 java edu.rpi.tw.data.csv.impl.CSVHeaders source/gene2ensembl --header-line 1 --delimiter '\t'
 ```
 
+### __Q__: *what is the difference between x.e1.params.ttl and x.global.e1.params.ttl*?
+
+* [[Reusing enhancement parameters for multiple versions or datasets]]
+* [[Generating enhancement parameters]]
+* [[Conversion process phase: retrieve]] where it talks about directory conventions.
+* [[Automated creation of a new Versioned Dataset]]
 
 ### Historical note
 FAQs elsewhere that should be consolidated to this page:
