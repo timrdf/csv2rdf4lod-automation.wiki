@@ -2,6 +2,10 @@ Although order does not matter for the predicates on a __conversion:Enhancement_
 
 The namespace for the [[Conversion vocabulary]] is <http://purl.org/twc/vocab/conversion/>.
 
+### Enhancements by function
+
+* Structural [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow)s
+
 ### Enhancements in "SPO" order
 
 ---
