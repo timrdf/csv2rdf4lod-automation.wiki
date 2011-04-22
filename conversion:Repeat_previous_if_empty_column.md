@@ -1,4 +1,5 @@
 Structural [[conversion:Enhancement]]s:
+
 * [[conversion:HeaderRow]] - to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
 * [[conversion:DataStartRow]] - to specify the first (inclusive) row that contains data.
     * [[conversion:Only_if_column]] - to omit processing a row if a certain column's value is missing.
