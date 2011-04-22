@@ -1,4 +1,4 @@
-[csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) automates the invocation of a converter that is controlled using an explicit specifications described by a [[conversion vocabulary]] whose namespace is <http://purl.org/twc/vocab/conversion/>.
+[csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) automates the invocation of a converter that is controlled using explicit specifications described by a [[conversion vocabulary]] whose namespace is <http://purl.org/twc/vocab/conversion/>. This is done to [minimize human error](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Design-Objective%3A-Minimize-Manual-Modification-to-Input-Files) and increase consistency and quality of the resulting RDF representation. 
 
 ### Enhancements by function
 
