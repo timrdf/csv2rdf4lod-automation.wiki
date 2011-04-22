@@ -8,7 +8,7 @@ These enhancement parameters have annealed throughout the past two years as it h
 * Enhancements that modify the Subject of a triple
 * Enhancements that modify the Predicate of a triple
 * Enhancements that modify the Object of a triple
-* Vocabulary Enhancements
+* Vocabulary [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of)s
 * Enhancements that provide owl:sameAs triples
 
 ### Enhancements in "SPO" order
