@@ -39,8 +39,8 @@ Contextual (not implemented yet):
 
 Experimental:
 
-* `[#H+1]` - the value of the cell __one__ below [the header](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:HeaderRow) of the current column
-* `[#H+2]` - the value of the cell *two* below the header of the current column
+* `[#H+1]` - the value of the cell __one__ below [the header](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:HeaderRow) of the current column (i.e., `[c]`)
+* `[#H+2]` - the value of the cell *two* below the header of the current column (i.e., `[c]`)
 
 
 ### What datasets use Templates?
