@@ -5,6 +5,8 @@ Vocabulary [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automa
 * [[conversion:property_name]]
 * [[conversion:subproperty_of]]
 
+----
+
 ### Example
 The URIs for classes created for during conversion are "internal" to the dataset's vocabulary. This is done to avoid premature collisions with other similar terms with different meanings and representation intentions. A Subclass enhancement types instances to classes from more popular ontologies in addition to the default typing to an internal class.
 
