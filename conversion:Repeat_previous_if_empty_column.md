@@ -49,5 +49,7 @@ Other datasets that benefit from this structural parameter include [[Dataset 311
 
 ### See also
 
-* [[conversion:repeat_previous]] to specify a value that indicates repetition (instead of just an empty value).
+* [[conversion:DataStartRow]] to specify the first (inclusive) row that contains data.
 * [[conversion:Only_if_column]] to omit processing a row if a certain column's value is missing.
+* [[conversion:repeat_previous]] to specify a value that indicates repetition (instead of just an empty value).
+* [[conversion:DataEndRow]] to specify the last (inclusive) row that contains data.
