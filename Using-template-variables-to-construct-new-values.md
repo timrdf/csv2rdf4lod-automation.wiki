@@ -25,6 +25,7 @@ Operators:
 
 * `^`                - upper case a value; e.g. `[^.^]` and `[^#1^]`
 * `_`                - lower case a value; e.g. `[_._]` and `[_#1_]`
+* `><`               - apply `replaceAll("[^a-zA-Z_0-9\\-]","_")` (Note: this is done by default when constructing URIs and will be implemented if we need to relax that assumption).
 
 Regex Contextual:
 
