@@ -1,4 +1,4 @@
-Vocabulary [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of)s
+Vocabulary [[conversion:Enhancement]]s
 
 * [[conversion:class_name]]
 * [[conversion:subclass_of]]
