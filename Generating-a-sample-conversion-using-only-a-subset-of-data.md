@@ -9,7 +9,7 @@ When developing enhancement parameters, it is helpful to see the results as they
 
 all that we need to do is turn off the "full" conversion using the [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] environment variable.
 
-First, check to see what its current value is (false):
+First, check to see what its current value is (`false`):
 
     bash-3.2$ cr-vars.sh 
     --
