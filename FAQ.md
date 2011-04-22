@@ -96,14 +96,10 @@ java edu.rpi.tw.data.csv.impl.CSVHeaders source/gene2ensembl --header-line 1 --d
 
 ### __Q__: *what is the difference between x.e1.params.ttl and x.global.e1.params.ttl*?
 
-From a [[conversion cockpit]], `manual/x.e1.params.ttl`, `manual/x.global.e1.params.ttl` can appear (where `x` is some file name).
-
-* [[Reusing enhancement parameters for multiple versions or datasets]]
-* [[Generating enhancement parameters]]
-* [[Conversion process phase: retrieve]] where it talks about directory conventions.
-* [[Automated creation of a new Versioned Dataset]]
+When in a [[conversion cockpit]], both `manual/x.e1.params.ttl` and `manual/x.global.e1.params.ttl` can appear (where `x` is some file name). The most common is `manual/x.e1.params.ttl` and is created by `cr-create-convert-sh.sh` when the [pulling the conversion trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-pull-conversion-trigger) for the first time. If, however, [global parameters](Reusing enhancement parameters for multiple versions or datasets) are present, `manual/x.global.e1.params.ttl` are [generated from the global parameters](Generating enhancement parameters) each time the [[conversion trigger]] is pulled. As the comments in `manual/x.global.e1.params.ttl` suggest, they should **NOT** be edited by hand. The page about the [retrieval phase of conversion process](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve) provides a good introduction to the directory structure conventions used and can help understand where [global parameters] need to be situated. When placed, the global parameter are recognized during [[Automated creation of a new Versioned Dataset]].
 
 ### Historical note
+
 FAQs elsewhere that should be consolidated to this page:
 
 * <http://logd.tw.rpi.edu/lab/faq/what_conventions_should_we_use_when_choosing_conversionsource_identifier_conversiondataset_identifier_and_conversionversion_identifier>
