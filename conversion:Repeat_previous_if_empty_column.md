@@ -1,4 +1,13 @@
-See [[conversion:Enhancement]].
+Structural [[conversion:Enhancement]]s:
+* [[conversion:HeaderRow]] - to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
+* [[conversion:DataStartRow]] - to specify the first (inclusive) row that contains data.
+    * [[conversion:Only_if_column]] - to omit processing a row if a certain column's value is missing.
+    * __conversion:Repeat_previous_if_empty_column__ - to "downfill" an empty cell with the value from above.
+    * [[conversion:repeat_previous]] - to specify a value that indicates repetition (instead of just an [empty value](conversion:Repeat_previous_if_empty_column)).
+    * [[conversion:Omitted]] - to specify a column to omit.
+* [[conversion:DataEndRow]] - to specify the last (inclusive) row that contains data.
+
+----
 
 Some abbreviations are used in CSVs that are authored by humans in Excel. One such abbreviation is to leave empty cells when the value repeats. These implicit values can be filled in by using the RepeatPreviousIfEmptyEnhancement. If, after passing the onlyIfCol test, a value is not present in a CSV row, use the value from the previous row.     
 
@@ -46,13 +55,3 @@ Other datasets that benefit from this structural parameter include [[Dataset 311
         .
       }
     }
-
-### See also
-
-* [[conversion:HeaderRow]] - to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
-* [[conversion:DataStartRow]] - to specify the first (inclusive) row that contains data.
-    * [[conversion:Only_if_column]] - to omit processing a row if a certain column's value is missing.
-    * __conversion:Repeat_previous_if_empty_column__ - to "downfill" an empty cell with the value from above.
-    * [[conversion:repeat_previous]] - to specify a value that indicates repetition (instead of just an [empty value](conversion:Repeat_previous_if_empty_column)).
-    * [[conversion:Omitted]] - to specify a column to omit.
-* [[conversion:DataEndRow]] - to specify the last (inclusive) row that contains data.
