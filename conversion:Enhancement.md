@@ -1,6 +1,6 @@
 [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) automates the invocation of a converter that is controlled using explicit specifications described by a [[conversion vocabulary]] whose namespace is <http://purl.org/twc/vocab/conversion/>. This is done to [minimize human error](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Design-Objective%3A-Minimize-Manual-Modification-to-Input-Files), increase consistency and quality of the resulting RDF representation, and enable transparency and accessibility using [[provenance]]. It also provides interpretation metadata that can be efficiently queried to increase discoverability and [reapplied](Reusing enhancement parameters for multiple versions or datasets) to other datasets that share similar structures.
 
-The conversion parameters have annealed throughout the past two years as it has been applied to hand-curate 100s of datasets from dozens of source organizations, and our experience has indicated that a small set of RDFS-inspired principles have broad applicability and advantage for both the curator and subsequent data consumer.
+The conversion parameters have annealed throughout the past two years as it has been applied to hand-curate 100s of datasets from dozens of source organizations, and our experience has indicated that a small set of RDFS-inspired principles have broad applicability and provide significant advantage for both the curator and subsequent data consumer.
 
 ### Enhancements by function
 
