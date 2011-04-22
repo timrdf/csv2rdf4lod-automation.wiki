@@ -1,3 +1,15 @@
+Structural [[conversion:Enhancement]]s:
+
+* __conversion:HeaderRow__ - to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
+* [[conversion:DataStartRow]] - to specify the first (inclusive) row that contains data.
+    * [[conversion:Only_if_column]] - to omit processing a row if a certain column's value is missing.
+    * [[conversion:Repeat_previous_if_empty_column]] - to "downfill" an empty cell with the value from above.
+    * [[conversion:repeat_previous]] - to specify a value that indicates repetition (instead of just an [empty value](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Repeat_previous_if_empty_column)).
+    * [[conversion:Omitted]] - to specify a column to omit.
+* [[conversion:DataEndRow]] - to specify the last (inclusive) row that contains data.
+
+----
+
 See [[conversion:Enhancement]].
 
 Header is on row 4:
@@ -11,8 +23,3 @@ Header is on row 4:
 ```
 
 The row specified by __conversion:HeaderRow__ becomes the `#H` when [[using template variables to construct new values]]. If none are specified, then then `#H` is 1.
-
-### See also
-
-* [[conversion:DataEndRow]] 
-* [[conversion:DataStartRow]]
