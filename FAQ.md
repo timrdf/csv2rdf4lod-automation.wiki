@@ -96,6 +96,8 @@ java edu.rpi.tw.data.csv.impl.CSVHeaders source/gene2ensembl --header-line 1 --d
 
 ### __Q__: *what is the difference between x.e1.params.ttl and x.global.e1.params.ttl*?
 
+From a [[conversion cockpit]], `manual/x.e1.params.ttl`, `manual/x.global.e1.params.ttl` can appear (where `x` is some file name).
+
 * [[Reusing enhancement parameters for multiple versions or datasets]]
 * [[Generating enhancement parameters]]
 * [[Conversion process phase: retrieve]] where it talks about directory conventions.
