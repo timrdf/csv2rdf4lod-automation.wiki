@@ -2,6 +2,8 @@ Although order does not matter for the predicates on a __conversion:Enhancement_
 
 The namespace for the [[Conversion vocabulary]] is <http://purl.org/twc/vocab/conversion/>.
 
+### Enhancements in "SPO" order
+
 ---
 
 * `ov:csvCol` - referencing the column that this enhancement affects.
