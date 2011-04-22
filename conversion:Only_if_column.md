@@ -45,12 +45,3 @@ e.g. [[Dataset 10030]]
     .
 
 TODO: accept pattern for what should be accepted beyond non-empty.
-
-### See also
-
-* [[conversion:HeaderRow]]
-* [[conversion:DataStartRow]]
-    * [[conversion:Only_if_column]] - to 
-    * [[conversion:Repeat_previous_if_empty_column]]
-    * [[conversion:Omitted]] - to specify a column to omit.
-* [[conversion:DataEndRow]]
