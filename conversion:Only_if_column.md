@@ -39,4 +39,5 @@ TODO: accept pattern for what should be accepted beyond non-empty.
 ### See also
 
 * [[conversion:HeaderRow]]
+* [[conversion:DataEndRow]]
 * [[conversion:DataStartRow]]
