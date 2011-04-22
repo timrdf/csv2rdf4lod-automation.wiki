@@ -1,5 +1,3 @@
-Although order does not matter for the predicates on a __conversion:Enhancement__, the following order is suggested to align with the order in which they affect the triple asserted. Note that this is FULLY conceptual; order of enhancement specification (and application) is irrelevant. This order could be used when designing a GUI for constructing the enhancement parameters.
-
 The namespace for the [[Conversion vocabulary]] is <http://purl.org/twc/vocab/conversion/>.
 
 ### Enhancements by function
@@ -7,6 +5,8 @@ The namespace for the [[Conversion vocabulary]] is <http://purl.org/twc/vocab/co
 * Structural [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow)s
 
 ### Enhancements in "SPO" order
+
+Although order does not matter for the predicates on a __conversion:Enhancement__, the following order is suggested to align with the order in which they affect the triple asserted. Note that this is FULLY conceptual; order of enhancement specification (and application) is irrelevant. This order could be used when designing a GUI for constructing the enhancement parameters.
 
 ---
 
