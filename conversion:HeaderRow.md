@@ -10,6 +10,8 @@ Header is on row 4:
         ];
 ```
 
+The row specified by __conversion:HeaderRow__ becomes the `#H` when [[using template variables to construct new values]].
+
 ### See also
 
 * [[conversion:DataEndRow]] 
