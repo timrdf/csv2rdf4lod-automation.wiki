@@ -41,6 +41,6 @@ TODO: accept pattern for what should be accepted beyond non-empty.
 * [[conversion:HeaderRow]]
 * [[conversion:DataStartRow]]
     * [[conversion:Only_if_column]] - to 
-    * [[conversion:Omitted]] - to specify a column to omit.
     * [[conversion:Repeat_previous_if_empty_column]]
+    * [[conversion:Omitted]] - to specify a column to omit.
 * [[conversion:DataEndRow]]
