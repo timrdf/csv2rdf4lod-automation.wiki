@@ -50,7 +50,7 @@ Other datasets that benefit from this structural parameter include [[Dataset 311
 ### See also
 
 
-* [[conversion:HeaderRow]]
+* [[conversion:HeaderRow]] to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
 * [[conversion:DataStartRow]] to specify the first (inclusive) row that contains data.
     * [[conversion:Only_if_column]] to omit processing a row if a certain column's value is missing.
     * __conversion:Repeat_previous_if_empty_column__
