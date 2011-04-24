@@ -56,6 +56,35 @@ automatic/menu.csv.raw.ttl
 automatic/menu.csv.e1.sample.ttl
 ```
 
+### Omitting the raw layer
+
+If the time and care has been spent to create a useful enhancement parameters, it is likely that the raw layer will be relatively useless. If this is the case, then it can be omitted using the `CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER` shell environment variable:
+
+```
+bash-3.2$ CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
+```
+
+The effect can be seen by [cr-vars.sh][Script: cr-vars.sh]:
+
+```
+bash-3.2$ cr-vars.sh 
+--
+CSV2RDF4LOD_HOME                                         /Users/timrdf/csv2rdf4lod
+...
+...
+--
+CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER                       true
+```
+
+and in `automatic/` when running the conversions (the raw conversion output file `automatic/menu.csv.raw.ttl` is not created):
+
+```
+menu.csv.raw.params.ttl
+menu.csv.e1.sample.ttl
+menu.csv.e1.void.ttl
+menu.csv.e1.ttl
+```
+
 ### See also
 
 * [[Conversion process phase: retrieve]] for examples and discussion of the kinds of files that are created in `automatic/`.
