@@ -93,15 +93,15 @@ You can **ALWAYS** delete the `automatic/` directory without fear of permanently
 Files typically in the automatic directory:
 
 
-* `menu.csv.raw.params.ttl`
+* `automatic/menu.csv.raw.params.ttl`
 
-* `menu.csv.raw.sample.ttl`
-* `menu.csv.raw.void.ttl`
-* `menu.csv.raw.ttl`
+* `automatic/menu.csv.raw.sample.ttl`
+* `automatic/menu.csv.raw.void.ttl`
+* `automatic/menu.csv.raw.ttl`
 
-* `menu.csv.e1.sample.ttl`
-* `menu.csv.e1.void.ttl`
-* `menu.csv.e1.ttl`
+* `automatic/menu.csv.e1.sample.ttl`
+* `automatic/menu.csv.e1.void.ttl`
+* `automatic/menu.csv.e1.ttl`
 
 * `_CSV2RDF4LOD_file_list.txt`
 
