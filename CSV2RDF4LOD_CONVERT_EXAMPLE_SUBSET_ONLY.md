@@ -10,7 +10,7 @@ bash-3.2$ cr-vars.sh
 CSV2RDF4LOD_HOME                                         /Users/timrdf/csv2rdf4lod
 ...
 ...
-CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS                  5
+CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS                  2
 CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY                  false
 ```
 
