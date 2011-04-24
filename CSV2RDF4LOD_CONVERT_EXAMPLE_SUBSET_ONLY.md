@@ -35,11 +35,27 @@ When developing enhancement parameters for a large dataset, it is helpful to avo
 bash-3.2$ export CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY=true
 ```
 
+The effect can be seen by [cr-vars.sh][Script: cr-vars.sh]:
 
 ```
-CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY                  false
+bash-3.2$ cr-vars.sh 
+--
+CSV2RDF4LOD_HOME                                         /Users/timrdf/csv2rdf4lod
+...
+...
+CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY                  true
 ```
 
+and in `automatic/` when running the conversions (the full conversion output files are not present):
+
+```
+automatic/menu.csv.raw.params.ttl
+automatic/menu.csv.raw.sample.ttl
+automatic/menu.csv.raw.void.ttl
+automatic/menu.csv.raw.ttl
+automatic/menu.csv.e1.sample.ttl
+automatic/_CSV2RDF4LOD_file_list.txt
+```
 
 ### See also
 
