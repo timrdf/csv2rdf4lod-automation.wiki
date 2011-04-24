@@ -35,7 +35,7 @@ When developing enhancement parameters for a large dataset, it is helpful to avo
 bash-3.2$ export CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY=true
 ```
 
-The effect can be seen by [cr-vars.sh][Script: cr-vars.sh]:
+The effect can be seen by [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh):
 
 ```
 bash-3.2$ cr-vars.sh 
@@ -64,7 +64,7 @@ If the time and care has been spent to create a useful enhancement parameters, i
 bash-3.2$ CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
 ```
 
-The effect can be seen by [cr-vars.sh][Script: cr-vars.sh]:
+The effect can be seen by [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh):
 
 ```
 bash-3.2$ cr-vars.sh 
