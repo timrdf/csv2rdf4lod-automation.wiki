@@ -1,3 +1,5 @@
+### Background
+
 Sample subsets are created every time a conversion is performed. These samples are helpful when exploring or prototyping large datasets.
 
 The conversion output files containing `.sample` contain a subset of those without:
@@ -24,6 +26,8 @@ CSV2RDF4LOD_HOME                                         /Users/timrdf/csv2rdf4l
 ...
 CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS                  2
 ```
+
+### Converting only the sample subset (i.e., Prevent conversion of the full dataset)
 
 If you are developing enhancements for a large dataset and would like to convert only a small portion to see the results, set:
 
