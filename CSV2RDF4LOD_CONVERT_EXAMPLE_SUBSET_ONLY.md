@@ -46,7 +46,7 @@ CSV2RDF4LOD_HOME                                         /Users/timrdf/csv2rdf4l
 CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY                  true
 ```
 
-and in `automatic/` when running the conversions (the full conversion output files are not present):
+and in `automatic/` when running the conversions (the full conversion output file `automatic/menu.csv.e1.ttl` is not created):
 
 ```
 automatic/menu.csv.raw.params.ttl
