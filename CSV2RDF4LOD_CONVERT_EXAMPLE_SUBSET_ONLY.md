@@ -89,3 +89,4 @@ menu.csv.e1.ttl
 
 * [[Conversion process phase: retrieve]] for examples and discussion of the kinds of files that are created in `automatic/`.
 * [[Examples versus Samples]] for the difference that emerged between these two terms; the former from VoID and the latter discussed on this page.
+* [[Generating a sample conversion using only a subset of data]]
