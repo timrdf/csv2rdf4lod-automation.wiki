@@ -54,7 +54,6 @@ automatic/menu.csv.raw.sample.ttl
 automatic/menu.csv.raw.void.ttl
 automatic/menu.csv.raw.ttl
 automatic/menu.csv.e1.sample.ttl
-automatic/_CSV2RDF4LOD_file_list.txt
 ```
 
 ### See also
