@@ -92,19 +92,19 @@ You can **ALWAYS** delete the `automatic/` directory without fear of permanently
 
 Files typically in the automatic directory:
 
-```
-menu.csv.raw.params.ttl
 
-menu.csv.raw.sample.ttl
-menu.csv.raw.void.ttl
-menu.csv.raw.ttl
+* `menu.csv.raw.params.ttl`
 
-menu.csv.e1.sample.ttl
-menu.csv.e1.void.ttl
-menu.csv.e1.ttl
+* `menu.csv.raw.sample.ttl`
+* `menu.csv.raw.void.ttl`
+* `menu.csv.raw.ttl`
 
-_CSV2RDF4LOD_file_list.txt
-```
+* `menu.csv.e1.sample.ttl`
+* `menu.csv.e1.void.ttl`
+* `menu.csv.e1.ttl`
+
+* `_CSV2RDF4LOD_file_list.txt`
+
 
 ### [[conversion cockpit]]: what goes in `publish/`?
 
