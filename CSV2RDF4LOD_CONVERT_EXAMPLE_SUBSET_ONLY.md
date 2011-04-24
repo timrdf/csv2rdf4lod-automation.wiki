@@ -14,6 +14,8 @@ The files above get aggregated into files appropriate for publishing:
 * `publish/dpdoughtroy-com-menu-2011-Apr-22.e1.sample.ttl`
 * `publish/dpdoughtroy-com-menu-2011-Apr-22.e1.ttl`
 
+The size of the sample is controlled by specifying the number of data rows to process with the `CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS` shell environment variable, whose value can be seen with [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh):
+
 ```
 bash-3.2$ cr-vars.sh 
 --
