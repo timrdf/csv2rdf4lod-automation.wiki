@@ -1,5 +1,17 @@
 Sample subsets are created every time a conversion is done. These samples are helpful when exploring or prototyping large datasets.
 
+* `automatic/menu.csv.raw.sample.ttl`
+* `automatic/menu.csv.raw.ttl`
+* `automatic/menu.csv.e1.sample.ttl`
+* `automatic/menu.csv.e1.ttl`
+
+The files above get aggregated into files appropriate for publishing:
+
+* `publish/dpdoughtroy-com-menu-2011-Apr-22.raw.sample.ttl`
+* `publish/dpdoughtroy-com-menu-2011-Apr-22.raw.ttl`
+* `publish/dpdoughtroy-com-menu-2011-Apr-22.e1.sample.ttl`
+* `publish/dpdoughtroy-com-menu-2011-Apr-22.e1.ttl`
+
 ```
 bash-3.2$ cr-vars.sh 
 --
@@ -7,7 +19,6 @@ CSV2RDF4LOD_HOME                                         /Users/timrdf/csv2rdf4l
 ...
 ...
 CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS                  2
-
 ```
 
 If you are developing enhancements for a large dataset and would like to convert only a small portion to see the results, set:
