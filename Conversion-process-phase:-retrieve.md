@@ -88,8 +88,23 @@ Unfortunately (or fortunately?), computers need humans to do stuff for them. Ine
 
 The automation takes care of creating everything in `automatic/`. It starts with creating a Turtle file for every CSV you have hanging around in `manual/` (if you needed to tweak) or `source/` (if you _didn't_ need to tweak). Note that the automation doesn't "go looking for" CSVs, it only converts what you specified when creating the [conversion trigger](Conversion process phase: create conversion trigger).
 
-
 You can **ALWAYS** delete the `automatic/` directory without fear of permanently losing work.
+
+Files typically in the automatic directory:
+
+```
+menu.csv.raw.params.ttl
+
+menu.csv.raw.sample.ttl
+menu.csv.raw.void.ttl
+menu.csv.raw.ttl
+
+menu.csv.e1.sample.ttl
+menu.csv.e1.void.ttl
+menu.csv.e1.ttl
+
+_CSV2RDF4LOD_file_list.txt
+```
 
 ### [[conversion cockpit]]: what goes in `publish/`?
 
