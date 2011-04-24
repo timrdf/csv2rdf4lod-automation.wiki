@@ -90,7 +90,7 @@ The automation takes care of creating everything in `automatic/`. It starts with
 
 You can **ALWAYS** delete the `automatic/` directory without fear of permanently losing work.
 
-Files typically in the automatic directory:
+Files typically in the `automatic/` directory:
 
 
 * `automatic/menu.csv.raw.params.ttl`
