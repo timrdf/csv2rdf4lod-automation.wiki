@@ -59,3 +59,7 @@ export CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS="10"
 For a description of the difference among samples and examples, see [[Examples versus Samples]].
 
 (NOTE: EXAMPLE here is misleading and should be changed to SAMPLE)
+
+### See also
+
+* [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]]
