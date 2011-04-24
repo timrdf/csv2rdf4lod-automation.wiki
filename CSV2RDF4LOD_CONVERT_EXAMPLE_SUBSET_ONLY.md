@@ -44,3 +44,4 @@ CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY                  false
 ### See also
 
 * [[Conversion process phase: retrieve]] for examples and discussion of the kinds of files that are created in `automatic/`.
+* [[Examples versus Samples]] for the difference that emerged between these two terms; the former from VoID and the latter discussed on this page.
