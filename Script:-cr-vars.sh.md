@@ -1,4 +1,4 @@
-cr-vars.sh shows all of the environment variables used to control the conversion automation, which are set by sourcing source-me.sh. You can also `export` for temporary tweaks.
+[cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) shows all of the environment variables used to control the conversion automation, which are set by sourcing source-me.sh. You can also `export` for temporary tweaks.
 
     [lebot@sam 2011-Feb-06]$ cr-vars.sh
     --
