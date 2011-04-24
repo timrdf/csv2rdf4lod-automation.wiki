@@ -1,4 +1,4 @@
-Sample subsets are created every time a conversion is done. These samples are helpful when exploring or prototyping large datasets.
+Sample subsets are created every time a conversion is performed. These samples are helpful when exploring or prototyping large datasets.
 
 The conversion output containing `.sample` contain a subset of those without:
 
