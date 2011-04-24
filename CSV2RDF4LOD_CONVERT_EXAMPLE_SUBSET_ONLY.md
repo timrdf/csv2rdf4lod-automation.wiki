@@ -29,7 +29,7 @@ CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS                  2
 
 ### Converting only the sample subset (i.e., Prevent conversion of the full dataset)
 
-If you are developing enhancements for a large dataset and would like to convert only a small portion to see the results, set:
+When developing enhancement parameters for a large dataset, it is helpful to avoid converting the full dataset because only a portion will be inspected before updating the parameters are rerunning the conversion. In this situation, since the sample subset is already performed, we can simply specify NOT to convert the full dataset using the `CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY` shell environment variable.
 
 ```
 bash-3.2$ export CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY=true
