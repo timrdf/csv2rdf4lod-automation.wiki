@@ -1,5 +1,7 @@
 Sample subsets are created every time a conversion is done. These samples are helpful when exploring or prototyping large datasets.
 
+The files containing `.sample` contain a subset of those without:
+
 * `automatic/menu.csv.raw.sample.ttl`
 * `automatic/menu.csv.raw.ttl`
 * `automatic/menu.csv.e1.sample.ttl`
