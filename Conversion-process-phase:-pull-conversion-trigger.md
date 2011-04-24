@@ -20,6 +20,17 @@ That creates a bunch of Turtle in `automatic/`. Pulling the trigger again will n
 
 See [[Generating enhancement parameters]] for a discussion of how the enhancement parameters are created for you when they are not present.
 
+### What control do I have over what gets converted?
+
+Many of the shell environment variables shown by [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) can be used to affect the conversion automation.
+
+* [[CSV2RDF4LOD_CONVERT_MACHINE_URI]] - names the machine the conversion is performed on.
+* [[CSV2RDF4LOD_CONVERT_PERSON_URI]] - names the person associated to the machine's user account.
+* [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] - omits the full conversion (for debugging/enhancement development).
+* [[CSV2RDF4LOD_CONVERT_DEBUG_LEVEL]] - logger level (for debugging).
+* [[CSV2RDF4LOD_PUBLISH]] - whether or not to aggregate the `automatic/*` conversion files into `publish/`.
+* [[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]] - the named graph to load void metadata when publishing.
+
 ### What's next?
 
 * ... (rinse and repeat; flavor to taste) ...
