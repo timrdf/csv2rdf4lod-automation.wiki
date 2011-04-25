@@ -114,6 +114,8 @@ Source code for example reproducing [RDF Data Cube's example](http://publishing-
 
 ### Overriding rdf:value as "out predicate"
 
+[[conversion:equivalent_property]] can be used to override the `rdf:value` predicate in the "out triple":
+
 `rdf:value conversion:equivalent_property obo:IAO_0000004 .`
 
 (implemented, but [not optimal parameter design](https://github.com/timrdf/csv2rdf4lod-automation/issues/111))
