@@ -45,9 +45,11 @@ If global enhancement parameters are established and the raw layer is useless to
 ```
 #!/bin/bash
 
-CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
+export CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
 google2source.sh -w t9QH44S-_D6-4FQPOCM81BA auto
 ```
+
+If Google returns an empty row before the header, use [[conversion:HeaderRow]].
 
 ### Creating a new Versioned Dataset from any URL
 
