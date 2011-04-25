@@ -28,3 +28,7 @@ __results__
    rdfs:seeAlso          prov-xg-wiki:Mappings ;
    ov:csvRow             "2"^^xsd:integer .
 ```
+
+### See also
+
+* [[Converting with cell based subjects]] to override `rdf:value` to a specified predicate.
