@@ -12,12 +12,12 @@ Structural [[conversion:Enhancement]]s:
 
 See [[conversion:Enhancement]].
 
-Header is on row 4:
+Header is on row 2:
 
 ```
     conversion:conversion_process [
         conversion:enhance [
-           ov:csvRow 4;
+           ov:csvRow 2;
            a conversion:HeaderRow;
         ];
 ```
