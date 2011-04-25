@@ -19,3 +19,7 @@
 ### Glossary
 
 * [slug](http://codex.wordpress.org/Glossary#Slug)
+
+### See also
+
+* [[RDF vocabularies used]]
