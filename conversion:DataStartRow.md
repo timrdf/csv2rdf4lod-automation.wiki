@@ -2,6 +2,7 @@ Structural [[conversion:Enhancement]]s:
 
 * [[conversion:HeaderRow]] - to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
 * __conversion:DataStartRow__ - to specify the first (inclusive) row that contains data.
+    * [[conversion:delimits_cell]] - to specify the character that terminates a cell.
     * [[conversion:Only_if_column]] - to omit processing a row if a certain column's value is missing.
     * [[conversion:Repeat_previous_if_empty_column]] - to "downfill" an empty cell with the value from above.
     * [[conversion:repeat_previous]] - to specify a value that indicates repetition (instead of just an [empty value](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Repeat_previous_if_empty_column)).
