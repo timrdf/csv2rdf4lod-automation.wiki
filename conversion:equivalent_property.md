@@ -10,7 +10,6 @@ See [[conversion:Enhancement]].
          ov:csvHeader     "Reference Term";
          conversion:equivalent_property owl:annotatedSource;
          conversion:label "Reference Term";
-         conversion:comment "";
          conversion:range  rdfs:Resource;
       ];
 
