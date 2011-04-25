@@ -21,9 +21,9 @@ __results__
    <http://logd.tw.rpi.edu/source/spreadsheets-google-com/dataset/prov-xgs-vocabulary-mappings/version/2011-Feb-11> ;
    a                     local_vocab:Term_Mapping ;
 
+   owl:annotatedSource   opm:Process ;
    owl:annotatedProperty skos:broadMatch ;
    owl:annotatedTarget   provenir:process ;
-   owl:annotatedSource   opm:Process ;
 
    rdfs:seeAlso          prov-xg-wiki:Mappings ;
    ov:csvRow             "2"^^xsd:integer .
