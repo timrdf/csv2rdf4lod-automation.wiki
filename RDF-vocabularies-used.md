@@ -162,7 +162,7 @@
 * __prefix:__ `doap`
 * __namespace:__ <http://usefulinc.com/ns/doap#>
 * __diagram:__
-* __we use:__ `doap:Version`, `doap:revision`, `doap:platform`, `doap:implements`, `doap:developer`, `doap:maintainer`, `doap:documenter`, `doap:helper`, `doap:homepage`, `doap:audience`, `doap:shortdesc`, doap:description`, `doap:GitRepository`, `doap:browse`.
+* __we use:__ `doap:Version`, `doap:revision`, `doap:platform`, `doap:implements`, `doap:developer`, `doap:maintainer`, `doap:documenter`, `doap:helper`, `doap:homepage`, `doap:audience`, `doap:shortdesc`, `doap:description`, `doap:GitRepository`, `doap:browse`.
 
 
 ### Misc.
