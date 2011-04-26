@@ -85,6 +85,44 @@ menu.csv.e1.void.ttl
 menu.csv.e1.ttl
 ```
 
+### Preventing publishing while developing enhancement parameters
+
+Output like;
+
+```
+convert-aggregate.sh publishing raw and enhancements.
+publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.raw.ttl
+publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.raw.sample.ttl
+publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.e1.ttl
+publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.e1.sample.ttl
+publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.ttl
+  (including publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.e1.ttl)
+  (including publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.raw.ttl)
+publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.nt - skipping; set CSV2RDF4LOD_PUBLISH_NT=true in source-me.sh to publish N-Triples.
+publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.pml.ttl
+publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.void.ttl
+  (including automatic/Biobank.xls.csv.e1.void.ttl)
+  (including automatic/Biobank.xls.csv.raw.void.ttl)
+  (including automatic/BiobankCategory.xls.csv.e1.void.ttl)
+  (including automatic/BiobankCategory.xls.csv.raw.void.ttl)
+  (including automatic/BiobankDataType.xls.csv.e1.void.ttl)
+  (including automatic/BiobankDataType.xls.csv.raw.void.ttl)
+  (including automatic/BiobankPanel.xls.csv.e1.void.ttl)
+  (including automatic/BiobankPanel.xls.csv.raw.void.ttl)
+  (including automatic/BiobankTopic.xls.csv.e1.void.ttl)
+  (including automatic/BiobankTopic.xls.csv.raw.void.ttl)
+  (including automatic/Institute.xls.csv.e1.void.ttl)
+  (including automatic/Institute.xls.csv.raw.void.ttl)
+  (including automatic/Person.xls.csv.e1.void.ttl)
+  (including automatic/Person.xls.csv.raw.void.ttl)
+```
+
+indicates that publishing is enabled, which aggregates everything from `automatic/` into `publish/` and links the files to the web server and loads into SPARQL endpoint. That isn't needed if you're repeating conversion while developing enhancement parameters. Publishing can be avoided using the [[CSV2RDF4LOD_PUBLISH]] shell environment variable:
+
+```
+bash-3.2$ export CSV2RDF4LOD_PUBLISH=false
+```
+
 ### See also
 
 * [[Conversion process phase: retrieve]] for examples and discussion of the kinds of files that are created in `automatic/`.
