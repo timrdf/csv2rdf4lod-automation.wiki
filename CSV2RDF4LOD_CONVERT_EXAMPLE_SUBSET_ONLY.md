@@ -98,7 +98,7 @@ publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.e1.sample.ttl
 publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.ttl
   (including publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.e1.ttl)
   (including publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.raw.ttl)
-publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.nt - skipping; set CSV2RDF4LOD_PUBLISH_NT=true in source-me.sh to publish N-Triples.
+publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.nt - skipping;
 publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.pml.ttl
 publish/m-scott-marshall-biobanking-metadata-2011-Apr-26.void.ttl
   (including automatic/Biobank.xls.csv.e1.void.ttl)
