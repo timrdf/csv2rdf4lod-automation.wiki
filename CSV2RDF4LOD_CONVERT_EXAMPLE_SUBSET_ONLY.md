@@ -1,3 +1,5 @@
+This page describes a few shell environment variables that can be set to reduce conversion time when developing enhancement parameters. When finished, they should be reinstated to publish complete conversion results.
+
 ### Background
 
 Sample subsets are created every time a conversion is performed. These samples are helpful when exploring or prototyping large datasets.
