@@ -1,5 +1,10 @@
 This page describes a few shell environment variables that can be set to reduce conversion time when developing enhancement parameters. When finished, they should be reinstated to publish complete conversion results.
 
+* `CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS` specifies the number of rows to process for the sample conversion.
+* `CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY` can specify that only sample conversions should be performed.
+* `CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER` can omit converting the raw layer and create the enhancement layers only.
+* `CSV2RDF4LOD_PUBLISH` can prevent the aggregation and publishing that doesn't need to be while developing enhancements.
+
 ### Background
 
 Sample subsets are created every time a conversion is performed. These samples are helpful when exploring or prototyping large datasets.
