@@ -55,7 +55,7 @@ e.g. [data-gov's 1147 dataset](http://logd.tw.rpi.edu/source/data-gov/dataset/11
          conversion:links_via <http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>,
                               <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>,
                               <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>;
-         conversion:subject_of dcterms:identifier;</font>
+         conversion:subject_of dcterms:identifier;
       ];
    ];
 .
