@@ -70,6 +70,7 @@ We can set up future versions by creating a script `2source.sh` with contents:
 
 ```
 #!/bin/bash
+export CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
 $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh cr:auto                                               \
                                                         'ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2ensembl.gz' \
                                                        --comment-character '#'                                 \
