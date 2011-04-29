@@ -102,4 +102,4 @@ whenever you want to create a new versioned dataset by retrieving the data file 
 * [[Reusing enhancement parameters for multiple versions or datasets]]
 * [[Script: google2source.sh]]
 * [[Short descriptions for csv2rdf4lod's scripts]]
-* [[CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER]] to reduce conversion processing time and output file size.
+* [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] to reduce conversion processing time and output file size.
