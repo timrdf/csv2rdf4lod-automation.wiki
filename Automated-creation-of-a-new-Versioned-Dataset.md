@@ -1,6 +1,6 @@
 ### Background
 
-(for distinction among Abstract Dataset, Versioned Dataset, and Layer Dataset, see Springer LOGD book chapter (in press)).
+(for distinction among Abstract Dataset, Versioned Dataset, and Layer Dataset, see Springer LOGD book chapter ([in press](Publications))).
 
 Directory structure as described in [[Conversion process phase: retrieve]].
 
