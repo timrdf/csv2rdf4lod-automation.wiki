@@ -10,3 +10,4 @@ See [[conversion:Enhancement]].
 ### See also
 
 * [[Examples versus Samples]]
+* [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]]
