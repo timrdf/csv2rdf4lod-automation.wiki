@@ -1,6 +1,6 @@
 ### Examples
 
-`Example data` come from example rows, which are explicitly (manually) annotated in the enhancement parameters using [[conversion:ExampleResource]]. RDF resulting from example rows become `void:exampleResource`s.
+__Example data__ come from example rows, which are explicitly (manually) annotated in the enhancement parameters using [[conversion:ExampleResource]]. RDF resulting from example rows become `void:exampleResource`s.
 
 ```
       conversion:enhance [
@@ -11,6 +11,6 @@
 
 ### Samples
 
-`Sample data` come from sample rows, which are the first N rows in a CSV file. [[Generating a sample conversion using only a subset of data]] and [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] relate to sample data.
+__Sample data__ come from sample rows, which are the first N rows in a CSV file. [[Generating a sample conversion using only a subset of data]] and [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] relate to sample data.
 
 TODO: <https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/51>
