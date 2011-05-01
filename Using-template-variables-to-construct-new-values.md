@@ -43,7 +43,7 @@ Experimental:
 * `[#H+1]` - the value of the cell __one__ below [the header](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:HeaderRow) of the current column (i.e., `[c]`)
 * `[#H+2]` - the value of the cell *two* below the header of the current column (i.e., `[c]`)
 * `[+]` - the value of the cell; if empty, provide unique non-empty value.
-* `[!]` - the value of the cell; if empty, prevent value from producing non-empty result.
+* `[!]` - the value of the cell; if empty, cause entire template to produce null.
 
 ### What datasets use Templates?
 
