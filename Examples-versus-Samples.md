@@ -11,6 +11,6 @@ __Example data__ come from example rows, which are explicitly (manually) annotat
 
 ### Samples
 
-__Sample data__ come from sample rows, which are the first N rows in a CSV file. [[Generating a sample conversion using only a subset of data]] and [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] relate to sample data.
+__Sample data__ come from sample rows, which are the first __N__ rows in a CSV file (where __N__ is specified by `CSV2RDF4LOD_CONVERT_NUMBER_SAMPLE_ROWS`). [[Generating a sample conversion using only a subset of data]] and [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] relate to sample data.
 
 TODO: <https://github.com/timrdf/csv2rdf4lod-automation/issues#issue/51>
