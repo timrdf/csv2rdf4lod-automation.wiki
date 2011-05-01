@@ -6,7 +6,7 @@ This page describes a few shell environment variables that can be set to reduce 
 * `CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER` can omit converting the raw layer and create the enhancement layers only.
 * `CSV2RDF4LOD_PUBLISH` can prevent the aggregation and publishing that doesn't need to be while developing enhancements.
 
-### Background
+### Background (`CSV2RDF4LOD_CONVERT_NUMBER_SAMPLE_ROWS`)
 
 Sample subsets are created every time a conversion is performed. These samples are helpful when exploring or prototyping large datasets.
 
@@ -35,7 +35,7 @@ CSV2RDF4LOD_HOME                                         /Users/timrdf/csv2rdf4l
 CSV2RDF4LOD_CONVERT_NUMBER_SAMPLE_ROWS                   2
 ```
 
-### Converting only the sample subset (i.e., Preventing conversion of the full dataset)
+### `CSV2RDF4LOD_CONVERT_SAMPLE_SUBSET_ONLY`: Converting only the sample subset (i.e., Preventing conversion of the full dataset)
 
 When developing enhancement parameters for a large dataset, it is helpful to avoid converting the full dataset because only a portion will be inspected before updating the parameters are rerunning the conversion. In this situation, since the sample subset is already performed, we can simply specify NOT to convert the full dataset using the `CSV2RDF4LOD_CONVERT_SAMPLE_SUBSET_ONLY` shell environment variable.
 
@@ -64,7 +64,7 @@ automatic/menu.csv.raw.ttl
 automatic/menu.csv.e1.sample.ttl
 ```
 
-### Omitting the raw layer
+### `CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER`: Omitting the raw layer
 
 If the time and care has been spent to create a useful enhancement parameters, it is likely that the raw layer will be relatively useless. If this is the case, then it can be omitted using the `CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER` shell environment variable:
 
@@ -93,7 +93,7 @@ menu.csv.e1.void.ttl
 menu.csv.e1.ttl
 ```
 
-### Preventing publishing while developing enhancement parameters
+### `CSV2RDF4LOD_PUBLISH`: Preventing publishing while developing enhancement parameters
 
 Output like;
 
