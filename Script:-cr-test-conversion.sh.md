@@ -18,7 +18,10 @@ rq/test/ask/present/5-to-1.rq
 rq/test/ask/present/7-to-5.rq
 ```
 
+<center>
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/example-geonames-zip.png" alt="diagram of enhancements to geonames zip code dump"/>
+<a href="http://download.geonames.org/export/zip/US.zip">http://download.geonames.org/export/zip/US.zip</a>
+</center>
 
 ```
 bash-3.2$ cr-test-conversion.sh -v
