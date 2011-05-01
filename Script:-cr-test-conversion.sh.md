@@ -1,1 +1,46 @@
 Script location: $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh)
+
+```
+bash-3.2$ cr-test-conversion.sh -v
+-\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/
+rq/test/ask/absent/9-to-7.rq (Ask => Yes)           - - - FAIL - - -
+
+      typed_subdivision_order_3:r40040c9reference_199_VA_US geonames:parentFeature <http://logd.tw.rpi.edu/source/geonames-org/dataset/zip-us/us/typed/subdivision_order_2/199_VA_US> .
+
+................................................................................
+rq/test/ask/present/0-to-2.rq (Ask => Yes) 
+
+      zip-us-us:point_40040 
+         a                       wgs:Point;
+         geonames:parentFeature <http://logd.tw.rpi.edu/id/usps-com/zip/23690>;
+         wgs:lat                ?lat;
+         wgs:long               ?long .
+
+................................................................................
+rq/test/ask/present/2-to-3.rq (Ask => Yes) 
+
+      <http://logd.tw.rpi.edu/id/usps-com/zip/23690> geonames:parentFeature typed_place:Yorktown_VA_US .
+
+................................................................................
+rq/test/ask/present/3-to-5.rq (Ask => Yes) 
+
+      typed_place:Yorktown_VA_US geonames:parentFeature typed_subdivision_order_1:VA_US .
+
+................................................................................
+rq/test/ask/present/3-to-7.rq (Ask => Yes) 
+
+      typed_place:Yorktown_VA_US geonames:parentFeature <http://logd.tw.rpi.edu/source/geonames-org/dataset/zip-us/us/typed/subdivision_order_2/199_VA_US> .
+
+................................................................................
+rq/test/ask/present/5-to-1.rq (Ask => Yes) 
+
+      typed_subdivision_order_1:VA_US geonames:parentFeature typed_country:US .
+
+................................................................................
+rq/test/ask/present/7-to-5.rq (Ask => Yes) 
+
+      <http://logd.tw.rpi.edu/source/geonames-org/dataset/zip-us/us/typed/subdivision_order_2/199_VA_US> geonames:parentFeature typed_subdivision_order_1:VA_US .
+
+--------------------------------------------------------------------------------
+6 of 7 passed
+```
