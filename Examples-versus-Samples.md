@@ -1,6 +1,6 @@
 ### Examples
 
-`Example data` come from example rows, which are explicitly (manually) annotated in the enhancement parameters using [[conversion:ExampleResource]. RDF resulting from example rows become `void:exampleResource`s.
+`Example data` come from example rows, which are explicitly (manually) annotated in the enhancement parameters using [[conversion:ExampleResource]. RDF resulting from example rows become `void:exampleResource`.
 
 ```
       conversion:enhance [
