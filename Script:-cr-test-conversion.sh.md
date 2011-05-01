@@ -1,5 +1,23 @@
 Script location: $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh)
 
+From a [[conversion cockpit]]:
+
+```
+bash-3.2$ find rq
+rq
+rq/test
+rq/test/ask
+rq/test/ask/absent
+rq/test/ask/absent/9-to-7.rq
+rq/test/ask/present
+rq/test/ask/present/0-to-2.rq
+rq/test/ask/present/2-to-3.rq
+rq/test/ask/present/3-to-5.rq
+rq/test/ask/present/3-to-7.rq
+rq/test/ask/present/5-to-1.rq
+rq/test/ask/present/7-to-5.rq
+```
+
 ```
 bash-3.2$ cr-test-conversion.sh -v
 -\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/
