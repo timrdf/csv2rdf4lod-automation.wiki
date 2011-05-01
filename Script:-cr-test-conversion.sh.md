@@ -1,0 +1,1 @@
+Script location: $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh)
