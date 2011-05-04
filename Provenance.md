@@ -157,6 +157,8 @@ Questions to answer:
 
 [Spring 2010 Advanced Semantic Technologies Project - triple-level provenance - Tech Report](https://docs.google.com/Doc?docid=0AbTeDpS4-nUDZGNkYzQydm5fMGdid2Y3NGNx&hl=en)
 
+<http://www.geonames.org/data-sources.html> lists a couple of dozen sources.
+
 ### JWS section 
 Collecting, converting, enhancing, and republishing data raises important concerns about the integrity of the resulting data products and applications that use them. For TWC LGOD, this is especially true as a university aggregating a variety of governmental data from both government and non-government sources -- each with their own degree of authority and trustworthiness. To address this, we have incorporated provenance capture to facilitate transparency by allowing data consumers to inspect and query the lineage of the data products we produce. The ability to accurately cite original data source organizations is a direct consequence of this transparency, allowing improved credibility for derived data products and applications. This additional metadata also gives credit where credit is due for those you have spent a lot of time and energy to create the original data [EOS, TRANSACTIONS, AMERICAN GEOPHYSICAL UNION 91 p. 297-298].
 
