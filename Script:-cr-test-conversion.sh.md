@@ -72,3 +72,4 @@ rq/test/ask/present/7-to-5.rq (Ask => Yes)
 ### Test results vocabularies
 
 * <http://www.w3.org/TR/EARL10/>
+* <http://www.w3.org/2006/03/test-description>
