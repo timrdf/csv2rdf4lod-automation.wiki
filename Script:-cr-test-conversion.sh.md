@@ -68,3 +68,7 @@ rq/test/ask/present/7-to-5.rq (Ask => Yes)
 --------------------------------------------------------------------------------
 6 of 7 passed
 ```
+
+### Test results vocabularies
+
+* <http://www.w3.org/TR/EARL10/>
