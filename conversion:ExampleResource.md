@@ -3,7 +3,7 @@ See [[conversion:Enhancement]].
 ```
       conversion:enhance [
          ov:csvRow 40040;
-         conversion:ExampleResource;
+         a conversion:ExampleResource;
       ];
 ```
 
