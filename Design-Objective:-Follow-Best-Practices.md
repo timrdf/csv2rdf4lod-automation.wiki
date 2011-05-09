@@ -10,3 +10,4 @@
 * <http://allinthehead.com/retro/245/>
 * <http://tools.ietf.org/html/draft-gregorio-uritemplate-04>
 * <http://www.ietf.org/id/draft-hausenblas-csv-fragment-00.txt>
+* <http://dublincore.org/documents/dcmi-namespace-generic/>
