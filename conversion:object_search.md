@@ -63,3 +63,7 @@ stocks:tweet_14522987982098432
 ```
 
 Note that the enhancements are [[Using template variables to construct new values]], with additional ```[\1]``` variables that result from captured groups in the regex.
+
+### See also
+
+* [[Using template variables to construct new values]] for use within values of `conversion:object_search`.
