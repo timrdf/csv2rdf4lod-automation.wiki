@@ -2,16 +2,6 @@
 
 These enhancement parameters have annealed throughout the past two years as it has been applied to hand-curate 100s of datasets from dozens of source organizations, and our experience has indicated that a small set of RDFS-inspired principles have broad applicability to wide structural variability and provide significant advantage for both curator and subsequent data consumer.
 
-### Enhancements by function
-
-* Structural [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow)s
-* Enhancements that modify the Subject of a triple
-* Enhancements that modify the Predicate of a triple
-* Enhancements that modify the Object of a triple
-    * [[conversion:links_via]]
-* Vocabulary [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of)s
-* Enhancements that provide owl:sameAs triples
-
 ### Enhancements in "SPO" order
 
 Although order does not matter for the predicates on a __conversion:Enhancement__, the following order is suggested to align with the order in which they affect the triple asserted. Note that this is FULLY conceptual; order of enhancement specification (and application) is irrelevant. This order could be used when designing a GUI for constructing the enhancement parameters.
@@ -66,6 +56,16 @@ Although order does not matter for the predicates on a __conversion:Enhancement_
 
 * [[conversion:class_name]] - cites label of a local class created by another enhancement to become rdfs:subClassOf of that cited by [subclass_of](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of).
 * [[conversion:subclass_of]] - the URI or template citing the superclass of a local class.
+
+### Enhancements by function
+
+* Structural [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow)s
+* Enhancements that modify the Subject of a triple
+* Enhancements that modify the Predicate of a triple
+* Enhancements that modify the Object of a triple
+    * [[conversion:links_via]]
+* Vocabulary [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of)s
+* Enhancements that provide owl:sameAs triples
 
 ### Notes
 
