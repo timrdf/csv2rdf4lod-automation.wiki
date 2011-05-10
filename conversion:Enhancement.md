@@ -67,12 +67,12 @@ Enhancements that affect the descriptions of the object of the triple produced:
 
 ### Enhancements by function
 
-* Structural [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow)s
+* [Structural conversion:Enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow)
 * Enhancements that modify the Subject of a triple
 * Enhancements that modify the Predicate of a triple
 * Enhancements that modify the Object of a triple
     * [[conversion:links_via]]
-* Vocabulary [conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of)s
+* [Vocabulary conversion:Enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of)
 * Enhancements that provide owl:sameAs triples
 
 ### Notes
