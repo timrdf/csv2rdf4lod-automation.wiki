@@ -1,4 +1,4 @@
-Inspired [by request](https://github.com/timrdf/csv2rdf4lod-automation/issues/113).
+[[conversion:Enhancement] ] inspired [by request](https://github.com/timrdf/csv2rdf4lod-automation/issues/113).
 
 ### Example
 
