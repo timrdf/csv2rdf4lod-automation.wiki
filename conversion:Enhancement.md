@@ -17,6 +17,8 @@ Although order does not matter for the predicates on a __conversion:Enhancement_
 
 ---
 
+Enhancements that affect the subject of the triple produced:
+
 * `a conversion:`{[Omitted](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Omitted), [Only_if_column](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Only_if_column), [DataStartRow](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:DataStartRow)} - aborts the assertion of a triple 1) always or 2) if the cell in the current column is empty, respectively.
 * [[conversion:bundled_by]] - changes the "location" from which to draw the subject of the triples instantiated by the current column.
 * [[conversion:domain_template]] - changes the URI used to name the subject (see [[DEPRECATING: conversion:domain_template]]).
@@ -27,12 +29,16 @@ Although order does not matter for the predicates on a __conversion:Enhancement_
 
 ---
 
+Enhancements that affect the predicate of the triple produced:
+
 * [[conversion:equivalent_property]] - used to specify an external URI for this column, without the local-external redundancy of [subproperty_of](conversion:subproperty_of).
 * [[conversion:label]] - will become the rdfs:label of the predicate created for the triples instantiated by the current column.
 * [[conversion:comment]] - will become the rdfs:comment of the predicate created for the triples instantiated by the current column.
 * [[conversion:subproperty_of]] - identities additional predicates to use for the triples instantiated by the current column.
 
 ---
+
+Enhancements that affect the object of the triple produced:
 
 * [[conversion:eg]] - gives an example value from a cell in the column. Present only for human reference.
 * `a conversion:`{[Repeat_previous_if_empty_column](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Repeat_previous_if_empty_column)} - 
@@ -43,6 +49,8 @@ Although order does not matter for the predicates on a __conversion:Enhancement_
 * [[conversion:range_template]] - changes the name of the object.
 
 ---
+
+Enhancements that affect the descriptions of the object of the triple produced:
 
 * [[conversion:range]] - {rdfs:Literal, rdfs:Resource, xsd:integer, xsd:decimal}
 * [[conversion:multiplier]] - for any numeric [[conversion:range]]
