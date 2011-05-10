@@ -1,4 +1,4 @@
-DEPRECATED. Will use [[conversion:subject_template]].
+DEPRECATED [[conversion:Enhancement]]. Will use [[conversion:subject_template]].
 
 ### See also
 
