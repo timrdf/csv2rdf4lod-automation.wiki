@@ -72,6 +72,9 @@ Take the entire value of the cell and construct a URL with it:
       conversion:enhance [
          ov:csvCol          3;
          ...
+         conversion:equivalent_property dcterms:identifier;
+         conversion:range               rdfs:Literal;
+         ...
          conversion:object_search [
             conversion:regex     "^(.*)$";
             conversion:predicate foaf:homepage;
