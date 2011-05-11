@@ -82,6 +82,22 @@ Take the entire value of the cell and construct a URL with it:
          ];
 ```
 
+Will produce:
+
+```
+<http://bio2rdf.org/pubmed:11587856>
+   dcterms:identifier "11587856" ;
+   foaf:homepage <http://www.ncbi.nlm.nih.gov/pubmed/11587856> ;
+```
+
+from the line in [gene2pubmed](ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz):
+
+```
+205920   3927647  11587856
+```
+
+
+
 ### See also
 
 * [[Using template variables to construct new values]] for use within values of `conversion:object_search`.
