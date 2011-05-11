@@ -10,4 +10,4 @@ See [[conversion:Enhancement]].
 ### See also
 
 * [[Examples versus Samples]]
-* [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] for ways to convert only a portion of data (useful when developing enhancement parameters).
+* [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] to convert only a portion of data (useful when developing enhancement parameters).
