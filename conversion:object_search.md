@@ -1,6 +1,6 @@
 See [[conversion:Enhancement]].
 
-### Example
+### Example: Searching Tweets for mentions of Stocks.
 
 After some initial enhancements, [twapperkeeper](http://twapperkeeper.com/)'s CSV row (full input file [here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/twapperkeeper-com/stocks/version/2011-Mar-26/source/20602-4d84870120001-1)):
 
@@ -63,6 +63,21 @@ stocks:tweet_14522987982098432
 ```
 
 Note that the enhancements are [[Using template variables to construct new values]], with additional ```[\1]``` variables that result from captured groups in the regex.
+
+### Example: Reusing the cells value
+
+Take the entire value of the cell and construct a URL with it:
+
+```
+      conversion:enhance [
+         ov:csvCol          3;
+         ...
+         conversion:object_search [
+            conversion:regex     "^(.*)$";
+            conversion:predicate foaf:homepage;
+            conversion:object    "http://www.ncbi.nlm.nih.gov/pubmed/[\\1]";
+         ];
+```
 
 ### See also
 
