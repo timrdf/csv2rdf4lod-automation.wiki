@@ -10,3 +10,5 @@ If you have [Installing csv2rdf4lod automation](installed csv2rdf4lod), be sure 
 
 
 If you have not installed csv2rdf4lod-automation, [[Installing csv2rdf4lod automation]] describes how you can do that.
+
+If you have any questions, feel free to email [me](http://tw.rpi.edu/instances/TimLebo).
