@@ -1,4 +1,12 @@
+[csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) scripts refer to this page when they were invoked without the `CSV2RDF4LOD_` variables set.
+
+The error looks like:
 
 ```
 not set; source csv2rdf4lod/source-me.sh
 ```
+
+If you have [Installing csv2rdf4lod automation](installed csv2rdf4lod), be sure that your current shell has sourced the source-me.sh. This sets the shell environment variables that the automation needs to find its scripts and control the automation process.
+
+
+If you have not installed csv2rdf4lod-automation, [[Installing csv2rdf4lod automation]] describes how you can do that.
