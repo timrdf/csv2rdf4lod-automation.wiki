@@ -45,6 +45,14 @@ Experimental:
 * `[#H+1]` - the value of the cell __one__ below [the header](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:HeaderRow) of the current column (i.e., `[c]`)
 * `[#H+2]` - the value of the cell *two* below the header of the current column (i.e., `[c]`)
 
+### Default templates
+
+(informative)
+
+* `[/sdv]thing_[r]` - the URI for the row
+* `[/sd]value-of/[@]/[.]` - the URI for a cell predicate-scoped promoted
+* `[/sd]typed/[R]/[.]` - the URI for a cell type-promoted
+
 ### What datasets use Templates?
 
 Datasets in <http://logd.tw.rpi.edu/sparql> that use templates ([results](http://bit.ly/hqKosF)):
