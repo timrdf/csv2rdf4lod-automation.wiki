@@ -57,3 +57,4 @@ TODO: from download time to last conversion time (or last publish to full named 
 * <http://semanticweb.com/measuring-success-with-the-right-numbers_b18827>
 * <http://www.slideshare.net/cygri/investigating-community-implementation-of-the-goodrelations-ontology>
 * <http://blogs.talis.com/platform-consulting/2011/05/04/triplification>
+* <http://www.assembla.com/spaces/silk/wiki/dg7jfup58r4jZseJe5cbLA>
