@@ -19,6 +19,7 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * Reconciliation with Freebase
 * Programmatic control of values
 * DERI offers module that exports to RDF: <http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/>
+* <https://groups.google.com/forum/#!topic/google-refine/5O-jSE0NBTU/discussion>
 
 ### T2LD
 * Varish Mulwad/UMBC [T2LD](http://ebiquity.umbc.edu/paper/html/id/480/T2LD-An-automatic-framework-for-extracting-interpreting-and-representing-tables-as-Linked-Data) MS Thesis
