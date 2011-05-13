@@ -17,7 +17,9 @@ For all identifiers, we highly recommend that you:
 * Replace spaces and underscores with dashes
 * Avoid acronyms; try to expand them
 
-#### Step 0 of 3: Establish your base URI
+#### Step 0 of 3: Establish your Base URI
+
+The Base URI is the web domain that you plan to deploy your Linked Data to. By default, every URI created by csv2rdf4lod (e.g., for datasets, entities, classes, and predicates) is formed by appending to the Base URI. In effect, the Base URI is your namespace for the data you create. At some point, "something tangible" should be created to respond HTTP web requests to the Base URI you create, but until you're ready to deploy you can convert data without a server ready.
 
 ```
 conversion:base_uri           "http://sparql.tw.rpi.edu/ontowiki"^^xsd:anyURI;
