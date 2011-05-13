@@ -52,6 +52,8 @@ As you're starting, you **only** need to worry about the environment variable `C
     export CSV2RDF4LOD_BASE_URI="http://your.org"
     :wq
 
+(for a description of Base URI, see [conversion process phase: name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name))
+
 After setting `CSV2RDF4LOD_BASE_URI` in `source-me.sh`, you don't need to change any more, since `install.sh` set `CSV2RDF4LOD_HOME` for you and the rest have good defaults and can be tweaked later as you get more comfortable with converting and publishing.
 
 **Make sure you `source csv2rdf4lod-automation/source-me.sh` in any shell invocation that you try to use csv2rdf4lod-automation -- the environment variables need to be set up.**
