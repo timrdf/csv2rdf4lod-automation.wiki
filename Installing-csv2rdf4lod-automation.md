@@ -2,7 +2,7 @@ After installing, be sure to check out [[A quick and easy conversion]] by steppi
 
 ### What you need
 
-* Unix-flavor operating system (including Mac OS X Terminal.app)
+* Unix-flavor operating system (including Mac OS X Terminal.app or cygwin)
 * Familiarity with command line
 
 ### Get the code
