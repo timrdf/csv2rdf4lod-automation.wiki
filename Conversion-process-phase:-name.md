@@ -7,7 +7,7 @@
 
 ### How do I name?
 
-Consistent naming conventions makes working with our data easier. Establishing identifiers for *source, dataset, and version* affects the naming of directories used to organize all of the aggregated data (see [[Directory Conventions]]), the [[Enhancement parameters]] given to the converter, the URI naming of the resulting RDF datasets, and the URI naming of instances within the RDF datasets. Therefore, **thought, care, and consideration** should be taken when establishing these identifiers. Keep in mind that any single URI created could end up in someone else's hands in isolation and it is incredibly useful to humans if they have a good guess as to what it is *before* dereferencing it and starting to crawl it as linked data.
+Consistent naming conventions makes working with everyone's data easier. Establishing identifiers for *source, dataset, and version* affects the naming of directories used to organize all of the aggregated data (see [[Directory Conventions]]), the [[Enhancement parameters]] given to the converter, the URI naming of the resulting RDF datasets, and the URI naming of instances within the RDF datasets. Therefore, **thought, care, and consideration** should be taken when establishing these identifiers. Keep in mind that any single URI created could end up in someone else's hands in isolation and it is incredibly useful to humans if they have a good guess as to what it is *before* dereferencing it and starting to crawl it as linked data.
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/base-source-dataset-version.png" alt="diagram of naming with source dataset and version identifiers"/>
 
