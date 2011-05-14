@@ -11,3 +11,4 @@
 * <http://tools.ietf.org/html/draft-gregorio-uritemplate-04>
 * <http://www.ietf.org/id/draft-hausenblas-csv-fragment-00.txt>
 * <http://dublincore.org/documents/dcmi-namespace-generic/>
+* <http://www.w3.org/QA/2011/05/hash_uris.html>
