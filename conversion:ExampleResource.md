@@ -1,10 +1,10 @@
 See [[conversion:Enhancement]].
 
 ```
-      conversion:enhance [
-         ov:csvRow 40040;
-         a conversion:ExampleResource;
-      ];
+        conversion:enhance [
+           ov:csvRow 40040;
+           a conversion:ExampleResource;
+        ];
 ```
 
 ### See also
