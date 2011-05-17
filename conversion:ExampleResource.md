@@ -18,7 +18,8 @@ Subjects of the first, last and every hand-selected rows will become void:exampl
   void:exampleResource homologene:homologyCluster_3 , 
                        homologene:homologyCluster_5 , 
                        homologene:homologyCluster_6 ,
-                       homologene:homologyCluster_128030 ;
+                       homologene:homologyCluster_128030
+.
 ```
 ### See also
 
