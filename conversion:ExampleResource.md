@@ -13,7 +13,8 @@ See [[conversion:Enhancement]].
 Subjects of the first, last and every hand-selected rows will become void:exampleResources:
 
 ```
-<http://logd.tw.rpi.edu/source/ncbi-nlm-nih-gov/dataset/homologene/version/2011-Feb-15/conversion/enhancement/1> a void:Dataset;
+<http://logd.tw.rpi.edu/source/ncbi-nlm-nih-gov/dataset/homologene/version/2011-Feb-15/conversion/enhancement/1>
+  a void:Dataset;
   void:exampleResource homologene:homologyCluster_3 , 
                        homologene:homologyCluster_5 , 
                        homologene:homologyCluster_6 ,
