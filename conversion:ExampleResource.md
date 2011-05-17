@@ -16,7 +16,7 @@ See [[conversion:Enhancement]].
       ];
 ```
 
-Subjects of the first, last and every hand-selected row will become void:exampleResources:
+Subjects of the first, last and every hand-selected row will become [void:exampleResources](http://rdfs.org/ns/void#exampleResource):
 
 ```
 <http://logd.tw.rpi.edu/source/ncbi-nlm-nih-gov/dataset/homologene/version/2011-Feb-15/conversion/enhancement/1>
