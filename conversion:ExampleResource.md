@@ -4,10 +4,15 @@ See [[conversion:Enhancement]].
    conversion:conversion_process [
       a conversion:EnhancementConversionProcess;
       conversion:enhancement_identifier "1";
-        conversion:enhance [
-           ov:csvRow 40040;
-           a conversion:ExampleResource;
-        ];
+      conversion:enhance [
+         ov:csvRow 1,2,3,4,5,6,7,8,9,
+                   10,11,12,13,14,15,16,17,18,19,
+                   20,21,22,23,24,25,26,27,28,29,
+                   30,31,32,33,34,35,36,37,38,39,
+                   40,41;
+         a conversion:ExampleResource;
+         rdfs:comment "build64 and build65 build three clusters within the first 41 rows.";
+      ];
 ```
 
 Subjects of the first, last and every hand-selected rows will become void:exampleResources:
