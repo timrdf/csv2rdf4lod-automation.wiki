@@ -29,5 +29,5 @@ Subjects of the first, last and every hand-selected row will become [void:exampl
 ```
 ### See also
 
-* [[Examples versus Samples]]
+* [[Samples versus Examples]]
 * [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] to convert only a portion of data (useful when developing enhancement parameters).
