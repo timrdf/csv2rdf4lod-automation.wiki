@@ -1,3 +1,5 @@
+### Resources
+
 * [http://www.w3.org/TR/cooluris/](http://www.w3.org/TR/cooluris/)
 * [http://www.w3.org/2001/tag/doc/httpRange-14/2007-05-31/HttpRange-14](http://www.w3.org/2001/tag/doc/httpRange-14/2007-05-31/HttpRange-14)
 * [http://www4.wiwiss.fu-berlin.de/bizer/pub/LinkedDataTutorial/20070727/](http://www4.wiwiss.fu-berlin.de/bizer/pub/LinkedDataTutorial/20070727/)
@@ -13,3 +15,11 @@
 * <http://dublincore.org/documents/dcmi-namespace-generic/>
 * <http://www.w3.org/QA/2011/05/hash_uris.html>
 * <http://nuts.geovocab.org/>
+
+### 303 Redirects and HTML link
+
+`http://vivo.ufl.edu/individual/n1225880055` 303s to `http://vivo.ufl.edu/display/n1225880055`, which includes:
+
+```
+<link rel="alternate" type="application/rdf+xml" href="/individual/n1225880055/n1225880055.rdf" /> 
+```
