@@ -1,4 +1,4 @@
-From May 4th to 7th, a bunch of bio/semweb folks met up for a hackathon at University of Florida, graciously hosted by the VIVO project. I had the privilege and pleasure of working with [Chintan Tank](http://www.cs.indiana.edu/cgi-pub/cdtank/websiteBuild) and [Nick Benik](https://profiles.google.com/nbenik/about) to extend VIVO's current coauthorship visualizations in some pretty cool ways.
+From May 4th to 7th, a bunch of bio/semweb folks met up for a hackathon at University of Florida, graciously hosted by the [VIVO project](http://vivoweb.org/). I had the privilege and pleasure of working with [Chintan Tank](http://www.cs.indiana.edu/cgi-pub/cdtank/websiteBuild) and [Nick Benik](https://profiles.google.com/nbenik/about) to extend VIVO's current coauthorship visualizations in some pretty cool ways.
 
 Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/store/vivo/> quickly enough for us to demo at the end of the hackathon.
 
