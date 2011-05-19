@@ -12,7 +12,7 @@ The first two steps started independently:
     * determine URIs "behind the tally" of a histogram, 
     * fetch owl:sameAs URIs from sameas.org, 
     * resolve the URIs using content negotiation to augment data provided by UF with data from WUSTL, Harvard, and bio2rdf.org.
-    * recompute the histogram
+    * recompute the visualization using the augmented data set.
 
 Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/store/vivo/> quickly enough for us to demo at the end of the hackathon.
 
