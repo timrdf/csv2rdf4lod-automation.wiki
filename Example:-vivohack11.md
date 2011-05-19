@@ -24,6 +24,8 @@ Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/stor
 
 ### Step 1A: Exposing Data Cubes
 
+Chintan modified some of VIVO's web site code to encode the visualization's coauthorship calculations as Data Cube and added a link next to the visualization in the web page.
+
 ### Step 1B: Making a big owl:sameAs graph
 
 Tim used this use case as an example to extend an existing dataset in TWC's [Linked Open Biomedical Data](http://code.google.com/p/twc-lobd/).
