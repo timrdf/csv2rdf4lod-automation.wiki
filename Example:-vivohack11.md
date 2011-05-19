@@ -1,5 +1,12 @@
 From May 4th to 7th, a bunch of bio/semweb folks met up for a hackathon at University of Florida, graciously hosted by the [VIVO project](http://vivoweb.org/). I had the privilege and pleasure of working with [Chintan Tank](http://www.cs.indiana.edu/cgi-pub/cdtank/websiteBuild) and [Nick Benik](https://profiles.google.com/nbenik/about) to extend VIVO's current coauthorship visualizations in some pretty cool ways.
 
+The first two steps started independently:
+
+* *Step 1A*) Expose the data in the visualizations using DERI's Data Cube Vocabulary
+* *Step 1B*) Generate a big owl:sameAs graph and host at <http://sameas.org/store/vivo/>
+
+*Step 2*) Next, we got to show off the power of RDF and linked data
+
 Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/store/vivo/> quickly enough for us to demo at the end of the hackathon.
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.png"/></a>
