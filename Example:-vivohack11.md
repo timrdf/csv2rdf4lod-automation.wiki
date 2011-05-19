@@ -26,6 +26,8 @@ Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/stor
 
 ### Step 1B: Making a big owl:sameAs graph
 
+Tim used this use case as an example to extend an existing dataset in TWC's [Linked Open Biomedical Data](http://code.google.com/p/twc-lobd/).
+
 ### Step 2: Augmenting data behind a visualization
 
 
