@@ -6,6 +6,12 @@ The first two steps started independently:
 * **Step 1B**) Generate a big owl:sameAs graph and host at <http://sameas.org/store/vivo/>
 
 **Step 2**) Next, we got to show off the power of RDF and linked data
+    * Grab the "data cube" behind the visualization (right-click copy link)
+    * Give to a third-party app to
+        * that determines URIs "behind the tally" of a histogram, 
+        * fetch owl:sameAs URIs from sameas.org, 
+        * dereference them to augment data available
+        * recompute the histogram
 
 Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/store/vivo/> quickly enough for us to demo at the end of the hackathon.
 
