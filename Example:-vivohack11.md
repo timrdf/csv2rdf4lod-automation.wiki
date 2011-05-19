@@ -9,9 +9,9 @@ The first two steps started independently:
 
 * Grab the "data cube" behind the visualization (right-click copy link)
 * Give to a third-party app to
-    * that determines URIs "behind the tally" of a histogram, 
+    * determine URIs "behind the tally" of a histogram, 
     * fetch owl:sameAs URIs from sameas.org, 
-    * dereference them to augment data available
+    * resolve the URIs using content negotiation to augment data provided by UF with data from WUSTL, Harvard, and bio2rdf.org.
     * recompute the histogram
 
 Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/store/vivo/> quickly enough for us to demo at the end of the hackathon.
