@@ -2,10 +2,10 @@ From May 4th to 7th, a bunch of bio/semweb folks met up for a hackathon at Unive
 
 The first two steps started independently:
 
-* *Step 1A*) Expose the data in the visualizations using DERI's Data Cube Vocabulary
-* *Step 1B*) Generate a big owl:sameAs graph and host at <http://sameas.org/store/vivo/>
+* **Step 1A**) Expose the data in the visualizations using DERI's Data Cube Vocabulary
+* **Step 1B**) Generate a big owl:sameAs graph and host at <http://sameas.org/store/vivo/>
 
-*Step 2*) Next, we got to show off the power of RDF and linked data
+**Step 2**) Next, we got to show off the power of RDF and linked data
 
 Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/store/vivo/> quickly enough for us to demo at the end of the hackathon.
 
