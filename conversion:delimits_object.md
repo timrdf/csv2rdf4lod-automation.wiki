@@ -1,5 +1,6 @@
 See [[conversion:Enhancement]].
 
+### Example 
     :dataset a void:Dataset;
     conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
     conversion:source_identifier  "epa-gov-mcmahon-ethan";
@@ -50,6 +51,28 @@ environmental-reports-enviro-reports-and-indicators:report_206
    <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/version/2011-Jan-12> ;
    a environmental-reports_vocab:Report , foaf:Document ;
    e1:environmental_indicator_scale "Municipality" , "County" , "State" , "Regional" , "Watershed";
+```
+
+### Example - promoting delimited values to Resources
+
+Input data:
+
+```
+"","normal","","http://a.twimg.stocktwits.com/p/233837225/1302189124/thumb.jpg","2011-05-16T04:18:27Z","Wow, 1 month ago I'd have been surprised to see $NKE my week's leader and $DD $DE and $CAT my greatest losers.","False","False","","233837225","2011-05-16T04:18:20Z","3796018","","","4656,4930,4940,6502","CAT,DD,DE,NKE"
+```
+
+_One column of my dataset has cells which may contain multiple stock symbols such as "CAT,DD,DE,NKE", and during the conversion I'd like to promote each of these ticker symbol (separated by commas) as resources. Does the converter have such function?_
+
+The only change needed from the example above is to change the [conversion:range](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Arange):
+
+```
+           conversion:range  rdfs:Literal;
+```
+
+to:
+
+```
+          conversion:range  rdfs:Resource;
 ```
 
 ### How many datasets use __conversion:delimits_object__?
