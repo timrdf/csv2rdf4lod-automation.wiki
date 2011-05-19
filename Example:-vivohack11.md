@@ -28,7 +28,7 @@ Chintan modified some of VIVO's web site code to encode the visualization's coau
 
 ### Step 1B: Making a big owl:sameAs graph
 
-Tim used this use case as an example to extend an existing dataset in TWC's [Linked Open Biomedical Data](http://code.google.com/p/twc-lobd/).
+Tim used this use case as an example to extend an existing dataset in TWC's [Linked Open Biomedical Data](http://code.google.com/p/twc-lobd/). He ended up with about 300,000 sameAs triples among entities named with URIs from bio2rdf.org, Harvard Profiles, WUSTL's VIVO, UF's VIVO, and RPI's LOBD.
 
 ### Step 2: Augmenting data behind a visualization
 
