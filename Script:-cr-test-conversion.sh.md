@@ -18,6 +18,16 @@ rq/test/ask/present/5-to-1.rq
 rq/test/ask/present/7-to-5.rq
 ```
 
+```
+...
+ASK
+WHERE {
+   GRAPH ?g {
+      ...
+   }
+}
+```
+
 `export CSV2RDF4LOD_PUBLISH_TDB=true` to load the conversion into a TDB directory to query.
 
 <center>
