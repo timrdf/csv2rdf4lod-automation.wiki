@@ -1,0 +1,4 @@
+[[conversion:Enhancement]]
+
+For some reason, people like having more than 100,000 characters in a cell and CSV parser implementers like to make a distinction between cells that are less than 100,000 characters and those that are longer than 100,000 characters.
+
