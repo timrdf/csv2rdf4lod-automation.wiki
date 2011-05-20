@@ -23,4 +23,4 @@ WHERE {
 
 ### pvload chaining
 
-Based on discussions at <http://inference-web.org/wiki/IW_Meeting_2011-04-15>, the named graph shouldn't be the thing justified, but the pmlp:Information *contained by* the named graph. And subsequent loads of the same named graph should be justifying the **new** pmlp:Information with an pmlj:InferenceStep that references the previous pmlj:NodeSet in its antecedentList and cite the latest rdf-file-from-the-web as an additional antecedent.
+Based on discussions at <http://inference-web.org/wiki/IW_Meeting_2011-04-15>, the named graph shouldn't be the thing justified, but the pmlp:Information *contained by* the named graph. And subsequent loads of the same named graph should be justifying the **new** pmlp:Information with an pmlj:InferenceStep that references the previous pmlj:NodeSet in its antecedentList and cite the latest rdf-file-from-the-web as an additional antecedent. But we still want to associate each Information to the named graph that contained them, so for now we're using skos:broader (but should probably use some [[FRBR]] concept).
