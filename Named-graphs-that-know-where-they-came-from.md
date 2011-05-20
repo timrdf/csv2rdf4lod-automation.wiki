@@ -26,30 +26,6 @@ WHERE {
 } ORDER BY DESC(?when)
 ```
 
-When we know what graph we're loading into, we can ask for any justifications directly:
-
-```
-PREFIX dcterms:    <http://purl.org/dc/terms/>
-PREFIX sd:         <http://www.w3.org/ns/sparql-service-description#>
-PREFIX sioc:       <http://rdfs.org/sioc/ns#>
-PREFIX skos:       <http://www.w3.org/2004/02/skos/core#>
-PREFIX pmlj:       <http://inference-web.org/2.0/pml-justification.owl#>
-PREFIX hartigprov: <http://purl.org/net/provenance/ns#>
-PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-SELECT ?graph ?person ?when
-WHERE {
-  GRAPH <http://purl.org/twc/id/person/TimLebo> {
-    [] pmlj:hasConclusion [ skos:broader [ sd:name <http://purl.org/twc/id/person/TimLebo> ] ];
-       pmlj:isConsequentOf ?infstep .
-    OPTIONAL { ?infstep hartigprov:involvedActor ?user   }
-    OPTIONAL { ?infstep dcterms:date             ?when   }
-    OPTIONAL { ?user    sioc:account_of          ?person }
-  }
-} ORDER BY DESC(?when)
-```
-
-
-
 Now that the pmlp:Information/named graph distinction is made, we need to obtain the URI for the pmlj:NodeSet that justifies the latest pvload ([results](http://logd.tw.rpi.edu/sparql.php?query-option=text&query=PREFIX+dcterms%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+skos%3A++++%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23%3E%0D%0APREFIX+pmlj%3A++++%3Chttp%3A%2F%2Finference-web.org%2F2.0%2Fpml-justification.owl%23%3E%0D%0APREFIX+sd%3A++++++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fsparql-service-description%23%3E%0D%0ASELECT+%3Fgraph+%3Fmodified%0D%0AWHERE+{%0D%0A++GRAPH+%3Fgraph+{%0D%0A++++[]+pmlj%3AhasConclusion+[+skos%3Abroader+[+sd%3Aname+%3Fgraph+]+]%3B%0D%0A+++++++pmlj%3AisConsequentOf+[]%3B%0D%0A+++++++dcterms%3Acreated+%3Fmodified+.%0D%0A++}%0D%0A}+ORDER+BY+DESC%28%3Fwhen%29+LIMIT+1&service-uri=&output=html&callback=&tqx=&tp=)):
 
 ```
@@ -66,6 +42,24 @@ WHERE {
   }
 } ORDER BY DESC(?when) LIMIT 1
 ```
+
+When we know what graph we're loading into, we can ask for any justifications directly:
+
+```
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX pmlj:    <http://inference-web.org/2.0/pml-justification.owl#>
+PREFIX sd:      <http://www.w3.org/ns/sparql-service-description#>
+SELECT ?graph ?modified
+WHERE {
+  GRAPH <http://purl.org/twc/id/person/TimLebo> {
+    [] pmlj:hasConclusion [ skos:broader [ sd:name <http://purl.org/twc/id/person/TimLebo> ] ];
+       pmlj:isConsequentOf [];
+       dcterms:created ?modified .
+  }
+} ORDER BY DESC(?when) LIMIT 1
+```
+
 
 ### Old design: justifying the Named Graph (and not the now-correct pmlp:Information)
 
