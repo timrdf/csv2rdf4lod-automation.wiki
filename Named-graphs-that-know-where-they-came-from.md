@@ -1,26 +1,5 @@
 See also [[Naming sparql service description's sd:NamedGraph]] and [[Querying datasets created by csv2rdf4lod]].
 
-Named graphs that know where they came from ... and who put it there, and when they put it there ([OLD results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+sd%3A+++++++++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fsparql-service-description%23%3E%0D%0APREFIX+sioc%3A+++++++%3Chttp%3A%2F%2Frdfs.org%2Fsioc%2Fns%23%3E%0D%0APREFIX+pmlj%3A+++++++%3Chttp%3A%2F%2Finference-web.org%2F2.0%2Fpml-justification.owl%23%3E%0D%0APREFIX+hartigprov%3A+%3Chttp%3A%2F%2Fpurl.org%2Fnet%2Fprovenance%2Fns%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Fgraph+%3Fperson+%3Fwhen%0D%0AWHERE+{%0D%0A++GRAPH+%3Fgraph+{%0D%0A++++[]+pmlj%3AhasConclusion+[+sd%3Aname+%3Fgraph+]%3B%0D%0A+++++++pmlj%3AisConsequentOf+%3Finfstep+.%0D%0A++++OPTIONAL+{+%3Finfstep+hartigprov%3AinvolvedActor+%3Fuser+++}%0D%0A++++OPTIONAL+{+%3Finfstep+dcterms%3Adate+++++++++++++%3Fwhen+++}%0D%0A++++OPTIONAL+{+%3Fuser++++sioc%3Aaccount_of++++++++++%3Fperson+}%0D%0A++}%0D%0A}+ORDER+BY+DESC%28%3Fwhen%29&service-uri=&output=html&callback=&tqx=&tp=)):
-
-```
-PREFIX dcterms:    <http://purl.org/dc/terms/>
-PREFIX sd:         <http://www.w3.org/ns/sparql-service-description#>
-PREFIX sioc:       <http://rdfs.org/sioc/ns#>
-PREFIX pmlj:       <http://inference-web.org/2.0/pml-justification.owl#>
-PREFIX hartigprov: <http://purl.org/net/provenance/ns#>
-PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-SELECT ?graph ?person ?when
-WHERE {
-  GRAPH ?graph {
-    [] pmlj:hasConclusion [ sd:name ?graph ];
-       pmlj:isConsequentOf ?infstep .
-    OPTIONAL { ?infstep hartigprov:involvedActor ?user   }
-    OPTIONAL { ?infstep dcterms:date             ?when   }
-    OPTIONAL { ?user    sioc:account_of          ?person }
-  }
-} ORDER BY DESC(?when)
-```
-
 ### pvload chaining
 
 Based on discussions at <http://inference-web.org/wiki/IW_Meeting_2011-04-15>, the named graph shouldn't be the thing justified, instead, the pmlp:Information *contained by* the named graph should be justified. And subsequent loads of the same named graph should be justifying the **new** pmlp:Information with an pmlj:InferenceStep that references the pmlj:NodeSet from the previous pvload as part of its antecedentList (which includes a reference to the latest rdf-file-from-the-web as an additional antecedent). But we still want to associate each Information to the named graph that contained them (because that's how we think about it), so for now we're using skos:broader. This should probably become some [[FRBR]] relation.
@@ -48,3 +27,26 @@ WHERE {
 ```
 
 Now that the pmlp:Information/named graph distinction is made, we need to obtain the URI for the pmlj:NodeSet that justifies the latest pvload.
+
+### Old design: justifying the Named Graph (and not the now-correct pmlp:Information)
+
+Named graphs that know where they came from ... and who put it there, and when they put it there ([OLD results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+sd%3A+++++++++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fsparql-service-description%23%3E%0D%0APREFIX+sioc%3A+++++++%3Chttp%3A%2F%2Frdfs.org%2Fsioc%2Fns%23%3E%0D%0APREFIX+pmlj%3A+++++++%3Chttp%3A%2F%2Finference-web.org%2F2.0%2Fpml-justification.owl%23%3E%0D%0APREFIX+hartigprov%3A+%3Chttp%3A%2F%2Fpurl.org%2Fnet%2Fprovenance%2Fns%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+%3Fgraph+%3Fperson+%3Fwhen%0D%0AWHERE+{%0D%0A++GRAPH+%3Fgraph+{%0D%0A++++[]+pmlj%3AhasConclusion+[+sd%3Aname+%3Fgraph+]%3B%0D%0A+++++++pmlj%3AisConsequentOf+%3Finfstep+.%0D%0A++++OPTIONAL+{+%3Finfstep+hartigprov%3AinvolvedActor+%3Fuser+++}%0D%0A++++OPTIONAL+{+%3Finfstep+dcterms%3Adate+++++++++++++%3Fwhen+++}%0D%0A++++OPTIONAL+{+%3Fuser++++sioc%3Aaccount_of++++++++++%3Fperson+}%0D%0A++}%0D%0A}+ORDER+BY+DESC%28%3Fwhen%29&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX sd:         <http://www.w3.org/ns/sparql-service-description#>
+PREFIX sioc:       <http://rdfs.org/sioc/ns#>
+PREFIX pmlj:       <http://inference-web.org/2.0/pml-justification.owl#>
+PREFIX hartigprov: <http://purl.org/net/provenance/ns#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT ?graph ?person ?when
+WHERE {
+  GRAPH ?graph {
+    [] pmlj:hasConclusion [ sd:name ?graph ];
+       pmlj:isConsequentOf ?infstep .
+    OPTIONAL { ?infstep hartigprov:involvedActor ?user   }
+    OPTIONAL { ?infstep dcterms:date             ?when   }
+    OPTIONAL { ?user    sioc:account_of          ?person }
+  }
+} ORDER BY DESC(?when)
+```
