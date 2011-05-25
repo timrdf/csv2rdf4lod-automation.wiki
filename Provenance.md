@@ -196,6 +196,8 @@ In order for the Health Information National Trends Survey (HINTS) to provide a 
 ```
 
 
+<http://projects.iq.harvard.edu/datacitation_workshop/pages/attendees>
+
 ### DFID moving example
 
 Sure, the first provenance broke. But subsequent versions of the same dataset retrieved using the newer URL. TODO: figure out how to recognize this and recover from it. <http://logd.tw.rpi.edu/source/dfid-gov-uk/dataset_page/statistics-on-international-development-2009>
