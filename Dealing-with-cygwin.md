@@ -1,4 +1,4 @@
-the source-me.sh created by install.sh produces:
+the source-me.sh created by [install.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/install.sh) produces:
  
 ```
 CLASSPATH=$CLASSPATH:$CSV2RDF4LOD_HOME/bin/dup/csv2rdf4lod.jar
