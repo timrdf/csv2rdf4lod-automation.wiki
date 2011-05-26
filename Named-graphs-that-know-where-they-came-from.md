@@ -6,7 +6,7 @@ The design principles of Linked Data and the semantic web allow easy access to d
 
 Although the distributed nature of data on the semantic web is powerful, it is not the most convenient form when a single application needs to perform an analysis or present some information to its user. Aggregating these distributed data into a single location and organizing it for efficient query is a very common need and is fulfilled with the use of triple stores and SPARQL endpoints. Unfortunately, aggregating data for convenience and speed introduces challenges for consumers concerned with the provenance of their query results. 
 
-Named graphs, an official part of SPARQL, can be used to reflect the source of external data loaded into a triple store -- but this implicit convention is insufficient. A named graph in a triple store is a conceptual grouping of data; it allows the loader to group different subsets of data according to their intended use and allows the consumer to query different subsets according to their needs.
+Named graphs, an official part of SPARQL, can be used to reflect the source of external data loaded into a triple store -- but this implicit convention is insufficient. A named graph in a triple store is a conceptual grouping of data; it allows the loader to group different subsets of data according to their intended use and allows the consumer to query those subsets according to their needs.
 
 ### pvload chaining
 
