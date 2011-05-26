@@ -14,3 +14,5 @@ implementation by CrossRef with the help of CNRI.
 Geoff is ORCID's interim technical director (http://www.orcid.org/board-of-directors) and is involved in the VIVO-ORCID work on a coordination / managing sort of level. The DOI / Linked Data service which he's been in charge of setting up at CrossRef is entirely separate from the ORCID activities.
 
 The LD service is quite new and documentation is probably scant at this point. Geoff et al are quiet keen to get feedback from the SemWeb community on the use of vocabularies and other aspects of the service. 
+
+`curl --location --header "Accept: text/turtle" http://dx.doi.org/10.2204/iodp.sd.2.01.2006`
