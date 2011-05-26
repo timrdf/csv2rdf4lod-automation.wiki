@@ -19,4 +19,6 @@ CLASSPATH="$CLASSPATH;$CSV2RDF4LOD_HOME/bin/dup/slf4j-nop-1.5.6.jar"
 CLASSPATH="$CLASSPATH;$CSV2RDF4LOD_HOME/bin/lib/javacsv2.0/javacsv.jar"
 ```
 
+Does anyone have recommendations for detecting cygwin other than [googling it](http://www.google.com/search?q=detecting+cygwin+in+bash&ie=utf-8&oe=utf-8&aq=t&rls=org.mozilla:en-US:official&client=firefox-a)?
+
 <http://www.inonit.com/cygwin/faq/>
