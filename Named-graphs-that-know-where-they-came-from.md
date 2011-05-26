@@ -1,5 +1,9 @@
 See also [[Naming sparql service description's sd:NamedGraph]] and [[Querying datasets created by csv2rdf4lod]].
 
+### Introduction
+
+Aggregating data into a SPARQL endpoint is convenient but introduces challenges for consumers concerned with the provenance of their query results.
+
 ### pvload chaining
 
 Based on discussions at <http://inference-web.org/wiki/IW_Meeting_2011-04-15>, the named graph shouldn't be the thing justified, instead, the pmlp:Information *contained by* the named graph should be justified. And subsequent loads to the same named graph should be justifying the **new** pmlp:Information with an pmlj:InferenceStep that references the pmlj:NodeSet from the previous pvload as part of its antecedentList (which includes a reference to the latest rdf-file-from-the-web as an additional antecedent). But we still want to associate each Information to the named graph that contained them (because that's how we think about it), so for now we're using skos:broader. This should probably become some [[FRBR]] relation.
