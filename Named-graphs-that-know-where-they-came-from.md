@@ -4,9 +4,7 @@ See also [[Naming sparql service description's sd:NamedGraph]] and [[Querying da
 
 The design principles of Linked Data and the semantic web allow easy access to distributed data. Using these principles, disparate organizations can provide their data and form connections among others' in an uncoordinated fashion.
 
-Although the distributed nature of data on the semantic web is powerful, it is not the most convenient form when a single application needs to perform an analysis or present some information its user.
-
-Although aggregating data into a SPARQL endpoint provides a convenient  but introduces challenges for consumers concerned with the provenance of their query results.
+Although the distributed nature of data on the semantic web is powerful, it is not the most convenient form when a single application needs to perform an analysis or present some information its user. Aggregating these distributed data into a single location and organizing it for efficient query is a very common need and is satisfied with the use of SPARQL endpoints. Unfortunately, aggregating data for convenience and speed introduces challenges consumers concerned with the provenance of their query results.
 
 ### pvload chaining
 
