@@ -19,10 +19,13 @@
 
 By default, csv2rdf4lod-automation requests 3GB of memory for csv2rdf4lod.
 To reduce that, in your `source-me.sh`, change:
+```
     export CSV2RDF4LOD_CONVERTER=""
+```
 to:
+```
     export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.data.csv.CSVtoRDF"
-
+```
 
 ### __Q__: *Do you start counting at 0 or 1?*
 
