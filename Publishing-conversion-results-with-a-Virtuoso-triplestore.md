@@ -14,4 +14,4 @@ When someone says, "_Hey! I just finishing installing Virtuoso!_", ask them the 
 * `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the Configuration file for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
     * `ServerPort = 1111`
     * `DirsAllowed = `
-* `/tmp/virtuoso-tmp/` - a directory to Virutoso has read access for loading files. This path appears to be a default because it is not listed in the `DirsAllowed` list of the `virtuoso.ini`.
+* `/tmp/virtuoso-tmp/` - a directory to which Virtuoso has read access, so it can load files. This path appears to be a default because it is not listed in the `DirsAllowed` list of the `virtuoso.ini` (or is it just a `/tmp` thing?).
