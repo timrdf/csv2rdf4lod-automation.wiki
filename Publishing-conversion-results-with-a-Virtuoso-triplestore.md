@@ -4,6 +4,8 @@ This page assumes that the Virtuoso triple store is already installed. If not, c
 * <http://docs.openlinksw.com/virtuoso/fn_ttlp_mt.html>
 * <http://docs.openlinksw.com/virtuoso/isql.html>
 
+### Paths you need to know about a Virtuoso installation.
+
 * `/opt/virtuoso/bin/isql` - the command line client to the Virtuoso database.
 * `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the Configuration file for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
     * `ServerPort = 1111`
