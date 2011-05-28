@@ -1,7 +1,8 @@
-This page assumes that the Virtuoso triple store is already installed. If not, check out the following links:
+This page assumes that the Virtuoso triple store is already installed. If not, check out the following links (just suggestions, I haven't installed __successfully__ myself):
 
 * <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso>
-* 
+* <http://docs.openlinksw.com/virtuoso/fn_ttlp_mt.html>
+* <http://docs.openlinksw.com/virtuoso/isql.html>
 
 * `/opt/virtuoso/bin/isql` - the command line client to the Virtuoso database.
 * `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the Configuration file for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
