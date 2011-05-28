@@ -1,6 +1,6 @@
 This page describes how to configure and use [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) to publish RDF conversion results using a Virtuoso triple store. 
 
-I assume that the Virtuoso triple store is already installed. If not, check out the following links (just suggestions, I haven't _successfully_ installed myself):
+I assume that the Virtuoso triple store is already installed. If not, check out the following links (just suggestions, I haven't _successfully_ installed it myself):
 
 * <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso>
 * <http://docs.openlinksw.com/virtuoso/fn_ttlp_mt.html>
