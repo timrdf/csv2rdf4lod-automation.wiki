@@ -8,6 +8,8 @@ I assume that the Virtuoso triple store is already installed. If not, check out 
 
 ### Paths you need to know about a Virtuoso installation.
 
+When someone says, "Hey! I just finishing installing Virtuoso!", ask them the locations of the following:
+
 * `/opt/virtuoso/bin/isql` - the command line client to the Virtuoso database.
 * `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the Configuration file for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
     * `ServerPort = 1111`
