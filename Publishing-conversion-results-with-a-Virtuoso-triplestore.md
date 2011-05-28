@@ -1,3 +1,5 @@
+This page describes how to configure and use csv2rdf4lod-automation to publish the conversion results using a Virtuoso triple store. 
+
 This page assumes that the Virtuoso triple store is already installed. If not, check out the following links (just suggestions, I haven't installed _successfully_ myself):
 
 * <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso>
