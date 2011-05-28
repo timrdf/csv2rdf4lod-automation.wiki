@@ -13,5 +13,5 @@ When someone says, "_Hey! I just finishing installing Virtuoso!_", ask them the 
 * `/opt/virtuoso/bin/isql` - the command line client to the Virtuoso database.
 * `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the Configuration file for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
     * `ServerPort = 1111`
-    * 'DirsAllowed = `
+    * `DirsAllowed = `
 * `/tmp/virtuoso-tmp/` - a directory to Virutoso has read access for loading files. This path appears to be a default because it is not listed in the `DirsAllowed` list of the `virtuoso.ini`.
