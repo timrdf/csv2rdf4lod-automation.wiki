@@ -27,7 +27,7 @@ Operators:
 
 * `^`                - upper case a value; e.g. `[^.^]` and `[^#1^]`
 * `_`                - lower case a value; e.g. `[_._]` and `[_#1_]`
-* `^_`               - capitalize first letter of value
+* `^-`               - capitalize first letter of value; leave rest the same.
 * `><`               - apply `replaceAll("[^a-zA-Z_0-9\\-]","_")` and `while(gsub(/__/,"_"))` (Note: this is [done by default](On Identity) when constructing URIs and will be implemented if we need to relax that assumption).
 
 Regex Contextual:
