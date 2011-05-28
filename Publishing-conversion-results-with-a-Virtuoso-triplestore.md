@@ -1,4 +1,4 @@
-This page assumes that the Virtuoso triple store is already installed. If not, check out the following links (just suggestions, I haven't installed __successfully__ myself):
+This page assumes that the Virtuoso triple store is already installed. If not, check out the following links (just suggestions, I haven't installed _successfully_ myself):
 
 * <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso>
 * <http://docs.openlinksw.com/virtuoso/fn_ttlp_mt.html>
