@@ -21,7 +21,7 @@ When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the l
 
 ### Miscellaneous bits you need to know about a Virtuoso installation.
 
-Before your Virtuoso guru goes out for coffee, make sure you get the following as well:
+Before your Virtuoso guru goes out for coffee, make sure you find out the following as well:
 
 * The port - often `1111`
 * The username - often `dba`
