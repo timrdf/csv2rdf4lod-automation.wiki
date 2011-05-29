@@ -6,6 +6,8 @@ I assume that the Virtuoso triple store is already installed. If not, check out 
 * <http://docs.openlinksw.com/virtuoso/fn_ttlp_mt.html>
 * <http://docs.openlinksw.com/virtuoso/isql.html>
 
+## Finding out what you need to know
+
 ### Paths you need to know about a Virtuoso installation.
 
 When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the locations of the following:
@@ -28,7 +30,7 @@ When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the l
 * `/opt/csv2rdf4lod-automation/` - the directory created when installing; get it from: `echo $CSV2RDF4LOD_HOME`
 * `/projects/twc-lobd/data/source/` - the directory holding the retrieved and converted data. This can be anywhere, but must be named `source/` and everything within it must follow the "_source - dataset - version_" [directory naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve).
 
-### Hook it all up.
+## Hook it all up.
 
 Set the following environment variables in csv2rdf4lod-automation's `source-me.sh`:
 ```
