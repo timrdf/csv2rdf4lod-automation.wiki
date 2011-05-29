@@ -32,7 +32,7 @@ When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the l
 
 ## Hook it all up.
 
-Set the following environment variables in csv2rdf4lod-automation's `source-me.sh`:
+Set the following environment variables in csv2rdf4lod-automation's `source-me.sh` (and make sure root sources this when starting a new shell):
 ```
 export CSV2RDF4LOD_CONVERT_DATA_ROOT="/projects/twc-lobd/data/source"
 export CSV2RDF4LOD_PUBLISH_VIRTUOSO="true"
