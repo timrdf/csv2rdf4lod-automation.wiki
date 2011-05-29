@@ -10,6 +10,7 @@ I assume that the Virtuoso triple store is already installed. If not, check out 
 
 When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the locations of the following:
 
+* `/opt/virtuoso/` - the directory created when installing Virtuoso.
 * `/opt/virtuoso/bin/isql` - the command line client to the Virtuoso database.
 * `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the Configuration file for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
     * `ServerPort = 1111`
@@ -19,13 +20,28 @@ When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the l
 
 ### Misc bits you need to know about a Virtuoso installation.
 
-* The UID (or is it PORT?)
+* The port
+* The username
 * The password
 
 ### Paths you need to know about a csv2rdf4lod-automation installation.
 
 * `/opt/csv2rdf4lod-automation/` - the directory created when installing; get it from: `echo $CSV2RDF4LOD_HOME`
+* `/projects/twc-lobd/data/source/` - the directory of the converted data. This can be anywhere, but must be named `source/` and everything within it must follow the [directory naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve).
 
+### Hook it all up.
+
+Set the following environment variables in csv2rdf4lod-automation's `source-me.sh`:
+```
+export CSV2RDF4LOD_CONVERT_DATA_ROOT="/projects/twc-lobd/data/source"
+export CSV2RDF4LOD_PUBLISH_VIRTUOSO="true"
+export CSV2RDF4LOD_PUBLISH_VIRTUOSO_HOME="/opt/virtuoso"
+export CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH="/opt/virtuoso/bin/isql"
+export CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT="1111"
+export CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME="dba"
+export CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD="dba"
+export CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT="http://sparql.tw.rpi.edu/virtuoso/sparql"
+```
 
 misc:
 
