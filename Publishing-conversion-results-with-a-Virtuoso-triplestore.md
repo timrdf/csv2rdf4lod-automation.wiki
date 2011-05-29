@@ -34,7 +34,8 @@ Before your Virtuoso guru goes out for coffee, make sure you find out the follow
 
 ## Hook it all up.
 
-Set the following environment variables in csv2rdf4lod-automation's `source-me.sh` (and make sure root sources this when starting a new shell):
+Set the following environment variables in csv2rdf4lod-automation's `source-me.sh` (like [when installing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation), and make sure `root` sources this when starting a new shell:
+
 ```
 export CSV2RDF4LOD_CONVERT_DATA_ROOT="/projects/twc-lobd/data/source"
 export CSV2RDF4LOD_PUBLISH_VIRTUOSO="true"
