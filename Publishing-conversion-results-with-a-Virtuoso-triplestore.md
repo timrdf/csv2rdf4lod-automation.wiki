@@ -46,5 +46,5 @@ export CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT="http://sparql.tw.rpi.edu/vi
 Give Virtuoso permission to read your converted data by editing `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini`:
 
 ```
-DirsAllowed = <leave the original stuff>, /opt/csv2rdf4lod-automation/tmp, /projects/twc-lobd/data/source/
+DirsAllowed = ... , /opt/csv2rdf4lod-automation/tmp, /projects/twc-lobd/data/source/
 ```
