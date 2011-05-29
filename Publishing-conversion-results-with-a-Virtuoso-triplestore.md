@@ -48,3 +48,14 @@ Give Virtuoso permission to read your converted data by editing `/opt/virtuoso/v
 ```
 DirsAllowed = ... , /opt/csv2rdf4lod-automation/tmp, /projects/twc-lobd/data/source/
 ```
+
+Next, fire up Virtuoso (as `root`):
+
+```
+root# virtuoso start
+Starting OpenLink Virtuoso Open-Source Edition.
+Server successfully started.
+
+root# virtuoso status
+Virtuoso server is running.
+```
