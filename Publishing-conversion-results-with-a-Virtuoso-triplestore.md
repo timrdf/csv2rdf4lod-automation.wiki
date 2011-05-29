@@ -15,7 +15,6 @@ When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the l
 * `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the Configuration file for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
     * `ServerPort = 1111`
     * `DirsAllowed = `
-* `/tmp/virtuoso-tmp/` - a directory to which Virtuoso has read access, so it can load files. This path appears to be a default because it is not listed in the `DirsAllowed` list of the `virtuoso.ini` (or is it just a `/tmp` thing?).
 * `http://sparql.tw.rpi.edu/virtuoso/sparql` - the web-accessible SPARQL endpoint for the Virtuoso triplestore. When you (and csv2rdf4lod-automation) load something with `/opt/virtuoso/bin/isql`, the data is queryable from this URL.
 
 ### Misc bits you need to know about a Virtuoso installation.
