@@ -17,7 +17,7 @@ When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the l
     * `DirsAllowed = `
 * `http://sparql.tw.rpi.edu/virtuoso/sparql` - the web-accessible SPARQL endpoint for the Virtuoso triplestore. When you (and csv2rdf4lod-automation) load something with `/opt/virtuoso/bin/isql`, the data is queryable from this URL.
 
-### Misc bits you need to know about a Virtuoso installation.
+### Miscellaneous bits you need to know about a Virtuoso installation.
 
 * The port - often `1111`
 * The username - often `dba`
