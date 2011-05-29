@@ -20,14 +20,14 @@ When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the l
 
 ### Misc bits you need to know about a Virtuoso installation.
 
-* The port
-* The username
-* The password
+* The port - often `1111`
+* The username - often `dba`
+* The password - often `dba`
 
 ### Paths you need to know about a csv2rdf4lod-automation installation.
 
 * `/opt/csv2rdf4lod-automation/` - the directory created when installing; get it from: `echo $CSV2RDF4LOD_HOME`
-* `/projects/twc-lobd/data/source/` - the directory of the converted data. This can be anywhere, but must be named `source/` and everything within it must follow the [directory naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve).
+* `/projects/twc-lobd/data/source/` - the directory holding the retrieved and converted data. This can be anywhere, but must be named `source/` and everything within it must follow the [directory naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve).
 
 ### Hook it all up.
 
@@ -43,6 +43,8 @@ export CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD="dba"
 export CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT="http://sparql.tw.rpi.edu/virtuoso/sparql"
 ```
 
-misc:
+Give Virtuoso permission to read your converted data by editing `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini`:
 
-`/opt/csv2rdf4lod-automation/tmp/virtuoso-tmp/`
+```
+DirsAllowed = <leave the original stuff>, /opt/csv2rdf4lod-automation/tmp, /projects/twc-lobd/data/source/
+```
