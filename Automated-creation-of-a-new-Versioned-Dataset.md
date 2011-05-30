@@ -71,6 +71,7 @@ We can set up future versions by creating a script `2source.sh` with contents:
 ```
 #!/bin/bash
 #
+# Script to retrieve and convert a new version of the dataset.
 # See https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset
 
 export CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
