@@ -67,6 +67,20 @@ Queries about links to other bubbles in the [LOD cloud](http://richard.cyganiak.
 
 TODO: links among VersionedDataset URIs vs. links between VersionedDataset URIs (b/c of owl:sameAs between layers).
 
+TODO: this should return stuff:
+
+```
+prefix void:       <http://rdfs.org/ns/void#>
+prefix conversion: <http://purl.org/twc/vocab/conversion/>
+
+select distinct ?dataset ?dump 
+where {
+  graph ?g {
+    ?dataset a conversion:SameAsDataset; void:dataDump ?dump .
+  }
+} order by ?dataset
+```
+
 ### Conversion Parameters
 
 loaded into $[[CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>)
