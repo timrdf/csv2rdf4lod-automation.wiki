@@ -69,6 +69,30 @@ WHERE {
 } ORDER BY DESC(?modified) LIMIT 1
 ```
 
+### Mirroring another endpoint's named graph
+
+Desired usage:
+
+```
+$ mirror-endpoint http://dbpedia.org/sparql http://www.w3.org/2002/07/owl#
+```
+
+[results](http://dbpedia.org/sparql?default-graph-uri=&query=construct+{+%3Fs+%3Fp+%3Fo+}+where+{+graph+%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E+{%3Fs+%3Fp+%3Fo}+}&debug=on&timeout=&format=text%2Fplain&save=display&fname=)
+```
+construct { ?s ?p ?o } where { graph <http://www.w3.org/2002/07/owl#> {?s ?p ?o} }
+```
+
+```
+select distinct ?g where { graph ?g {[] a ?Concept}}
+```
+
+
+
+This a special case of applying pcurl.sh and pvload.sh.
+
+We'd like to avoid LOGD because SparqlProxy is inadequate and the direct Virtuoso endpoint is behind the firewall.
+
+
 
 ### Old design: justifying the Named Graph (and not the now-correct pmlp:Information)
 
