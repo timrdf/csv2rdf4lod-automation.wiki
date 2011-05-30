@@ -30,7 +30,7 @@ We can set up future versions by creating a script `2source.sh` with contents:
 google2source.sh -w t9QH44S-_D6-4FQPOCM81BA auto
 ```
 
-Running [google2source.sh](Script: google2source.sh) will describe it's usage. The `-w` indicates to *actually* create the version directory (instead of a dry run), `t9QH44S-_D6-4FQPOCM81BA` is the Google spreadsheet key that can be copied from the URL when viewing it, and `auto` says to use a default name for the local file created when retrieving the spreadsheet.
+Running [google2source.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-google2source.sh) will describe it's usage. The `-w` indicates to *actually* create the version directory (instead of a dry run), `t9QH44S-_D6-4FQPOCM81BA` is the Google spreadsheet key that can be copied from the URL when viewing it, and `auto` says to use a default name for the local file created when retrieving the spreadsheet.
 
 Remember to `chmod +x 2source.sh` the first time, then run:
 
