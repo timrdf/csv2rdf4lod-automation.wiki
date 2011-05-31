@@ -71,7 +71,7 @@ WHERE {
 
 ### Mirroring another endpoint's named graph
 
-Mirroring data from one endpoint into another has advantages, but a significant disadvantage is the proliferation of data without an increase in information. Knowing that the content in a local named graph is identical to the content in another allows one to focus on sources that provide added conceptual value instead of treading in a sea of mindless duplication. A naive approach to consolidating identical content would be to diff the triples in the dataset, but this is a costly operation. We can use provenance to describe these common content associations and inform consumers with a simple, direct query.
+Mirroring data from one endpoint into another has advantages, but a significant disadvantage is the proliferation of data without an increase in information. Knowing that the content in a local named graph is identical to the content in another allows one to focus on sources that provide added conceptual value instead of treading in a sea of mindless duplication. A naive approach to consolidating identical content would be to diff the triples of two datasets, but this is a costly operation. Instead, we can use provenance to describe these common content associations and inform consumers with a simple, direct query.
 
 Desired usage:
 
