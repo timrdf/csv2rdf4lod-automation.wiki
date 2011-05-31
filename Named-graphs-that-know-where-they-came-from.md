@@ -91,15 +91,11 @@ We can grab the [RDF content](http://dbpedia.org/sparql?default-graph-uri=&query
 construct { ?s ?p ?o } where { graph <http://www.w3.org/2002/07/owl#> {?s ?p ?o} }
 ```
 
-The pvload.sh can be reused:
+The pvload.sh can be reused (but doesn't model the provenance like cache-queries.sh does):
 
 ```
 pvload.sh 'http://dbpedia.org/sparql?default-graph-uri=&query=construct+{+%3Fs+%3Fp+%3Fo+}+where+{+graph+%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E+{%3Fs+%3Fp+%3Fo}+}&format=application%2Frdf%2Bxml' -ng http://www.w3.org/2002/07/owl#
 ```
-
-
-
-This a special case of applying pcurl.sh and pvload.sh.
 
 We'd like to avoid LOGD because SparqlProxy is inadequate and the direct Virtuoso endpoint is behind the firewall.
 
