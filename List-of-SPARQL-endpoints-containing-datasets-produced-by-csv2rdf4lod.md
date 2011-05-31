@@ -5,3 +5,5 @@
 <http://labs.mondeca.com/sparqlEndpointsStatus/index.html> shows a great SPARQL endpoint status panel.
 
 * health.tw.rpi.ed will be hosting data from <http://code.google.com/p/twc-lobd/>
+
+_The RDF (esp. the provenance) looked surprisingly good._ -SM
