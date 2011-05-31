@@ -79,7 +79,7 @@ Desired usage:
 $ mirror-endpoint http://dbpedia.org/sparql http://www.w3.org/2002/07/owl#
 ```
 
-If we [asked](http://dbpedia.org/sparql?default-graph-uri=http%3A%2F%2Fdbpedia.org&query=select+distinct+%3Fg+where+{+graph+%3Fg+{[]+a+%3FConcept}}&debug=on&timeout=&format=text%2Fhtml&save=display&fname=) dbpedia what named graphs it has using:
+If we [asked](http://dbpedia.org/sparql?default-graph-uri=http%3A%2F%2Fdbpedia.org&query=select+distinct+%3Fg+where+{+graph+%3Fg+{[]+a+%3FConcept}}&debug=on&timeout=&format=text%2Fhtml&save=display&fname=) dbpedia what named graphs it has loaded:
 
 ```
 select distinct ?g where { graph ?g {[] a ?Concept}}
