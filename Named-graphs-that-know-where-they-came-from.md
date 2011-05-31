@@ -121,7 +121,7 @@ vload `guess-syntax.sh results/all.rq.xml vload` results/all.rq.xml http://www.w
 We can toss the provenance in, too: 
 
 ```
-vload `guess-syntax.sh results/all.rq.xml vload` results/all.rq.xml.pml.ttl http://www.w3.org/2002/07/owl#
+vload `guess-syntax.sh results/all.rq.xml.pml.ttl vload` results/all.rq.xml.pml.ttl http://www.w3.org/2002/07/owl#
 ```
 
 ### Old design: justifying the Named Graph (and not the now-correct pmlp:Information)
