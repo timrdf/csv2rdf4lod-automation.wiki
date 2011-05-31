@@ -79,14 +79,19 @@ Desired usage:
 $ mirror-endpoint http://dbpedia.org/sparql http://www.w3.org/2002/07/owl#
 ```
 
-[results](http://dbpedia.org/sparql?default-graph-uri=&query=construct+{+%3Fs+%3Fp+%3Fo+}+where+{+graph+%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E+{%3Fs+%3Fp+%3Fo}+}&debug=on&timeout=&format=text%2Fplain&save=display&fname=)
-```
-construct { ?s ?p ?o } where { graph <http://www.w3.org/2002/07/owl#> {?s ?p ?o} }
-```
+If we [asked](http://dbpedia.org/sparql?default-graph-uri=http%3A%2F%2Fdbpedia.org&query=select+distinct+%3Fg+where+{+graph+%3Fg+{[]+a+%3FConcept}}&debug=on&timeout=&format=text%2Fhtml&save=display&fname=) dbpedia what named graphs it has using:
 
 ```
 select distinct ?g where { graph ?g {[] a ?Concept}}
 ```
+
+We can grab the [RDF content](http://dbpedia.org/sparql?default-graph-uri=&query=construct+{+%3Fs+%3Fp+%3Fo+}+where+{+graph+%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E+{%3Fs+%3Fp+%3Fo}+}&debug=on&timeout=&format=text%2Fplain&save=display&fname=) of one of them:
+
+```
+construct { ?s ?p ?o } where { graph <http://www.w3.org/2002/07/owl#> {?s ?p ?o} }
+```
+
+
 
 
 
