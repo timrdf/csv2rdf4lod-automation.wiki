@@ -78,7 +78,7 @@ Take the entire value of the cell and construct a URL with it:
          conversion:object_search [
             conversion:regex     "^(.*)$";
             conversion:predicate foaf:homepage;
-            conversion:object    "http://www.ncbi.nlm.nih.gov/pubmed/[\\1]";
+            conversion:object    "http://www.ncbi.nlm.nih.gov/pubmed/[\\\\1]";
          ];
 ```
 
