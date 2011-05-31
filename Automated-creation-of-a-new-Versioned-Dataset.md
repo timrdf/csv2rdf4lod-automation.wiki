@@ -101,6 +101,18 @@ Remember to `chmod +x 2source.sh` the first time, then run:
 
 whenever you want to create a new versioned dataset by retrieving the data file URL. When doing so, the initial raw conversion will be run automatically and any enhancement conversions will be run if the [global enhancement parameters are in place](Reusing enhancement parameters for multiple versions or datasets) (e.g., [/source/ncbi-nlm-nih-gov/gene2ensembl/version/gene2ensembl.e1.params.ttl](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/data/source/ncbi-nlm-nih-gov/gene2ensembl/version/gene2ensembl.e1.params.ttl)).
 
+### Codifying intermediate tweaks with a global 2manual.sh
+
+```
+#!/bin/bash
+#
+# Script to prepare data retrieved in source/ for conversion (results in manual/).
+# Script also constructs the conversion trigger.
+#
+# See https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset
+#     https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-trigger
+```
+
 ### See also
 
 * [[Reusing enhancement parameters for multiple versions or datasets]]
