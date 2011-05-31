@@ -108,9 +108,11 @@ whenever you want to create a new versioned dataset by retrieving the data file 
 #
 # Script to prepare data retrieved in source/ for conversion (results in manual/).
 # Script also constructs the conversion trigger.
+# Invoked by global 2source.sh with the conversion cockpit as the current working directory.
 #
 # See https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset
 #     https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-trigger
+#     https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit
 ```
 
 ### See also
