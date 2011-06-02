@@ -39,7 +39,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * Uses hash-based URIs for quick and easy Linked Data deployment.
 
 ### Other listings
-* [http://esw.w3.org/ConverterToRdf](http://esw.w3.org/ConverterToRdf)
+* [http://esw.w3.org/ConverterToRdf](http://esw.w3.org/ConverterToRdf) [mindswap version]( http://www.mindswap.org/~mhgrove/ConvertToRDF/)
 
 * [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
 * <http://simile.mit.edu/wiki/RDFizers>
@@ -61,6 +61,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
 * H2R Michael Krauthammer
 * Cambridge Semantics Anzo
+* [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
 
 
 ### DataLift
@@ -77,6 +78,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * <http://www.cambridgesemantics.com/products/anzo_for_excel>
 * <http://www.w3.org/2001/sw/rdb2rdf/>
 * <http://tiree.snipit.org/talis/tables/>
+* C. Bizer, D2R MAP – A Database to RDF Mapping Language, Proceedings of the 12th In- ternational World Wide Web, 2003.
 
 ### Grinder
 
