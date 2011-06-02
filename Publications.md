@@ -50,3 +50,5 @@ Timothy Lebo and Gregory Todd Williams. 2010. Converting governmental datasets i
 Xian Li, Jie Bao, Jim Hendler. 2011. Fundamental Analysis Powered by Semantic Web, In proceedings of CIFEr - 2011 IEEE Symposium on Computational Intelligence for Financial Engineering & Economics, Paris, France. April, 2011 (*Best Paper*)
 
 * Alvaro's Crime article
+
+* Ping's water quality paper
