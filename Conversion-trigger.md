@@ -8,4 +8,4 @@ __Conversion trigger__ is a metaphor for the shell script created once and execu
 ### See also
 
 * [[Conversion cockpit]] - the directory location of the conversion trigger.
-* $CSV2RDF4LOD_HOME/[bin/cr-create-convert-sh.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-convert-sh.sh) - a script that creates a conversion trigger when given a list of files to convert.
+* $`CSV2RDF4LOD_HOME/`[bin/cr-create-convert-sh.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-convert-sh.sh) - a script that creates a conversion trigger when given a list of files to convert.
