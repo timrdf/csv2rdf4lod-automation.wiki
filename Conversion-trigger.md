@@ -2,7 +2,7 @@ __Conversion trigger__ is a metaphor for the shell script created once and execu
 
 ### Notes
 
-* The `surrogate` variable is an old name for BASE_URI. It was originally named _surrogate_ because csv2rdf4lod is designed aggregate data from third party source organizations and republish RDF representations to third party consumers. BASE_URI is the web host that csv2rdf4lod users will provide their data, which acts as a _surrogate_ for the third party source organizations that have not adopted linked data publishing principles.
+* The `surrogate` variable is an old name for [base_uri](http://purl.org/twc/vocab/conversion/). It was originally named _surrogate_ because csv2rdf4lod is designed aggregate data from third party source organizations and republish RDF representations to third party consumers. [base_uri](http://purl.org/twc/vocab/conversion/) is the web host that csv2rdf4lod users will provide their data, which acts as a _surrogate_ for the third party source organizations that have not adopted linked data publishing principles. The values of [base_uri](http://purl.org/twc/vocab/conversion/) are drawn from the shell environment variable `CSV2RDF4LOD_BASE_URI`.
 
 ### See
 
