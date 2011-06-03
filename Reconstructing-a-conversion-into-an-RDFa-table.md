@@ -37,3 +37,7 @@ WHERE {
   }}
 }
 ```
+
+### See also
+
+* <http://www.w3.org/TR/rdfa-syntax/#rdfa-attributes> - the go-to reference for the attributes and what they do.
