@@ -61,7 +61,7 @@ It is almost certain that any dataset you retrieved from another organization ha
 * Finally, today's date (i.e., date of retrieval) can be used.
 * Optionally, a curator's tag could be used (e.g., we used "mashathon" during a mashathon)
 
-When using a date, use the form `2010-Dec-31` in "year-mon-day" form. This follows the "larger to smaller" convention of the URI decomposition. Also, `Dec` instead of `12` avoids confusion for less technical folks and for those used to international conventions -- **THEY ARE NOT INTENDED FOR PARSING**, ONLY AS HUMAN AIDS. If date modeling is required, do so with appropriate RDF vocabularies and `xsd:date` formats elsewhere. 
+When using a date, use the form `2010-Dec-31` in "year-mon-day" form (`date +%Y-%b-%d` can be used on unix). This follows the "larger to smaller" convention of the URI decomposition. Also, `Dec` instead of `12` avoids confusion for less technical folks and for those used to international conventions -- **THEY ARE NOT INTENDED FOR PARSING**, ONLY AS HUMAN AIDS. If date modeling is required, do so with appropriate RDF vocabularies and `xsd:date` formats elsewhere. 
 
 For several examples, see the [list of version identifiers](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fid%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fvocab%2FDataset%3E++{%0D%0A++++[]+conversion%3Aversion_identifier+%3Fid%0D%0A++}%0D%0A}+order+by+desc%28%3Fid%29%0D%0A&service-uri=&output=html&callback=&tqx=&tp=) that LOGD has used. Keep in mind that these identifiers are scoped by your base URI, *and* your source identifier, *and* your dataset identifier.
 
