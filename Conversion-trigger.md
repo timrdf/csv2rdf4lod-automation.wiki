@@ -1,5 +1,9 @@
 __Conversion trigger__ is a metaphor for the shell script created once and executed (once or more) to invoke the conversion process. The conversion trigger is placed within a [[conversion cockpit]], a directory dedicated to converting data files retrieved from a particular source organization. Once created, the trigger is used to create verbatim conversions and enhancement 1 conversions automatically. Creating additional enhancement conversions can be done with the parameter `-e`, e.g. `./convert-mydataset.sh -e 2`.
 
+### Notes
+
+* The `surrogate` variable is an old name for BASE_URI. It was originally named _surrogate_ because csv2rdf4lod is designed aggregate data from third party source organizations and republish RDF representations to third party consumers. BASE_URI is the web host that csv2rdf4lod users will provide their data, which acts as a _surrogate_ for the third party source organizations that have not adopted linked data publishing principles.
+
 ### See
 
 * [[Conversion process phase: create conversion trigger]]
