@@ -69,6 +69,34 @@ WHERE {
 } ORDER BY DESC(?modified) LIMIT 1
 ```
 
+### Finding the dump file that went into the named graph
+
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX sd:         <http://www.w3.org/ns/sparql-service-description#>
+PREFIX sioc:       <http://rdfs.org/sioc/ns#>
+PREFIX skos:       <http://www.w3.org/2004/02/skos/core#>
+PREFIX pmlp:       <http://inference-web.org/2.0/pml-provenance.owl#>
+PREFIX pmlj:       <http://inference-web.org/2.0/pml-justification.owl#>
+PREFIX hartigprov: <http://purl.org/net/provenance/ns#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT ?when ?person ?file_loaded
+WHERE {
+  GRAPH ?graph {
+    [] pmlj:hasConclusion [ skos:broader [ sd:name 
+         <http://sparql.tw.rpi.edu/source/usgs-gov/dataset/national-water-information-system-nwis-measurements/version/test-version> ] ];
+       pmlj:isConsequentOf ?infstep .
+    OPTIONAL { ?infstep hartigprov:involvedActor ?user   }
+    OPTIONAL { ?infstep dcterms:date             ?when   }
+    OPTIONAL { ?user    sioc:account_of          ?person }
+
+    ?infstep pmlj:hasAntecedentList ( [ a ?type; pmlj:hasConclusion ?file_loaded ] ) .
+  }
+} ORDER BY DESC(?when)
+```
+
+
+
 ### Mirroring another endpoint's named graph
 
 Although mirroring data from one endpoint into another has advantages, a significant disadvantage is the proliferation of data without an increase in information. Knowing that the content in a local named graph is identical to the content in another allows one to focus on sources that provide added conceptual value instead of treading in a sea of mindless duplication. A naive approach to consolidating identical content would be to diff the triples of two datasets, but this is a costly operation. Instead, we can use provenance to describe these common content associations and inform consumers with a simple, direct query.
