@@ -1,5 +1,3 @@
-See [[Examples]].
-
 The following content is featured at <http://my.umbc.edu/news/4146>:
 
 <a href="http://ebiquity.umbc.edu/blogger/wp-content/uploads/2010/12/5-star-data-timbl-e1293294319499.png"><img src="http://ebiquity.umbc.edu/blogger/wp-content/uploads/2010/12/5-star-data-timbl.png" alt="5 star rating for linked data"/></a>
@@ -113,3 +111,7 @@ Ratings also enumerated in:
 
 * <http://inkdroid.org/journal/2010/06/04/the-5-stars-of-open-linked-data/>
 * [TBL's Gov 2.0 Expo 2010 - "bag of chips" vocab reuse](http://www.youtube.com/watch?v=ga1aSJXCFe0)
+
+### See also
+
+* [[Examples]] of using csv2rdf4lod-automation to convert other third-party data sources to RDF.
