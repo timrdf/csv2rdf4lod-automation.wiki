@@ -11,7 +11,7 @@ The ratings of his system are enumerated in a variety of places on the web, incl
 
 ### Are the Linked Data principles available as Linked Data?
 
-It is ironic that this fundamental aspect of the Linked Data is not available as Linked Data. We aim to resolve that problem by using it as an example for how to use csv2rdf4lod.
+It is ironic that this fundamental aspect of the Linked Data is not available as Linked Data. We aim to resolve that problem by using it as an example for how to use [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
 The following content is featured at <http://my.umbc.edu/news/4146>:
 
