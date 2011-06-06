@@ -2,6 +2,7 @@
 
 The ratings of his system are enumerated in a variety of places on the web, including:
 
+* Tim Finin was one of the first to [blog about it](http://my.umbc.edu/news/4146), but this page is continually changing and does not reflect the original message.
 * Tom Heath and Christian Bizer's book [inked Data: Evolving the Web into a Global Data Space](http://linkeddatabook.com/editions/1.0/).
 * [TBL's Gov 2.0 Expo 2010 - "bag of chips" vocab reuse](http://www.youtube.com/watch?v=ga1aSJXCFe0)
 * Ed Summers reflects upon TBL's Gov 2.0 "bag of chips" [on his blog](http://inkdroid.org/journal/2010/06/04/the-5-stars-of-open-linked-data/)
