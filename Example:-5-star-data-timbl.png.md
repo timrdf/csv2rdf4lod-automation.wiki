@@ -1,3 +1,17 @@
+Tim Berners-Lee uses a 5-star rating system to describe the transition from traditional data representations to the Linked Data approach.
+
+This system communicated in a variety of places. Some of them include:
+
+Ratings also enumerated in:
+* <http://linkeddatabook.com/editions/1.0/> (another source).
+
+* <http://inkdroid.org/journal/2010/06/04/the-5-stars-of-open-linked-data/>
+* [TBL's Gov 2.0 Expo 2010 - "bag of chips" vocab reuse](http://www.youtube.com/watch?v=ga1aSJXCFe0)
+
+### Are the Linked Data principles available as Linked Data?
+
+It is ironic that this fundamental aspect of the Linked Data is not available as Linked Data. We aim to resolve that problem by using it as an example for how to use csv2rdf4lod.
+
 The following content is featured at <http://my.umbc.edu/news/4146>:
 
 <a href="http://ebiquity.umbc.edu/blogger/wp-content/uploads/2010/12/5-star-data-timbl-e1293294319499.png"><img src="http://ebiquity.umbc.edu/blogger/wp-content/uploads/2010/12/5-star-data-timbl.png" alt="5 star rating for linked data"/></a>
@@ -105,12 +119,6 @@ WHERE {
 ### Notes
 
 _@cygri - Indirectly, with [dcat](http://www.w3.org/egov/wiki/Data_Catalog_Vocabulary). You can state license and available formats. For the star #5 you can use [VoID](http://www.w3.org/TR/void/) to state what it's linking to_
-
-Ratings also enumerated in:
-* <http://linkeddatabook.com/editions/1.0/> (another source).
-
-* <http://inkdroid.org/journal/2010/06/04/the-5-stars-of-open-linked-data/>
-* [TBL's Gov 2.0 Expo 2010 - "bag of chips" vocab reuse](http://www.youtube.com/watch?v=ga1aSJXCFe0)
 
 ### See also
 
