@@ -1,4 +1,4 @@
-Tim Berners-Lee uses a 5-star rating system to describe the transition from traditional data representations to the Linked Data approach.
+[Tim Berners-Lee](http://www.w3.org/People/Berners-Lee/card#i) uses a 5-star rating system to describe the transition from traditional data representations to the Linked Data approach.
 
 This system communicated in a variety of places. Some of them include:
 
