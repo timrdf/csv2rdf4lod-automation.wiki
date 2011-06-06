@@ -4,9 +4,8 @@ This system communicated in a variety of places. Some of them include:
 
 Ratings also enumerated in:
 * <http://linkeddatabook.com/editions/1.0/> (another source).
-
-* <http://inkdroid.org/journal/2010/06/04/the-5-stars-of-open-linked-data/>
 * [TBL's Gov 2.0 Expo 2010 - "bag of chips" vocab reuse](http://www.youtube.com/watch?v=ga1aSJXCFe0)
+* Ed Summers reflects upon TBL's Gov 2.0 "bag of chips" [on his blog](http://inkdroid.org/journal/2010/06/04/the-5-stars-of-open-linked-data/)
 
 ### Are the Linked Data principles available as Linked Data?
 
