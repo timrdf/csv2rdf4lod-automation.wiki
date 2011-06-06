@@ -2,6 +2,7 @@
 
 The ratings of his system are enumerated in a variety of places on the web, including:
 
+* The original <http://www.w3.org/DesignIssues/LinkedData.html>
 * [Tim Finin](http://data.semanticweb.org/person/tim-finin) was one of the first to [blog about it](http://my.umbc.edu/news/4146), but this page is occasionally updated and does not reflect the original message.
 * DERI's [5-star badges](http://lab.linkeddata.deri.ie/2010/lod-badges/), mentioned by UMBC.
 * [Tom Heath](http://data.semanticweb.org/person/tom-heath) and [Christian Bizer](http://data.semanticweb.org/person/christian-bizer)'s book, [Linked Data: Evolving the Web into a Global Data Space](http://linkeddatabook.com/editions/1.0/).
