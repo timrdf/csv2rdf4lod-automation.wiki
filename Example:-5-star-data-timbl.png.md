@@ -109,5 +109,7 @@ WHERE {
 _@cygri - Indirectly, with [dcat](http://www.w3.org/egov/wiki/Data_Catalog_Vocabulary). You can state license and available formats. For the star #5 you can use [VoID](http://www.w3.org/TR/void/) to state what it's linking to_
 
 Ratings also enumerated in:
-*  <http://linkeddatabook.com/editions/1.0/> (another source).
-* <http://inkdroid.org/journal/2010/06/04/the-5-stars-of-open-linked-data/> --> [youtube](http://www.youtube.com/watch?v=ga1aSJXCFe0)
+* <http://linkeddatabook.com/editions/1.0/> (another source).
+
+* <http://inkdroid.org/journal/2010/06/04/the-5-stars-of-open-linked-data/>
+* [TBL's Gov 2.0 Expo 2010 - "bag of chips" vocab reuse](http://www.youtube.com/watch?v=ga1aSJXCFe0)
