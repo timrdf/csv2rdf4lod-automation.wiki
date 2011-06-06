@@ -1,6 +1,6 @@
 [Tim Berners-Lee](http://www.w3.org/People/Berners-Lee/card#i) uses a 5-star rating system to describe the transition from traditional data representations to Linked Data.
 
-The ratings are enumerated in a variety of places on the web, including:
+The ratings of his system are enumerated in a variety of places on the web, including:
 
 * Heath and Bizer's book [inked Data: Evolving the Web into a Global Data Space](http://linkeddatabook.com/editions/1.0/).
 * [TBL's Gov 2.0 Expo 2010 - "bag of chips" vocab reuse](http://www.youtube.com/watch?v=ga1aSJXCFe0)
