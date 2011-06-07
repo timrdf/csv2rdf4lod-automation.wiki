@@ -22,9 +22,11 @@ Toolsets that produce RDF from tabular data abound. Each has a different set of 
 * <https://groups.google.com/forum/#!topic/google-refine/5O-jSE0NBTU/discussion>
 
 ### T2LD
+
+* [Mulwad Varish](http://ebiquity.umbc.edu/person/html/Varish/Mulwad/?pub=on#pub)/UMBC
+* [ISWC CEUR paper](http://ebiquity.umbc.edu/paper/html/id/502/T2LD-Interpreting-and-Representing-Tables-as-Linked-Data-)
 * Varish Mulwad/UMBC [T2LD](http://ebiquity.umbc.edu/paper/html/id/480/T2LD-An-automatic-framework-for-extracting-interpreting-and-representing-tables-as-Linked-Data) MS Thesis
 * Arbitrary target structures
-* [Mulwad Varish](http://ebiquity.umbc.edu/person/html/Varish/Mulwad/?pub=on#pub)
 
 ### OWL spreadsheets
 
