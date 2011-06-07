@@ -62,7 +62,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * H2R Michael Krauthammer
 * Cambridge Semantics Anzo
 * [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
-
+* Mapping Master <http://data.semanticweb.org/conference/iswc/2010/paper/414/html>
 
 ### DataLift
 
