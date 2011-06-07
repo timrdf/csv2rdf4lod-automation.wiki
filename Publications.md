@@ -55,4 +55,4 @@ Xian Li, Jie Bao, Jim Hendler. 2011. Fundamental Analysis Powered by Semantic We
 
 * Alvaro's Crime article
 
-* Ping's water quality paper
+* Ping's water quality paper at [EIS 2011](https://eim.ecoinformatics.org/eim2011)
