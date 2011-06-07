@@ -139,7 +139,7 @@ for each of these (or for endpoint itself if this holds information which is
 Matthew Gamble mentions the myriad of proposals for capturing this metadata <http://www.w3.org/wiki/DatasetDynamics>.
 
 
-### Heterogenious provenance
+### Heterogeneous provenance
 
 Incorporating first-party provenance into the csv2rdf4lod workflow - how do they connect?
 
@@ -215,3 +215,8 @@ formerly called the Household Survey on Drug Abuse (NHSDA)
 ### Workshops
 
 * <http://vacommunity.org/AnalyticProvenanceWorkshop>
+
+### Related work
+
+* <http://sourceforge.net/apps/mediawiki/trdf/index.php?title=Provenance_Vocabulary>
+* <http://inference-web.org/wiki/Review_of_prov-xg%27s_Provenance_Vocabulary_Mappings>
