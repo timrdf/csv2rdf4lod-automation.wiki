@@ -33,11 +33,11 @@ TWC LOGD: A Portal for Linked Open Government Data Ecosystems
 
 The Web is My Back-End: Creating Mashups with Linked Open Government Data
 
-### FLU
+### American Medical Informatics Association
 
 * [Poster](frbr: AMIA 148 T2011 Lebo FLU) presented at [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/TBI/overview).
 
-### JSW
+### Journal of Web Semantics
 
 * revised version of the ISWC 2010 challenge submission
 
