@@ -23,6 +23,10 @@ Please cite this work as:
 } 
 ```
 
+### WebSci 2011
+
+A Semantically-enabled Community Health Portal for Cancer Prevention and Control
+
 ### Springer Book Chapters
 
 TWC LOGD: A Portal for Linked Open Government Data Ecosystems
