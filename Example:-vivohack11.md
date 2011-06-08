@@ -30,6 +30,31 @@ Chintan modified some of VIVO's web site code to encode the visualization's coau
 
 Tim used this use case as an example to extend an existing dataset in TWC's [Linked Open Biomedical Data](http://code.google.com/p/twc-lobd/). He ended up with about 300,000 sameAs triples among entities named with URIs from bio2rdf.org, Harvard Profiles, WUSTL's VIVO, UF's VIVO, and RPI's LOBD.
 
+Some results from Nick:
+
+```
+Article Counts
+-------------------------
+  2,200 Cornell
+  8,468 U of Florida [crawled]
+     93 U of Indiana 
+ 33,620 Washington U of Med [crawled]
+    118 Ponce
+      0 Cornell Medical
+     97 Scripps
+284,000 Harvard Medical [crawled] 
+
+Of the 3 sites crawled, 1,446 Articles had PubMedIDs at more than 1 site.
+Example:   
+ [site1:pmid=12345] === [site2:pmid=12345]
+
+
+Of those 1,446 Articles occurring at 2 sites or more, 74 Articles had Authorship
+links connected to Article's record at least 2 of the sites.
+Example:  
+  [site1:authorInAuthorship]<-->[site1:pmid=12345] === [site2:pmid=12345]<-->[site2:authorInAuthorship
+```
+
 ### Step 2: Augmenting data behind a visualization
 
 
