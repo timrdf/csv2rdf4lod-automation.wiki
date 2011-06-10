@@ -39,6 +39,8 @@ These haven't been used in a while (we use a Virtuoso endpoint):
 
 ### What gets aggregated into `publish/`?
 
+If `CSV2RDF4LOD_PUBLISH` is "`true`", the [[conversion trigger]] will aggregate the output from `automatic/*` into `publish/*`, which results in files in the form:
+
 ```
 publish/SOURCEID-DATASETID-VERSIONID.ttl.gz
 publish/SOURCEID-DATASETID-VERSIONID.raw.sample.ttl
@@ -49,6 +51,16 @@ publish/SOURCEID-DATASETID-VERSIONID.nt.graph
 publish/SOURCEID-DATASETID-VERSIONID.void.ttl
 publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
 ```
+
+
+* `publish/SOURCEID-DATASETID-VERSIONID.ttl.gz`
+* `publish/SOURCEID-DATASETID-VERSIONID.raw.sample.ttl`
+* `publish/SOURCEID-DATASETID-VERSIONID.e1.ttl.gz`
+* `publish/SOURCEID-DATASETID-VERSIONID.e1.sample.ttl`
+* `publish/SOURCEID-DATASETID-VERSIONID.nt.gz`
+* `publish/SOURCEID-DATASETID-VERSIONID.nt.graph`
+* `publish/SOURCEID-DATASETID-VERSIONID.void.ttl`
+* `publish/SOURCEID-DATASETID-VERSIONID.pml.ttl`
 
 ### Avoiding this dataset from being listed
 
