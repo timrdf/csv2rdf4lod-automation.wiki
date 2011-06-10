@@ -185,3 +185,7 @@ WHERE {
   }
 } ORDER BY DESC(?when)
 ```
+
+### Related
+
+* <http://webr3.org/blog/semantic-web/rdf-named-graphs-vs-graph-literals/>
