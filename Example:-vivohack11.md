@@ -12,7 +12,7 @@ The first two steps started independently:
 **Step 2**) Next, we got to show off the power of RDF and linked data
 
 * Grab the "data cube" behind the visualization (a user right-click copies the link when interested in extending the visualization shown)
-* Give to a third-party app to
+* Give to a [third-party app](http://xcite.hackerceo.org/) to
     * determine URIs "behind the tally" of a histogram, 
     * fetch owl:sameAs URIs from sameas.org, 
     * resolve the URIs using content negotiation to augment data provided by UF with data from WUSTL, Harvard, and bio2rdf.org.
