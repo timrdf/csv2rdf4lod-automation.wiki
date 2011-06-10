@@ -37,7 +37,10 @@ These haven't been used in a while (we use a Virtuoso endpoint):
 * `publish/bin/4store-SOURCEID-DATASETID-VERSIONID.sh`
 * `publish/bin/lod-materialize-apache-SOURCEID-DATASETID-VERSIONID.sh`
 
-#### Avoiding this dataset from being listed
+### What gets aggregated into `publish/`?
+
+
+### Avoiding this dataset from being listed
 
 We've run into a few situations where some third parties are OK with us having the data and hosting it, but not having it listed in our data catalog (*security through obscurity*).
 
