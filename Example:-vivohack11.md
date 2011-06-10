@@ -11,7 +11,7 @@ The first two steps started independently:
 
 **Step 2**) Next, we got to show off the power of RDF and linked data
 
-* Grab the "data cube" behind the visualization (right-click copy link)
+* Grab the "data cube" behind the visualization (a user right-click copies the link when interested in extending the visualization shown)
 * Give to a third-party app to
     * determine URIs "behind the tally" of a histogram, 
     * fetch owl:sameAs URIs from sameas.org, 
