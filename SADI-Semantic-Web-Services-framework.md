@@ -1,3 +1,20 @@
 * <http://sadiframework.org>
 * <http://code.google.com/p/sadi/source/browse/#svn%2Ftrunk>
 * <http://sadiframework.org/training/>
+
+### Notes on SADI for LOBD with Jim McC
+
+* sadi.googlecode.com
+* <http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg>
+* `sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg`
+
+protege's SADI plugin or curl to POST an RDF file to it.
+
+curl -F "file=@post-me.ttl.rdf" http://localhost:9090/HomologeneClusterConsistency
+
+
+http://code.google.com/p/rdflib/wiki/Learning
+
+http://diveintopython.org/
+
+http://en.wikipedia.org/wiki/RDFLib
