@@ -64,6 +64,7 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
 * `publish/SOURCEID-DATASETID-VERSIONID.e1.sample.ttl`
 * `publish/SOURCEID-DATASETID-VERSIONID.nt.gz`
     * This is __all__ of the dataset in N-TRIPLES syntax, gzipped.
+    * Only produced if `CSV2RDF4LOD_PUBLISH_NT="true"`
 * `publish/SOURCEID-DATASETID-VERSIONID.nt.graph`
     * This contains one line with the URI of the dataset version, which is useful when loading into a named graph.
 * `publish/SOURCEID-DATASETID-VERSIONID.void.ttl`
