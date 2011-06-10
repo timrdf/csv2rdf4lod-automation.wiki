@@ -33,7 +33,7 @@ Tim used this use case as an example to extend an existing dataset in TWC's [Lin
 * [NCBI](http://www.ncbi.nlm.nih.gov/)'s [gene2pubmed](ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz) dataset
     * This dataset reports which genes are mentioned by which publications.
 * [NBIC](http://www.nbic.nl/)'s [pmid2doi](http://bet1.nbiceng.net/temp/pmid2doi.sql.gz) dataset
-    * This dataset lists the DOI and pubmedID of the same publication.
+    * This dataset lists the DOI and pubmedID of the same publication (for 87M publications!).
 
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.png"/></a>
