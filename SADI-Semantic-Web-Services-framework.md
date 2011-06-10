@@ -18,3 +18,5 @@ http://code.google.com/p/rdflib/wiki/Learning
 http://diveintopython.org/
 
 http://en.wikipedia.org/wiki/RDFLib
+
+http://superuser.com/questions/149329/how-do-i-make-a-post-request-with-curl
