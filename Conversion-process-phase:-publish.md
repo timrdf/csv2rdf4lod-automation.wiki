@@ -39,7 +39,7 @@ These haven't been used in a while (we use a Virtuoso endpoint):
 
 ### What gets aggregated into `publish/`?
 
-If `CSV2RDF4LOD_PUBLISH` is "`true`", the [[conversion trigger]] will aggregate the output from `automatic/*` into `publish/*`, which results in files in the form:
+If `CSV2RDF4LOD_PUBLISH` is "`true`", the [[conversion trigger]] will aggregate the output from `automatic/*` into `publish/*`, which results in files named in the form:
 
 ```
 publish/SOURCEID-DATASETID-VERSIONID.ttl.gz
@@ -52,6 +52,7 @@ publish/SOURCEID-DATASETID-VERSIONID.void.ttl
 publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
 ```
 
+(the code that aggregates from `automatic/` to `publish/` is [here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert-aggregate.sh).)
 
 * `publish/SOURCEID-DATASETID-VERSIONID.ttl.gz`
 * `publish/SOURCEID-DATASETID-VERSIONID.raw.sample.ttl`
