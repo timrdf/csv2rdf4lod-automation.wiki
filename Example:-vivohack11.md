@@ -29,8 +29,11 @@ Chintan modified some of VIVO's web site code to encode the visualization's coau
 Tim used this use case as an example to extend an existing dataset in TWC's [Linked Open Biomedical Data](http://code.google.com/p/twc-lobd/). He ended up with about 300,000 sameAs triples among entities named with URIs from bio2rdf.org, Harvard Profiles, WUSTL's VIVO, UF's VIVO, and RPI's LOBD. The map and diagram below illustrate the connections resulting from converting three different datasets:
 
 * Nick's [crawl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/hms-harvard-edu/profiles-publications/version/vivohack11/source/multi-site_pmid2uri.zip?raw=true) of [WUSTL VIVO](http://vivo.wustl.edu/), [Univ Florida's VIVO](http://vivo.ufl.edu/), and [Harvard Profiles](http://connects.catalyst.harvard.edu/Profiles/search).
+    * Nick walked the links and requested RDF from each page.
 * [NCBI](http://www.ncbi.nlm.nih.gov/)'s [gene2pubmed](ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz) dataset
+    * This dataset reports which genes are mentioned by which publications.
 * [NBIC](http://www.nbic.nl/)'s [pmid2doi](http://bet1.nbiceng.net/temp/pmid2doi.sql.gz) dataset
+    * This dataset lists the DOI and pubmedID of the same publication.
 
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.png"/></a>
