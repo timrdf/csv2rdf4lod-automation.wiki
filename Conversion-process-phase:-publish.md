@@ -81,7 +81,7 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
     * This is all metadata, including DC, VoID, and PML.
     * Would be more appropriately named `publish/SOURCEID-DATASETID-VERSIONID.meta.ttl`
 
-* `publish/SOURCEID-DATASETID-VERSIONID.`__`pml.ttl`__
+* `publish/SOURCEID-DATASETID-VERSIONID.`__pml.ttl__
     * This is all provenance-related metadata, including PML, OPM, Provenir, etc.
     * Would be more appropriately named `publish/SOURCEID-DATASETID-VERSIONID.provenance.ttl`
 
