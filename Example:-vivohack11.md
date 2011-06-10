@@ -20,8 +20,6 @@ The first two steps started independently:
 
 Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/store/vivo/> quickly enough for us to demo at the end of the hackathon.
 
-<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.png"/></a>
-
 ### Step 1A: Exposing Data Cubes
 
 Chintan modified some of VIVO's web site code to encode the visualization's coauthorship calculations as Data Cube and added a link next to the visualization in the web page.
@@ -29,6 +27,9 @@ Chintan modified some of VIVO's web site code to encode the visualization's coau
 ### Step 1B: Making a big owl:sameAs graph
 
 Tim used this use case as an example to extend an existing dataset in TWC's [Linked Open Biomedical Data](http://code.google.com/p/twc-lobd/). He ended up with about 300,000 sameAs triples among entities named with URIs from bio2rdf.org, Harvard Profiles, WUSTL's VIVO, UF's VIVO, and RPI's LOBD.
+
+
+<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.png"/></a>
 
 Some results from Nick:
 
