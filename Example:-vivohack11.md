@@ -7,7 +7,7 @@ From May 4th to 7th 2011, [a bunch](http://sourceforge.net/apps/mediawiki/vivo/i
 The first two steps started independently:
 
 * **Step 1A**) Expose the data in the visualizations using DERI's [Data Cube Vocabulary](http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html)
-* **Step 1B**) Generate a big owl:sameAs graph and host at <http://sameas.org/store/vivo/>
+* **Step 1B**) Generate a big [owl:sameAs](http://www.w3.org/2002/07/owl#) graph and host at <http://sameas.org/store/vivo/>
 
 **Step 2**) Next, we got to show off the power of RDF and linked data
 
