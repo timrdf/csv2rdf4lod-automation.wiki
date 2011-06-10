@@ -56,23 +56,31 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
 
 * `publish/SOURCEID-DATASETID-VERSIONID.nt.graph`
     * This contains one line with the URI of the dataset version, which is useful when loading into a named graph.
+
 * `publish/SOURCEID-DATASETID-VERSIONID.ttl.gz`
     * This is __all__ of the dataset in Turtle syntax, gzipped.
     * Dump files will be compressed if `CSV2RDF4LOD_PUBLISH_COMPRESS="true"`
+
 * `publish/SOURCEID-DATASETID-VERSIONID.raw.ttl.gz`
     * This is only the raw layer in Turtle syntax, gzipped.
+
 * `publish/SOURCEID-DATASETID-VERSIONID.raw.sample.ttl`
     * This is only a sample of the raw layer in Turtle syntax, gzipped.
+
 * `publish/SOURCEID-DATASETID-VERSIONID.e1.ttl.gz`
     * This is only the enhancement 1 layer in Turtle syntax, gzipped.
+
 * `publish/SOURCEID-DATASETID-VERSIONID.e1.sample.ttl`
     * This is only a sample of the enhancement 1 layer in Turtle syntax, gzipped.
+
 * `publish/SOURCEID-DATASETID-VERSIONID.nt.gz`
     * This is __all__ of the dataset in N-TRIPLES syntax, gzipped.
     * Only produced if `CSV2RDF4LOD_PUBLISH_NT="true"`
+
 * `publish/SOURCEID-DATASETID-VERSIONID.void.ttl`
     * This is all metadata, including DC, VoID, and PML.
     * Would be more appropriately named `publish/SOURCEID-DATASETID-VERSIONID.meta.ttl`
+
 * `publish/SOURCEID-DATASETID-VERSIONID.pml.ttl`
     * This is all provenance-related metadata, including PML, OPM, Provenir, etc.
     * Would be more appropriately named `publish/SOURCEID-DATASETID-VERSIONID.provenance.ttl`
