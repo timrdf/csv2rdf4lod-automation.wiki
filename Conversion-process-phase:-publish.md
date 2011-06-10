@@ -21,21 +21,21 @@ If you've already converted and just want to publish the aggregates in an additi
 The following are the most frequently used:
 
 * `publish/bin/publish.sh`
-* `publish/bin/virtuoso-load-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
-* `publish/bin/virtuoso-delete-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
-* `publish/bin/ln-to-www-root-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
+* `publish/bin/virtuoso-load-SOURCEID-DATASETID-VERSIONID.sh`
+* `publish/bin/virtuoso-delete-SOURCEID-DATASETID-VERSIONID.sh`
+* `publish/bin/ln-to-www-root-SOURCEID-DATASETID-VERSIONID.sh`
 
 These are less used but still a primary focus:
 
-* `publish/bin/lod-materialize-nitrd-gov-federal_RD_budget_IT-2011-Jan-27-void.sh`
-* `publish/bin/lod-materialize-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
+* `publish/bin/lod-materialize-SOURCEID-DATASETID-VERSIONID-void.sh`
+* `publish/bin/lod-materialize-SOURCEID-DATASETID-VERSIONID.sh`
 
 These haven't been used in a while (we use a Virtuoso endpoint):
 
-* `publish/bin/tdbloader-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
-* `publish/bin/joseki-config-anterior-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.ttl`
-* `publish/bin/4store-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
-* `publish/bin/lod-materialize-apache-nitrd-gov-federal_RD_budget_IT-2011-Jan-27.sh`
+* `publish/bin/tdbloader-SOURCEID-DATASETID-VERSIONID.sh`
+* `publish/bin/joseki-config-anterior-SOURCEID-DATASETID-VERSIONID.ttl`
+* `publish/bin/4store-SOURCEID-DATASETID-VERSIONID.sh`
+* `publish/bin/lod-materialize-apache-SOURCEID-DATASETID-VERSIONID.sh`
 
 #### Avoiding this dataset from being listed
 
