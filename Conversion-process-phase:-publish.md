@@ -56,6 +56,7 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
 
 * `publish/SOURCEID-DATASETID-VERSIONID`__.nt.graph__
     * This contains one line with the URI of the dataset version, which is useful when loading into a named graph.
+    * The same URI could be obtained by running [cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) from the [[conversion cockpit]].
 
 * `publish/SOURCEID-DATASETID-VERSIONID`.__ttl.gz__
     * This is __all__ of the dataset in Turtle syntax, gzipped.
