@@ -77,7 +77,7 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
     * This is __all__ of the dataset in N-TRIPLES syntax, gzipped.
     * Only produced if `CSV2RDF4LOD_PUBLISH_NT="true"`
 
-* `publish/SOURCEID-DATASETID-VERSIONID'__.void.ttl__
+* `publish/SOURCEID-DATASETID-VERSIONID`__.void.ttl__
     * This is all metadata, including DC, VoID, and PML.
     * Would be more appropriately named `publish/SOURCEID-DATASETID-VERSIONID.meta.ttl`
 
