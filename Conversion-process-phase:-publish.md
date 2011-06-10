@@ -55,11 +55,16 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
 (the code that aggregates from `automatic/` to `publish/` is [here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert-aggregate.sh).)
 
 * `publish/SOURCEID-DATASETID-VERSIONID.ttl.gz`
+    * This is __all__ of the dataset in Turtle syntax, gzipped.
+* `publish/SOURCEID-DATASETID-VERSIONID.raw.ttl.gz`
+    * This is only the raw conversion of the 
 * `publish/SOURCEID-DATASETID-VERSIONID.raw.sample.ttl`
 * `publish/SOURCEID-DATASETID-VERSIONID.e1.ttl.gz`
 * `publish/SOURCEID-DATASETID-VERSIONID.e1.sample.ttl`
 * `publish/SOURCEID-DATASETID-VERSIONID.nt.gz`
+    * This is __all__ of the dataset in N-TRIPLES syntax, gzipped.
 * `publish/SOURCEID-DATASETID-VERSIONID.nt.graph`
+    * This contains one line with the URI of the dataset version, which is useful when loading into a named graph.
 * `publish/SOURCEID-DATASETID-VERSIONID.void.ttl`
 * `publish/SOURCEID-DATASETID-VERSIONID.pml.ttl`
 
