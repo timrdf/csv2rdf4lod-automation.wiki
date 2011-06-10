@@ -26,7 +26,11 @@ Chintan modified some of VIVO's web site code to encode the visualization's coau
 
 ### Step 1B: Making a big owl:sameAs graph
 
-Tim used this use case as an example to extend an existing dataset in TWC's [Linked Open Biomedical Data](http://code.google.com/p/twc-lobd/). He ended up with about 300,000 sameAs triples among entities named with URIs from bio2rdf.org, Harvard Profiles, WUSTL's VIVO, UF's VIVO, and RPI's LOBD.
+Tim used this use case as an example to extend an existing dataset in TWC's [Linked Open Biomedical Data](http://code.google.com/p/twc-lobd/). He ended up with about 300,000 sameAs triples among entities named with URIs from bio2rdf.org, Harvard Profiles, WUSTL's VIVO, UF's VIVO, and RPI's LOBD. The map and diagram below illustrate the connections resulting from converting three different datasets:
+
+* VIVO + Harvard Profiles [crawl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/hms-harvard-edu/profiles-publications/version/vivohack11/source/multi-site_pmid2uri.zip?raw=true) from Nick
+* [NCBI](http://www.ncbi.nlm.nih.gov/)'s [gene2pubmed](ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz) dataset
+* [NBIC](http://www.nbic.nl/)'s [pmid2doi](http://bet1.nbiceng.net/temp/pmid2doi.sql.gz) dataset
 
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/vivohack11.png"/></a>
