@@ -164,6 +164,14 @@
 * __diagram:__
 * __we use:__ `doap:Version`, `doap:revision`, `doap:platform`, `doap:implements`, `doap:developer`, `doap:maintainer`, `doap:documenter`, `doap:helper`, `doap:homepage`, `doap:audience`, `doap:shortdesc`, `doap:description`, `doap:GitRepository`, `doap:browse`.
 
+### dcat
+
+(not used, yet?)
+
+Notes:
+* <http://www.w3.org/egov/wiki/Data_Catalog_Vocabulary/Vocabulary_Reference>
+* Detail on [dcat:Catalog](http://vocab.deri.ie/dcat#Catalog)
+* Superclass is [ds:Catalog](http://data.fundacionctic.org/vocab/catalog/datasets.html#Catalog)
 
 ### Misc.
 
