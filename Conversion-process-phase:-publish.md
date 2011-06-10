@@ -54,34 +54,34 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
 
 (the code that aggregates from `automatic/` to `publish/` is [here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert-aggregate.sh).)
 
-* `publish/SOURCEID-DATASETID-VERSIONID.nt.graph`
+* `publish/SOURCEID-DATASETID-VERSIONID`__.nt.graph__
     * This contains one line with the URI of the dataset version, which is useful when loading into a named graph.
 
-* `publish/SOURCEID-DATASETID-VERSIONID.``ttl.gz`
+* `publish/SOURCEID-DATASETID-VERSIONID`.__ttl.gz__
     * This is __all__ of the dataset in Turtle syntax, gzipped.
     * Dump files will be compressed if `CSV2RDF4LOD_PUBLISH_COMPRESS="true"`
 
-* `publish/SOURCEID-DATASETID-VERSIONID.``raw.ttl.gz`
+* `publish/SOURCEID-DATASETID-VERSIONID`.__raw.ttl.gz__
     * This is only the raw layer in Turtle syntax, gzipped.
 
-* `publish/SOURCEID-DATASETID-VERSIONID.``raw.sample.ttl`
+* `publish/SOURCEID-DATASETID-VERSIONID`.__raw.sample.ttl__
     * This is only a sample of the raw layer in Turtle syntax, gzipped.
 
-* `publish/SOURCEID-DATASETID-VERSIONID.``e1.ttl.gz`
+* `publish/SOURCEID-DATASETID-VERSIONID`.__e1.ttl.gz__
     * This is only the enhancement 1 layer in Turtle syntax, gzipped.
 
-* publish/SOURCEID-DATASETID-VERSIONID.``e1.sample.ttl`
+* `publish/SOURCEID-DATASETID-VERSIONID`__.e1.sample.ttl__
     * This is only a sample of the enhancement 1 layer in Turtle syntax, gzipped.
 
-* `publish/SOURCEID-DATASETID-VERSIONID.``nt.gz`
+* `publish/SOURCEID-DATASETID-VERSIONID`__.nt.gz__
     * This is __all__ of the dataset in N-TRIPLES syntax, gzipped.
     * Only produced if `CSV2RDF4LOD_PUBLISH_NT="true"`
 
-* `publish/SOURCEID-DATASETID-VERSIONID.``void.ttl`
+* `publish/SOURCEID-DATASETID-VERSIONID'__.void.ttl__
     * This is all metadata, including DC, VoID, and PML.
     * Would be more appropriately named `publish/SOURCEID-DATASETID-VERSIONID.meta.ttl`
 
-* `publish/SOURCEID-DATASETID-VERSIONID.`__pml.ttl__
+* `publish/SOURCEID-DATASETID-VERSIONID`__.pml.ttl__
     * This is all provenance-related metadata, including PML, OPM, Provenir, etc.
     * Would be more appropriately named `publish/SOURCEID-DATASETID-VERSIONID.provenance.ttl`
 
