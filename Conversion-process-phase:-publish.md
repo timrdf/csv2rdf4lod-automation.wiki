@@ -56,6 +56,7 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
 
 * `publish/SOURCEID-DATASETID-VERSIONID.ttl.gz`
     * This is __all__ of the dataset in Turtle syntax, gzipped.
+    * Dump files will be compressed if `CSV2RDF4LOD_PUBLISH_COMPRESS="true"`
 * `publish/SOURCEID-DATASETID-VERSIONID.raw.ttl.gz`
     * This is only the raw conversion of the 
 * `publish/SOURCEID-DATASETID-VERSIONID.raw.sample.ttl`
