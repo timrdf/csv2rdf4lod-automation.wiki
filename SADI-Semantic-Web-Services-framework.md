@@ -20,3 +20,7 @@ http://diveintopython.org/
 http://en.wikipedia.org/wiki/RDFLib
 
 http://superuser.com/questions/149329/how-do-i-make-a-post-request-with-curl
+
+http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices
+
+http://localhost:9090/HomologeneClusterConsistency
