@@ -82,6 +82,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * <http://www.w3.org/2001/sw/rdb2rdf/>
 * <http://tiree.snipit.org/talis/tables/>
 * C. Bizer, D2R MAP – A Database to RDF Mapping Language, Proceedings of the 12th In- ternational World Wide Web, 2003.
+* Assem et al. mention their own in [ISWC 2010](http://data.semanticweb.org/conference/iswc/2010/paper/167)
 
 ### Grinder
 
