@@ -1,15 +1,12 @@
 [csv2rdf4lod](Home) is a tool by some folks in the [Tetherless World Constellation](http://tw.rpi.edu/web/) at RPI. It is currently being used as part of the infrastructure of their [Linking Open Government Data](http://logd.tw.rpi.edu) project. [Tim Lebo](http://tw.rpi.edu/instances/TimLebo) wrote it with some invaluable design suggestions from [Greg Williams](http://tw.rpi.edu/instances/GregoryToddWilliams).
 
-(todo: this page is about......) (todo: Alternative to what?)
+The number of utilities available to convert tabular data to RDF suggests a large and diverse set of requirements. To help you find the right match for your needs, this page collects pointers to other utilities that can convert tabular data to RDF.
 
+If you know of yet another, feel free to jot (and save) suggestions on [this piratepad](http://piratepad.net/zgE5mN29mF).
 
-If you don't want to make a GitHub account, feel free to jot suggestions on [this piratepad](http://piratepad.net/zgE5mN29mF) (and save).
+Please note that [csv2rdf4lod](Home) was **NOT** used to produce the RDF available at <http://www.data.gov>, such as <http://www.data.gov/semantic/data/alpha/92/dataset-92.rdf.gz>. That was from some code somewhere in [Google](http://code.google.com/p/data-gov-wiki/source/browse/).
 
-
-
-Please note that this converter was **NOT** used to produce the RDF available from <http://www.data.gov>, such as <http://www.data.gov/semantic/data/alpha/92/dataset-92.rdf.gz>. That was from some code somewhere in [Google](http://code.google.com/p/data-gov-wiki/source/browse/).
-
-Toolsets that produce RDF from tabular data abound. Each has a different set of features and can be better suited for different situations. Below is the start of a list with some points highlighting advantages and disadvantages. (Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://tw.rpi.edu/instances/AlvaroGraves) for their help in developing this list)
+Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://tw.rpi.edu/instances/AlvaroGraves) for their help in developing this list.
 
 ### Google Refine
 
