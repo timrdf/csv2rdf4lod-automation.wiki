@@ -41,14 +41,15 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * Uses hash-based URIs for quick and easy Linked Data deployment.
 
 ### Other listings
-* [http://esw.w3.org/ConverterToRdf](http://esw.w3.org/ConverterToRdf) [mindswap version]( http://www.mindswap.org/~mhgrove/ConvertToRDF/)
 
+* [http://esw.w3.org/ConverterToRdf](http://esw.w3.org/ConverterToRdf) [mindswap version]( http://www.mindswap.org/~mhgrove/ConvertToRDF/)
 * [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
 * <http://simile.mit.edu/wiki/RDFizers>
 * [LOD2 survey](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf) [another](https://grips.punkt.at/display/LOD2OGD/Introduction)
 * <http://www.mkbergman.com/sweet-tools/>
 
 ### RDBToOnto
+
 * <http://www.tao-project.eu/researchanddevelopment/demosanddownloads/RDBToOnto.html>
 
 ### Others
