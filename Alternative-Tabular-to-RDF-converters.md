@@ -2,7 +2,7 @@
 
 The number of utilities available to convert tabular data to RDF suggests a large and diverse set of requirements. To help you find the right match for your needs, this page collects pointers to other utilities that can convert tabular data to RDF.
 
-If you know of yet another, feel free to jot (and save) suggestions on [this piratepad](http://piratepad.net/zgE5mN29mF).
+If you know of yet another, feel free to email [Tim](http://tw.rpi.edu/instances/TimLebo) or jot (and save) suggestions on [this piratepad](http://piratepad.net/zgE5mN29mF).
 
 Please note that [csv2rdf4lod](Home) was **NOT** used to produce the RDF available at <http://www.data.gov>, such as <http://www.data.gov/semantic/data/alpha/92/dataset-92.rdf.gz>. That was from some code somewhere in [Google](http://code.google.com/p/data-gov-wiki/source/browse/).
 
