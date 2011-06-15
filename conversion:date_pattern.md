@@ -41,6 +41,11 @@ This tells the converter how to parse the date.
   ];
 ```
 
+
+Patterns should be specified using Java's SimpleDateFormat, whose table of variables is reproduced here:
+
+<a href="http://download.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/java-SimpleDateFormat-table.png" alt="snapshot of Java's SimpleDateFormat patterns"/></a>
+
 ### What patterns have been used in the wild?
 
 [results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+rdfs%3A+++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0D%0APREFIX+xsd%3A++++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0ASELECT+distinct+%3Fpattern%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2FConversionProcess%3E+{%0D%0A++++%3Fenhancement+conversion%3Adate_pattern+%3Fpattern+.%0D%0A++}%0D%0A}%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)
