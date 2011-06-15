@@ -4,7 +4,7 @@ Please cite this work as:
 
 ```
 Timothy Lebo and Gregory Todd Williams. Converting governmental datasets into linked data. 
-In Proceedings of the 6th International Conference on Semantic Systems, I-SEMANTICS ’10, pages 38:1–38:3, 2010.
+In Proceedings of the 6th International Conference on Semantic Systems, I-SEMANTICS ’10, pages 38:1–38:3, 2010. doi:http://doi.acm.org/10.1145/1839707.1839755
 ```
 
 ```
