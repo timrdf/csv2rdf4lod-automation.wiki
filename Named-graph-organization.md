@@ -11,3 +11,7 @@ Fortunately, starting with a source-based organization can provide a solid found
 * pvloading queries draw from source-based datasets into the content-based graphs.
 
 The advantage of starting with source-based organization for the graphs in a triple store is that it provides consistency. The advantage of creating content-based graphs within the same triple store is that data consumers can access their interesting data faster and with less distraction.  The advantage of constructing content-based graphs drawn from source-based graphs is that we maintain the provenance required to trace all the way back to the original source.
+
+### See also
+
+* [[Provenance]]
