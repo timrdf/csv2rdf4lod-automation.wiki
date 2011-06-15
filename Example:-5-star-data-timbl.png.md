@@ -9,6 +9,7 @@ The ratings of his system are enumerated in a variety of places on the web, incl
 * [TBL](http://www.w3.org/People/Berners-Lee/card#i)'s [Gov 2.0 Expo 2010 - "bag of chips" vocab reuse](http://www.youtube.com/watch?v=ga1aSJXCFe0)
 * Ed Summers reflects upon TBL's Gov 2.0 "bag of chips" [on his blog](http://inkdroid.org/journal/2010/06/04/the-5-stars-of-open-linked-data/)
 * <http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/>
+
 ### Are the Linked Data principles available as Linked Data?
 
 It is ironic that this fundamental aspect of the Linked Data is not available as Linked Data. We aim to resolve that problem by using it as an example for how to use [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
