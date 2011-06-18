@@ -25,7 +25,7 @@ Often, codes are used to abbreviate longer, more meaningful, values. For example
      ];
      conversion:interpret [
         conversion:symbol         "P";
-        conversion:interpretation <http://en.wikipedia.org/wiki/President_of_the_United_States>;
+        conversion:interpretation <http://dbpedia.org/resource/President_of_the_United_States>;
      ];
   ];
 ```
