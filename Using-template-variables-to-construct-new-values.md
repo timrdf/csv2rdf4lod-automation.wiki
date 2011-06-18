@@ -19,7 +19,7 @@ Contextual:
 * `[c]`              - the column of this value
 * `[.]`              - the value of the cell; empty value proceeds without special processing or omission. (implemented as `[+]`)
 * `[+]`              - the value of the cell; if empty, provide unique non-empty value. (not implemented)
-* `[!]`              - the value of the cell; if empty, omit any triple using template.
+* `[!]`              - the value of the cell; if empty, omit any triple using this template variable.
 * `[#N]`             - the value of this row at column N
 * `[@PROPERTY_NAME]` - the value of this row at column whose output property will be PROPERTY_NAME (undefined when multiple columns are consolidated to a single predicate).
 
