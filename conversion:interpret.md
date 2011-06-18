@@ -27,7 +27,7 @@ Often, codes are used to abbreviate longer, more meaningful, values. For example
         conversion:symbol         "P";
         conversion:interpretation <http://en.wikipedia.org/wiki/President_of_the_United_States>;
      ];
-   ]
+  ];
 ```
 
 ### Interpret as null (in all columns)
