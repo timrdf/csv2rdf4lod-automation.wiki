@@ -13,21 +13,21 @@ This is done to avoid modifying the input file.
 Often, codes are used to abbreviate longer, more meaningful, values. For example, one dataset uses "P", "S", and "H" to stand for "President", "Senate", and "House". Though this might be useful for those that intimately know the dataset, it makes it more difficult for for the rest of the world. The following enhancements can make these myopic identifiers understandable by a much larger world-wide community:
 
 ```
-conversion:interpret [
-  ov:csvCol 1;
-  conversion:symbol         "S";
-  conversion:interpretation <http://dbpedia.org/resource/United_States_Senate>;
-]
-conversion:interpret [
-  ov:csvCol 1;
-  conversion:symbol         "H";
-  conversion:interpretation <http://dbpedia.org/resource/United_States_House_of_Representatives>;
-]
-conversion:interpret [
-  ov:csvCol 1;
-  conversion:symbol         "P";
-  conversion:interpretation <http://en.wikipedia.org/wiki/President_of_the_United_States>;
-]
+  conversion:enhance [
+     ov:csvCol         1;
+     conversion:interpret [
+        conversion:symbol         "S";
+        conversion:interpretation <http://dbpedia.org/resource/United_States_Senate>;
+     ];
+     conversion:interpret [
+        conversion:symbol         "H";
+        conversion:interpretation <http://dbpedia.org/resource/United_States_House_of_Representatives>;
+     ];
+     conversion:interpret [
+        conversion:symbol         "P";
+        conversion:interpretation <http://en.wikipedia.org/wiki/President_of_the_United_States>;
+     ];
+   ]
 ```
 
 ### Interpret as null (in all columns)
