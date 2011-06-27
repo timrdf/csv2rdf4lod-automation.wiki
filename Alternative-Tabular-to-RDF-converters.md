@@ -65,7 +65,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
 * Mapping Master <http://data.semanticweb.org/conference/iswc/2010/paper/414/html>
 * <http://tiree.snipit.org/talis/tables/>
-* EasyRdf
+* EasyRdf (php)
     Homepage: http://www.aelius.com/njh/easyrdf/
     Download: http://github.com/downloads/njh/easyrdf/easyrdf-0.6.0.tar.gz
     API Docs: http://www.aelius.com/njh/easyrdf/docs/
