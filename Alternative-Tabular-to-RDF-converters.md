@@ -69,7 +69,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
     Homepage: http://www.aelius.com/njh/easyrdf/
     Download: http://github.com/downloads/njh/easyrdf/easyrdf-0.6.0.tar.gz
     API Docs: http://www.aelius.com/njh/easyrdf/docs/
-* [Linked Data Integration Framework](http://www4.wiwiss.fu-berlin.de/bizer/ldif/)
+* [Linked Data Integration Framework](http://www4.wiwiss.fu-berlin.de/bizer/ldif/) (uses R2R Mapping and SILK)
 
 ### DataLift
 
