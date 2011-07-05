@@ -65,3 +65,5 @@ Virtuoso server is running.
 ```
 
 `virtuoso` is at `$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/virtuoso](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/virtuoso)
+
+`tail -f /opt/virtuoso/var/lib/virtuoso/db/virtuoso.log`
