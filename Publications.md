@@ -1,6 +1,8 @@
 Publications and [[Presentations]] for [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
-Please cite this work as:
+Please cite this work using:
+
+(NOTE: the [in press book chapter](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/publications/lebo2011producing.pdf) will replace the canonical citation).
 
 ```
 Timothy Lebo and Gregory Todd Williams. Converting governmental datasets into linked data. 
