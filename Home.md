@@ -6,7 +6,7 @@ __In either case__, csv2rdf4lod is designed to aggregate and integrate multiple 
 
 
 <center>''Where to go from here?''</center>
-[conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) is the most frequently used page for those up and running with csv2rdf4lod. It lists the enhancements that the converter recognizes, along with the beginning and end states of the RDF produced when performing the enhancement. It even cites datasets that benefited from the enhancements, so you can go check out the results ''in the wild''. (BTW, the enhancements are encoded in RDF using our conversion [vocabulary](http://purl.org/twc/vocab/conversion/) , effortlessly decoupling them from the specific converter implementation and enabling cool things like querying for datasets according to how they were enhanced.)
+[conversion:Enhancement](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) is the most frequently used page for those up and running with csv2rdf4lod. It lists the enhancements that the converter recognizes, along with the beginning and end states of the RDF produced when performing the enhancement. It even cites datasets that benefited from the enhancements, so you can go check out the results ''in the wild''. (BTW, the enhancements are encoded in RDF using our conversion [vocabulary](http://purl.org/twc/vocab/conversion/), effortlessly decoupling them from the specific converter implementation and enabling cool things like querying for datasets according to how they were enhanced.)
 
 <center>''But first!''</center>
 
