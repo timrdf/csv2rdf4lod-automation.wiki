@@ -31,14 +31,14 @@ doi:http://doi.acm.org/10.1145/1839707.1839755
 } 
 ```
 
-### WebSci 2011
-
-A Semantically-enabled Community Health Portal for Cancer Prevention and Control
 
 ### Springer Book Chapter
 
-Producing and Using Linked Open Government Data in the TWC LOGD Portal
+[Producing and Using Linked Open Government Data in the TWC LOGD Portal](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/publications/lebo2011producing.pdf)
 
+### WebSci 2011
+
+A Semantically-enabled Community Health Portal for Cancer Prevention and Control
 
 
 ### American Medical Informatics Association
