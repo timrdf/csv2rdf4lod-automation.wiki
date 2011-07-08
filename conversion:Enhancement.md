@@ -42,9 +42,8 @@ Enhancements that affect the predicate of the triple produced:
 Enhancements that affect the object of the triple produced:
 
 
-* `a conversion:`{[LargeValue](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:LargeValue)}
 * [[conversion:eg]] - gives an example value from a cell in the column. Present only for human reference.
-* `a conversion:`{[Repeat_previous_if_empty_column](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Repeat_previous_if_empty_column)} - 
+* `a conversion:`{[Repeat_previous_if_empty_column](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Repeat_previous_if_empty_column),[LargeValue](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:LargeValue)} - 
 * [[conversion:interpret]]
 * `conversion:`{[date_pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:date_pattern), [datetime_pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:datetime_pattern)}
 * [[conversion:delimits_object]] - specifies a delimiter regex to parse the input value into multiple objects.
