@@ -24,6 +24,8 @@ Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/stor
 
 Chintan modified some of VIVO's web site code to encode the visualization's coauthorship calculations as Data Cube and added a link next to the visualization in the web page.
 
+TODO: Chintan describe where these are available and provide some examples.
+
 ### Step 1B: Making a big owl:sameAs graph
 
 Tim used this use case as an example to extend an existing dataset in TWC's [Linked Open Biomedical Data](http://code.google.com/p/twc-lobd/). He ended up with about 300,000 sameAs triples among entities named with URIs from bio2rdf.org, Harvard Profiles, WUSTL's VIVO, UF's VIVO, and RPI's LOBD. The map and diagram below illustrate the connections resulting from converting three different datasets:
