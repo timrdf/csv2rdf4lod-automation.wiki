@@ -1,6 +1,6 @@
 ### Background
 
-From May 4th to 7th 2011, [a bunch](http://sourceforge.net/apps/mediawiki/vivo/index.php?title=2011_VIVO_Hackathon#Attendees) of biomedical/semweb folks met up for a [hackathon](http://www.vivoweb.org/blog/2011/05/2011-vivo-hackathon-report) at University of Florida, graciously hosted by the [VIVO project](http://vivoweb.org/). In addition to meeting a bunch of great people, I had the privilege and pleasure of working with [Chintan Tank](http://www.cs.indiana.edu/cgi-pub/cdtank/websiteBuild) and [Nick Benik](https://profiles.google.com/nbenik/about) to extend VIVO's current coauthorship visualizations in some pretty cool ways.
+From May 4th to 7th 2011, [a bunch](http://sourceforge.net/apps/mediawiki/vivo/index.php?title=2011_VIVO_Hackathon#Attendees) of biomedical/semweb folks met up for a [hackathon](http://www.vivoweb.org/blog/2011/05/2011-vivo-hackathon-report) at University of Florida, graciously hosted by the [VIVO project](http://vivoweb.org/). In addition to meeting a bunch of great people, I had the privilege and pleasure of working with [Chintan Tank](http://www.cs.indiana.edu/cgi-pub/cdtank/websiteBuild) and [Nick Benik](https://profiles.google.com/nbenik/about) to extend VIVO's current coauthorship visualizations in some pretty cool ways. Our very raw notes from during the hackathon are on [titanpad](http://titanpad.com/HsdYySMQHL).
 
 ### Overview
 
