@@ -101,6 +101,30 @@ java edu.rpi.tw.data.csv.impl.CSVHeaders source/gene2ensembl --header-line 1 --d
 
 When in a [[conversion cockpit]], both __manual/x.e1.params.ttl__ and manual/x.__global__.e1.params.ttl can appear (where `x` is some file name). The most common is __manual/x.e1.params.ttl__ and is created by `cr-create-convert-sh.sh` when [pulling the conversion trigger](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-pull-conversion-trigger) for the first time. If, however, [global parameters](Reusing enhancement parameters for multiple versions or datasets) are present, manual/x.__global__.e1.params.ttl is [generated from the global parameters](Generating enhancement parameters) (e.g., __../x.e1.params.ttl__ or __../e1.params.ttl__) each time the [[conversion trigger]] is pulled. As the comments in manual/x.__global__.e1.params.ttl suggest, they should **NOT** be edited by hand. The page about the [retrieval phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve) of the conversion process provides a good introduction to the directory structure conventions used and can help understand where [global parameters](Reusing enhancement parameters for multiple versions or datasets) need to be situated. When placed, the global parameters are recognized during [[automated creation of a new Versioned Dataset]].
 
+### __Q__: *Maximum column length of 100,000 exceeded*?
+
+The following exception can be handled using [[conversion:LargeValue]] (though, make sure that your input file actually **does have values greater than 100,000 characters!):
+
+```
+Processed 52913 rows in 0 min. Flushing 735726 + 158733 triples as ttl.
+exception on row : 80595
+java.io.IOException: Maximum column length of 100,000 exceeded in
+column 3 in record 80,595. Set the SafetySwitch property to false if
+you're expecting column lengths greater than 100,000 characters to
+avoid this error.
+	at com.csvreader.CsvReader.readRecord(Unknown Source)
+	at edu.rpi.tw.data.csv.CSVParser.visitRecords(CSVParser.java:274)
+	at edu.rpi.tw.data.csv.CSVtoRDF.toRDF(CSVtoRDF.java:1189)
+	at edu.rpi.tw.data.csv.CSVtoRDF.main(CSVtoRDF.java:429)
+java.io.IOException: This instance of the CsvReader class has already
+been closed.
+	at com.csvreader.CsvReader.checkClosed(Unknown Source)
+	at com.csvreader.CsvReader.readRecord(Unknown Source)
+	at edu.rpi.tw.data.csv.CSVParser.visitRecords(CSVParser.java:301)
+	at edu.rpi.tw.data.csv.CSVtoRDF.toRDF(CSVtoRDF.java:1189)
+	at edu.rpi.tw.data.csv.CSVtoRDF.main(CSVtoRDF.java:429)
+```
+
 ### Historical note
 
 FAQs elsewhere that should be consolidated to this page:
