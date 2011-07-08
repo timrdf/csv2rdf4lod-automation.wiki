@@ -35,7 +35,7 @@ doi:http://doi.acm.org/10.1145/1839707.1839755
 
 A Semantically-enabled Community Health Portal for Cancer Prevention and Control
 
-### Springer Book Chapters
+### Springer Book Chapter
 
 TWC LOGD: A Portal for Linked Open Government Data Ecosystems
 
