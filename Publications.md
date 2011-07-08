@@ -38,7 +38,7 @@ doi:http://doi.acm.org/10.1145/1839707.1839755
 
 ### Web Science 2011
 
-A Semantically-enabled Community Health Portal for Cancer Prevention and Control
+[A Semantically-enabled Community Health Portal for Cancer Prevention and Control](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/publications/mcguinness2011popscigrid.pdf?raw=true)
 
 
 ### American Medical Informatics Association
