@@ -20,7 +20,7 @@ Although order does not matter for the predicates on a __conversion:Enhancement_
 Enhancements that affect the subject of the triple produced:
 
 * `a conversion:`{[Omitted](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Omitted), [Only_if_column](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Only_if_column), [DataStartRow](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:DataStartRow)} - aborts the assertion of a triple 1) always or 2) if the cell in the current column is empty, respectively.
-* `a conversion:`{[ExampleResource](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:ExampleResource),[SubjectAnnotation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:SubjectAnnotation)} - flags a row as containing an exemplary resource that should become a void:exampleResource, TODO describe subject annotation.
+* `a conversion:`{[ExampleResource](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:ExampleResource), [SubjectAnnotation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:SubjectAnnotation)} - flags a row as containing an exemplary resource that should become a void:exampleResource, TODO describe subject annotation.
 * [[conversion:bundled_by]] - changes the "location" from which to draw the subject of the triples instantiated by the current column.
 * [[conversion:domain_template]] - changes the URI used to name the subject (see [[DEPRECATING: conversion:domain_template]]).
 * [[conversion:domain_name]] - names the rdfs:label of the rdf:type of the subject; the class URI is constructed from this label.
