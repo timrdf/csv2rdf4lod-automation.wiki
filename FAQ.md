@@ -103,7 +103,7 @@ When in a [[conversion cockpit]], both __manual/x.e1.params.ttl__ and manual/x._
 
 ### __Q__: *Maximum column length of 100,000 exceeded*?
 
-The following exception can be handled using [[conversion:LargeValue]] (though, make sure that your input file actually **does have values greater than 100,000 characters!):
+The following exception can be handled using [[conversion:LargeValue]] (though, make sure that your input file actually **does** have values greater than 100,000 characters!):
 
 ```
 Processed 52913 rows in 0 min. Flushing 735726 + 158733 triples as ttl.
