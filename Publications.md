@@ -39,7 +39,7 @@ A Semantically-enabled Community Health Portal for Cancer Prevention and Control
 
 TWC LOGD: A Portal for Linked Open Government Data Ecosystems
 
-The Web is My Back-End: Creating Mashups with Linked Open Government Data
+
 
 ### American Medical Informatics Association
 
@@ -59,8 +59,13 @@ Timothy Lebo and Gregory Todd Williams. 2010. Converting governmental datasets i
 
 ### Cited by
 
-Xian Li, Jie Bao, Jim Hendler. 2011. Fundamental Analysis Powered by Semantic Web, In proceedings of CIFEr - 2011 IEEE Symposium on Computational Intelligence for Financial Engineering & Economics, Paris, France. April, 2011 (*Best Paper*)
+* Ping's water quality paper at [EIS 2011](https://eim.ecoinformatics.org/eim2011)
+
+* The Web is My Back-End: Creating Mashups with Linked Open Government Data
 
 * Alvaro's Crime article
 
-* Ping's water quality paper at [EIS 2011](https://eim.ecoinformatics.org/eim2011)
+Xian Li, Jie Bao, Jim Hendler. 2011. Fundamental Analysis Powered by Semantic Web, In proceedings of CIFEr - 2011 IEEE Symposium on Computational Intelligence for Financial Engineering & Economics, Paris, France. April, 2011 (*Best Paper*)
+
+
+
