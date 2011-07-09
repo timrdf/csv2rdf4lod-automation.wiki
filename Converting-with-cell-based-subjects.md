@@ -21,6 +21,12 @@ In the [binary example](https://spreadsheets.google.com/spreadsheet/ccc?hl=en_US
 
 In the [n-ary example](https://spreadsheets.google.com/spreadsheet/ccc?hl=en_US&key=tFyPXVFnW5s6ElYgeah4Mlw&hl=en_US#gid=0), we are listing the students and the courses they are enrolled in. Each column represents a course and each cell represents a 3-ary relationship between the student, the class, and whether or not they are attending.
 
+### To summarize
+
+For binary (row-based) tables:
+* the subject of each triple is the "row" and you generate some URI for it
+* the predicate comes from the column header
+* and the object refered to by the predicate (i.e. colum header) is the item in the cell (row,column)
 
 ### Writing the enhancement parameters
 
