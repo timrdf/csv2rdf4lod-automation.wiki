@@ -13,6 +13,8 @@ The default interpretation just described creates **binary relations** from the 
     Row-based  interpretation: table is expressing binary relations
     Cell-based interpretation: table is expressing n-ary relations (n bigger than two)
 
+For an authoritative discussion of modeling n-ary relationships in RDF, see http://www.w3.org/TR/swbp-n-aryRelations/.
+
 ### A simple example illustrating the difference between binary (row-based) and n-ary (cell-based) interpretations
 
 To illustrate the difference between tables that express binary relationships and tables that express n-ary relationships, we can consider a high school enrollment dataset.
