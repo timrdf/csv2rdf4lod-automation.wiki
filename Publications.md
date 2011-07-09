@@ -65,7 +65,7 @@ Timothy Lebo and Gregory Todd Williams. 2010. Converting governmental datasets i
 
 A. Graves. [Integrating and publishing public safety data using semantic technologies](http://portal.acm.org/citation.cfm?id=1809874.1809910). In Proceedings of the 11th Annual International Digital Government Research Conference on Public Administration Online: Challenges and Opportunities, pages 193–199. Digital Government Society of North America, 2010.
 
-Xian Li, Jie Bao, Jim Hendler. 2011. Fundamental Analysis Powered by Semantic Web, In proceedings of CIFEr - 2011 IEEE Symposium on Computational Intelligence for Financial Engineering & Economics, Paris, France. April, 2011 (*Best Paper*)
+Xian Li, Jie Bao, Jim Hendler. 2011. [Fundamental Analysis Powered by Semantic Web](http://tw.rpi.edu/web/doc/FundamentalAnalysisPoweredbySemanticWeb), In proceedings of CIFEr - 2011 IEEE Symposium on Computational Intelligence for Financial Engineering & Economics, Paris, France. April, 2011 (*Best Paper*)
 
 
 
