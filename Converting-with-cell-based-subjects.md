@@ -33,7 +33,7 @@ For binary (row-based) tables:
 
 ### Writing the enhancement parameters
 
-* Type the [[conversion:Enhancement]] to `scovo:Item` (or `qb:Observation`)
+* Type the [[conversion:Enhancement]] to `qb:Observation` (or `scovo:Item`)
 * The [[conversion:label]] will now be used to name the predicate of the triple from the cell to the `up value` (instead of using it to name the predicate of the triple from the row to the cell value).
 * If the [[conversion:object]] predicate is omitted, the object will be a Resource named using the original column header. (hhs chsi e.g.)
     * Note that this misses using header as a literal automatically, but one shouldn't be going out of their way to keep something a literal, especially something important enough to be listed in the header.
