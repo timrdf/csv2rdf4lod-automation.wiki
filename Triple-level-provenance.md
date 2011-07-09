@@ -11,3 +11,7 @@ so you get M Nodesets justifying predicateless reifications
 and N Nodesets justifying subjectless reifications.
 
 Jim McCusker wrote a custom DESCRIBE handler that stitches them together when you query DESCRIBE <mysubject> <myprediate>
+
+### Related work
+
+* <http://www.bigdata.com/bigdata/blog/>
