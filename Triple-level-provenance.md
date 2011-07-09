@@ -1,5 +1,7 @@
 [[Provenance]]
 
+[Spring 2010 Advanced Semantic Technologies Project - triple-level provenance - Tech Report](https://docs.google.com/Doc?docid=0AbTeDpS4-nUDZGNkYzQydm5fMGdid2Y3NGNx&hl=en)
+
 so if you enable triple level provenance, it spews out NodeSets that justify reifications that omit a subject or predicate.
 
 it omits reifying the subject for each column, and omits reifying the predicate for each row.
