@@ -24,7 +24,7 @@ Thanks to Hugh Glaser and Ian Millard for helping set up <http://sameas.org/stor
 
 Chintan modified some of VIVO's web site code to encode the visualization's coauthorship calculations as Data Cube and added a link next to the visualization in the web page.
 
-TODO: Chintan describe where these are available and provide some examples.
+TODO: Chintan describe where these are available and provide some examples. He emailed [a zip](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/vivo-iu-edu/citation-network/version/vivohack11/source/datacubes-vivohack11.zip?raw=true) just after the hackathon, which we sent to cygri.
 
 ### Step 1B: Making a big owl:sameAs graph
 
