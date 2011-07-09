@@ -15,9 +15,11 @@ The default interpretation just described creates **binary relations** from the 
 
 ### A simple example illustrating the difference between binary (row-based) and n-ary (cell-based) interpretations
 
-[binary example](https://spreadsheets.google.com/spreadsheet/ccc?hl=en_US&key=t9EGG2E53dNNnW9qhi3rSKw&hl=en_US#gid=0)
+To illustrate the difference between tables that express binary relationships and tables that express n-ary relationships, we can consider a high school enrollment dataset.
 
-[n-ary example](https://spreadsheets.google.com/spreadsheet/ccc?hl=en_US&key=tFyPXVFnW5s6ElYgeah4Mlw&hl=en_US#gid=0)
+In the [binary example](https://spreadsheets.google.com/spreadsheet/ccc?hl=en_US&key=t9EGG2E53dNNnW9qhi3rSKw&hl=en_US#gid=0), we are listing the students and some of their properties (their grade level, their homeroom, and the classes they are enrolled in). Each column represents a different property and each cell represents a relationship from the student to the value in the cell.
+
+In the [n-ary example](https://spreadsheets.google.com/spreadsheet/ccc?hl=en_US&key=tFyPXVFnW5s6ElYgeah4Mlw&hl=en_US#gid=0), we are listing the students and the courses they are enrolled in. Each column represents a course and each cell represents a 3-ary relationship between the student, the class, and whether or not they are attending.
 
 
 ### Writing the enhancement parameters
