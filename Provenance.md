@@ -159,7 +159,7 @@ Questions to answer:
 * How does a publisher express it?
 * How would a third patty annotate isolated data to claim its Source?
 
-[Spring 2010 Advanced Semantic Technologies Project - triple-level provenance - Tech Report](https://docs.google.com/Doc?docid=0AbTeDpS4-nUDZGNkYzQydm5fMGdid2Y3NGNx&hl=en)
+[[Triple level provenance]]
 
 <http://www.geonames.org/data-sources.html> lists a couple of dozen sources.
 
