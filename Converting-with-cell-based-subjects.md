@@ -24,6 +24,7 @@ In the [n-ary example](https://spreadsheets.google.com/spreadsheet/ccc?hl=en_US&
 ### To summarize
 
 For binary (row-based) tables:
+
 * the subject of each triple is the "row" and you generate some URI for it
 * the predicate comes from the column header
 * and the object refered to by the predicate (i.e. colum header) is the item in the cell (row,column)
