@@ -1,5 +1,4 @@
 
-
 ### 2011 July 9 - added another java library dependency
 
 If you have installed csv2rdf4lod-automation before 2011 July 9, you will need to modify your source-me.sh:
@@ -22,4 +21,4 @@ If you have NOT installed before 2011 July 9, then install.sh will do this for y
 
 ### See also
 
-* [[Installing csv2rdf4lod automation complete]]
+* [[Installing csv2rdf4lod automation - complete]]
