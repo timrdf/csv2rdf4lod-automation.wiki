@@ -12,6 +12,10 @@
     * [[Conversion process phase: tweak enhancement parameters]]
     * Conversion process phase: pull conversion trigger
 
+### Background
+
+When converting, the tabular data in `source/` (or `manual/`) is converted into RDF and stored in `automatic/`. The file names in `automatic/` correspond to the file names of the tabular data. This is done so you can trace what file came from where. When we publish, however, the *original* file names are less important -- what is important then is the aggregate known by its source identifier, dataset identifier and version identifier. So, the files in `automatic/` get aggregated into files in `publish/` and are named according to the dataset identifiers.
+
 ### How do I publish my converted data?
 
 If `CSV2RDF4LOD_PUBLISH` is "`true`", the [[conversion trigger]] will aggregate the output from `automatic/*` into `publish/*` and publish the aggregates in a variety of forms (dump files, endpoint, etc) according to the current values of the [CSV2RDF4LOD_ environment variables](Controlling automation using CSV2RDF4LOD_ environment variables).
