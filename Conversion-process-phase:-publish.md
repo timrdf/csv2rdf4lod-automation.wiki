@@ -14,7 +14,9 @@
 
 ### Background
 
-When converting the tabular data in `source/` (or `manual/`), the output RDF is stored in `automatic/`. The file names in `automatic/` correspond to the file names of the tabular data. This is done so you can trace what file came from where. When we publish, however, the *original* file names are less important -- what is important then is the aggregate known by its source identifier, dataset identifier, and version identifier. So, the files in `automatic/` get aggregated into files in `publish/` and are named according to the dataset identifiers. These aggregate files are then ready for publishing and distribution.
+When converting the tabular data in `source/` (or `manual/`), the output RDF is stored in `automatic/`. The file names in `automatic/` correspond to the file names of the tabular data. This is done so you can trace what file came from where. When we publish, however, the *original* file names are less important -- what is important then is the aggregate known by its source identifier, dataset identifier, and version identifier. So, the files in `automatic/` get aggregated into files in `publish/` and are named according to the dataset identifiers. These aggregate files are then ready for publishing and distribution. 
+
+(Note that *original* file groupings are reflected in the VoID datasets during conversion, so we aren't losing this structure when we aggregate.) 
 
 ### How do I publish my converted data?
 
