@@ -1,3 +1,5 @@
+
+
 ### 2011 July 9 - added another java library dependency
 
 If you have installed csv2rdf4lod-automation before 2011 July 9, you will need to modify your source-me.sh:
@@ -16,3 +18,8 @@ export CLASSPATH
 ```
 
 If you have NOT installed before 2011 July 9, then install.sh will do this for you.
+
+
+### See also
+
+* [[Installing csv2rdf4lod automation complete]]
