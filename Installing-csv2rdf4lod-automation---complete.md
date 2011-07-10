@@ -11,7 +11,7 @@ The following dependencies are included in the distribution:
 * [saxonb9-1-0-8j](http://saxon.sourceforge.net/) (The last version before [Michael Kay removed Java extension support](http://old.nabble.com/Saxon-HE-9.2.0.2%3A-calling-Java-extension-function-fails-ts24853115.html))
 * [Sesame 2.3.1](http://www.openrdf.org/index.jsp) (and slf4j 1.5.6)
 * [javacsv2.0](http://sourceforge.net/projects/javacsv/)
-* [commons-validator-1.3.1.tar.gz](http://commons.apache.org/validator/download_validator.cgi)
+* [commons-validator-1.3.1](http://commons.apache.org/validator/download_validator.cgi)
 
 lod-materialize has perl and C implementations; you want the C version:
 
