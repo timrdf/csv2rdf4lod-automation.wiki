@@ -1,6 +1,6 @@
 ### 2011 July 9 - added another java library dependency
 
-If you have installed csv2rdf4lod-automation before 2011 July 9, you will need to modify your source-me.sh:
+If you have installed [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) before 2011 July 9, you will need to modify your source-me.sh:
 
 ```
 CLASSPATH=$CLASSPATH:$CSV2RDF4LOD_HOME/bin/lib/javacsv2.0/javacsv.jar
