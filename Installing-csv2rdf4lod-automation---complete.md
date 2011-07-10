@@ -1,6 +1,8 @@
 ### What's first?
 
-This page extends the minimal installation introduced in [[Installing csv2rdf4lod automation]]. See that first. For announcements that affect existing installations, see [[announcements regarding distribution]].
+This page extends the minimal installation introduced in [[Installing csv2rdf4lod automation]]. See that first. 
+
+For announcements that affect existing installations, see [[announcements regarding distribution]].
 
 ### Included Dependencies
 
