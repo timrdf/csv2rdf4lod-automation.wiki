@@ -2,7 +2,7 @@ Publications and [[Presentations]] for [csv2rdf4lod](https://github.com/timrdf/c
 
 Please cite this work using:
 
-(NOTE: the [in press book chapter](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/publications/lebo2011producing.pdf) will replace the canonical citation).
+(NOTE: the [in press book chapter](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/publications/lebo2011producing.pdf) from [Linking Government Data](http://3roundstones.com/2010/12/01/call-for-chapters-extended-linking-government-data/)will replace the canonical citation).
 
 ```
 Timothy Lebo and Gregory Todd Williams. Converting governmental datasets into linked data. 
