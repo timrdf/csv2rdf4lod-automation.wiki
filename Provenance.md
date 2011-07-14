@@ -229,3 +229,4 @@ formerly called the Household Survey on Drug Abuse (NHSDA)
 
 * <http://sourceforge.net/apps/mediawiki/trdf/index.php?title=Provenance_Vocabulary>
 * <http://inference-web.org/wiki/Review_of_prov-xg%27s_Provenance_Vocabulary_Mappings>
+* <http://lab.linkeddata.deri.ie/2011/grefine-ckan/>
