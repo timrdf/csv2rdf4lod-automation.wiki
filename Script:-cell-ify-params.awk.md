@@ -1,3 +1,5 @@
+(see [[Converting with cell based subjects]])
+
 From your [[conversion cockpit]] (e.g. csv2rdf4lod/data/source/data-gov/401/version/1st-anniversary):
 
 [$CSV2RDF4LOD_HOME/bin/util/cell-ify-eparams.awk](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cell-ify-eparams.awk)
