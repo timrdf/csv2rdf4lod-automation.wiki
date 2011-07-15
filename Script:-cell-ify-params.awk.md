@@ -1,4 +1,4 @@
-(see [[Converting with cell based subjects]])
+(see [[Converting with cell based subjects]] for why you would want to use this.)
 
 From your [[conversion cockpit]] (e.g. csv2rdf4lod/data/source/data-gov/401/version/1st-anniversary):
 
