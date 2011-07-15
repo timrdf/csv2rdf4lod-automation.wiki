@@ -2,7 +2,7 @@ This page describes how to configure and use [csv2rdf4lod-automation](https://gi
 
 I assume that the Virtuoso triple store is already installed. If not, check out the following links (just suggestions, I haven't _successfully_ installed it myself):
 
-* <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso>
+* <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso> ([databaseadmsrv](http://docs.openlinksw.com/virtuoso/databaseadmsrv.html) describes the default .ini)
 * <http://docs.openlinksw.com/virtuoso/fn_ttlp_mt.html>
 * <http://docs.openlinksw.com/virtuoso/isql.html>
 
