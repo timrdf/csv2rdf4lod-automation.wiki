@@ -1,1 +1,1 @@
-This page is about the 2 page abstract of [[frbr:lebo2011producing]] that was presented in AAAI 
+This page is about the 2 page abstract in AAAI Fall symposium on Open Government Knowledge that summarizes the book chapter [[frbr:lebo2011producing]].
