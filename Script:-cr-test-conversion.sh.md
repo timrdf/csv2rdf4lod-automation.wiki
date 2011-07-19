@@ -1,6 +1,16 @@
+### Motivation
+
+Since csv2rdf4lod is continually being developed, it's good to use the latest and greatest version (by using `git pull`). But what if some new behavior of the converter changes how it produces your data? Well, that's a problem. And you need to know about it ASAP. Even better, **I** need to know about it ASAP. Ideally, **I** would know about it and **fix it** before I even release the next version of the converter.
+
+### Dependencies
+
 The testing infrastructure is currently using Jena's TDB. See [TWC's page](http://tw.rpi.edu/web/inside/endpoints/installing-tdb-and-joseki) for help installing Jena TDB.
 
+### Implementation
+
 Script location: $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh)
+
+### Setup
 
 From a [[conversion cockpit]]:
 
