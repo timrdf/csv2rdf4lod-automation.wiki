@@ -10,8 +10,6 @@ The script $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com
 
 The testing infrastructure is currently using Jena's TDB because it lets us set up a triple store in a local directory of our choosing. See [TWC's page](http://tw.rpi.edu/web/inside/endpoints/installing-tdb-and-joseki) for help installing Jena TDB. If you can successfully `tdbloader` and `tdbquery`, then you're good to go. (If you have a burning desire to test using other triple stores, go vote for [#150](https://github.com/timrdf/csv2rdf4lod-automation/issues/150))
 
-
-
 ### Setup
 
 Since SPARQL queries are likely to apply to all versions, we can create a `rq` directory at the same level as the `version/` directory (we use an example with source identifier `data-medicare-gov` and dataset identifier `catalog`):
@@ -28,6 +26,20 @@ rq/test/ask/present
 rq/test/ask/present/a-dataset-exists.rq
 rq/test/ask/absent
 rq/test/ask/absent/impossible.rq
+```
+
+Next, we can hop into a [[conversion cockpit]] and prepare to test:
+
+```
+bash-3.2$ cd version/2011-Jul-18/
+
+bash-3.2$ ls
+source/
+doc/
+manual/
+convert-catalog.sh
+automatic/
+publish/
 ```
 
 ```
