@@ -68,6 +68,33 @@ Load: publish/medicare-gov-catalog-2011-Jul-18.nt
 34,552 triples: loaded in 2.3 seconds [15,254.7 triples/s]
 ```
 
+### Test!
+
+```
+bash-3.2$ cr-test-conversion.sh 
+../../rq/test/ask/absent/impossible.rq Ask => No
+../../rq/test/ask/present/a-dataset-exists.rq Ask => Yes
+--------------------------------------------------------------------------------
+2 of 2 passed
+```
+
+If you'd like to see a bit more, use `-v` or `--verbose`:
+
+```
+bash-3.2$ cr-test-conversion.sh --verbose
+................................................................................
+../../rq/test/ask/absent/impossible.rq (Ask => No)
+
+      twi:TimLebo owl:sameAs twi:notTimLebo .
+
+................................................................................
+../../rq/test/ask/present/a-dataset-exists.rq (Ask => Yes)
+
+      ?dataset a conversion:Dataset, void:Dataset .
+
+--------------------------------------------------------------------------------
+2 of 2 passed
+```
 
 ### Example: Testing GovTrack
 
