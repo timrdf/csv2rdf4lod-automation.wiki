@@ -28,6 +28,18 @@ rq/test/ask/absent
 rq/test/ask/absent/impossible.rq
 ```
 
+The two sample queries take the form:
+
+```
+...
+ASK
+WHERE {
+   GRAPH ?g {
+      ...
+   }
+}
+```
+
 Next, we can hop into a [[conversion cockpit]] and prepare to test:
 
 ```
@@ -52,6 +64,9 @@ Load: publish/medicare-gov-catalog-2011-Jul-18.nt
 34,552 triples: loaded in 2.3 seconds [15,254.7 triples/s]
 ```
 
+
+### Example: Testing GovTrack
+
 From a [[conversion cockpit]]:
 
 ```
@@ -68,16 +83,6 @@ rq/test/ask/present/3-to-5.rq
 rq/test/ask/present/3-to-7.rq
 rq/test/ask/present/5-to-1.rq
 rq/test/ask/present/7-to-5.rq
-```
-
-```
-...
-ASK
-WHERE {
-   GRAPH ?g {
-      ...
-   }
-}
 ```
 
 `export CSV2RDF4LOD_PUBLISH_TDB=true` to load the conversion into a TDB directory to query.
