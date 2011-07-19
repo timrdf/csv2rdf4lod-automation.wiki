@@ -1,4 +1,4 @@
-The testing infrastructure is currently using Jena's TDB.
+The testing infrastructure is currently using Jena's TDB. See [TWC's page](http://tw.rpi.edu/web/inside/endpoints/installing-tdb-and-joseki) for help installing Jena TDB.
 
 Script location: $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh)
 
