@@ -23,7 +23,9 @@ bash-3.2$ ls
 version
 ```
 
-
+```
+export CSV2RDF4LOD_PUBLISH_TDB=true
+```
 
 From a [[conversion cockpit]]:
 
