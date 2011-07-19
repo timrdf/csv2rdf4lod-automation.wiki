@@ -32,7 +32,7 @@ version/
 rq/
 ```
 
-The two sample queries take the form:
+The two sample queries (`a-dataset-exists.rq` and `impossible.rq`) take the form:
 
 ```
 ...
