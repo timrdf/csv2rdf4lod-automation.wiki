@@ -32,7 +32,7 @@ version/
 rq/
 ```
 
-The two sample queries (`a-dataset-exists.rq` and `impossible.rq`) take the form:
+The two sample queries (`a-dataset-exists.rq` and `impossible.rq`) take the following form. If you follow this capitalization and structure, the `--verbose` flag will be a little cleaner when executing the tests.
 
 ```
 ...
