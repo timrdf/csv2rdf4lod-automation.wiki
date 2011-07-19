@@ -8,7 +8,7 @@ The script $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com
 
 ### Dependencies
 
-The testing infrastructure is currently using Jena's TDB because it lets us set up a triple store in a local directory of our choosing. See [TWC's page](http://tw.rpi.edu/web/inside/endpoints/installing-tdb-and-joseki) for help installing Jena TDB. If you can successfully `tdbloader` and `tdbquery`, then you're good to go. (If using other triple stores is a burning desire of yours, go vote for [#150](https://github.com/timrdf/csv2rdf4lod-automation/issues/150))
+The testing infrastructure is currently using Jena's TDB because it lets us set up a triple store in a local directory of our choosing. See [TWC's page](http://tw.rpi.edu/web/inside/endpoints/installing-tdb-and-joseki) for help installing Jena TDB. If you can successfully `tdbloader` and `tdbquery`, then you're good to go. (If you have a burning desire to test using other triple stores, go vote for [#150](https://github.com/timrdf/csv2rdf4lod-automation/issues/150))
 
 
 
