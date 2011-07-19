@@ -21,6 +21,13 @@ bash-3.2$ cd /source/data-medicare-gov/catalog
 
 bash-3.2$ ls
 version
+
+bash-3.2$ cr-test-conversion-setup.sh 
+Creating rq/test for dataset data-medicare-gov catalog
+rq/test/ask/present
+rq/test/ask/present/a-dataset-exists.rq
+rq/test/ask/absent
+rq/test/ask/absent/impossible.rq
 ```
 
 ```
