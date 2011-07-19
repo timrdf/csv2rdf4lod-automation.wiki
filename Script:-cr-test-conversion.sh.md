@@ -1,6 +1,6 @@
 ### Motivation
 
-Since csv2rdf4lod is being continually developed, it is good to use the latest and greatest version (by using `git pull`). But what if some new behavior of the converter changes how it produces your data? Well, that's a problem. And you need to know about it ASAP. Even better, **I** need to know about it **ASAP**. Ideally, **I** would know about it and **fix it** before I even release the next version of the converter.
+Since csv2rdf4lod is being continually developed, it is good to use the latest and greatest version (by using `git pull`). But what if some new behavior of the converter changes how it produces your data? Well, that's a problem. And you need to know about it *ASAP*. Even better, **I** need to know about it *ASAP*. Ideally, **I** would know about it and **fix it** before I even release the next version of the converter.
 
 ### Dependencies
 
