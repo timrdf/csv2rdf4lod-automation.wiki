@@ -1,3 +1,5 @@
+### SPARQL endpoints containing csv2rdf4lod data
+
 * <http://logd.tw.rpi.edu/sparql>
 * <http://sparql.tw.rpi.edu/virtuoso/sparql>
     * A subset of Jim McCusker's ArrayExpress data. e.g. <http://sparql.tw.rpi.edu/ontowiki/view/?r=http%3A%2F%2Fbio2rdf.org%2Fgeneid%3A6203>
@@ -5,6 +7,9 @@
 
 <http://labs.mondeca.com/sparqlEndpointsStatus/index.html> shows a great SPARQL endpoint status panel.
 
+### Version controlled repositories containing csv2rdf4lod enhancement parameters
+
 * health.tw.rpi.ed will be hosting data from <http://code.google.com/p/twc-lobd/>
+* https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/ (WARNING: YMMV)
 
 _The RDF (esp. the provenance) looked surprisingly good._ -SM
