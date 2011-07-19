@@ -67,3 +67,10 @@ Virtuoso server is running.
 `virtuoso` is at `$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/virtuoso](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/virtuoso)
 
 `tail -f /opt/virtuoso/var/lib/virtuoso/db/virtuoso.log`
+
+### Special thanks to Shangguan
+
+As mentioned in the PML files listed at <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/virtuoso>, the scripts were adopted from Shangguan's creation and care. The older scripts are also hanging around at the following locations:
+
+* <http://data-gov-wiki.googlecode.com/svn/trunk/web/logd.tw.rpi.edu/2010/virtuoso/>
+* <https://scm.escience.rpi.edu/svn/public/logd-virtuoso-scripts/>
