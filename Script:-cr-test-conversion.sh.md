@@ -12,16 +12,16 @@ The testing infrastructure is currently using Jena's TDB because it lets us set 
 
 ### Setup
 
-Since SPARQL queries are likely to apply to all versions, we can create a `rq` directory at the same level as the `version/` directory (we use an example with source identifier `data-medicare-gov` and dataset identifier `catalog`):
+Since SPARQL queries are likely to apply to all versions, we can create a `rq` directory at the same level as the `version/` directory (we use an example with source identifier `medicare-gov` and dataset identifier `catalog`):
 
 ```
-bash-3.2$ cd /source/data-medicare-gov/catalog
+bash-3.2$ cd /source/medicare-gov/catalog
 
 bash-3.2$ ls
 version
 
 bash-3.2$ cr-test-conversion-setup.sh 
-Creating rq/test for dataset data-medicare-gov catalog
+Creating rq/test for dataset medicare-gov catalog
 rq/test/ask/present
 rq/test/ask/present/a-dataset-exists.rq
 rq/test/ask/absent
