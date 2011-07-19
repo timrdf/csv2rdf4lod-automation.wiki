@@ -8,7 +8,7 @@ The script $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com
 
 ### Dependencies
 
-The testing infrastructure is currently using Jena's TDB. See [TWC's page](http://tw.rpi.edu/web/inside/endpoints/installing-tdb-and-joseki) for help installing Jena TDB.
+The testing infrastructure is currently using Jena's TDB because it lets us set up a triple store in a local directory that we create. See [TWC's page](http://tw.rpi.edu/web/inside/endpoints/installing-tdb-and-joseki) for help installing Jena TDB.
 
 
 
