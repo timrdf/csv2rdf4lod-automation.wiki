@@ -43,7 +43,13 @@ publish/
 ```
 
 ```
-export CSV2RDF4LOD_PUBLISH_TDB=true
+bash-3.2$ export CSV2RDF4LOD_PUBLISH_TDB=true
+
+bash-3.2$ publish/bin/publish.sh
+...
+ WARN [main] (FactoryGraphTDB.java:241) - No BGP optimizer
+Load: publish/medicare-gov-catalog-2011-Jul-18.nt
+34,552 triples: loaded in 2.3 seconds [15,254.7 triples/s]
 ```
 
 From a [[conversion cockpit]]:
