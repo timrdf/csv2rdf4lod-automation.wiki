@@ -70,7 +70,7 @@ Virtuoso server is running.
 
 ### Special thanks to Shangguan
 
-As mentioned in the PML files listed at <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/virtuoso>, the scripts were adopted from Shangguan's creation and care. The older scripts are also hanging around at the following locations:
+As mentioned in the PML files listed at <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/virtuoso>, the scripts were adopted from [Shangguan](http://tw.rpi.edu/instances/ZhenningShangguan)'s creation and care. The older scripts are also hanging around at the following locations:
 
 * <http://data-gov-wiki.googlecode.com/svn/trunk/web/logd.tw.rpi.edu/2010/virtuoso/>
 * <https://scm.escience.rpi.edu/svn/public/logd-virtuoso-scripts/>
