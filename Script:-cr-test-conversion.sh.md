@@ -18,7 +18,7 @@ Since SPARQL queries are likely to apply to all versions, we can create a `rq` d
 bash-3.2$ cd /source/medicare-gov/catalog
 
 bash-3.2$ ls
-version
+version/
 
 bash-3.2$ cr-test-conversion-setup.sh 
 Creating rq/test for dataset medicare-gov catalog
@@ -26,6 +26,10 @@ rq/test/ask/present
 rq/test/ask/present/a-dataset-exists.rq
 rq/test/ask/absent
 rq/test/ask/absent/impossible.rq
+
+bash-3.2$ ls
+version/
+rq/
 ```
 
 The two sample queries take the form:
