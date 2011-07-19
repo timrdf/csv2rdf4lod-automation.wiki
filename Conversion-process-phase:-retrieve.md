@@ -84,7 +84,7 @@ Unfortunately (or fortunately?), computers need humans to do stuff for them. Ine
 
 ### [[conversion cockpit]]: what goes in `automatic/`?
 
-(We not need explicitly create `automatic/` since the conversion automation will do along the way)
+(We not need explicitly create `automatic/` since the conversion automation will do it along the way)
 
 The [automation](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert.sh) takes care of creating everything in `automatic/`. It starts with creating a Turtle file for every CSV you have hanging around in `manual/` (if you needed to [tweak](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-csv-ify)) or `source/` (if you _didn't_ need to *tweak*). Note that the automation doesn't "go looking for" CSVs, it only converts what you specified when creating the [conversion trigger](Conversion process phase: create conversion trigger).
 
