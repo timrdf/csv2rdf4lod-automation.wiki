@@ -2,7 +2,7 @@ This page describes how to configure and use [csv2rdf4lod-automation](https://gi
 
 I assume that the Virtuoso triple store is already installed. If not, check out the following links (just suggestions, I haven't _successfully_ installed it myself):
 
-* <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso> ([databaseadmsrv](http://docs.openlinksw.com/virtuoso/databaseadmsrv.html) describes the default .ini)
+* <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso>
 * <http://docs.openlinksw.com/virtuoso/fn_ttlp_mt.html>
 * <http://docs.openlinksw.com/virtuoso/isql.html>
 
@@ -14,7 +14,7 @@ When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the l
 
 * `/opt/virtuoso/` - the directory created when installing Virtuoso.
 * `/opt/virtuoso/bin/isql` - the command line client to the Virtuoso database.
-* `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the Configuration file for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
+* `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the ([Configuration file](http://docs.openlinksw.com/virtuoso/databaseadmsrv.html) for the OpenLink Virtuoso VDBMS Server). The two settings of interest are:
     * `ServerPort = 1111`
     * `DirsAllowed = `
 * `http://sparql.tw.rpi.edu/virtuoso/sparql` - the web-accessible SPARQL endpoint for the Virtuoso triplestore. When you (or csv2rdf4lod-automation) load something with `/opt/virtuoso/bin/isql`, the data is queryable from this URL.
