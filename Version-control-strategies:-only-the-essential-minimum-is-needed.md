@@ -7,6 +7,7 @@ e.g. <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/> is 
 
 ```
 mkdir -p source/data-medicare-gov/catalog; 
-svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-medicare-gov/catalog source/data-medicare-gov/catalog
+svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-medicare-gov/catalog \\
+                                                                           source/data-medicare-gov/catalog
 
 ```
