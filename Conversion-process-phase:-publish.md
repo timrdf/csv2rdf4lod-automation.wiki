@@ -96,7 +96,6 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
 
 The `publish/` directory in the [[conversion cockpit]] contains files *ready to be released* into the wild. Some options for what to do with it:
 
-* It's RDF, so do what you want with it
 * [[Publishing conversion results with a Virtuoso triplestore]]
 
 ### Avoiding this dataset from being listed
