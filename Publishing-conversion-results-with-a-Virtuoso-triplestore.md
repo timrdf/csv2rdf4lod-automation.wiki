@@ -47,6 +47,8 @@ export CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD="dba"
 export CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT="http://sparql.tw.rpi.edu/virtuoso/sparql"
 ```
 
+* `CSV2RDF4LOD_CONVERT_DATA_ROOT` should point to the [[csv2rdf4lod-automation root]] (the directory that holds your data and conforms to the [[Directory Conventions]]. Setting this is not required but is used to avoid an unnecessary file copy (since Virtuoso daemon is given permissions to this directory in the `.ini`).
+
 Give Virtuoso permission to read your converted data by editing `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini`:
 
 ```
