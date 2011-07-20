@@ -18,3 +18,7 @@ Building a 300k owl:sameAs network across several data sources: [[Example:-vivoh
 
 ### Mashathon held in Washington DC in August 2010
 Where three of us grad student types helped two dozen federal government types grouped into a few teams to develop a mashup in less than two working days. 
+
+### Wish list
+
+* A good organization of EPA data at <http://semanticommunity.info/AOL_Government/EPA_Announces_Apps_for_the_Environment_Challenge>
