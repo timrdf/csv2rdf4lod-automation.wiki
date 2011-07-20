@@ -7,7 +7,7 @@
 
 <http://labs.mondeca.com/sparqlEndpointsStatus/index.html> shows a great SPARQL endpoint status panel.
 
-### Version controlled repositories containing csv2rdf4lod enhancement parameters
+### Version controlled repositories containing [[csv2rdf4lod-automation data roots]]
 
 * health.tw.rpi.ed will be hosting data from <http://code.google.com/p/twc-lobd/>
 * https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/ (WARNING: YMMV)
