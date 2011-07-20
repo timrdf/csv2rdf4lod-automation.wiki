@@ -14,7 +14,7 @@ When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the l
 
 * `/opt/virtuoso/` - the directory created when installing Virtuoso.
 * `/opt/virtuoso/bin/isql` - the command line client to the Virtuoso database.
-* `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the [Configuration file](http://docs.openlinksw.com/virtuoso/databaseadmsrv.html) for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
+* `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the [configuration file](http://docs.openlinksw.com/virtuoso/databaseadmsrv.html) for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
     * `ServerPort = 1111`
     * `DirsAllowed = `
 * `http://sparql.tw.rpi.edu/virtuoso/sparql` - the web-accessible SPARQL endpoint for the Virtuoso triplestore. When you (or csv2rdf4lod-automation) load something with `/opt/virtuoso/bin/isql`, the data is queryable from this URL.
