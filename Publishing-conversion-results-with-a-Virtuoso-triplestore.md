@@ -34,7 +34,7 @@ Before your Virtuoso guru goes out for coffee, make sure you find out the follow
 
 ## Hook it all up.
 
-Check [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) to see the initial values, so we know what we are working from.
+Run [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) to see the initial values, so we know what we are working from.
 
 ```
 CSV2RDF4LOD_PUBLISH_VIRTUOSO                       false
