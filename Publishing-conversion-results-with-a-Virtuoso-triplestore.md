@@ -8,7 +8,7 @@ I assume that the Virtuoso triple store is already installed. If not, check out 
 
 ## Finding out what you need to know
 
-### Paths you need to know about a Virtuoso installation.
+### Paths you need to know about an installed instance of Virtuoso
 
 When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the locations of the following:
 
