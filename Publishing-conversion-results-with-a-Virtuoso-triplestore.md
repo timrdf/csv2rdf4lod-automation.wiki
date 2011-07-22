@@ -30,7 +30,7 @@ Before your Virtuoso guru goes out for coffee, make sure you find out the follow
 ### Paths you need to know about a csv2rdf4lod-automation installation.
 
 * `/opt/csv2rdf4lod-automation/` - the directory created when installing; get it from: `echo $CSV2RDF4LOD_HOME`. We'll need to give Virtuoso access to `/opt/csv2rdf4lod-automation/tmp/` so it can load files from there.
-* `/projects/twc-lobd/data/source/` - the [directory holding the retrieved and converted data](csv2rdf4lod automation data root). This can be anywhere (and there can be many!), but it must be named `source/` and everything within it must follow the "_source - dataset - version_" [directory naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve).
+* `/projects/twc-lobd/data/source/` - the [directory holding the retrieved and converted data](csv2rdf4lod automation data root). This can be anywhere (and there can be many!), but it must be named `source/` and everything within it/they must follow the "_source - dataset - version_" [directory naming conventions](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve).
 
 ## Hook it all up.
 
