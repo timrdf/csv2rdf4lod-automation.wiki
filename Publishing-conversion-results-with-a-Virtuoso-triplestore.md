@@ -43,7 +43,6 @@ CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH             (will default to: /opt/virtuo
 CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT                  (will default to: 1111)
 CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME              (will default to: dba)
 CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD              (will default to: dba)
-CSV2RDF4LOD_PUBLISH_VIRTUOSO_INI_PATH              (will default to: /opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini)
 CSV2RDF4LOD_PUBLISH_VIRTUOSO_SCRIPT_PATH           (DEPRECATED. will default to: /opt/virtuoso/scripts/vload)
 CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT       (will fail to describe provenance in pvload.sh)
 ```
