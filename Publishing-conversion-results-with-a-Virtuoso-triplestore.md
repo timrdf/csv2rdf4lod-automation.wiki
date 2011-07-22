@@ -34,7 +34,21 @@ Before your Virtuoso guru goes out for coffee, make sure you find out the follow
 
 ## Hook it all up.
 
-Set the following environment variables in csv2rdf4lod-automation's `source-me.sh` (like [when installing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation), and make sure `root` sources this when starting a new shell):
+Check [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) to see the initial values, so we know what we are working from.
+
+```
+CSV2RDF4LOD_PUBLISH_VIRTUOSO                             false
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_HOME                        (will default to: /opt/virtuoso)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH                   (will default to: /opt/virtuoso/bin/isql)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT                        (will default to: 1111)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME                    (will default to: dba)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD                    (will default to: dba)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_INI_PATH                    (will default to: /opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_SCRIPT_PATH                 (DEPRECATED. will default to: /opt/virtuoso/scripts/vload)
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT             (will fail to describe provenance in pvload.sh)
+```
+
+Set the following environment variables in csv2rdf4lod-automation's `source-me.sh` (created when [installing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation) and make sure `root` sources this when starting a new shell):
 
 ```
 export CSV2RDF4LOD_CONVERT_DATA_ROOT="/projects/twc-lobd/data/source"
