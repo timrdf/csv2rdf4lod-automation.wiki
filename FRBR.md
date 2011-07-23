@@ -1,5 +1,6 @@
 ### Earlier resources
 
+* <http://www.loc.gov/cds/downloads/FRBR.PDF> - the smallest and most concise introduction to FRBR.
 * <http://www.ifla.org/en/publications/functional-requirements-for-bibliographic-records>
 * <http://people.lis.illinois.edu/~renear/renearcv.html>
 * <http://inference-web.org/wiki/File:FRBRforInferenceWeb2011.ppt> - From Allen!
