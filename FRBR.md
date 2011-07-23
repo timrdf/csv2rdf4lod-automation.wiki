@@ -5,7 +5,7 @@
 * <http://inference-web.org/wiki/File:FRBRforInferenceWeb2011.ppt> - From Allen!
 * <http://tw.rpi.edu/web/inside/ideas/SPAREvaluation>
 * <http://tw.rpi.edu/proj/portal.wiki/images/9/98/Frbr-core.rdf.manual.graffle.pdf>
-
+* [[frbr:lebo2011swpm]]
 
 ### Who to follow
 
