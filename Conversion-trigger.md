@@ -3,7 +3,7 @@ __Conversion trigger__ is a metaphor for the shell script _created_ **once** and
 ### Notes
 
 * The `surrogate` variable is an old name for [base_uri](http://purl.org/twc/vocab/conversion/). It was originally named _surrogate_ because csv2rdf4lod is designed to aggregate data from third party source organizations and republish RDF representations to third party consumers. [base_uri](http://purl.org/twc/vocab/conversion/) is the web host that csv2rdf4lod users will provide their data, which acts as a _surrogate_ for the third party source organizations that have not adopted linked data publishing principles. The values of [base_uri](http://purl.org/twc/vocab/conversion/) are drawn from the shell environment variable `CSV2RDF4LOD_BASE_URI`.
-* The environment variables `subjectDiscriminator`, `commentCharacter`, `cellDelimiter``header``dataStart`, `repeatAboveIfEmptyCol`, `onlyIfCol`, `interpretAsNull`, and `dataEnd` reflect a limited subset of the [RDF-encoded enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement).
+* The environment variables `subjectDiscriminator`, `commentCharacter`, `cellDelimiter``header``dataStart`, `repeatAboveIfEmptyCol`, `onlyIfCol`, `interpretAsNull`, and `dataEnd` reflect a limited subset of the [RDF-encoded enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement). **THESE ARE ONLY FOR BOOTSTRAPPING** They are only used when `manual/*.e1.params.ttl` do not exist, and these variables are used to populate the RDF-encoded enhancement parameters.
 
 
 ### See
