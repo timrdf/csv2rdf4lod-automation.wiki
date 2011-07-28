@@ -1,5 +1,3 @@
-_The RDF (esp. the provenance) looked surprisingly good._ -SM
-
 ### SPARQL endpoints containing csv2rdf4lod data
 
 * <http://logd.tw.rpi.edu/sparql>
@@ -16,3 +14,5 @@ _The RDF (esp. the provenance) looked surprisingly good._ -SM
 * http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fdata%2Fsource
 * https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/ (WARNING: YMMV)
 * health.tw.rpi.ed will be hosting data from <http://code.google.com/p/twc-lobd/>
+
+_The RDF (esp. the provenance) looked surprisingly good._ -SM
