@@ -3,7 +3,7 @@ csv2rdf4lod includes an extensive amount of metadata when it converts tabular da
 ### Other pages showing queries
 
 * [[Namespace prefix handling]]
-* [[Dataset composition resulting from naming by source, dataset, and version]]
+* [[Dataset composition resulting from naming by source, dataset, and version]] **
 * [[Aggregating subsets of converted datasets]]
 * [[Provenance]]
     * [[Querying HTTP redirect provenance to find new dataset versions]]
