@@ -19,3 +19,5 @@
     * Motivated addition of `[#H+1]` templates. This demonstrates their use.
 
 `*` := Example done in cooperation with the data provider.
+
+todo: http://ivan-herman.name/2010/11/19/my-first-mapping-from-direct-mapping/
