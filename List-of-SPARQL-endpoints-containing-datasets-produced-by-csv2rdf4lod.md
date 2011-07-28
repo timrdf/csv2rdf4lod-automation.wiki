@@ -1,3 +1,5 @@
+_The RDF (esp. the provenance) looked surprisingly good._ -SM
+
 ### SPARQL endpoints containing csv2rdf4lod data
 
 * <http://logd.tw.rpi.edu/sparql>
@@ -7,9 +9,10 @@
 
 <http://labs.mondeca.com/sparqlEndpointsStatus/index.html> shows a great SPARQL endpoint status panel.
 
-### Version controlled repositories containing [[csv2rdf4lod-automation data root]]s
+### Version controlled repositories containing csv2rdf4lod-automation data roots
 
-* health.tw.rpi.ed will be hosting data from <http://code.google.com/p/twc-lobd/>
+[[csv2rdf4lod-automation data root]]
+
+* http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fdata%2Fsource
 * https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/ (WARNING: YMMV)
-
-_The RDF (esp. the provenance) looked surprisingly good._ -SM
+* health.tw.rpi.ed will be hosting data from <http://code.google.com/p/twc-lobd/>
