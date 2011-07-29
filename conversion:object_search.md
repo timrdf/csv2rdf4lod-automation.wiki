@@ -96,7 +96,25 @@ from the line in [gene2pubmed](ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.
 205920   3927647  11587856
 ```
 
+### Example: Reusing a comma-delimited cell value
 
+NOTE: This should only be used in degenerate cases when you can't do it with [[conversion:delimits_object]].
+
+```
+      conversion:enhance [ 
+         ov:csvCol         14;
+         ...
+         conversion:object_search [
+            conversion:regex     "([^,]+), ";
+            conversion:predicate dcterms:subject;
+            conversion:object    "[\\1]";
+         ];
+         conversion:object_search [
+            conversion:regex     ", ([^,]+)$"; # If you have a single regex, feel free to email me.
+            conversion:predicate dcterms:subject;
+            conversion:object    "[\\1]";
+         ];
+```
 
 ### See also
 
