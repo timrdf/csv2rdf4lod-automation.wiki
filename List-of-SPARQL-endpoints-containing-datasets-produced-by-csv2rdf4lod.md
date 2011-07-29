@@ -1,3 +1,5 @@
+_The RDF (esp. the provenance) looked surprisingly good._ -SM
+
 ### SPARQL endpoints containing csv2rdf4lod data
 
 The following list of SPARQL endpoints contains RDF data converted by csv2rdf4lod.
@@ -30,6 +32,4 @@ These files can be referenced by [[conversion:links_via]] to assert entities wit
     * <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>
     * <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>
 
-
-_The RDF (esp. the provenance) looked surprisingly good._ -SM
 
