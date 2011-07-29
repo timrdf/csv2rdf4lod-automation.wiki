@@ -2,7 +2,7 @@ Problem: csv2rdf4lod outputs Turtle and rapper cannot parse turtle files >2GB.
 
 ### Recognizing that the file is too big.
 
-* `find */version/*/automatic -size +1900M` to find output files that rapper will fail to parse.
+* `find . -size +1900M` to find output files that rapper will fail to parse.
 * `stat -c "%s"` OR `stat -f "%z"`, depending on the flavor of unix...
 * `du -sch *.ttl | tail -1` will show file size
 
