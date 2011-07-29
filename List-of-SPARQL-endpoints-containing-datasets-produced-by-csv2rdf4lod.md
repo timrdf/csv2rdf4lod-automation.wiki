@@ -8,6 +8,7 @@ The following list of SPARQL endpoints contains RDF data converted by [csv2rdf4l
 * <http://sparql.tw.rpi.edu/virtuoso/sparql>
     * A subset of Jim McCusker's ArrayExpress data. e.g. <http://sparql.tw.rpi.edu/ontowiki/view/?r=http%3A%2F%2Fbio2rdf.org%2Fgeneid%3A6203>
 * <http://data.oceandrilling.org/sparql>
+* <http://aquarius.tw.rpi.edu:8888/sparql>
 
 [[Querying datasets created by csv2rdf4lod]] contains a list of queries that help one explore RDF data via metadata provided by csv2rdf4lod.
 
