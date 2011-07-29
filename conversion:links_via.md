@@ -99,7 +99,7 @@ ds1147:thing_1  e1:state_code_origin <http://logd.tw.rpi.edu/source/data-gov/dat
 
 ### Example: lod-linking countries
 
-Thanks to [Maryam](http://tw.rpi.edu/instances/MaryamFazel-Zarandi) for this example from her enhancements to [World Bank's World Development Indicators dataset](http://logd.tw.rpi.edu/source/data-worldbank-org/dataset/world-development-index/version/2011-May-05):
+Thanks to [Maryam](http://tw.rpi.edu/instances/MaryamFazel-Zarandi) for this example from her enhancements to World Bank's [World Development Indicators dataset](http://logd.tw.rpi.edu/source/data-worldbank-org/dataset/world-development-index/version/2011-May-05):
 
 ```
      conversion:enhance [
