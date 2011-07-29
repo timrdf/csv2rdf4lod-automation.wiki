@@ -47,7 +47,7 @@ I'd go to <https://github.com/timrdf/csv2rdf4lod-automation/commits/>
 
 click <https://github.com/timrdf/csv2rdf4lod-automation/commit/27612cbe9ea45058beba260d899dba781a677a52>
 
-copy the URL part: 27612cbe9ea45058beba260d899dba781a677a52
+copy the URL part: `27612cbe9ea45058beba260d899dba781a677a52`
 
 do:
 
