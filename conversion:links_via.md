@@ -97,6 +97,26 @@ ds1147:thing_1  e1:state_code_origin <http://logd.tw.rpi.edu/source/data-gov/dat
 .
 ```
 
+### Example: lod-linking countries
+
+Thanks to [Maryam](http://tw.rpi.edu/instances/MaryamFazel-Zarandi) for this example from her enhancements to [World Bank's World Development Indicators dataset](http://logd.tw.rpi.edu/source/data-worldbank-org/dataset/world-development-index/version/2011-May-05):
+
+```
+     conversion:enhance [
+        ov:csvCol          3;
+        ov:csvHeader       "Country Code";
+        conversion:label   "country";
+        conversion:property_name "country";
+        conversion:comment "";
+        conversion:range_template "[/sd]typed/country/[.]";
+        conversion:range   rdfs:Resource;
+        conversion:range_name   "Country";
+
+        a conversion:ObjectSameAsEnhancement;
+        conversion:links_via <http://www.cs.utoronto.ca/~mfazel/lod-links/country-dbpedia.ttl>;
+        conversion:subject_of dcterms:identifier;    
+```
+
 ### Queries
 
 What predicates point to something that is owl:sameAs something else ([results](http://logd.tw.rpi.edu/sparql?query-option=text&query=PREFIX+owl%3A++++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%0D%0APREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0APREFIX+ov%3A+++++++++%3Chttp%3A%2F%2Fopen.vocab.org%2Fterms%2F%3E%0D%0APREFIX+e1%3A+++++++++%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fepa-gov-mcmahon-ethan%2Fdataset%2Fenvironmental-reports%2Fvocab%2Fenhancement%2F1%2F%3E%0D%0A%0D%0ASELECT+distinct+%3Fpredicate%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fepa-gov-mcmahon-ethan%2Fdataset%2Fenvironmental-reports%2Fversion%2F2011-Jan-12%3E++{%0D%0A++++%3Fs+%3Fpredicate+%3Flink+.%0D%0A++++++++++++++++++%3Flink+owl%3AsameAs+%3Fo+.%0D%0A++++++++++++++++++++++++optional+{+%3Fo+dcterms%3AisReferencedBy+%3Fdataset+}+%0D%0A+++++++++++++++++++++++++++++++++++++++++++++++filter%28!bound%28%3Fdataset%29%29%0D%0A++}%0D%0A}&service-uri=&output=html&callback=&tqx=&tp=))?
