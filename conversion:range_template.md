@@ -6,10 +6,17 @@ conversion:range_template behaves just like [[conversion:domain_template]], but 
 
 When converting multiple files, [[conversion:subject_discriminator]] becomes part of the URIs created when promoting cell values to rdfs:Resources. This is to avoid naming "collisions" in cases where the different files mention the same string but are not referring to the same thing. **However**, in many cases, you will want to align the URIs for objects created from cells of different files.
 
-If you want to merge according to the new URIs' type (the more common case):
+If you want to merge according to the new URIs' type (the more common case) (change `typed/country` to `typed/<whatever your class is>`):
 
 ```
-todo
+     conversion:enhance [
+        ov:csvCol          3;
+        ov:csvHeader       "Country Code";
+        conversion:label   "country";
+        conversion:comment "";
+        conversion:range_template "[/sd]typed/country/[.]";
+        conversion:range   rdfs:Resource;
+        conversion:range_name   "Country";
 ```
 
 If you want to merge according to the predicates referring the new URIs:
