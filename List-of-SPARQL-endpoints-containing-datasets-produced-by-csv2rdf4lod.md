@@ -2,7 +2,7 @@ _The RDF (esp. the provenance) looked surprisingly good._ -SM
 
 ### SPARQL endpoints containing csv2rdf4lod data
 
-The following list of SPARQL endpoints contains RDF data converted by csv2rdf4lod.
+The following list of SPARQL endpoints contains RDF data converted by [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
 * <http://logd.tw.rpi.edu/sparql>
 * <http://sparql.tw.rpi.edu/virtuoso/sparql>
