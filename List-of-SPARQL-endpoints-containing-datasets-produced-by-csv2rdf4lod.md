@@ -6,7 +6,7 @@ The following list of SPARQL endpoints contains RDF data converted by [csv2rdf4l
 
 * <http://logd.tw.rpi.edu/sparql>
 * <http://sparql.tw.rpi.edu/virtuoso/sparql>
-    * View [subset of Jim McCusker's ArrayExpress data](http://sparql.tw.rpi.edu/ontowiki/view/?r=http%3A%2F%2Fbio2rdf.org%2Fgeneid%3A6203)
+    * View subset of Jim McCusker's [ArrayExpress data](http://sparql.tw.rpi.edu/ontowiki/view/?r=http%3A%2F%2Fbio2rdf.org%2Fgeneid%3A6203)
 * <http://data.oceandrilling.org/sparql>
 * <http://aquarius.tw.rpi.edu:8888/sparql>
 
