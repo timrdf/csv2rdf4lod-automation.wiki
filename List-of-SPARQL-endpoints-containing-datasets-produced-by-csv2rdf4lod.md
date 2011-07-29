@@ -19,4 +19,13 @@ A [[csv2rdf4lod-automation data root]] hosted on a public repository allows anyo
 * https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/ (WARNING: YMMV)
 * health.tw.rpi.ed will be hosting data from <http://code.google.com/p/twc-lobd/>
 
+### lod-link files
+
+These files can be referenced by [[conversion:links_via]] to assert entities within your dataset are owl:sameAs other more popular URIs for the same entities.
+
+* Countries
+    * <http://www.cs.utoronto.ca/~mfazel/lod-links/country-dbpedia.ttl>
+
+
 _The RDF (esp. the provenance) looked surprisingly good._ -SM
+
