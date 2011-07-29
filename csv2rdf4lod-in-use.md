@@ -1,5 +1,3 @@
-Moved to [[csv2rdf4lod in use]].
-
 _The RDF (esp. the provenance) looked surprisingly good._ -SM
 
 ### SPARQL endpoints containing csv2rdf4lod data
