@@ -9,11 +9,13 @@ When converting multiple files, [[conversion:subject_discriminator]] becomes par
 If you want to merge according to the new URIs' type (the more common case):
 
 ```
+todo
 ```
 
 If you want to merge according to the predicates referring the new URIs:
 
 ```
+todo
 ```
 
 ### See also
