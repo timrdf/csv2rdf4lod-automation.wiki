@@ -37,6 +37,32 @@ Not having the following dependencies available will cause varying degrees of fa
 * RDF::Trine - used by lod-materialize when publishing lod materializations; see [[How csv2rdf4lod uses RDF::Trine]].
 * URI::Escape - used by pvload.sh and cache-queries.sh.
 
+### Rolling back with git
+
+If the latest version of csv2rdf4lod-automation breaks something that you need before I can fix it, `git` can be used to "roll" you back to a previous version csv2rdf4lod-automation.
+
+For example, if I wanted to roll back to the last commit of 2011-07-22,
+
+I'd go to <https://github.com/timrdf/csv2rdf4lod-automation/commits/>
+
+click <https://github.com/timrdf/csv2rdf4lod-automation/commit/27612cbe9ea45058beba260d899dba781a677a52>
+
+copy the URL part: 27612cbe9ea45058beba260d899dba781a677a52
+
+do:
+
+```
+git checkout 27612cbe9ea45058beba260d899dba781a677a52
+```
+
+to roll back to 22 July.
+
+Then, when I want to return to the latest, I:
+
+```
+git checkout master
+```
+
 ### Misc - Alternative CSV Parsers
 
 * <http://opencsv.sourceforge.net/>
