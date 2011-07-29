@@ -98,7 +98,7 @@ from the line in [gene2pubmed](ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.
 
 ### Example: Reusing a comma-delimited cell value
 
-NOTE: This should only be used in degenerate cases when you can't do it with [[conversion:delimits_object]].
+NOTE: This should only be used in degenerate cases when you can't do it with [[conversion:delimits_object]] because for some odd reason you want to keep the unparsed value around in your enhancement.
 
 ```
       conversion:enhance [ 
