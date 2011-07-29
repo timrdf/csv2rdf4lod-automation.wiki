@@ -10,4 +10,4 @@ Problem: csv2rdf4lod outputs Turtle and rapper cannot parse turtle files >2GB.
 
 * $CSV2RDF4LOD_HOME/[bin/split_ttl.pl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/split_ttl.pl) will take a list of files and split them into `chunk-FILENAME-NNN.ttl`
 
-* $CSV2RDF4LOD_HOME/[bin/util/bigttl2nt.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/bigttl2nt.sh) will print nt to stdout.
+* $CSV2RDF4LOD_HOME/[bin/util/bigttl2nt.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/bigttl2nt.sh) will print ntriples to stdout.
