@@ -126,7 +126,7 @@ PREFIX owl:        <http://www.w3.org/2002/07/owl#>
 PREFIX dcterms:    <http://purl.org/dc/terms/>
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
 PREFIX ov:         <http://open.vocab.org/terms/>
-PREFIX e1:   <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/>
+PREFIX e1:  <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/vocab/enhancement/1/>
 
 SELECT distinct ?predicate
 WHERE {
