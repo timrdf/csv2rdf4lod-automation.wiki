@@ -2,7 +2,7 @@ _The RDF (esp. the provenance) looked surprisingly good._ -SM
 
 ### SPARQL endpoints containing csv2rdf4lod data
 
-The following list of SPARQL endpoints contains RDF data converted by [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
+The following list of SPARQL endpoints contains RDF data converted by [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki). See [[Querying datasets created by csv2rdf4lod]] for a list of queries that you can use to explore RDF data by the metadata created by csv2rdf4lod.
 
 * <http://logd.tw.rpi.edu/sparql>
 * <http://sparql.tw.rpi.edu/virtuoso/sparql>
@@ -10,7 +10,7 @@ The following list of SPARQL endpoints contains RDF data converted by [csv2rdf4l
 * <http://data.oceandrilling.org/sparql>
 * <http://aquarius.tw.rpi.edu:8888/sparql>
 
-[[Querying datasets created by csv2rdf4lod]] contains a list of queries that help one explore RDF data via metadata provided by csv2rdf4lod.
+
 
 <http://labs.mondeca.com/sparqlEndpointsStatus/index.html> shows a great SPARQL endpoint status panel.
 
