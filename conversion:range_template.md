@@ -1,6 +1,6 @@
 See [[conversion:Enhancement]].
 
-conversion:range_template behaves just like [[conversion:domain_template]], but affects the naming of the **object** created from a cell value, instead of naming the *subject* of the triple.
+conversion:range_template behaves just like [[conversion:domain_template]], but affects the URI naming of the **object** created from a cell value, instead of naming the *subject* of the triple.
 
 ### See also
 
