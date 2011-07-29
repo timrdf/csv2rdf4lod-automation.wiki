@@ -18,3 +18,5 @@ Rerun raw and all enhancement conversions using
    -sourceDir: if specified, replace source/SSS/DDD/version/VVV/automatic/convert-DDD.sh 
                with a newly-generated convert-DDD.sh for CSVs in the {source,manual} directory.
 ```
+
+Note: [#157](https://github.com/timrdf/csv2rdf4lod-automation/issues/157) requests to include the option of running this from within the [[csv2rdf4lod automation data root]] instead of just within one source organization's directory.
