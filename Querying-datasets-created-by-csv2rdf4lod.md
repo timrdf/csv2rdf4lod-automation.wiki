@@ -10,6 +10,7 @@ csv2rdf4lod includes an extensive amount of metadata when it converts tabular da
     * [[Named graphs that know where they came from]]
     * [[Wake of conversion: a temporal profile]]
 * [[Analyzing the explicit connectivity of disparate datasets]]
+* [[conversion:links_via]]
 
 ### What version of the converter was used?
 
