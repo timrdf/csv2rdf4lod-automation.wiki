@@ -25,6 +25,10 @@ These files can be referenced by [[conversion:links_via]] to assert entities wit
 
 * Countries
     * <http://www.cs.utoronto.ca/~mfazel/lod-links/country-dbpedia.ttl>
+* U.S. States/Territories
+    * <http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>
+    * <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>
+    * <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>
 
 
 _The RDF (esp. the provenance) looked surprisingly good._ -SM
