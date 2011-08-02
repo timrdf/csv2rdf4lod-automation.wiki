@@ -1,4 +1,4 @@
-If you are consuming RDF produced by csv2rdf4lod's, we consider it essential that you have the ability to reproduce that exact RDF **on your own**.
+If you are consuming RDF produced by csv2rdf4lod, you should have the option and ability to reproduce that exact RDF **on your own**.
 
 Best discussion for this so far is at <http://code.google.com/p/twc-lobd/>.
 
