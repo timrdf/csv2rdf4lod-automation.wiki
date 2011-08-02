@@ -14,7 +14,7 @@ The following list of SPARQL endpoints contains RDF data converted by [csv2rdf4l
 
 <http://labs.mondeca.com/sparqlEndpointsStatus/index.html> shows a great SPARQL endpoint status panel.
 
-### Version controlled repositories containing csv2rdf4lod-automation data roots
+### Version controlled csv2rdf4lod-automation skeletons
 
 A [[csv2rdf4lod-automation data root]] hosted on a public repository allows anyone to obtain the materials needed to reproduce the RDF data that someone else created with csv2rdf4lod.
 
