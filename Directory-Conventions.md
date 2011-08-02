@@ -15,15 +15,15 @@ Unfortunately, many data providers do not make it straightforward to obtain thei
 If our source identifier, dataset identifier, and version identifier were `SSS`, `DDD`, and `VVV`, respectively, the directory structure becomes:
 
 ```
-/source/SSS/DDD/version/VVV/source/their.csv
-/source/SSS/DDD/version/VVV/source/their.csv.pml.ttl
+what-you-want/source/SSS/DDD/version/VVV/source/their.csv
+what-you-want/source/SSS/DDD/version/VVV/source/their.csv.pml.ttl
 ```
 
 If it took more than a URL request to get `their.csv`, some custom code might be required. In this case, we recommend setting up shop at:
 
 ```
-/source/SSS/DDD/src/
-/source/SSS/DDD/bin/
+what-you-want/source/SSS/DDD/src/
+what-you-want/source/SSS/DDD/bin/
 ```
 
 Then, when using `DDD/version/2source.sh` (see [Automated creation of a new Versioned Dataset]) to automatically obtain the source organization's data, it invokes stuff in `DDD/bin` or `DDD/src` to invoke the super special scrapers that needed to be cobbled together.
