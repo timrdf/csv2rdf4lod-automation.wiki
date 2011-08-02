@@ -12,7 +12,7 @@ See [[Conversion process phase: retrieve]].
 
 Unfortunately, many data providers do not make it straightforward to obtain their data, rendering a direct URL request inadequate.
 
-If our source identifier, dataset identifier, version identifier were `SSS`, `DDD`, and `VVV`, respectively, the directory structure becomes:
+If our source identifier, dataset identifier, and version identifier were `SSS`, `DDD`, and `VVV`, respectively, the directory structure becomes:
 
 ```
 /source/SSS/DDD/version/VVV/source/their.csv
