@@ -1,6 +1,6 @@
 If you are consuming RDF produced by [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), you should have the option and ability to reproduce that exact RDF **on your own**. By using declarative, RDF-encoded [conversion parameters](conversion:Enhancement), we can share a concise description about how to interpret data provided by another source (*without* using custom software). By following the fundamental [[Directory Conventions]] that organize others' data by the source, dataset, and version, we can share our collection using version control systems such as svn, git, or mercurial.
 
-Linked Open Biomedical Data project was the first to apply version control to [csv2rdf4lod data roots](csv2rdf4lod-automation data root), which is discussed at <http://code.google.com/p/twc-lobd/>.
+The **Linked Open Biomedical Data** project was the first to apply version control to [csv2rdf4lod data roots](csv2rdf4lod-automation data root), which is discussed at <http://code.google.com/p/twc-lobd/>.
 
 See [[csv2rdf4lod in use]] for a list of repositories (SVN, git, etc) that contain [data roots](csv2rdf4lod-automation data root).
 
