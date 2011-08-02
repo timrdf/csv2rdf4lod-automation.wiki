@@ -1,5 +1,4 @@
-see [[conversion:Enhancement]].
-
+see [[conversion:predicate]].
 
 ```
 a conversion:SubjectAnnotation;
@@ -20,4 +19,5 @@ conversion:object "o"
 
 ### See also
 
+* [[conversion:Enhancement]].
 * created to resolve [issue 82](https://github.com/timrdf/csv2rdf4lod-automation/issues/82)
