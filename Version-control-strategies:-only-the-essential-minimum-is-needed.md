@@ -1,4 +1,4 @@
-If you are consuming RDF produced by [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), you should have the option and ability to reproduce that exact RDF **on your own**.
+If you are consuming RDF produced by [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), you should have the option and ability to reproduce that exact RDF **on your own**. By using declarative, RDF-encoded [conversion parameters](conversion:Enhancement), we can share a concise description about how to interpret data provided by another source.
 
 Best discussion for this so far is at <http://code.google.com/p/twc-lobd/>.
 
