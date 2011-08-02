@@ -20,8 +20,8 @@ The one special case is to apply a `conversion:predicate`/[[conversion:object]] 
 
     conversion:enhance [
        a conversion:SubjectAnnotation;
-       conversion:predicate "";
-       conversion:object    "";
+       conversion:predicate skos:inScheme;
+       conversion:object    my:Scheme;
     ];
 
 see [[Enhancement pattern: adding units to measurements]] for an example. 
