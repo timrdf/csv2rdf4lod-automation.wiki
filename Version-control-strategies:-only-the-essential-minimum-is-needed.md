@@ -1,3 +1,5 @@
+If you are consuming RDF produced by csv2rdf4lod's, we consider it essential that you have the ability to reproduce that exact RDF **on your own**.
+
 Best discussion for this so far is at <http://code.google.com/p/twc-lobd/>.
 
 See [[csv2rdf4lod in use]] for a list of repositories (SVN, git, etc) that contain [data roots](csv2rdf4lod-automation data root).
