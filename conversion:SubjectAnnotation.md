@@ -1,6 +1,15 @@
 see [[conversion:Enhancement]].
 
-replaces:
+
+```
+a conversion:SubjectAnnotation;
+conversion:predicate "p"; 
+conversion:object "o"
+```
+
+### Historical note
+
+Used to be (but was deprecated and replaced; no longer works):
 
 ```
 ov:csvCol 0; 
@@ -8,13 +17,6 @@ conversion:predicate "p";
 conversion:object "o"
 ```
 
-with 
-
-```
-a conversion:SubjectAnnotation;
-conversion:predicate "p"; 
-conversion:object "o"
-```
 
 ### See also
 
