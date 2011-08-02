@@ -19,7 +19,7 @@ replaced by <https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Su
 The one special case is to apply a `conversion:predicate`/[[conversion:object]] pair to an enhancement for column 0. Since column counting begins at 1, we aren't annotating any cell. Conceptually, the row is at position 0. Since the subject is created from the row by default, annotating column 0 will annotate the subject instead of the object.
 
     conversion:enhance [
-       ov:csvCol 0;
+       a conversion:SubjectAnnotation;
        conversion:predicate "";
        conversion:object    "";
     ];
