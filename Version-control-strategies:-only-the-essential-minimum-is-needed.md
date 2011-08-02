@@ -2,12 +2,12 @@ If you are consuming RDF produced by [csv2rdf4lod-automation](https://github.com
 
 The **Linked Open Biomedical Data** project was the first to apply version control to its [csv2rdf4lod data root](csv2rdf4lod-automation data root) and is discussed at <http://code.google.com/p/twc-lobd/>. See [[csv2rdf4lod in use]] for a list of other repositories (SVN, git, etc) that contain [data roots](csv2rdf4lod-automation data root).
 
-e.g. <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/> is a [[csv2rdf4lod-automation data root]] because its children are organized according to the [[Directory Conventions]].
+### Checking out a single dataset
 
+Although you can check out a single dataset, it should still be situated within the [directory structure](Directory Conventions) that csv2rdf4lod-automation expects. The following pair of commands can be used to fulfill this expectation.
 
 ```
 mkdir -p source/data-medicare-gov/catalog; 
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-medicare-gov/catalog \\
                                                                            source/data-medicare-gov/catalog
-
 ```
