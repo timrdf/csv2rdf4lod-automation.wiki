@@ -7,3 +7,19 @@ Directory creation is discussed in [[Conversion process phase: retrieve]].
 Note that the shell scripts provided in csv2rdf4lod-automation are not required to use [csv2rdf4lod.jar](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dup/csv2rdf4lod.jar). So if you don't like these directory conventions and want to start from scratch to [name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name), [retrieve](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-retrieve), [tweak](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-tweak-enhancement-parameters), [convert](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-pull-conversion-trigger), and [publish](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish) everything that revolves around invoking the jar, feel free!
 
 See [[Conversion process phase: retrieve]].
+
+### Adding custom retrieval code to the directory structure
+
+Unfortunately, many data providers do not make it straightforward to obtain their data, rendering a direct URL request inadequate.
+
+If our source identifier, dataset identifier, version identifier were `SSS`, `DDD`, and `VVV`, respectively, the directory structure becomes:
+
+ /source/SSS/DDD/version/VVV/source/their.csv
+ /source/SSS/DDD/version/VVV/source/their.csv.pml.ttl
+
+If it took more than a URL request to get `their.csv`, some custom code might be required. In this case, we recommend setting up shop at:
+
+ /source/SSS/DDD/src/
+ /source/SSS/DDD/bin/
+
+Then, when using `DDD/version/2source.sh` (see [Automated creation of a new Versioned Dataset]) to automatically obtain the source organization's data, it invokes stuff in `DDD/bin` or `DDD/src` to invoke the super special scrapers that needed to be cobbled together.
