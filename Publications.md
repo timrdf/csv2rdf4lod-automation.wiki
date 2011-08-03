@@ -69,6 +69,22 @@ doi:http://doi.acm.org/10.1145/1839707.1839755
 
 * revised version of the ISWC 2010 challenge submission
 
+```
+@article{ding2011twclogd,
+title = "TWC LOGD: A Portal for Linked Open Government Data Ecosystems",
+journal = "Web Semantics: Science, Services and Agents on the World Wide Web",
+volume = "In Press, Accepted Manuscript",
+year = "2011",
+issn = "1570-8268",
+doi = "DOI: 10.1016/j.websem.2011.06.002",
+url = "http://www.sciencedirect.com/science/article/pii/S1570826811000382",
+author = "Li Ding and Timothy Lebo and John S. Erickson and Dominic
+DiFranzo and Gregory Todd Williams and Xian Li and James Michaelis and
+Alvaro Graves and Jin Guang Zheng and Zhenning Shangguan and Johanna
+Flores and Deborah L. McGuinness and Jim Hendler",
+}
+```
+
 ### ISWC 2010 challenge
 
 Dominic DiFranzo, Li Ding, John S. Erickson, Xian Li, Tim Lebo, James Michaelis, Alvaro Graves, Gregory Todd Williams, Jin Guang Zheng, Johanna Flores, Zhenning Shangguan, Gino Gervasio, Deborah L. McGuinness and Jim Hendler (2010). TWC [LOGD: A Portal for Linking Open Government Data](http://logd.tw.rpi.edu/files/swc2010_submission_16.pdf). In: Semantic Web Challenge, International Semantic Web Conference 2010
