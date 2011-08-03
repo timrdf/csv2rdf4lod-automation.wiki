@@ -1,4 +1,4 @@
-Certain [[directory conventions]] are used to consistently organize data that are collected and converted. The names of the directories correspond to the identifiers of the source, organization, and version.
+Certain [[directory conventions]] are used to consistently organize data that are collected and converted. Data are organized by the source organization, the dataset name, and the version of the dataset. The names of the directories correspond to the identifiers of the source, organization, and version.
 
 The scripts in csv2rdf4lod-automation expect certain when they execute.
 
