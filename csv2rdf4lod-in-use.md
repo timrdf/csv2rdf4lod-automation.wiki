@@ -18,7 +18,7 @@ The following list of SPARQL endpoints contains RDF data converted by [csv2rdf4l
 
 A [[csv2rdf4lod-automation data root]] hosted on a public repository allows anyone to obtain the materials needed to reproduce the RDF data that someone else created with csv2rdf4lod.
 
-* Linked Open Biomedical Data's skeleton is on [Google Code](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fdata%2Fsource)
+* Linked Open Biomedical Data's skeleton is [on Google Code](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fdata%2Fsource)
 * Semantic Water Quality Portal's skeleton is [on Google Code](http://code.google.com/p/swqp/source/browse/#svn%2Ftrunk%2Fdata%2Fsource)
 * Linking Open Government Data's skeleton is [on Google Code](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/) (WARNING: YMMV)
 
