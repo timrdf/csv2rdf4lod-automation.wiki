@@ -2,6 +2,23 @@ Publications and [[Presentations]] for [csv2rdf4lod](https://github.com/timrdf/c
 
 Please cite this work using:
 
+```
+Lebo, T.; Erickson, J. S.; Ding, L.; Graves, A.; Williams, G. T.; DiFranzo, D.; Li, X.; Michaelis, J.; Zheng, J. G.; Flores, J.; Shangguan, Z.; McGuinness, D. L.; and Hendler, J. 2011. Producing and using linked open government data in the twc logd portal (to appear). In Wood, D., ed., Linking Government Data. New York, NY: Springer.
+```
+
+```
+@InCollection{lebo2011producing,
+  author     =  {Timothy Lebo and John S. Erickson and Li Ding and Alvaro Graves and Gregory Todd Williams and Dominic DiFranzo and Xian Li and James Michaelis and Jin Guang Zheng and Johanna Flores and Zhenning Shangguan and Deborah L. McGuinness and Jim Hendler},
+  title      =  {Producing and Using Linked Open Government Data in the TWC LOGD Portal (To appear)},
+  booktitle  =  {Linking Government Data},
+  pages      =  {},
+  address    =  {New York, NY},
+  publisher  =  {Springer},
+  year       =  2011,
+  editor     =  {David Wood}
+}
+```
+
 (NOTE: the [in press book chapter](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/publications/lebo2011producing.pdf) from [Linking Government Data](http://3roundstones.com/2010/12/01/call-for-chapters-extended-linking-government-data/) will replace the canonical citation).
 
 ```
