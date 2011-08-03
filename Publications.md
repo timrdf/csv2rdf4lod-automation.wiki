@@ -1,5 +1,7 @@
 Publications and [[Presentations]] for [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
+### Canonical citation
+
 Please cite this work using:
 
 ```
@@ -21,6 +23,8 @@ In Wood, D., ed., Linking Government Data. New York, NY: Springer.
   editor     =  {David Wood}
 }
 ```
+
+### Publication list
 
 The [in press book chapter](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/publications/lebo2011producing.pdf) from [Linking Government Data](http://3roundstones.com/2010/12/01/call-for-chapters-extended-linking-government-data/) is replacing the triplification paper as the canonical citation.
 
