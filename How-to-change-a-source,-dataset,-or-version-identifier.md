@@ -2,7 +2,7 @@ We highly recommend certain [[directory conventions]] to consistently organize d
 
 Although, following our [naming recommendations](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name) can reduce the need to rename datasets, someone will inevitably want to change an identifier for a dataset already started. 
 
-We'll use an example from LOGD that moved [data-worldbank-org/world-development-index/](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-worldbank-org/world-development-index/) to [worldbank-org/world-development-indicators/](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/) (because `data-` [should not be part of the source identifier](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name) and "index" should have been "indicators").
+We'll use an example from LOGD that moved [data-worldbank-org/world-development-index/](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-worldbank-org/world-development-index/) to [worldbank-org/world-development-indicators/](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/) (because `data-` [should not be part of the source identifier](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name) and "index" should have been "indicators"). This will change both the source identifier and dataset identifier.
 
 ### Step 1: Move/Rename the directory
 
