@@ -6,7 +6,7 @@ We'll use an example from LOGD that moved [data-worldbank-org/world-development-
 
 ### Step 1: Move/Rename the directory
 
-If you are using Be sure to move/rename via version control (if you are using it).
+Be sure to move/rename via version control (if you are using it).
 
 From the [data root](csv2rdf4lod automation data root) `whatever-you-want/source/`,
 
