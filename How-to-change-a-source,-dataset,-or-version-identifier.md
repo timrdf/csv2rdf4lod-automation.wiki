@@ -55,6 +55,6 @@ data-worldbank-org/world-development-index/version/WDI_GDF_Data.csv.e1.params.tt
 data-worldbank-org/world-development-index/version/WDI_GDF_Footnotes.csv.e1.params.ttl:  conversion:dataset_identifier "world-development-index";
 data-worldbank-org/world-development-index/version/WDI_GDF_Series.csv.e1.params.ttl:     conversion:dataset_identifier "world-development-index";
 
-# See where the enhancement parameters specify the version identifier
-
+# The version identifier specified in global parameters is irrelevant 
+# because it is replaced when creating a new version.
 ```
