@@ -23,12 +23,15 @@ When the [[conversion trigger]] is created, it caches the source, dataset, and v
 If you don't update the [[conversion trigger]], the raw conversion will continue to use the old identifiers (since the conversion parameters are recreated every time).
 
 ```
+# See where the conversion trigger cached the source identifier
 $ grep "data-worldbank-org" data-worldbank-org/world-development-index/version/*/convert-world-development-index.sh 
 sourceID="data-worldbank-org"
 
+# See where the conversion trigger cached the dataset identifier
 $ grep "world-development-index" data-worldbank-org/world-development-index/version/*/convert-world-development-index.sh 
 datasetID="world-development-index"
 
+# See where the conversion trigger cached the version identifier
 $ grep "2011-May-05" data-worldbank-org/world-development-index/version/*/convert-world-development-index.sh 
 versionID="2011-May-05"
 ```
