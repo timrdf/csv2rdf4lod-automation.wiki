@@ -31,8 +31,6 @@ other valid values include `fine`, `finer`, and `finest`.
 
 (If you REALLY wanna get your hands dirty, add `your.properties` in `CSV2RDF4LOD_HOME/bin/logging/` and set your DEBUG_LEVEL to `your`.)
 
-### Deleting a graph.
+### Loading and Deleting a graph.
 
-$CSV2RDF4LOD_HOME[/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete)
-
-$CSV2RDF4LOD_HOME/tmp/vdelete-tmp
+$CSV2RDF4LOD_HOME[/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/latest.log`
