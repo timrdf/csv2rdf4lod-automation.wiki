@@ -28,33 +28,6 @@ In Wood, D., ed., Linking Government Data. New York, NY: Springer.
 
 The [in press book chapter](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/publications/lebo2011producing.pdf) from [Linking Government Data](http://3roundstones.com/2010/12/01/call-for-chapters-extended-linking-government-data/) is replacing the triplification paper as the canonical citation.
 
-```
-Timothy Lebo and Gregory Todd Williams. Converting governmental datasets into linked data. 
-In Proceedings of the 6th International Conference on Semantic Systems, I-SEMANTICS ’10, pages 38:1–38:3, 2010. 
-doi:http://doi.acm.org/10.1145/1839707.1839755
-```
-
-```
-@inproceedings{Lebo:2010:CGD:1839707.1839755,
- author = {Lebo, Timothy and Williams, Gregory Todd},
- title = {Converting governmental datasets into linked data},
- booktitle = {Proceedings of the 6th International Conference on Semantic Systems},
- series = {I-SEMANTICS '10},
- year = {2010},
- isbn = {978-1-4503-0014-8},
- location = {Graz, Austria},
- pages = {38:1--38:3},
- articleno = {38},
- numpages = {3},
- url = {http://doi.acm.org/10.1145/1839707.1839755},
- doi = {http://doi.acm.org/10.1145/1839707.1839755},
- acmid = {1839755},
- publisher = {ACM},
- address = {New York, NY, USA},
- keywords = {government data, incremental enhancement, interpretation, linked data},
-} 
-```
-
 
 ### Springer Book Chapter 2011
 
@@ -96,6 +69,33 @@ Dominic DiFranzo, Li Ding, John S. Erickson, Xian Li, Tim Lebo, James Michaelis,
 ### I-SEMANTICS Triplification Challenge 2010
 
 Timothy Lebo and Gregory Todd Williams. 2010. Converting governmental datasets into linked data. In Proceedings of the 6th International Conference on Semantic Systems (I-SEMANTICS '10), Adrian Paschke, Nicola Henze, and Tassilo Pellegrini (Eds.). ACM, New York, NY, USA, , Article 38 , 3 pages. DOI=10.1145/1839707.1839755 <http://doi.acm.org/10.1145/1839707.1839755> ([our copy](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/lebo2010converting.pdf))
+
+```
+Timothy Lebo and Gregory Todd Williams. Converting governmental datasets into linked data. 
+In Proceedings of the 6th International Conference on Semantic Systems, I-SEMANTICS ’10, pages 38:1–38:3, 2010. 
+doi:http://doi.acm.org/10.1145/1839707.1839755
+```
+
+```
+@inproceedings{Lebo:2010:CGD:1839707.1839755,
+ author = {Lebo, Timothy and Williams, Gregory Todd},
+ title = {Converting governmental datasets into linked data},
+ booktitle = {Proceedings of the 6th International Conference on Semantic Systems},
+ series = {I-SEMANTICS '10},
+ year = {2010},
+ isbn = {978-1-4503-0014-8},
+ location = {Graz, Austria},
+ pages = {38:1--38:3},
+ articleno = {38},
+ numpages = {3},
+ url = {http://doi.acm.org/10.1145/1839707.1839755},
+ doi = {http://doi.acm.org/10.1145/1839707.1839755},
+ acmid = {1839755},
+ publisher = {ACM},
+ address = {New York, NY, USA},
+ keywords = {government data, incremental enhancement, interpretation, linked data},
+} 
+```
 
 ### Cited by
 
