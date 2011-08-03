@@ -1,5 +1,3 @@
-Two types of logging. The first one always happens, the second should rarely happen.
-
 ### conversion cockpit's doc/logs/*.txt
 
 `$CSV2RDF4LOD_HOME/bin/convert.sh` and `$CSV2RDF4LOD_HOME/bin/convert-aggregate.sh` always log messages to:
@@ -8,9 +6,17 @@ Two types of logging. The first one always happens, the second should rarely hap
 
 The number of logs in this directory is asserted as [[conversion:num_invocation_logs]] in the aggregated data dump Turtle file `publish/<dataset-id>-<version-id>.ttl`
 
+### Loading and Deleting a graph.
+
+`$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) stores logs to `$CSV2RDF4LOD_HOME/tmp/vload-tmp/input-files/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vload-tmp/input-files/latest.log`.
+
+`$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/latest.log`.
+
+### populate-endpoint
+
 ### Turning on the converter's logging
 
-In debugging situations, I might have you turn this on.
+In debugging situations, I might have you turn this on. It should rarely be needed.
 
 The Java implementation uses `java.util.logging` to log.
 
@@ -30,12 +36,3 @@ other valid values include `fine`, `finer`, and `finest`.
 `CSV2RDF4LOD_HOME/bin/logging/` contains `fine`, `finer`, and `finest.properties`.
 
 (If you REALLY wanna get your hands dirty, add `your.properties` in `CSV2RDF4LOD_HOME/bin/logging/` and set your DEBUG_LEVEL to `your`.)
-
-### Loading and Deleting a graph.
-
-
-`$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) stores logs to `$CSV2RDF4LOD_HOME/tmp/vload-tmp/input-files/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vload-tmp/input-files/latest.log`.
-
-`$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/latest.log`.
-
-
