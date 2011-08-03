@@ -16,6 +16,8 @@ svn mv data-worldbank-org/world-development-index worldbank-org/world-developmen
 
 ### Step 2: Search/Replace the identifiers in the conversion triggers
 
+(Fortunately, if you're using [[Automated creation of a new Versioned Dataset]], you can skip this step)
+
 When the [[conversion trigger]] is created, it caches the source, dataset, and version identifiers as environment variables in the script. These variables are then used to automatically generate the raw conversion parameters (every time) and the enhancement conversion parameters *only* when there are no enhancement parameters present.
 
 If you don't, the raw conversion will continue to use the old identifiers (since the conversion parameters are recreated every time).
