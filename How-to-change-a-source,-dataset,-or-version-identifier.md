@@ -38,6 +38,8 @@ versionID="2011-May-05"
 ```
 ### Step 3: Search/Replace the identifiers in the enhancement parameters
 
+#### Step 3.a Search/Replace the identifiers in the **global** enhancement parameters
+
 ```
 # See where the global enhancement parameters specify the source identifier
 $ grep "data-worldbank-org" data-worldbank-org/world-development-index/version/*.params.ttl
@@ -59,3 +61,5 @@ data-worldbank-org/world-development-index/version/WDI_GDF_Series.csv.e1.params.
 # The version identifier specified in global enhancement parameters is irrelevant 
 # because it is replaced when creating a new version.
 ```
+
+#### Step 3.b Search/Replace the identifiers in the **local** enhancement parameters
