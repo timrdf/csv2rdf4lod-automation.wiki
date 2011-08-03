@@ -1,5 +1,7 @@
 ### conversion cockpit's doc/logs/*.txt
 
+A log file is created every time the [[conversion trigger]] is pulled. It is placed in the [[conversion cockpit]]'s `doc/log/` directory.
+
 `$CSV2RDF4LOD_HOME/bin/convert.sh` and `$CSV2RDF4LOD_HOME/bin/convert-aggregate.sh` always log messages to:
 
     CSV2RDF4LOD_LOG="doc/logs/csv2rdf4lod_log_e${eID}_`date +%Y-%m-%dT%H_%M_%S`.txt"
