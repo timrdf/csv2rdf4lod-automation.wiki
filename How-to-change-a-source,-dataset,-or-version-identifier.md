@@ -21,9 +21,9 @@ When the [[conversion trigger]] is created, it caches the source, dataset, and v
 If you don't, the raw conversion will continue to use the old identifiers (since the conversion parameters are recreated every time).
 
 ```
-$ grep "data-worldbank-org" data-worldbank-org/world-development-index/version/2011-May-05/convert-world-development-index.sh 
+$ grep "data-worldbank-org" data-worldbank-org/world-development-index/version/*/convert-world-development-index.sh 
 sourceID="data-worldbank-org"
-$ grep "world-development-index" data-worldbank-org/world-development-index/version/2011-May-05/convert-world-development-index.sh 
+$ grep "world-development-index" data-worldbank-org/world-development-index/version/*/convert-world-development-index.sh 
 datasetID="world-development-index"
 ```
 ### Step 3: Search/Replace the identifiers in the enhancement parameters
