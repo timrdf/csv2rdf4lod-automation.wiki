@@ -18,7 +18,7 @@ svn mv data-worldbank-org/world-development-index worldbank-org/world-developmen
 
 (Fortunately, if you're using [[Automated creation of a new Versioned Dataset]], you can skip this step)
 
-When the [[conversion trigger]] is created, it caches the source, dataset, and version identifiers as variables. These variables are then used to automatically generate the raw conversion parameters (every time) and the enhancement conversion parameters *only* when there are no enhancement parameters present.
+When the [[conversion trigger]] is created, it caches the source, dataset, and version identifiers as variables. These variables are then used to automatically generate the raw conversion parameters `automatic/*.params.ttl` (every time) and the enhancement conversion parameters `manual/*.params.ttl` *only* when there are no enhancement parameters present (see [[generating enhancement parameters]]).
 
 If you don't, the raw conversion will continue to use the old identifiers (since the conversion parameters are recreated every time).
 
