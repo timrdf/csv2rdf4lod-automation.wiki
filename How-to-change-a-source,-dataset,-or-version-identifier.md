@@ -38,7 +38,7 @@ versionID="2011-May-05"
 ### Step 3: Search/Replace the identifiers in the enhancement parameters
 
 ```
-# See where the enhancement parameters specify the source identifier
+# See where the global enhancement parameters specify the source identifier
 $ grep "data-worldbank-org" data-worldbank-org/world-development-index/version/*.params.ttl
 data-worldbank-org/world-development-index/version/WDI_GDF_Country.csv.e1.params.ttl:   conversion:source_identifier  "data-worldbank-org";
 data-worldbank-org/world-development-index/version/WDI_GDF_CS_Notes.csv.e1.params.ttl:  conversion:source_identifier  "data-worldbank-org";
@@ -47,7 +47,7 @@ data-worldbank-org/world-development-index/version/WDI_GDF_Footnotes.csv.e1.para
 data-worldbank-org/world-development-index/version/WDI_GDF_Series.csv.e1.params.ttl:    conversion:source_identifier  "data-worldbank-org";
 
 
-# See where the enhancement parameters specify the dataset identifier
+# See where the global enhancement parameters specify the dataset identifier
 $ grep "world-development-index" data-worldbank-org/world-development-index/version/*.params.ttl
 data-worldbank-org/world-development-index/version/WDI_GDF_Country.csv.e1.params.ttl:    conversion:dataset_identifier "world-development-index";
 data-worldbank-org/world-development-index/version/WDI_GDF_CS_Notes.csv.e1.params.ttl:   conversion:dataset_identifier "world-development-index";
@@ -55,6 +55,6 @@ data-worldbank-org/world-development-index/version/WDI_GDF_Data.csv.e1.params.tt
 data-worldbank-org/world-development-index/version/WDI_GDF_Footnotes.csv.e1.params.ttl:  conversion:dataset_identifier "world-development-index";
 data-worldbank-org/world-development-index/version/WDI_GDF_Series.csv.e1.params.ttl:     conversion:dataset_identifier "world-development-index";
 
-# The version identifier specified in global parameters is irrelevant 
+# The version identifier specified in global enhancement parameters is irrelevant 
 # because it is replaced when creating a new version.
 ```
