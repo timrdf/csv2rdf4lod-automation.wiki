@@ -33,6 +33,10 @@ The [in press book chapter](https://github.com/timrdf/csv2rdf4lod-automation/raw
 
 [Producing and Using Linked Open Government Data in the TWC LOGD Portal](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/publications/lebo2011producing.pdf)
 
+### EIM 2011
+
+Jin Guang Zheng, Ping Wang, Evan W. Patton, Timothy Lebo, Joanne S. Luciano Deborah L. McGuinness. A Semantically-Enabled Provenance-Aware Water Quality Portal. at [EIS 2011](https://eim.ecoinformatics.org/eim2011)
+
 ### Web Science 2011
 
 [A Semantically-enabled Community Health Portal for Cancer Prevention and Control](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/publications/mcguinness2011popscigrid.pdf?raw=true)
@@ -98,8 +102,6 @@ doi:http://doi.acm.org/10.1145/1839707.1839755
 ```
 
 ### Cited by
-
-* Ping's water quality paper at [EIS 2011](https://eim.ecoinformatics.org/eim2011)
 
 * The Web is My Back-End: Creating Mashups with Linked Open Government Data
 
