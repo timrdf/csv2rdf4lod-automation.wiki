@@ -25,5 +25,7 @@ $ grep "data-worldbank-org" data-worldbank-org/world-development-index/version/*
 sourceID="data-worldbank-org"
 $ grep "world-development-index" data-worldbank-org/world-development-index/version/*/convert-world-development-index.sh 
 datasetID="world-development-index"
+$ grep "2011-May-05" data-worldbank-org/world-development-index/version/*/convert-world-development-index.sh 
+versionID="2011-May-05"
 ```
 ### Step 3: Search/Replace the identifiers in the enhancement parameters
