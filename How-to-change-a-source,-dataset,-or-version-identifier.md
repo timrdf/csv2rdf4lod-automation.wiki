@@ -22,7 +22,7 @@ When the [[conversion trigger]] is created, it caches the source, dataset, and v
 
 If you don't update the [[conversion trigger]], the raw conversion will continue to use the old identifiers (since the conversion parameters are recreated every time).
 
-The following commands illustrate where the [[conversion trigger]] is within the directory convention and how it caches the corresponding source, dataset, and version identifiers.
+The following commands illustrate where the [[conversion trigger]] is within the directory convention and how it caches the corresponding source, dataset, and version identifiers. Notice how `data-worldbank-org` appears in the directory path and in a variable of the conversion trigger. The same is true for the dataset identifier `world-development-index` and the version identifier `2011-May-05`.
 ```
 # See where the conversion trigger cached the source identifier
 $ grep "data-worldbank-org" data-worldbank-org/world-development-index/version/*/convert-world-development-index.sh 
