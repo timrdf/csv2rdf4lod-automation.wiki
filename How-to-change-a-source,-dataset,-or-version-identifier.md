@@ -1,0 +1,1 @@
+[[Directory Conventions]] are used to consistently organize data that are collected and converted. The names of the directories correspond to the identifiers of the source, organization, and version.
