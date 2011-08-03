@@ -12,7 +12,11 @@ The number of logs in this directory is asserted as [[conversion:num_invocation_
 
 `$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/latest.log`.
 
-### populate-endpoint
+### populate-endpoint.sh
+
+populate-endpoint.sh needs to be generalized beyond LOGD. It loads metadata from all conversions into a named graph and caches query results to static files to reduce endpoint load when supporting a web site.
+
+`${CSV2RDF4LOD_HOME}/tmp/virtuoso-load-metadata/*.log`
 
 ### Turning on the converter's logging
 
