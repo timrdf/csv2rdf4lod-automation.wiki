@@ -2,4 +2,12 @@ Certain [[directory conventions]] are used to consistently organize data that ar
 
 The scripts in csv2rdf4lod-automation expect certain when they execute.
 
-### Step 1: 
+We'll use an example from LOGD that moved [data-worldbank-org/world-development-index/](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-worldbank-org/world-development-index/) to [worldbank-org/world-development-indicators/](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/) (because `data-` [should not be part of the source identifier](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name) and "index" should have been "indicators").
+
+### Step 1: Move/Rename the directory
+
+Be sure to move/rename via version control (if you are using it).
+
+```
+svn mv 
+```
