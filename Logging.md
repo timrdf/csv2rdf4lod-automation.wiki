@@ -33,4 +33,9 @@ other valid values include `fine`, `finer`, and `finest`.
 
 ### Loading and Deleting a graph.
 
-`$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/latest.log`
+
+`$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) stores logs to `$CSV2RDF4LOD_HOME/tmp/vload-tmp/input-files/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vload-tmp/input-files/latest.log`.
+
+`$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/latest.log`.
+
+
