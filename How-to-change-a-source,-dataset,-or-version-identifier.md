@@ -8,6 +8,8 @@ We'll use an example from LOGD that moved [data-worldbank-org/world-development-
 
 Be sure to move/rename via version control (if you are using it).
 
+From the [data root](csv2rdf4lod automation data root),
+
 ```
-svn mv data-worldbank-org/world-development-index/ worldbank-org/world-development-indicators
+svn mv data-worldbank-org/world-development-index worldbank-org/world-development-indicators
 ```
