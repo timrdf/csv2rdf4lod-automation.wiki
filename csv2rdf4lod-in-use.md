@@ -18,9 +18,10 @@ The following list of SPARQL endpoints contains RDF data converted by [csv2rdf4l
 
 A [[csv2rdf4lod-automation data root]] hosted on a public repository allows anyone to obtain the materials needed to reproduce the RDF data that someone else created with csv2rdf4lod.
 
-* http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fdata%2Fsource
+* health.tw.rpi.edu will be hosting data from http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fdata%2Fsource
+* http://code.google.com/p/swqp/source/browse/#svn%2Ftrunk%2Fdata%2Fsource
 * https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/ (WARNING: YMMV)
-* health.tw.rpi.ed will be hosting data from <http://code.google.com/p/twc-lobd/>
+
 
 ### lod-link files
 
