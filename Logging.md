@@ -1,6 +1,6 @@
 Two types of logging. The first one always happens, the second should rarely happen.
 
-### doc/logs/.txt
+### conversion cockpit's doc/logs/*.txt
 
 `$CSV2RDF4LOD_HOME/bin/convert.sh` and `$CSV2RDF4LOD_HOME/bin/convert-aggregate.sh` always log messages to:
 
@@ -31,3 +31,8 @@ other valid values include `fine`, `finer`, and `finest`.
 
 (If you REALLY wanna get your hands dirty, add `your.properties` in `CSV2RDF4LOD_HOME/bin/logging/` and set your DEBUG_LEVEL to `your`.)
 
+### Deleting a graph.
+
+$CSV2RDF4LOD_HOME[/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete)
+
+$CSV2RDF4LOD_HOME/tmp/vdelete-tmp
