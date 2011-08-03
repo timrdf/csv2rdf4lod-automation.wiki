@@ -13,3 +13,7 @@ From the [data root](csv2rdf4lod automation data root) `whatever-you-want/source
 ```
 svn mv data-worldbank-org/world-development-index worldbank-org/world-development-indicators
 ```
+
+### Step 2: Search/Replace the identifiers in the conversion triggers
+
+### Step 3: Search/Replace the identifiers in the enhancement parameters
