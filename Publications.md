@@ -3,7 +3,10 @@ Publications and [[Presentations]] for [csv2rdf4lod](https://github.com/timrdf/c
 Please cite this work using:
 
 ```
-Lebo, T.; Erickson, J. S.; Ding, L.; Graves, A.; Williams, G. T.; DiFranzo, D.; Li, X.; Michaelis, J.; Zheng, J. G.; Flores, J.; Shangguan, Z.; McGuinness, D. L.; and Hendler, J. 2011. Producing and using linked open government data in the twc logd portal (to appear). In Wood, D., ed., Linking Government Data. New York, NY: Springer.
+Lebo, T.; Erickson, J. S.; Ding, L.; Graves, A.; Williams, G. T.; DiFranzo, D.; Li, X.; 
+Michaelis, J.; Zheng, J. G.; Flores, J.; Shangguan, Z.; McGuinness, D. L.; and Hendler, J. 2011. 
+Producing and using linked open government data in the twc logd portal (to appear). 
+In Wood, D., ed., Linking Government Data. New York, NY: Springer.
 ```
 
 ```
