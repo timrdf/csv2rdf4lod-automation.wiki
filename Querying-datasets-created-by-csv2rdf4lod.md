@@ -288,3 +288,33 @@ WHERE {
 }
 order by ?d
 ```
+
+### Scratch
+
+The majority of named graphs are versioned datasets.
+
+```
+prefix void: <http://rdfs.org/ns/void#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT ?triples ?versioned
+WHERE {
+  GRAPH ?versioned {
+   ?abstract  void:subset ?versioned .
+   ?versioned void:subset ?layer .
+   ?layer conversion:num_triples ?triples .
+  }
+}order by desc(?triples)
+```
+
+```
+prefix void: <http://rdfs.org/ns/void#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT sum(?triples)
+WHERE {
+  GRAPH ?versioned {
+   ?abstract  void:subset ?versioned .
+   ?versioned void:subset ?layer .
+   ?layer conversion:num_triples ?triples .
+  }
+}
+```
