@@ -1,6 +1,9 @@
 [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) is a set of shell scripts that support the retrieval, organization, conversion, and publishing of tabular data. csv2rdf4lod-automation invokes csv2rdf4lod, a Java jar implementing the [conversion vocabulary](http://purl.org/twc/vocab/conversion/), which specifies declarative [enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) that can be applied to tabular literals to create well-structured, highly-connected RDF representations.
 
-[csv2rdf4lod-automation/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh) has comments before each variable.
+When using csv2rdf4lod-automation in a unix shell, the scripts refer to a variety of `CSV2RDF4LOD_` environment variables to determine what processing they should or should not do, or how they should be doing it.
+
+The most authoritative documentation for each of these environment variables is in the commenting of 
+`$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh). Although this script **should not be edited** because it is the template for your very own `source-me.sh` when you [install csv2rdf4lod-automation](Installing csv2rdf4lod automation).
 
 NOTE: the values in `setup.sh` DO NOT INFLUENCE the automation -- those in `source-me.sh` do. DO NOT bother editing `setup.sh`, instead edit `source-me.sh`
 
