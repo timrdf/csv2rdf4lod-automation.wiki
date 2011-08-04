@@ -14,8 +14,6 @@ Again, the values in `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrd
 
 You edit `my-csv2rdf4lod-source-me.sh`; Documentation is in `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh).
 
-[[CSV2RDF4LOD not set]]
-
 Invoking [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) will show all variables and either their current value or a comment about what the value will default to:
 
     bash-3.2$ cr-vars.sh
@@ -70,6 +68,8 @@ Invoking [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scri
     --
     see documentation for variables in:
     /Users/timrdf/Desktop/csv2rdf4lod-automation/bin/setup.sh
+
+[[CSV2RDF4LOD not set]]
 
 ### Variables also discussed on the wiki
 
