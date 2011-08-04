@@ -1,1 +1,3 @@
+[up](CSV2RDF4LOD environment variables)
+
 see [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]].
