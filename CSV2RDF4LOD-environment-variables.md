@@ -5,9 +5,9 @@ When using csv2rdf4lod-automation in a unix shell, the scripts refer to a variet
 The most authoritative documentation for each of these environment variables is in the commenting of 
 `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh). Although `setup.sh` **should not be edited** because it is the template for your very own `my-csv2rdf4lod-source-me.sh` when you [install csv2rdf4lod-automation](Installing csv2rdf4lod automation), you can edit the `my-csv2rdf4lod-source-me.sh` to suit your system.
 
-NOTE: the values in `setup.sh` DO NOT INFLUENCE the automation -- those in `source-me.sh` do. DO NOT bother editing `setup.sh`, instead edit `source-me.sh`
+Again, the values in `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh) **DO NOT INFLUENCE** the automation -- only those in `my-csv2rdf4lod-source-me.sh` do. Edit `my-csv2rdf4lod-source-me.sh` and not `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh).
 
-`install.sh` uses setup.sh to create `source-me.sh`
+`$CSV2RDF4LOD_HOME`[/install.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/install.sh) uses `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh) to create `my-csv2rdf4lod-source-me.sh`
 
 You edit `source-me.sh`. documentation is in `setup.sh`
 
