@@ -6,10 +6,15 @@ All data roots end in `source/`
 what-you-want/source/
 ```
 
-Data roots contain structures following the [[directory conventions]], e.g.: 
+Data roots contain structures following the [[directory conventions]], which follow the "source, dataset, version" pattern: 
 
 ```
 what-you-want/source/SSS/DDD/version/VVV/source/their.csv
+```
+
+For example,
+
+```
 what-you-want/source/whitehouse-gov/visitor-records/version/1510/source/their.csv
 ```
 
