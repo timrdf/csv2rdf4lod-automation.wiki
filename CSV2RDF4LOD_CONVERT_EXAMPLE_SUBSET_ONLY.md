@@ -1,3 +1,5 @@
+[up](CSV2RDF4LOD environment variables)
+
 This page describes a few shell environment variables that can be set to reduce conversion time when developing enhancement parameters. When finished, they should be reinstated to publish complete conversion results.
 
 * `CSV2RDF4LOD_CONVERT_NUMBER_SAMPLE_ROWS` specifies the number of rows to process for the sample conversion.
