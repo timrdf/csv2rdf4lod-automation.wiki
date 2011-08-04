@@ -62,7 +62,7 @@ For some added features, you can walk through [[Installing csv2rdf4lod automatio
 
 ### Want credit?
 
-To get some credit for your efforts converting and enhancing data, add the URIs for your machine and yourself. This is optional but highly recommended - you might get cited in the future!
+To get some credit for your efforts converting and enhancing data, add the URIs for your machine and yourself. This is optional but highly recommended - you could get cited in the future!
 
     export CSV2RDF4LOD_CONVERT_MACHINE_URI="http://your.edu/web/inside/machine/gemini#"
     ...
