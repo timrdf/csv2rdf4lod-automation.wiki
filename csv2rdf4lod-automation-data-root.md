@@ -1,6 +1,6 @@
 The directory that holds your data and organizes it according to the [[directory conventions]] that [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) expects when it invokes any of its commands.
 
-All data roots end in `source/`
+All data roots can be anywhere, as long as they end in `source/`
 
 ```
 what-you-want/source/
