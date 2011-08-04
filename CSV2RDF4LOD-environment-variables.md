@@ -73,6 +73,8 @@ Invoking `cr-vars.sh` will show all variables and either their current value or 
 
 ### Variables also discussed on the wiki
 
+Some variables are discussed beyond the authoritative comments in `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh):
+
 * [[CSV2RDF4LOD_BASE_URI_OVERRIDE]]
 * [[CSV2RDF4LOD_CONVERT_DEBUG_LEVEL]]
 * [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]]
