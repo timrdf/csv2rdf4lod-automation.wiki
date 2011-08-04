@@ -1,4 +1,4 @@
-[csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) is a set of shell scripts that support the retrieval, organization, conversion, and publishing of tabular data. csv2rdf4lod-automation invokes csv2rdf4lod, a Java jar implementing the [conversion vocabulary](http://purl.org/twc/vocab/conversion/).
+[csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) is a set of shell scripts that support the retrieval, organization, conversion, and publishing of tabular data. csv2rdf4lod-automation invokes csv2rdf4lod, a Java jar implementing the [conversion vocabulary](http://purl.org/twc/vocab/conversion/), which specifies declarative [enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) that should be applied to the tabular literals to create well-structured, highly-connected RDF representations.
 
 [csv2rdf4lod-automation/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh) has comments before each variable.
 
