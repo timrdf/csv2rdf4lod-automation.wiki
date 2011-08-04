@@ -1,4 +1,4 @@
-`source-me.sh` has been renamed to `my-csv2rdf4lod-source-me.sh` to help make it clear that it sets up csv2rdf4lod **for your** system. `my-csv2rdf4lod-source-me.sh` should go under version control with the rest of your project, along with the [data root](csv2rdf4lod data root).
+`source-me.sh` has been renamed to `my-csv2rdf4lod-source-me.sh` to help make it clear that it sets up csv2rdf4lod **for your** system. `my-csv2rdf4lod-source-me.sh` should go under version control with the rest of your project, along with the [data root](csv2rdf4lod data root) and skeleton.
 
 
 Created once (by `install.sh`) during installation, `source-me.sh` sets the CSV2RDF4LOD_* environment variables needed while running conversions. You need to `source` this script within each shell that you open, so it makes sense to add it to your `.profile`, `.bashrc`, or the like. See [[Installing csv2rdf4lod automation]].
