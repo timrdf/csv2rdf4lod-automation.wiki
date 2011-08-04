@@ -7,9 +7,9 @@ The most authoritative documentation for each of these environment variables is 
 
 Again, the values in `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh) **DO NOT INFLUENCE** the automation -- only those in `my-csv2rdf4lod-source-me.sh` do. Edit `my-csv2rdf4lod-source-me.sh` and not `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh).
 
-`$CSV2RDF4LOD_HOME`[/install.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/install.sh) uses `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh) to create `my-csv2rdf4lod-source-me.sh`
+`$CSV2RDF4LOD_HOME`[/install.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/install.sh) uses `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh) to create your `my-csv2rdf4lod-source-me.sh` for your system.
 
-You edit `source-me.sh`. documentation is in `setup.sh`
+You edit `my-csv2rdf4lod-source-me.sh`; Documentation is in `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh).
 
 Invoking `cr-vars.sh` will show all variables and either their current value or a comment about what the value will default to:
 
