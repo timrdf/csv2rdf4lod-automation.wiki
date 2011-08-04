@@ -291,7 +291,7 @@ order by ?d
 
 ### Scratch
 
-The majority of named graphs are versioned datasets.
+The majority of named graphs are versioned datasets. How big are they? (This does not include multi-part dasets)
 
 ```
 prefix void: <http://rdfs.org/ns/void#>
