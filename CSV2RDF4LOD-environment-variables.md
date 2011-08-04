@@ -16,7 +16,7 @@ You edit `my-csv2rdf4lod-source-me.sh`; Documentation is in `$CSV2RDF4LOD_HOME`[
 
 [[CSV2RDF4LOD not set]]
 
-Invoking `cr-vars.sh` will show all variables and either their current value or a comment about what the value will default to:
+Invoking [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) will show all variables and either their current value or a comment about what the value will default to:
 
     bash-3.2$ cr-vars.sh
     --
