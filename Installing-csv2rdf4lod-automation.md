@@ -26,16 +26,16 @@ Go into the directory that `git` set up and run `install.sh`:
     bash-3.2$ cd ~/Desktop/csv2rdf4lod-automation/
     bash-3.2$ ./install.sh 
     install.sh:
-       has set $CSV2RDF4LOD_HOME to /Users/timrdf/Desktop/csv2rdf4lod-automation in source-me.sh
-       created source-me.sh.
+       has set $CSV2RDF4LOD_HOME to /Users/timrdf/Desktop/csv2rdf4lod-automation in my-csv2rdf4lod-source-me.sh
+       created my-csv2rdf4lod-source-me.sh.
 
     What to do next:
-       'source source-me.sh' to set environment variables.
-        sourcing source-me.sh must be done each time you log in, so consider adding it to your .login/.bashrc.
+       'source my-csv2rdf4lod-source-me.sh' to set environment variables.
+        sourcing my-csv2rdf4lod-source-me.sh must be done each time you log in, so consider adding it to your .login/.bashrc.
 
 `install.sh` will tell you what it did and what you should do next:
 
-    bash-3.2$ source source-me.sh
+    bash-3.2$ source my-csv2rdf4lod-source-me.sh
     --
     CSV2RDF4LOD_HOME                                         /Users/timrdf/Desktop/csv2rdf4lod-automation
     CSV2RDF4LOD_BASE_URI                                     http://logd.tw.rpi.edu
@@ -48,7 +48,7 @@ Go into the directory that `git` set up and run `install.sh`:
 
 As you're starting, you **only** need to worry about the environment variable `CSV2RDF4LOD_BASE_URI` -- change it to your data-hosting site:
 
-    bash-3.2$ vi source-me.sh
+    bash-3.2$ vi my-csv2rdf4lod-source-me.sh
     export CSV2RDF4LOD_BASE_URI="http://your.org"
     :wq
 
