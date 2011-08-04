@@ -2,14 +2,19 @@
 
 When using csv2rdf4lod-automation in a unix shell, the scripts refer to a variety of `CSV2RDF4LOD_` environment variables to determine what processing they should or should not do, or how they should be doing it.
 
+### Documentation for each environment variable
+
 The most authoritative documentation for each of these environment variables is in the commenting of 
 `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh). Although `setup.sh` **should not be edited** because it is the template for your very own `my-csv2rdf4lod-source-me.sh` when you [install csv2rdf4lod-automation](Installing csv2rdf4lod automation), you can edit the `my-csv2rdf4lod-source-me.sh` to suit your system.
 
+### 
 Again, the values in `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh) **DO NOT INFLUENCE** the automation -- only those in `my-csv2rdf4lod-source-me.sh` do. Edit `my-csv2rdf4lod-source-me.sh` and not `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh).
 
 `$CSV2RDF4LOD_HOME`[/install.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/install.sh) uses `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh) to create your `my-csv2rdf4lod-source-me.sh` for your system.
 
 You edit `my-csv2rdf4lod-source-me.sh`; Documentation is in `$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh).
+
+[[CSV2RDF4LOD not set]]
 
 Invoking `cr-vars.sh` will show all variables and either their current value or a comment about what the value will default to:
 
@@ -66,5 +71,19 @@ Invoking `cr-vars.sh` will show all variables and either their current value or 
     see documentation for variables in:
     /Users/timrdf/Desktop/csv2rdf4lod-automation/bin/setup.sh
 
+### Variables also discussed on the wiki
 
+* [[CSV2RDF4LOD_BASE_URI_OVERRIDE]]
+* [[CSV2RDF4LOD_CONVERT_DEBUG_LEVEL]]
+* [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]]
+* [[CSV2RDF4LOD_CONVERT_MACHINE_URI]]
+* [[CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER]]
+* [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
+
+* [[CSV2RDF4LOD_HOME]]
+* [[CSV2RDF4LOD_PUBLISH]]
+* [[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]]
+* [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]]
+
+### Misc.
 <http://code.google.com/p/data-gov-wiki/issues/detail?id=47>
