@@ -3,7 +3,7 @@
 When using csv2rdf4lod-automation in a unix shell, the scripts refer to a variety of `CSV2RDF4LOD_` environment variables to determine what processing they should or should not do, or how they should be doing it.
 
 The most authoritative documentation for each of these environment variables is in the commenting of 
-`$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh). Although `setup.sh` **should not be edited** because it is the template for your very own `source-me.sh` when you [install csv2rdf4lod-automation](Installing csv2rdf4lod automation).
+`$CSV2RDF4LOD_HOME`[/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh). Although `setup.sh` **should not be edited** because it is the template for your very own `my-csv2rdf4lod-source-me.sh` when you [install csv2rdf4lod-automation](Installing csv2rdf4lod automation).
 
 NOTE: the values in `setup.sh` DO NOT INFLUENCE the automation -- those in `source-me.sh` do. DO NOT bother editing `setup.sh`, instead edit `source-me.sh`
 
