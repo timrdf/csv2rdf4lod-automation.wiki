@@ -31,7 +31,7 @@ Go into the directory that `git` set up and run `install.sh`:
 
     What to do next:
        'source my-csv2rdf4lod-source-me.sh' to set environment variables.
-        sourcing my-csv2rdf4lod-source-me.sh must be done each time you log in, so consider adding it to your .login/.bashrc.
+        sourcing my-csv2rdf4lod-source-me.sh must be done each time you log in, so consider adding it to your ~/.bashrc.
 
 `install.sh` will tell you what it did and what you should do next:
 
