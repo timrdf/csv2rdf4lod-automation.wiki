@@ -32,7 +32,7 @@ The data is loaded into a named graph named after the dataset:
 
 ### owl:sameAs links
 
-loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>)
+loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-sameas-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-sameas-to-endpoint.sh).
 
 <http://logd.tw.rpi.edu/query/logd-stat-num-outlinks.sparql>:
     prefix owl: <http://www.w3.org/2002/07/owl#>
