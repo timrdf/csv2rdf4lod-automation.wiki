@@ -22,7 +22,7 @@ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/sourc
     * A lot? lean to **add**.
 * Q2: How many applications are using the resulting data?
     * A lot? lean to **add**.
-* Q3: How likely will anyone be able to re-retrieve the same source data in the future?
+* Q3: How likely will anyone be able to re-obtain the same source data in the future? How ephemeral is it?
     * Very likely? lean to **not** add.
 * Q4: How big is the data?
     * Small? lean to **add**.
