@@ -3,7 +3,7 @@ As different people have used [csv2rdf4lod-automation](https://github.com/timrdf
 * Source-based named graphs
 * Content-based named graphs
 
-Employing either strategy can affect how quickly and easily one can find the data they want.
+Employing either strategy can affect how quickly and easily we can find the data we want.
 
 csv2rdf4lod-automation provides a **source-based** organization for the named graphs it creates, meaning that the graphs are named according to the same 3-attribute (source, dataset, version) scheme that it uses to [name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name) datasets collected from other source organizations such as the White House or the EPA. Because these three aspects are ubiquitous and strongly identify and distinguish the data we collect, we can use them to name **and find** it.
 
