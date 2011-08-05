@@ -1,4 +1,4 @@
-As different people have used [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), two complementary approaches to naming and populating named graphs have arisen:
+As different people have used [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), two complementary approaches to naming and populating named graphs have surfaced:
 
 * Source-based named graphs
 * Content-based named graphs
