@@ -19,6 +19,7 @@ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/sourc
 ### To add source data or not to add source data
 
 * How many person-hours has your organization spent with this dataset?
+    * A lot? lead to add.
 * How many applications are using the resulting data?
 * How likely will anyone be able to re-retrieve the same source data in the future?
     * Very likely? don't add.
