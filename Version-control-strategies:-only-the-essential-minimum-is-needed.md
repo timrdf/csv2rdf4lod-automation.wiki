@@ -21,3 +21,6 @@ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/sourc
 * How many person-hours has your organization spent with this dataset?
 * How many applications are using the resulting data?
 * How likely will anyone be able to re-retrieve the same source data in the future?
+    * Very likely? don't add.
+* How big is the data?
+    * Small? lean to add.
