@@ -44,6 +44,8 @@ WHERE {
 }
 ```
 
+(or on another machine, according to [[Version control strategies: only the essential minimum is needed]])
+
 Next, we can hop into a [[conversion cockpit]] and prepare to test:
 
 ```
