@@ -30,5 +30,7 @@ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/sourc
     * Totally? lean to **NOT** add. (the RDF you're serving up in an isolated named graph is Good 'Nuff)
     * Sorta? lean to **add**.
     * Impossible! lean to **NOT** add. (you need to use [[Automated creation of a new Versioned Dataset]] to let them recreate it from scratch for themselves).
-* Q6: Are you giving your consumers exactly what they need?
+* Q6: Are you giving your consumers exactly what they need and want?
     * Totally? lean to **NOT** add.
+    * Dunno? lean to **add**. (so they can grab your materials and do other things with it)
+    * Dunno? lean to **NOT** add. (you can let them do more if you give them [[Automated creation of a new Versioned Dataset]]).
