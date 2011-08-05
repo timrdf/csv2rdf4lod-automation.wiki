@@ -1,7 +1,7 @@
-Two approaches to naming and populating named graphs have arisen:
+As different people have used [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), two complementary approaches to naming and populating named graphs have arisen:
 
-* Source-based organization
-* Content-based organization
+* Source-based named graphs
+* Content-based named graphs
 
 csv2rdf4lod-automation adopts a source-based organization, meaning that the graphs in an endpoint are named according to the same 3-attribute (source, dataset, version) scheme of the datasets. We do this to minimize the uncertainty of where a dataset is, because answering three rigid questions will lead to its name and location. However, many "do not care" about where the data came. For most consumers, this is a secondary consideration. __Content-based organization__ is better suited to specific applications and use cases. One concern with content-based organization is the multitude of domain-specific and individual perspectives can be applied to how the content "should" be organized. Instead of asking and answering just _three_ questions, content-based organization could have an inordinate number of questions to know what a graph's name is and where to find it.
 
