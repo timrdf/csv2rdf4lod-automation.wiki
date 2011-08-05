@@ -10,15 +10,17 @@ Each is described below.
 
 ### Datasets' Conversion Metadata
 
-All [[conversion cockpit]]'s `source/*.void.ttl` are loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]] (e.g. <http://logd.tw.rpi.edu/vocab/Dataset>)
+All [[conversion cockpit]]'s `source/*.void.ttl` are loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]] (e.g. <http://logd.tw.rpi.edu/vocab/Dataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-void-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-void-to-endpoint.sh).
 
-    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
-    SELECT distinct ?p
-    WHERE {
-      GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
-        <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/nsf_awards/version/2011-Jan-27> ?p ?o
-      }
-    } order by ?p
+```
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?p
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/vocab/Dataset>  {
+    <http://logd.tw.rpi.edu/source/nitrd-gov/dataset/nsf_awards/version/2011-Jan-27> ?p ?o
+  }
+} order by ?p
+```
 
 The data is loaded into a named graph named after the dataset:
 
