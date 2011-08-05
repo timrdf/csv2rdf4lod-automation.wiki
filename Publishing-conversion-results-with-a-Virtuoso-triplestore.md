@@ -85,7 +85,7 @@ Virtuoso server is running.
 
 ### Special thanks to Shangguan
 
-As mentioned in the PML files listed in csv2rdf4lod-automation's [source code](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/virtuoso), the scripts were adopted from [Shangguan](http://tw.rpi.edu/web/person/ZhenningShangguan)'s creation and care. The older scripts are still hanging around at the following locations:
+As mentioned in [1](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload.pml.ttl), [2](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload.pml.ttl), and [3](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload.pml.ttl), the [vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload), [vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete), and [virtuoso](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) scripts were adopted from [Shangguan](http://tw.rpi.edu/web/person/ZhenningShangguan)'s creation and care. The older scripts are still hanging around at the following locations:
 
 * <http://data-gov-wiki.googlecode.com/svn/trunk/web/logd.tw.rpi.edu/2010/virtuoso/>
 * <https://scm.escience.rpi.edu/svn/public/logd-virtuoso-scripts/>
