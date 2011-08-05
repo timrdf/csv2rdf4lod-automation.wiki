@@ -6,7 +6,6 @@ If `SSS`, `DDD`, and `VVV` are the identifiers that you establish [to name](http
 
     source/SSS/DDD/version/VVV
 
-
 ### What is in a _conversion cockpit_?
 Conversion cockpit directories contain the following directories:
 
@@ -25,7 +24,7 @@ They also contain the [[conversion trigger]] script:
 
 A conversion cockpit directory should be your working directory every time you do work with the data.
 
-The `bin/publish/*.sh` scripts should be run from conversion cockpit directories.
+When [publishing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-publish), the `bin/publish/*.sh` scripts should be run from conversion cockpit directories.
 
 Conversion cockpit directories are situated within the `source/`, `dataset/`, `version/` hierarchy that corresponds to how datasets are named. For more information, see [[conversion process phase: name]]. Example conversion cockpit directories include:
 
