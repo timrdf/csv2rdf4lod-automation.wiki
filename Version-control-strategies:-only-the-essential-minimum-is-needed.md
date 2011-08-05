@@ -26,3 +26,7 @@ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/sourc
     * Very likely? lean to **not** add.
 * Q4: How big is the data?
     * Small? lean to **add**.
+* Q5: Will your data consumers *believe* you?
+    * Totally? lean to **not** add.
+    * Sorta? lean to **add**.
+    * Impossible! lean to **not** add. (you need to use [[Automated creation of a new Versioned Dataset]] to let them recreate it from scratch for themselves).
