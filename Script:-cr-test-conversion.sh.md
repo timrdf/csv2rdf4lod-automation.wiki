@@ -73,6 +73,8 @@ Load: publish/medicare-gov-catalog-2011-Jul-18.nt
 ### Test!
 
 SOURCE THE `my-csv2rdf4lod-source-me.sh` for the project that you are testing against. See [my-csv2rdf4lod-source-me.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh).
+* then reset your `CSV2RDF4LOD_HOME` `CSV2RDF4LOD_CONVERT_MACHINE_URI `
+`CSV2RDF4LOD_CONVERT_PERSON_URI` to point to your copy of the converter.
 
 ```
 bash-3.2$ cr-test-conversion.sh 
