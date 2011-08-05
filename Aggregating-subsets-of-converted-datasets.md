@@ -83,7 +83,7 @@ where {
 
 ### Conversion Parameters
 
-loaded into $[[CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>)
+loaded into $[[CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>) by `$CSV2RDF4LOD_HOME/[bin/cr-publish-params-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-params-to-endpoint.sh).
 
 Datasets that promote their properties to [geonames](http://www.geonames.org/ontology/documentation.html):parentFeature:
     prefix geonames:   <http://www.geonames.org/ontology#>
