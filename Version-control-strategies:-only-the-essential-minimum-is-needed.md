@@ -15,3 +15,9 @@ mkdir -p source/data-medicare-gov/catalog;
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-medicare-gov/catalog \\
                                                                            source/data-medicare-gov/catalog
 ```
+
+### To add source data or not to add source data
+
+* How many person-hours has your organization spent with this dataset?
+* How many applications are using the resulting data?
+* How likely will anyone be able to re-retrieve the same source data in the future?
