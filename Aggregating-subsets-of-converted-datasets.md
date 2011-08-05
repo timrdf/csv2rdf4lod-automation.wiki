@@ -6,7 +6,7 @@ All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql
 * Conversion Parameters - Conversion parameters used during conversion to RDF.
 * MetaDatasets - Datasets that describe datasets
 
-Each is described below. The behavior can be controlled by changing some [[CSV2RDF4LOD environment variables]].
+Each is described below. Their behavior can be controlled by changing some [[CSV2RDF4LOD environment variables]].
 
 ### Datasets' Conversion Metadata
 
