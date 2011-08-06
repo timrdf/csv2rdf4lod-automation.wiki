@@ -21,7 +21,7 @@ csv2rdf4lod-source-me-as-USERNAME.sh
 
 ### Including documentation pointers
 
-We recommend including these comments in your source-mes so people have pointers to the latest information about how to use them.
+We recommend including these comments in your source-mes so people have pointers to the latest information about what they are for and how to use them.
 
 ```
 #3 <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
