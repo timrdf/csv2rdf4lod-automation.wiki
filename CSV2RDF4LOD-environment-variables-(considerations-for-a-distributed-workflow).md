@@ -44,3 +44,18 @@ csv2rdf4lod-source-me-on-gemini.sh  (a machine)
 csv2rdf4lod-source-me-on-sam.sh     (a machine)
 csv2rdf4lod-source-me-as-lebot.sh   (a person)
 ```
+
+Grab them:
+
+```
+svn checkout https://scm.escience.rpi.edu/svn/private/projects/logd/config/ /mnt/raid/data-gov/svn/config/
+```
+
+~/.bashrc:
+
+```
+alias l='ls -lt'
+source /mnt/raid/data-gov/svn/config/csv2rdf4lod-source-me-on-gemini.sh
+source /mnt/raid/data-gov/svn/config/csv2rdf4lod-source-me-for-logd.sh
+source /mnt/raid/data-gov/svn/config/csv2rdf4lod-source-me-as-lebot.sh
+```
