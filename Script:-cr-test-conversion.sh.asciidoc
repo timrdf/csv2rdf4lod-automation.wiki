@@ -28,7 +28,7 @@ A versioned dataset is under version control and has unit tests:
 
 ```
 <http://logd.tw.rpi.edu/source/data-gov-au/dataset/catalog/version/2011-Jun-27>
-  a conversion:VersionedDataset;
+  a conversion:VersionedDataset, void:Dataset;
   a conversion:VersionControlledDataset;
   doap:repository [
     a doap:SVNRepository;
