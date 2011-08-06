@@ -16,10 +16,9 @@ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/sourc
                                                                            source/data-medicare-gov/catalog
 ```
 
-### f
+### Version controlling CSV2RDF4LOD environment variables
 
-* [f](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29)
-
+* [CSV2RDF4LOD environment variables (considerations for a distributed workflow)](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29)
 
 ### To add source data or not to add source data
 
