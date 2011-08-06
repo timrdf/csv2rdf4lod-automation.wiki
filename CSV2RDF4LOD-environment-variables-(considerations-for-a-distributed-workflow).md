@@ -12,9 +12,9 @@ For example, you could be working on LOGD, LOBD, SWQP, or OrgPedia. All of which
 The following naming conventions help organize the settings for [[CSV2RDF4LOD environment variables]] according to how, when, or why they should be used. The **as-**, **for-**, and **on-** lend themselves a nice sort order and help to naturally indicate the type of environment variables the file contains.
 
 ```
-csv2rdf4lod-source-me-as-USERNAME.sh  
-csv2rdf4lod-source-me-for-PROJECTNAME.sh  
+csv2rdf4lod-source-me-for-PROJECTNAME.sh
 csv2rdf4lod-source-me-on-MACHINENAME.sh  
+csv2rdf4lod-source-me-as-USERNAME.sh
 ```
 
 ### Example
