@@ -115,7 +115,7 @@ NOTE: This should only be used in degenerate cases when you can't do it with [[c
             conversion:object    "[\\\\1]";
          ];
 ```
-If you're wrestling around with spacing, try the `[>\\1<]` template variable (see [[Using template variables to construct new values]]).
+If you're wrestling around with spacing, try the `[>\\1<]` [template variable](Using template variables to construct new values).
 
 ### See also
 
