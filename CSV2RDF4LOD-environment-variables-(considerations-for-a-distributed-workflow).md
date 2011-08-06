@@ -19,7 +19,7 @@ csv2rdf4lod-source-me-as-USERNAME.sh
 
 ### Example
 
-The following source-mes are on [TWC's SVN](https://scm.escience.rpi.edu/svn/private/projects/logd/config/), which is private because it contains ports, usernames, and password for the endpoint administration.
+The following source-mes are on [TWC's SVN](https://scm.escience.rpi.edu/svn/private/projects/logd/config/), which is private because it contains ports, usernames, and passwords for the endpoint administration.
 
 ```
 csv2rdf4lod-source-me-for-logd.sh  
