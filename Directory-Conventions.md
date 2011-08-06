@@ -27,3 +27,7 @@ what-you-want/source/SSS/DDD/bin/
 ```
 
 Then, when using `DDD/version/2source.sh` (see [[Automated creation of a new Versioned Dataset]]) to automatically obtain the source organization's data, it invokes stuff in `DDD/bin` or `DDD/src` to invoke the super special scrapers that needed to be cobbled together.
+
+### A little help
+
+Run `$CSV2RDF4LOD_HOME`[/bin/cr-pwd-type.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pwd-type.sh) and it will tell you what type of directory you are in.
