@@ -26,11 +26,10 @@ An abstract dataset is under version control and has unit tests:
   :todo [ a doap:Project;
           doap:developer <http://tw.rpi.edu/instances/YongmeiShi>;
           doap:developer <http://tw.rpi.edu/instances/TimLebo>;
-          doap:repository [ a doap:SVNRepository;
-                            doap:location <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au>
+          doap:repository [ 
+            a doap:SVNRepository;
+            doap:location <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au>
           ];
-  ];
-.
   ];
 .
 
