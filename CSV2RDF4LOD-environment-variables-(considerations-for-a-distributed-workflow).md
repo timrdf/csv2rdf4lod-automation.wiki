@@ -1,3 +1,4 @@
+[[CSV2RDF4LOD environment variables]]
 
 ```
 csv2rdf4lod-source-me-as-lebot.sh  
