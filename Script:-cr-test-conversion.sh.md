@@ -18,6 +18,12 @@ _Hey, this doesn't work and I need it Real Soon!_
 
 <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/version/2011-Jun-27/rq/test/ask/present/thing_2.rq>
 
+An abstract dataset is under version control and has unit tests:
+
+```
+d
+```
+
 ### Setup
 
 Since SPARQL queries are likely to apply to all versions, we can create a `rq` directory at the same level as the `version/` directory (we use an example with source identifier `medicare-gov` and dataset identifier `catalog`):
