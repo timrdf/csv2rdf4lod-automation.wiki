@@ -8,25 +8,6 @@ Note that the shell scripts provided in csv2rdf4lod-automation are not required 
 
 See [[Conversion process phase: retrieve]].
 
-### Adding custom retrieval code to the directory structure
-
-Unfortunately, many data providers do not make it straightforward to obtain their data, rendering a direct URL request inadequate.
-
-If our source identifier, dataset identifier, and version identifier were `SSS`, `DDD`, and `VVV`, respectively, the directory structure becomes:
-
-```
-what-you-want/source/SSS/DDD/version/VVV/source/their.csv
-what-you-want/source/SSS/DDD/version/VVV/source/their.csv.pml.ttl
-```
-
-If it took more than a URL request to get `their.csv`, some custom code might be required. In this case, we recommend setting up shop at:
-
-```
-what-you-want/source/SSS/DDD/src/
-what-you-want/source/SSS/DDD/bin/
-```
-
-Then, when using `DDD/version/2source.sh` (see [[Automated creation of a new Versioned Dataset]]) to automatically obtain the source organization's data, it invokes stuff in `DDD/bin` or `DDD/src` to invoke the super special scrapers that needed to be cobbled together.
 
 ### A little help
 
@@ -55,5 +36,24 @@ Not recognized; see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Direct
 cr:data-root cr:source cr:directory-of-datasets cr:dataset cr:directory-of-versions cr:conversion-cockpit
 ```
 
-
 Run `$CSV2RDF4LOD_HOME`[/bin/util/is-pwd-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/is-pwd-a.sh) returns *yes* or *no* for the a given directory type and lists the types with `--types`.
+
+### Adding custom retrieval code to the directory structure
+
+Unfortunately, many data providers do not make it straightforward to obtain their data, rendering a direct URL request inadequate.
+
+If our source identifier, dataset identifier, and version identifier were `SSS`, `DDD`, and `VVV`, respectively, the directory structure becomes:
+
+```
+what-you-want/source/SSS/DDD/version/VVV/source/their.csv
+what-you-want/source/SSS/DDD/version/VVV/source/their.csv.pml.ttl
+```
+
+If it took more than a URL request to get `their.csv`, some custom code might be required. In this case, we recommend setting up shop at:
+
+```
+what-you-want/source/SSS/DDD/src/
+what-you-want/source/SSS/DDD/bin/
+```
+
+Then, when using `DDD/version/2source.sh` (see [[Automated creation of a new Versioned Dataset]]) to automatically obtain the source organization's data, it invokes stuff in `DDD/bin` or `DDD/src` to invoke the super special scrapers that needed to be cobbled together.
