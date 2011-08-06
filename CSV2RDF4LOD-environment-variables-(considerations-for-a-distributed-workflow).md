@@ -7,11 +7,21 @@ Different [[CSV2RDF4LOD environment variables]] apply in different situations. Y
 
 For example, you could be working on LOGD, LOBD, SWQP, or OrgPedia. All of which have a different `CSV2RDF4LOD_BASE_URI` (<http://logd.tw.rpi.edu>, <http://health.tw.rpi.edu>, etc.)
 
+### Naming conventions
+
 ```
-csv2rdf4lod-source-me-as-lebot.sh  
+csv2rdf4lod-source-me-as-USERNAME.sh  
+csv2rdf4lod-source-me-for-PROJECTNAME.sh  
+csv2rdf4lod-source-me-on-MACHINENAME.sh  
+```
+
+### Example
+
+```
 csv2rdf4lod-source-me-for-logd.sh  
 csv2rdf4lod-source-me-on-gemini.sh  
 csv2rdf4lod-source-me-on-sam.sh
+csv2rdf4lod-source-me-as-lebot.sh  
 ```
 
 ```
