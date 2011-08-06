@@ -20,7 +20,7 @@ bash-3.2$ cd /source/medicare-gov/catalog
 bash-3.2$ ls
 version/
 
-bash-3.2$ cr-test-conversion-setup.sh 
+bash-3.2$ cr-test-conversion.sh --rq 
 Creating rq/test for dataset medicare-gov catalog
 rq/test/ask/present
 rq/test/ask/present/a-dataset-exists.rq
