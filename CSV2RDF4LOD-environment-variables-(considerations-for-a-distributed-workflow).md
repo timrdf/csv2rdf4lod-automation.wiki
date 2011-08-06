@@ -13,3 +13,5 @@ csv2rdf4lod-source-me-for-logd.sh
 csv2rdf4lod-source-me-on-gemini.sh  
 csv2rdf4lod-source-me-on-sam.sh
 ```
+
+See also [[Version control strategies: only the essential minimum is needed]]
