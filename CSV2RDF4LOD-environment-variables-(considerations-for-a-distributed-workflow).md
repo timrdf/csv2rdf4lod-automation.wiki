@@ -14,4 +14,12 @@ csv2rdf4lod-source-me-on-gemini.sh
 csv2rdf4lod-source-me-on-sam.sh
 ```
 
+```
+# <#> a <http://purl.org/twc/vocab/conversion/ConversionTrigger> ;
+#     rdfs:seeAlso <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-trigger>,
+#                  <https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-convert-sh.sh> .
+```
+
+
+
 See also [[Version control strategies: only the essential minimum is needed]]
