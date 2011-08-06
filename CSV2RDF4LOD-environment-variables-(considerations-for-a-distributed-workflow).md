@@ -7,6 +7,8 @@ Different [[CSV2RDF4LOD environment variables]] apply in different situations. Y
 
 For example, you could be working on LOGD, LOBD, SWQP, or OrgPedia. All of which have a different `CSV2RDF4LOD_BASE_URI` (<http://logd.tw.rpi.edu>, <http://health.tw.rpi.edu>, etc.)
 
+In simple environments, your [my-csv2rdf4lod-source-me.sh](Script:-source-me.sh) does the job. But as you start working on my projects, collaborating with others through version control, and start using different machines, things can start to get a bit messy. This page provides some recommendations and best practices for managing the issues in these more complicated environments.
+
 ### Naming conventions
 
 The following naming conventions help organize the settings for [[CSV2RDF4LOD environment variables]] according to how, when, or why they should be used. The **as-**, **for-**, and **on-** lend themselves a nice sort order and help to naturally indicate the type of environment variables the file contains.
@@ -28,6 +30,10 @@ We recommend including these comments in your source-mes so people have pointers
 #3     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
 ```
 
+### Using version control
+
+We recommend that you version control all source-mes. See [[Version control strategies: only the essential minimum is needed]].
+
 ### Example
 
 The following source-mes are on [TWC's SVN](https://scm.escience.rpi.edu/svn/private/projects/logd/config/), which is private because it contains ports, usernames, and passwords for the endpoint administration.
@@ -38,7 +44,3 @@ csv2rdf4lod-source-me-on-gemini.sh  (a machine)
 csv2rdf4lod-source-me-on-sam.sh     (a machine)
 csv2rdf4lod-source-me-as-lebot.sh   (a person)
 ```
-
-[my-csv2rdf4lod-source-me.sh](Script:-source-me.sh)
-
-See also [[Version control strategies: only the essential minimum is needed]]
