@@ -165,6 +165,31 @@ WHERE {
 }
 ```
 
+Aug 2011 query for DatasetCatalogs (which are MetaDatasets):
+
+```
+PREFIX void:       <http://rdfs.org/ns/void#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?sourceID ?datasetID
+WHERE {
+  GRAPH ?g {
+    {?abstract conversion:source_identifier  ?sourceID .
+     ?abstract conversion:dataset_identifier ?datasetID .
+     ?abstract  void:subset ?versioned .
+     ?versioned void:subset ?layer .
+     ?layer a conversion:DatasetCatalog .
+    }
+    UNION {
+     ?abstract  void:subset ?versioned .
+     ?abstract conversion:source_identifier  ?sourceID .
+     ?abstract conversion:dataset_identifier ?datasetID .
+     ?versioned void:subset ?layer .
+     ?layer void:subset [ a conversion:DatasetCatalog ] .
+    }
+  }
+}ORDER BY ?sourceID
+```
+
 ### Example: LOGD's instance of csv2rdf4lod
 
 The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three special named graphs:
