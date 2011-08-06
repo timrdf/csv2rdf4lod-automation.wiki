@@ -12,3 +12,5 @@ If you have [installed csv2rdf4lod-automation](Installing csv2rdf4lod automation
 If you have not installed csv2rdf4lod-automation, [[Installing csv2rdf4lod automation]] describes how you can do that.
 
 If you have any questions, feel free to email [me](http://tw.rpi.edu/instances/TimLebo).
+
+`$CSV2RDF4LOD_HOME`[/bin/cr-create-convert-sh.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-convert-sh.sh) is one script that reports this.
