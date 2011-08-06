@@ -16,7 +16,8 @@ csv2rdf4lod-source-me-on-sam.sh
 
 ```
 # <#> a <http://purl.org/twc/vocab/conversion/ConversionTrigger> ;
-#     rdfs:seeAlso <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29,
+#     rdfs:seeAlso 
+#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
 #                  <https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-convert-sh.sh> .
 ```
 
