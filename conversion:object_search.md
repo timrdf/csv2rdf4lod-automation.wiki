@@ -107,12 +107,12 @@ NOTE: This should only be used in degenerate cases when you can't do it with [[c
          conversion:object_search [
             conversion:regex     "([^,]+), ";
             conversion:predicate dcterms:subject;
-            conversion:object    "[\\1]";
+            conversion:object    "[\\\\1]";
          ];
          conversion:object_search [
             conversion:regex     ", ([^,]+)$"; # If you have a single regex, feel free to email me.
             conversion:predicate dcterms:subject;
-            conversion:object    "[\\1]";
+            conversion:object    "[\\\\1]";
          ];
 ```
 
