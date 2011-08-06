@@ -17,6 +17,17 @@ csv2rdf4lod-source-me-on-MACHINENAME.sh
 csv2rdf4lod-source-me-as-USERNAME.sh
 ```
 
+### Including documentation pointers
+
+We recommend including these comments in your source-mes so people have pointers to the latest information about how to use them.
+
+```
+#3 <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
+#3     rdfs:seeAlso 
+#3     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
+#3     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
+```
+
 ### Example
 
 The following source-mes are on [TWC's SVN](https://scm.escience.rpi.edu/svn/private/projects/logd/config/), which is private because it contains ports, usernames, and passwords for the endpoint administration.
@@ -26,13 +37,6 @@ csv2rdf4lod-source-me-for-logd.sh   (a project)
 csv2rdf4lod-source-me-on-gemini.sh  (a machine)
 csv2rdf4lod-source-me-on-sam.sh     (a machine)
 csv2rdf4lod-source-me-as-lebot.sh   (a person)
-```
-
-```
-#3 <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
-#3     rdfs:seeAlso 
-#3     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
-#3     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
 ```
 
 [my-csv2rdf4lod-source-me.sh](Script:-source-me.sh)
