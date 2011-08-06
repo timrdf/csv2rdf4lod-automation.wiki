@@ -21,7 +21,19 @@ _Hey, this doesn't work and I need it Real Soon!_
 An abstract dataset is under version control and has unit tests:
 
 ```
-d
+<http://logd.tw.rpi.edu/source/data-gov-au/dataset/catalog/version/2011-Jun-27>
+  a conversion:VersionedDataset, conversion:UnitTestedDataset;
+  :todo [ a doap:Project;
+          doap:developer <http://tw.rpi.edu/instances/YongmeiShi>;
+          doap:developer <http://tw.rpi.edu/instances/TimLebo>;
+          doap:repository [ a doap:SVNRepository;
+                            doap:location <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au>
+          ];
+  ];
+.
+  ];
+.
+
 ```
 
 ### Setup
