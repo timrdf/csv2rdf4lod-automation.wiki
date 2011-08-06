@@ -35,7 +35,8 @@ A versioned dataset is under version control and has unit tests:
     doap:location <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/>;
   ];
   a conversion:UnitTestedDataset;
-  conversion:testable_by [ a doap:Project;
+  conversion:testable_by [ 
+          a doap:Project;
           doap:developer <http://tw.rpi.edu/instances/YongmeiShi>;
           doap:developer <http://tw.rpi.edu/instances/TimLebo>;
           doap:repository [ 
