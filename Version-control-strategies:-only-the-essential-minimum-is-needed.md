@@ -16,6 +16,11 @@ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/sourc
                                                                            source/data-medicare-gov/catalog
 ```
 
+### f
+
+* [f](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29)
+
+
 ### To add source data or not to add source data
 
 * Q1: How many person-hours has your organization spent with this dataset?
