@@ -165,7 +165,7 @@ WHERE {
 }
 ```
 
-Aug 2011 query for DatasetCatalogs (which are MetaDatasets):
+Aug 2011 query for DatasetCatalogs (which are MetaDatasets) ([results](http://logd.tw.rpi.edu/sparql.php?query-option=text&query=PREFIX+void%3A+++++++%3Chttp%3A%2F%2Frdfs.org%2Fns%2Fvoid%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3FsourceID+%3FdatasetID%0D%0AWHERE+{%0D%0A++GRAPH+%3Fg+{%0D%0A++++{%3Fabstract+conversion%3Asource_identifier++%3FsourceID+.%0D%0A+++++%3Fabstract+conversion%3Adataset_identifier+%3FdatasetID+.%0D%0A+++++%3Fabstract++void%3Asubset+%3Fversioned+.%0D%0A+++++%3Fversioned+void%3Asubset+%3Flayer+.%0D%0A+++++%3Flayer+a+conversion%3ADatasetCatalog+.%0D%0A++++}%0D%0A++++UNION+{%0D%0A+++++%3Fabstract++void%3Asubset+%3Fversioned+.%0D%0A+++++%3Fabstract+conversion%3Asource_identifier++%3FsourceID+.%0D%0A+++++%3Fabstract+conversion%3Adataset_identifier+%3FdatasetID+.%0D%0A+++++%3Fversioned+void%3Asubset+%3Flayer+.%0D%0A+++++%3Flayer+void%3Asubset+[+a+conversion%3ADatasetCatalog+]+.%0D%0A++++}%0D%0A++}%0D%0A}ORDER+BY+%3FsourceID&service-uri=&output=html&callback=&tqx=&tp=)):
 
 ```
 PREFIX void:       <http://rdfs.org/ns/void#>
