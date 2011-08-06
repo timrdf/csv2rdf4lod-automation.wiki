@@ -56,4 +56,4 @@ cr:data-root cr:source cr:directory-of-datasets cr:dataset cr:directory-of-versi
 ```
 
 
-Run `$CSV2RDF4LOD_HOME`[/bin/cr-pwd-type.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/is-pwd-a.sh) returns *yes* or *no* for the a given directory type and lists the types with `--types`.
+Run `$CSV2RDF4LOD_HOME`[/bin/util/is-pwd-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/is-pwd-a.sh) returns *yes* or *no* for the a given directory type and lists the types with `--types`.
