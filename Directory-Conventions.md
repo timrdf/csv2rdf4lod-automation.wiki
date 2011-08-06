@@ -33,23 +33,24 @@ Then, when using `DDD/version/2source.sh` (see [[Automated creation of a new Ver
 Run `$CSV2RDF4LOD_HOME`[/bin/cr-pwd-type.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pwd-type.sh) and it will tell you what type of directory you are in.
 
 ```
-/opt/logd/data/source/worldbank-org/world-development-indicators/version/2011-Jul-29$ cr-pwd-type.sh 
+/opt/logd/data/source/worldbank-org/world-development-indicators/version/2011-Jul-29$ cr-pwd-type.sh ; cd ..
 cr:conversion-cockpit
-/opt/logd/data/source/worldbank-org/world-development-indicators/version/2011-Jul-29$ cd ..
-/opt/logd/data/source/worldbank-org/world-development-indicators/version$ cr-pwd-type.sh 
+
+/opt/logd/data/source/worldbank-org/world-development-indicators/version$ cr-pwd-type.sh ; cd ..
 cr:directory-of-versions
-/opt/logd/data/source/worldbank-org/world-development-indicators/version$ cd ..
-/opt/logd/data/source/worldbank-org/world-development-indicators$ cr-pwd-type.sh 
+
+/opt/logd/data/source/worldbank-org/world-development-indicators$ cr-pwd-type.sh ; cd .. 
 cr:dataset
-/opt/logd/data/source/worldbank-org/world-development-indicators$ cd ..
-/opt/logd/data/source/worldbank-org$ cr-pwd-type.sh 
+
+/opt/logd/data/source/worldbank-org$ cr-pwd-type.sh ; cd ..
 cr:source
-/opt/logd/data/source/worldbank-org$ cd ..
-/opt/logd/data/source$ cr-pwd-type.sh 
+
+/opt/logd/data/source$ cr-pwd-type.sh ; cd .. 
 cr:data-root
-/opt/logd/data/source$ cd ..
-/opt/logd/data$ cr-pwd-type.sh 
+
+/opt/logd/data$ cr-pwd-type.sh
 Not recognized; see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions
+
 /opt/logd/data$ cr-pwd-type.sh --types
 cr:data-root cr:source cr:directory-of-datasets cr:dataset cr:directory-of-versions cr:conversion-cockpit
 ```
