@@ -21,6 +21,6 @@ csv2rdf4lod-source-me-on-sam.sh
 #     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
 ```
 
-
+[[Script:-source-me.sh]]
 
 See also [[Version control strategies: only the essential minimum is needed]]
