@@ -15,10 +15,10 @@ csv2rdf4lod-source-me-on-sam.sh
 ```
 
 ```
-# <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
-#     rdfs:seeAlso 
-#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
-#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
+#3 <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
+#3     rdfs:seeAlso 
+#3     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
+#3     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
 ```
 
 [my-csv2rdf4lod-source-me.sh](Script:-source-me.sh)
