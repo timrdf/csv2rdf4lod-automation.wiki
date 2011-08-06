@@ -21,6 +21,12 @@ _Hey, this doesn't work and I need it Real Soon!_
 An abstract dataset is under version control and has unit tests:
 
 ```
+todo
+```
+
+A versioned dataset is under version control and has unit tests:
+
+```
 <http://logd.tw.rpi.edu/source/data-gov-au/dataset/catalog/version/2011-Jun-27>
   a conversion:VersionedDataset, conversion:UnitTestedDataset;
   :todo [ a doap:Project;
