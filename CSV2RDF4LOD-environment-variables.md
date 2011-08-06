@@ -2,6 +2,8 @@
 
 When using csv2rdf4lod-automation in a unix shell, the scripts refer to a variety of `CSV2RDF4LOD_` environment variables to determine what processing they should or should not do, or how they should be doing it.
 
+[Further considerations](CSV2RDF4LOD environment variables (considerations for a distributed workflow)) need to be made if you are adopting csv2rdf4lod-automation as part of a team project spread across machines via version control.
+
 ### Documentation for each environment variable
 
 The most authoritative documentation for each of these environment variables is in the commenting of 
