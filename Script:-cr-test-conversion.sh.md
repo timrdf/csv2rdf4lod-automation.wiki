@@ -16,9 +16,7 @@ The testing infrastructure is currently using Jena's TDB because it lets us set 
 
 _Hey, this doesn't work and I need it Real Soon!_
 
-```
-https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/version/2011-Jun-27/rq/test/ask/present/thing_2.rq
-```
+<https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/version/2011-Jun-27/rq/test/ask/present/thing_2.rq>
 
 ### Setup
 
