@@ -3,7 +3,7 @@ Different [[CSV2RDF4LOD environment variables]] apply in different situations. Y
 * the Project you are working on.
 * the Machine you are working on.
 * who You are (as opposed to your team members).
-* what you are doing (e.g., bulk conversion, developing enhancements, testing, etc.).
+* what you are Doing (e.g., bulk conversion, developing enhancements, testing, etc.).
 
 For example, you could be working on LOGD, LOBD, SWQP, or OrgPedia. All of which have a different `CSV2RDF4LOD_BASE_URI` (<http://logd.tw.rpi.edu>, <http://health.tw.rpi.edu>, etc.)
 
