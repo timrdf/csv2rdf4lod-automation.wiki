@@ -10,6 +10,16 @@ The script $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com
 
 The testing infrastructure is currently using Jena's TDB because it lets us set up a triple store in a local directory of our choosing. See [TWC's page](http://tw.rpi.edu/web/inside/endpoints/installing-tdb-and-joseki) for help installing Jena TDB. If you can successfully `tdbloader` and `tdbquery`, then you're good to go. (If you have a burning desire to test using other triple stores, go vote for [#150](https://github.com/timrdf/csv2rdf4lod-automation/issues/150))
 
+### Using version-controlled csv2rdf4lod skeletons to report bugs
+
+[version control strategies](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed) discusses how csv2rdf4lod-automation can be used within a version control system. When using one, it becomes incredibly easy to report a bug, all one needs to do is commit the `.rq` and point others to the URL of the test on the SVN web server. For example, someone could say:
+
+_Hey, this doesn't work and I need it Real Soon!_
+
+```
+https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/version/2011-Jun-27/rq/test/ask/present/thing_2.rq
+```
+
 ### Setup
 
 Since SPARQL queries are likely to apply to all versions, we can create a `rq` directory at the same level as the `version/` directory (we use an example with source identifier `medicare-gov` and dataset identifier `catalog`):
