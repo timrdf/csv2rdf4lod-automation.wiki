@@ -33,23 +33,25 @@ Then, when using `DDD/version/2source.sh` (see [[Automated creation of a new Ver
 Run `$CSV2RDF4LOD_HOME`[/bin/cr-pwd-type.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pwd-type.sh) and it will tell you what type of directory you are in.
 
 ```
-/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/version/2011-Jul-29$ cr-pwd-type.sh 
+/opt/logd/data/source/worldbank-org/world-development-indicators/version/2011-Jul-29$ cr-pwd-type.sh 
 cr:conversion-cockpit
-/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/version/2011-Jul-29$ cd ..
-/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/version$ cr-pwd-type.sh 
+/opt/logd/data/source/worldbank-org/world-development-indicators/version/2011-Jul-29$ cd ..
+/opt/logd/data/source/worldbank-org/world-development-indicators/version$ cr-pwd-type.sh 
 cr:directory-of-versions
-/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/version$ cd ..
-lebot@gemini:/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators$ cr-pwd-type.sh 
+/opt/logd/data/source/worldbank-org/world-development-indicators/version$ cd ..
+/opt/logd/data/source/worldbank-org/world-development-indicators$ cr-pwd-type.sh 
 cr:dataset
-/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators$ cd ..
-/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/worldbank-org$ cr-pwd-type.sh 
+/opt/logd/data/source/worldbank-org/world-development-indicators$ cd ..
+/opt/logd/data/source/worldbank-org$ cr-pwd-type.sh 
 cr:source
-/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/worldbank-org$ cd ..
-/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source$ cr-pwd-type.sh 
+/opt/logd/data/source/worldbank-org$ cd ..
+/opt/logd/data/source$ cr-pwd-type.sh 
 cr:data-root
-/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source$ cd ..
-/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data$ cr-pwd-type.sh 
+/opt/logd/data/source$ cd ..
+/opt/logd/data$ cr-pwd-type.sh 
 Not recognized; see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions
+/opt/logd/data$ cr-pwd-type.sh --types
+cr:data-root cr:source cr:directory-of-datasets cr:dataset cr:directory-of-versions cr:conversion-cockpit
 ```
 
 
