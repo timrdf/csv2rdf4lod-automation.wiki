@@ -51,7 +51,7 @@ Grab them:
 svn checkout https://scm.escience.rpi.edu/svn/private/projects/logd/config/ /mnt/raid/data-gov/svn/config/
 ```
 
-~/.bashrc:
+Source (in `~/.bashrc`) the right mix based on what machine you're on, what project you're working on, and who you are:
 
 ```
 alias l='ls -lt'
