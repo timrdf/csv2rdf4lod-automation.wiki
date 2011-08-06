@@ -31,3 +31,5 @@ Then, when using `DDD/version/2source.sh` (see [[Automated creation of a new Ver
 ### A little help
 
 Run `$CSV2RDF4LOD_HOME`[/bin/cr-pwd-type.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pwd-type.sh) and it will tell you what type of directory you are in.
+
+Run `$CSV2RDF4LOD_HOME`[/bin/cr-pwd-type.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/is-pwd-a.sh) returns *yes* or *no* for the a given directory type and lists the types with `--types`.
