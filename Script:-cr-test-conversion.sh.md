@@ -68,6 +68,18 @@ Sometimes tests can only apply to specific versions, since they have to assume s
 
 ### Setup
 
+```
+$ cr-test-conversion.sh --help
+usage:
+cr-test-conversion.sh --rq                   : Create initial rq/test/ask/{present,absent}/*.rq directory structure.
+cr-test-conversion.sh --setup                : Run tests, populate the tdb/ beforehand.
+cr-test-conversion.sh --setup {--verbose, -v}: Run tests, populate the tdb/ beforehand, and show query contents.
+cr-test-conversion.sh                        : Run tests. Needs rq/test or ../../rq/test and publish/tdb/.
+cr-test-conversion.sh {--verbose, -v}        : Run tests. Needs same as above. Shows the query contents while testing.
+cr-test-conversion.sh --catalog -w           : Find all rq/test and create rq/test/list.ttl rdf:typing them to earl:TestCase.
+cr-test-conversion.sh --catalog              : Show dryrun of finding all rq/test; print hypothetical contents of rq/test/list.ttl.
+cr-test-conversion.sh --show-catalog         : Show all rq/test/list.ttl
+```
 Since SPARQL queries are likely to apply to all versions, we can create a `rq` directory at the same level as the `version/` directory (we use an example with source identifier `medicare-gov` and dataset identifier `catalog`):
 
 ```
