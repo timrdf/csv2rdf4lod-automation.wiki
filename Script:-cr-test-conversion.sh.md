@@ -68,6 +68,7 @@ Sometimes tests can only apply to specific versions, since they have to assume s
 
 ### Setup
 
+[cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) --help:
 ```
 usage: cr-test-conversion.sh
  --rq                   : Create initial rq/test/ask/{present,absent}/*.rq directory structure.
