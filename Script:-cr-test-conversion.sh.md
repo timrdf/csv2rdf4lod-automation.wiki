@@ -33,7 +33,7 @@ rq/test/ask/absent/subject-uri-follows-sdv-naming.rq (Ask => No)
 
       <http://logd.tw.rpi.edu/source/data-gov-au/dataset/catalog/data.gov.au/version/2011-Jun-27/thing_2> ?p ?o .
 
--\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           - - - FAIL - - -           - - - FAIL - - -           - - - FAIL - - -
+-\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           - - - FAIL - - 
 rq/test/ask/present/thing_2-keywords-parsed.rq (Ask => No)
 
       :thing_2 dcterms:subject "Bicycles", 
@@ -41,14 +41,14 @@ rq/test/ask/present/thing_2-keywords-parsed.rq (Ask => No)
                                "Cycling",
                                "Transport" .
 
--\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           - - - FAIL - - -           - - - FAIL - - -           - - - FAIL - - -
+-\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           - - - FAIL - -
 rq/test/ask/present/thing_2-keywords-unparsed.rq (Ask => No)
 
                    #http://logd.tw.rpi.edu/source/data-gov-au/dataset/catalog/version/2011-Jun-27/
       :thing_2 dgtwc:keywords   "Bicycles ,  Bike paths ,  Cycling ,  Transport" ;
                e1:keywords_tags "Bicycles ,  Bike paths ,  Cycling ,  Transport" .
 
--\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           - - - FAIL - - -           - - - FAIL - - -           - - - FAIL - - -
+-\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           - - - FAIL - -
 rq/test/ask/present/thing_2.rq (Ask => No)
 
       :thing_2
