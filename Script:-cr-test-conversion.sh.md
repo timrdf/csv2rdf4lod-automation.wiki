@@ -18,6 +18,58 @@ _Hey, this doesn't work and I need it Real Soon!_
 
 <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/version/2011-Jun-27/rq/test/ask/present/thing_2.rq>
 
+With just this URL, I can run to my terminal:
+
+```
+$ mkdir hurry-and-fix
+$ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog source/data-gov-au/catalog
+$ cd source/data-gov-au/catalog/version/2011-Jun-27
+$ export CSV2RDF4LOD_PUBLISH=true; export CSV2RDF4LOD_PUBLISH_TDB=true
+$ ./convert-catalog.sh
+
+bash-3.2$ cr-test-conversion.sh --verbose
+................................................................................
+rq/test/ask/absent/subject-uri-follows-sdv-naming.rq (Ask => No)
+
+      <http://logd.tw.rpi.edu/source/data-gov-au/dataset/catalog/data.gov.au/version/2011-Jun-27/thing_2> ?p ?o .
+
+-\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           - - - FAIL - - -           - - - FAIL - - -           - - - FAIL - - -
+rq/test/ask/present/thing_2-keywords-parsed.rq (Ask => No)
+
+      :thing_2 dcterms:subject "Bicycles", 
+                               "Bike paths",
+                               "Cycling",
+                               "Transport" .
+
+-\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           - - - FAIL - - -           - - - FAIL - - -           - - - FAIL - - -
+rq/test/ask/present/thing_2-keywords-unparsed.rq (Ask => No)
+
+                   #http://logd.tw.rpi.edu/source/data-gov-au/dataset/catalog/version/2011-Jun-27/
+      :thing_2 dgtwc:keywords   "Bicycles ,  Bike paths ,  Cycling ,  Transport" ;
+               e1:keywords_tags "Bicycles ,  Bike paths ,  Cycling ,  Transport" .
+
+-\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           - - - FAIL - - -           - - - FAIL - - -           - - - FAIL - - -
+rq/test/ask/present/thing_2.rq (Ask => No)
+
+      :thing_2
+         e1:data_gov_au_category "Community ,  Health ,  Transport" ;
+         dgtwc:categories        "Community ,  Health ,  Transport" ;
+         # The following two should be parsed into the three triples below:
+         dgtwc:category  "Community", 
+                         "Health",
+                         "Transport";
+         # The following two should be parsed into the three triples below:
+         e1:keywords_tags        "Bicycles ,  Bike paths ,  Cycling ,  Transport" ;
+         dgtwc:keywords          "Bicycles ,  Bike paths ,  Cycling ,  Transport" ;
+         dcterms:subject "Bicycles", 
+                         "Bike paths",
+                         "Cycling",
+                         "Transport" .
+
+--------------------------------------------------------------------------------
+1 of 4 passed
+```
+
 ### Exposing RDF conversion unit tests as RDF
 
 An abstract dataset is under version control and has unit tests:
