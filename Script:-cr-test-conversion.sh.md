@@ -122,7 +122,7 @@ Sometimes tests can only apply to specific versions, since they have to assume s
 .
 ```
 
-[cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) `--catalog -w` will write a listing that types the SPARQL-based unit test as a earl:TestCase. For example, [source/worldbank-org/world-development-indicators/rq/test/list.ttl](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/rq/test/list.ttl):
+[cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) `--catalog -w` will write a listing that types the SPARQL-based unit test as an earl:TestCase. For example, [source/worldbank-org/world-development-indicators/rq/test/list.ttl](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/rq/test/list.ttl):
 
 ```
 @prefix earl: <http://www.w3.org/ns/earl#> .
