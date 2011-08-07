@@ -76,7 +76,7 @@ And I can see your new concerns!
 
 ### Exposing RDF conversion unit tests as RDF
 
-An abstract dataset is under version control and has unit tests:
+By extending [Vocabulary of Interlinked Datasets](http://www.w3.org/TR/void/) and reusing [Description of a Project](http://trac.usefulinc.com/doap), we can model an abstract dataset is under version control and has unit tests:
 
 ```
 <http://logd.tw.rpi.edu/source/worldbank-org/dataset/world-development-indicators>
