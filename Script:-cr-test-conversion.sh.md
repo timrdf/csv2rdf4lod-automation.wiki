@@ -21,7 +21,7 @@ _Hey, this doesn't work and I need it Real Soon!_
 With just this URL, I can run to my terminal:
 
 ```
-$ mkdir hurry-and-fix
+$ mkdir hurry-and-fix; cd hurry-and-fix
 $ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog \
                source/data-gov-au/catalog
 $ cd source/data-gov-au/catalog/version/2011-Jun-27
