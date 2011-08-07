@@ -122,11 +122,6 @@ Sometimes tests can only apply to specific versions, since they have to assume s
 .
 ```
 
-Test results vocabularies:
-
-* <http://www.w3.org/TR/EARL10/> ([diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/earl-2011-May-10.pdf?raw=true))
-* <http://www.w3.org/2006/03/test-description> ([diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/w3-test-description-2006-Mar-13.pdf?raw=true))
-
 [cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) `--catalog -w` will write a listing that types the SPARQL-based unit test as an earl:TestCase. For example, [source/worldbank-org/world-development-indicators/rq/test/list.ttl](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/rq/test/list.ttl):
 
 ```
@@ -141,6 +136,10 @@ Test results vocabularies:
 <ask/present/has-a-country.rq>         a earl:TestCase .
 ```
 
+Test results vocabularies:
+
+* <http://www.w3.org/TR/EARL10/> ([diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/earl-2011-May-10.pdf?raw=true))
+* <http://www.w3.org/2006/03/test-description> ([diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/w3-test-description-2006-Mar-13.pdf?raw=true))
 
 ### cr-test-conversion.sh usage
 
