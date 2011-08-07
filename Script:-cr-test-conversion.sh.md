@@ -18,6 +18,8 @@ _Hey, this doesn't work and I need it Real Soon!_
 
 <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/version/2011-Jun-27/rq/test/ask/present/thing_2.rq>
 
+Listing tests in RDF using EARL: <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/rq/test/list.ttl>
+
 An abstract dataset is under version control and has unit tests:
 
 ```
