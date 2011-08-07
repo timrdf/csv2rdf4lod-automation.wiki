@@ -25,7 +25,7 @@ An abstract dataset is under version control and has unit tests:
   a conversion:AbstractDataset, void:Dataset;
   doap:repository [
     a doap:SVNRepository;
-    doap:location <https://scm.escience.rp>;
+    doap:location <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/>;
   ];
   a conversion:UnitTestedDataset;
   conversion:testable_by [ 
