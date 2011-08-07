@@ -14,7 +14,7 @@ The testing infrastructure is currently using Jena's TDB because it lets us set 
 
 [version control strategies](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed) discusses how csv2rdf4lod-automation can be used within a version control system. When using one, it becomes incredibly easy to report a bug, all one needs to do is commit the `.rq` and point others to the URL of the test on the SVN web server. For example, someone could say:
 
-_Hey, this doesn't work and I need it Real Soon!_
+_Hey, this doesn't work and I need it Real Soon!_, it's for [my demo](http://logd.tw.rpi.edu/demo/international_dataset_catalog_search).
 
 <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/version/2011-Jun-27/rq/test/ask/present/thing_2.rq>
 
