@@ -173,6 +173,16 @@ Notes:
 * Detail on [dcat:Catalog](http://vocab.deri.ie/dcat#Catalog)
 * Superclass is [ds:Catalog](http://data.fundacionctic.org/vocab/catalog/datasets.html#Catalog)
 
+### EARL
+
+* <http://www.w3.org/ns/earl.rdf>
+* see [[Script: cr test conversion.sh]]
+
+### W3 test
+
+* <http://www.w3.org/2006/03/test-description#>
+* see [[Script: cr test conversion.sh]]
+
 ### Misc.
 
 [LOD2's URI](http://data.lod2.eu/2011/tools/CSV2RDF4LOD) for csv2rdf4lod is [vapour-approved](http://validator.linkeddata.org/vapour?vocabUri=http%3A%2F%2Fdata.lod2.eu%2F2011%2Ftools%2FCSV2RDF4LOD&classUri=http%3A%2F%2F&propertyUri=http%3A%2F%2F&instanceUri=http%3A%2F%2F&defaultResponse=dontmind&userAgent=vapour.sourceforge.net), while good ol' [data-gov.tw's](http://data-gov.tw.rpi.edu/wiki/Special:URIResolver/csv2rdf4lod) [chokes](http://validator.linkeddata.org/vapour?vocabUri=http%3A%2F%2Fdata-gov.tw.rpi.edu%2Fwiki%2FSpecial%3AURIResolver%2Fcsv2rdf4lod&classUri=http%3A%2F%2F&propertyUri=http%3A%2F%2F&instanceUri=http%3A%2F%2F&defaultResponse=dontmind&userAgent=vapour.sourceforge.net)
