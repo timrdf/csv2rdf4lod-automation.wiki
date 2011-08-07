@@ -98,6 +98,7 @@ usage: cr-test-conversion.sh
 
 ### Setup
 
+```
 bash-3.2$ cd /source/medicare-gov/catalog
 
 bash-3.2$ ls
