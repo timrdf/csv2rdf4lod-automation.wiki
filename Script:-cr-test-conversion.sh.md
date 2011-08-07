@@ -136,7 +136,7 @@ Sometimes tests can only apply to specific versions, since they have to assume s
 <ask/present/has-a-country.rq>         a earl:TestCase .
 ```
 
-Test results vocabularies:
+Test results [vocabularies](RDF vocabularies used):
 
 * <http://www.w3.org/TR/EARL10/> ([diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/earl-2011-May-10.pdf?raw=true))
 * <http://www.w3.org/2006/03/test-description> ([diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/ontology-diagrams/w3-test-description-2006-Mar-13.pdf?raw=true))
