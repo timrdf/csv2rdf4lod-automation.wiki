@@ -17,6 +17,7 @@ In the simple case of one machine, one project, and one you, stick with [my-csv2
 csv2rdf4lod-source-me-for-PROJECTNAME.sh
 csv2rdf4lod-source-me-on-MACHINENAME.sh  
 csv2rdf4lod-source-me-as-USERNAME.sh
+csv2rdf4lod-source-me-when-ACTIVITY.sh
 ```
 
 ### Including documentation pointers
