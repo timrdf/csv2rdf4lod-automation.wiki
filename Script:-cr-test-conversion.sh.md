@@ -18,7 +18,7 @@ _Hey, this doesn't work and I need it Real Soon!_
 
 <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/version/2011-Jun-27/rq/test/ask/present/thing_2.rq>
 
-Listing tests in RDF using EARL: <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/rq/test/list.ttl>
+### Exposing RDF conversion unit tests as RDF
 
 An abstract dataset is under version control and has unit tests:
 
@@ -65,6 +65,10 @@ Sometimes tests can only apply to specific versions, since they have to assume s
   ];
 .
 ```
+
+[cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) `--catalog -w` will write output:
+
+Listing tests in RDF using EARL: <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/rq/test/list.ttl>
 
 ### cr-test-conversion.sh usage
 
