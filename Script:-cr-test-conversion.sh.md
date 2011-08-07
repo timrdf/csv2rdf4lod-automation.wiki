@@ -66,9 +66,20 @@ Sometimes tests can only apply to specific versions, since they have to assume s
 .
 ```
 
-[cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) `--catalog -w` will write output:
+[cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) `--catalog -w` will write a listing that types the SPARQL-based unit test as a earl:TestCase. For example, [source/worldbank-org/world-development-indicators/rq/test/list.ttl](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/rq/test/list.ttl):
 
-Listing tests in RDF using EARL: <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/rq/test/list.ttl>
+```
+@prefix earl: <http://www.w3.org/ns/earl#> .
+
+<ask/absent/impossible_series.rq>      a earl:TestCase .
+<ask/absent/impossible.rq>             a earl:TestCase .
+<ask/present/has-a-triple.rq>          a earl:TestCase .
+<ask/present/has-impossible_series.rq> a earl:TestCase .
+<ask/present/has-a-indicator.rq>       a earl:TestCase .
+<ask/present/has-a-entry.rq>           a earl:TestCase .
+<ask/present/has-a-country.rq>         a earl:TestCase .
+```
+
 
 ### cr-test-conversion.sh usage
 
