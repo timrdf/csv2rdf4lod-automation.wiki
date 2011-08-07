@@ -56,7 +56,7 @@ Sometimes tests can only apply to specific versions, since they have to assume s
      doap:developer <http://tw.rpi.edu/instances/TimLebo>;
      doap:repository [ 
        a doap:SVNRepository;
-       doap:location <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/>
+       doap:location <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/version/2011-Jun-27/rq/>
      ];
   ];
 .
