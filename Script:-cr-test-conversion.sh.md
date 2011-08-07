@@ -66,7 +66,7 @@ Sometimes tests can only apply to specific versions, since they have to assume s
 .
 ```
 
-### Setup
+### cr-test-conversion.sh usage
 
 [cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) `--help`:
 ```
@@ -80,6 +80,9 @@ usage: cr-test-conversion.sh
  --catalog              : Show dryrun of finding all rq/test; print hypothetical contents of rq/test/list.ttl.
  --show-catalog         : Show all rq/test/list.ttl
 ```
+
+### Setup
+
 bash-3.2$ cd /source/medicare-gov/catalog
 
 bash-3.2$ ls
