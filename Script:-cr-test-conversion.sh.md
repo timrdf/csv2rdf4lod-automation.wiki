@@ -18,6 +18,7 @@ _Hey, this [1] doesn't work and I need it Real Soon!_, it's for [my demo](http:/
 
 [1] <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov-au/catalog/version/2011-Jun-27/rq/test/ask/present/thing_2.rq>
 
+
 With just this URL, I can run to my terminal:
 
 ```
@@ -70,6 +71,8 @@ rq/test/ask/present/thing_2.rq (Ask => No)
 --------------------------------------------------------------------------------
 1 of 4 passed
 ```
+
+And I can see your new concerns!
 
 ### Exposing RDF conversion unit tests as RDF
 
