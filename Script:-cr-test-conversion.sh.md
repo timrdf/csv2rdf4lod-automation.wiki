@@ -23,6 +23,7 @@ An abstract dataset is under version control and has unit tests:
 ```
 <http://logd.tw.rpi.edu/source/worldbank-org/dataset/world-development-indicators>
   a conversion:AbstractDataset, void:Dataset;
+  a conversion:VersionControlledDataset;
   doap:repository [
     a doap:SVNRepository;
     doap:location <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/worldbank-org/world-development-indicators/>;
