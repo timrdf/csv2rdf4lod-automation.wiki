@@ -2,6 +2,7 @@ Different [[CSV2RDF4LOD environment variables]] apply in different situations. Y
 
 * the *Project* you are working on.
 * the *Machine* you are working on.
+* the *Dataset* you are working on.
 * who *You* are (as opposed to your team members).
 * what you are *Doing* (e.g., bulk conversion, developing enhancements, testing, etc.).
 
