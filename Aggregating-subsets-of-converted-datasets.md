@@ -126,29 +126,45 @@ TODO: demonstrate query that accesses dataset's data based on it's enhancement p
 
 ### MetaDatasets
 
-Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded into a special named graph so they can be accessed to augment dataset descriptions. The following query lists datasets that have been converted, but have not been described by another dataset (via the csv2rdf4lod converter, which asserts the `ov:csvRow`). Thanks to [Greg](https://github.com/kasei/) for tweaking the query for efficiency.
+Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded into a special named graph so they can be accessed to augment dataset descriptions. 
 
-    PREFIX void:       <http://rdfs.org/ns/void#>
-    PREFIX ov:         <http://open.vocab.org/terms/>
-    PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+```
+<http://logd.tw.rpi.edu/source/data-gov/dataset/92/version/2011-Jul-11/conversion/enhancement/1>
+   a conversion:LayerDataset, void:Dataset;
 
-    SELECT ?source_id ?dataset_id ?version_id
-    WHERE {
-     GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
-       # Datasets that have been converted
-       ?converted a conversion:VersionedDataset;
-                  conversion:source_identifier  ?source_id ;
-                  conversion:dataset_identifier ?dataset_id ;
-                  conversion:version_identifier ?version_id .
-     }
-    OPTIONAL {
-     GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset>  {
-       # But we have no metadata for it.
-       ?converted ov:csvRow ?row
-     }
-    }
-       filter(!bound(?row))
-    } order by ?source_id ?dataset_id ?version_id
+   conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+   conversion:source_identifier  "data-gov";
+   conversion:dataset_identifier "92";
+   conversion:version_identifier "2011-Jul-11";
+
+   a conversion:DatasetCatalog, conversion:MetaDataset;
+```
+
+The following query lists datasets that have been converted, but have not been described by another dataset (via the csv2rdf4lod converter, which asserts the `ov:csvRow`). Thanks to [Greg](https://github.com/kasei/) for tweaking the query for efficiency.
+
+```
+PREFIX void:       <http://rdfs.org/ns/void#>
+PREFIX ov:         <http://open.vocab.org/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+
+SELECT ?source_id ?dataset_id ?version_id
+WHERE {
+ GRAPH <http://logd.tw.rpi.edu/vocab/Dataset> {
+   # Datasets that have been converted
+   ?converted a conversion:VersionedDataset;
+              conversion:source_identifier  ?source_id ;
+              conversion:dataset_identifier ?dataset_id ;
+              conversion:version_identifier ?version_id .
+ }
+OPTIONAL {
+ GRAPH <http://purl.org/twc/vocab/conversion/MetaDataset>  {
+   # But we have no metadata for it.
+   ?converted ov:csvRow ?row
+ }
+}
+   filter(!bound(?row))
+} order by ?source_id ?dataset_id ?version_id
+```
 
 TODO: replace directory processing with query in `logd-load-metadata-graph.sh`:
 
