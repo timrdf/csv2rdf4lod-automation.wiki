@@ -8,7 +8,7 @@ the `source/SOURCE-ID` step in the URI construction can already be omitted for t
    conversion:source_identifier conversion:null;
 ```
 
-This is a new use for `conversion:null`, which used to be used only to say that certain triples should not be asserted. This same meaning is being reapplied to say that no source identifier should be asserted.
+This is a new use for [[conversion:null]], which used to be used only to say that certain triples should not be asserted. This same meaning is being reapplied to say that no source identifier should be asserted.
 
 This is very different from not specifying a value, or specifying an empty value (**BOTH** of these are an **ERROR**):
 
