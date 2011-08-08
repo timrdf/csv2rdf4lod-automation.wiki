@@ -1,4 +1,4 @@
-Note: these are early notes; this is not currently implemented. Vote for [#174](https://github.com/timrdf/csv2rdf4lod-automation/issues/174) if you need this.
+Note: these are early notes.
 
 When a source adopts your enhancement params, they don't want your source identifier in their dataset URIs.
 
@@ -7,6 +7,8 @@ the `source/SOURCE-ID` step in the URI construction can already be omitted for t
 ```
    conversion:source_identifier conversion:null;
 ```
+
+**NOTE** the above parameter is not currently implemented. Vote for [#174](https://github.com/timrdf/csv2rdf4lod-automation/issues/174) if you need this.
 
 This is a new use for [[conversion:null]], which used to be used only to say that certain triples should not be asserted. This same meaning is being reapplied to say that no source identifier should be asserted.
 
