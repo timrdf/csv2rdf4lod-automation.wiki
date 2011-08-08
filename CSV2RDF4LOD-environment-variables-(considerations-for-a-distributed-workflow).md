@@ -60,3 +60,13 @@ source /mnt/raid/logd/svn/config/csv2rdf4lod-source-me-on-gemini.sh
 source /mnt/raid/logd/svn/config/csv2rdf4lod-source-me-for-logd.sh
 source /mnt/raid/logd/svn/config/csv2rdf4lod-source-me-as-lebot.sh
 ```
+
+### The conversion trigger, too!
+
+The conversion triggers can contain dataset-specific [[CSV2RDF4LOD environment variables]] and should **also be version controlled**. This eliminates the need for the consumer to know "what data files should be converted?".
+
+```
+CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
+```
+
+Since the conversion trigger is version-specific, you can apply it to all future versions in the 2source.sh. See [[Automated creation of a new Versioned Dataset]].
