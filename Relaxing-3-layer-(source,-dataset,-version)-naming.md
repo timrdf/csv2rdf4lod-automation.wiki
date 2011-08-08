@@ -24,9 +24,11 @@ In either of the cases above, the following RDF will be the **only** output the 
 
 ```
 _:node166lm2ec8x1 
-   rdfs:comment "Error: source_identifier, dataset_identifier, and version_identifier must be specified for all conversions." ;
-   rdfs:seeAlso <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Relaxing-3-layer-%28source,-dataset,-version%29-naming> , 
-                <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name> .
+   rdfs:comment 
+    "Error: source_identifier, dataset_identifier, and version_identifier must be specified for all conversions." ;
+   rdfs:seeAlso 
+    <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Relaxing-3-layer-%28source,-dataset,-version%29-naming> , 
+    <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name> .
 ```
 
 
