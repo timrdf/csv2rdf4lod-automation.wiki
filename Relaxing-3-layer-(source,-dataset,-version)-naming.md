@@ -23,6 +23,8 @@ This is very different from not specifying a value, or specifying an empty value
 In either of the cases above, the following RDF will be the **only** output the converter provides:
 
 ```
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
 _:node166lm2ec8x1 
    rdfs:comment 
     "Error: source_identifier, dataset_identifier, and version_identifier must be specified for all conversions." ;
