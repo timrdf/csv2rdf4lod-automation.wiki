@@ -1,3 +1,5 @@
+Note: these are early notes; this is not currently implemented. Vote for
+
 When a source adopts your enhancement params, they don't want your source identifier in their dataset URIs.
 
 the `source/SOURCE-ID` step in the URI construction can already be omitted for the data-level triples, but not for the dataset URIs that contain those data-level triples.
