@@ -80,6 +80,9 @@ After establishing identifiers for source, dataset, and version, they can be use
     * Conversion process phase: pull conversion trigger
 * [[Conversion process phase: publish]]
 
+### See also
+
+* [Relaxing 3 layer (source, dataset, version) naming](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Relaxing-3-layer-%28source,-dataset,-version%29-naming)
 
 ### Historical note
 
