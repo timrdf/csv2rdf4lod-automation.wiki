@@ -4,4 +4,4 @@ Used as a value for the predicates [[conversion:interpretation]] and [conversion
 
 ### Appropriate conversion:null use
 
-`conversion:null` should *only* appear as values in enhancement parameters; occurrence of `conversion:null` in *conversion results* is nonsensical.
+`conversion:null` should *only* appear as values in enhancement parameters; occurrence of `conversion:null` in conversion *results* is nonsensical.
