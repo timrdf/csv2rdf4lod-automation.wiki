@@ -69,4 +69,4 @@ The conversion triggers can contain dataset-specific [[CSV2RDF4LOD environment v
 CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
 ```
 
-Since the conversion trigger is version-specific, you can apply it to all future versions in the 2source.sh. See [[Automated creation of a new Versioned Dataset]].
+Since the conversion trigger is version-specific, you can apply it to all future versions in the source/SSS/DDD/version/2source.sh. See [[Automated creation of a new Versioned Dataset]].
