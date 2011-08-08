@@ -1,8 +1,8 @@
 Note: these are early notes.
 
-When a source adopts your enhancement params, they don't want your source identifier in their dataset URIs.
+When a source organization adopts your enhancement params, they will likely want to clean out your source identifier for them so their dataset URIs are more concise.
 
-the `source/SOURCE-ID` step in the URI construction can already be omitted for the data-level triples using [[conversion:domain_template]], [[conversion:equivalent_property]], and [[conversion:range_template]], but not for the dataset URIs that contain those data-level triples. To omit `source/SOURCE-ID`, assert the following in your enhancement parameters:
+The `source/SOURCE-ID` step in the URI construction can already be omitted for the data-level triples using [[conversion:domain_template]], [[conversion:equivalent_property]], and [[conversion:range_template]], but not for the dataset URIs that contain those data-level triples. To omit `source/SOURCE-ID`, assert the following in your enhancement parameters:
 
 ```
    conversion:source_identifier conversion:null;
