@@ -1,4 +1,4 @@
-Note: these are early notes; this is not currently implemented. Vote for
+Note: these are early notes; this is not currently implemented. Vote for [#174](https://github.com/timrdf/csv2rdf4lod-automation/issues/174) if you need this.
 
 When a source adopts your enhancement params, they don't want your source identifier in their dataset URIs.
 
