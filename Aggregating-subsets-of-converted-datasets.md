@@ -128,6 +128,8 @@ TODO: demonstrate query that accesses dataset's data based on it's enhancement p
 
 Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded into a special named graph so they can be accessed to augment dataset descriptions. 
 
+[source/data-gov/92/version/data_gov_catalog.csv.e1.params.ttl](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov/92/version/data_gov_catalog.csv.e1.params.ttl) adds the types `a conversion:DatasetCatalog, conversion:MetaDataset;` in its global enhancement parameters:
+
 ```
 <http://logd.tw.rpi.edu/source/data-gov/dataset/92/version/2011-Jul-11/conversion/enhancement/1>
    a conversion:LayerDataset, void:Dataset;
