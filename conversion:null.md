@@ -1,3 +1,3 @@
-Occurrences of `conversion:null` within enhancement parameters means that **no triple should be asserted** in the conversion results..
+`conversion:null` should only appear as values in enhancement parameters. Occurrences of `conversion:null` within enhancement parameters means that **no triple should be asserted** in the conversion results. Occurrence of `conversion:null` in conversion results is nonsensical.
 
 Used as a value for the predicates [[conversion:interpretation]] and [conversion:source_identifier](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Relaxing-3-layer-%28source,-dataset,-version%29-naming).
