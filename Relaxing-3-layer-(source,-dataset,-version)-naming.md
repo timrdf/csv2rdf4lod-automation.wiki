@@ -35,4 +35,4 @@ _:node166lm2ec8x1
     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name> .
 ```
 
-
+If you used an older converter that let "SSS" squeak by, you can run `find */*/version/*/manual -name "*.params.ttl" | xargs grep "SSS"` from your [data root](csv2rdf4lod data root) to find the 
