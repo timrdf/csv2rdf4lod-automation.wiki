@@ -126,7 +126,7 @@ TODO: demonstrate query that accesses dataset's data based on it's enhancement p
 
 ### MetaDatasets
 
-Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded into a special named graph so they can be accessed to augment dataset descriptions. 
+Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded (by `$CSV2RDF4LOD/[bin/util/cr-virtuoso-load-metadataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadataset.sh)) into a special named graph so they can be accessed to augment dataset descriptions. 
 
 [source/data-gov/92/version/data_gov_catalog.csv.e1.params.ttl](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov/92/version/data_gov_catalog.csv.e1.params.ttl) adds the types `a conversion:DatasetCatalog, conversion:MetaDataset;` in its global enhancement parameters:
 
@@ -198,6 +198,7 @@ WHERE {
 ```
 
 ([results](http://logd.tw.rpi.edu/sparql.php?query-option=text&query=PREFIX+void%3A+++++++%3Chttp%3A%2F%2Frdfs.org%2Fns%2Fvoid%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3FsourceID+%3FdatasetID%0D%0AWHERE+{%0D%0A++GRAPH+%3Fg+{%0D%0A++++{%3Fabstract%0D%0A++++++++conversion%3Asource_identifier++%3FsourceID%3B%0D%0A++++++++conversion%3Adataset_identifier+%3FdatasetID%3B%0D%0A++++++++void%3Asubset+[+a+conversion%3AVersionedDataset%3B%0D%0A++++++++++++++++++++++void%3Asubset+[+%0D%0A++++++++++++++++++++++++%23+Datasets+from+one+source+data+file%0D%0A++++++++++++++++++++++++a+conversion%3ADatasetCatalog+%0D%0A++++++++++++++++++++++]%3B%0D%0A++++++++++++++++++++]+.%0D%0A++++}%0D%0A++++UNION+{%0D%0A++++++%3Fabstract%0D%0A++++++++conversion%3Asource_identifier++%3FsourceID%3B%0D%0A++++++++conversion%3Adataset_identifier+%3FdatasetID%3B%0D%0A++++++++void%3Asubset+[+a+conversion%3AVersionedDataset%3B%0D%0A++++++++++++++++++++++void%3Asubset+[+%0D%0A++++++++++++++++++++++++void%3Asubset+[+%0D%0A++++++++++++++++++++++++++%23+Datasets+from+multiple+source+data+files%0D%0A++++++++++++++++++++++++++a+conversion%3ADatasetCatalog%3B%0D%0A++++++++++++++++++++++++]%3B%0D%0A++++++++++++++++++++++]%3B%0D%0A++++++++++++++++++++]+.%0D%0A++++}%0D%0A++}%0D%0A}ORDER+BY+%3FsourceID&service-uri=&output=html&callback=&tqx=&tp=))
+
 ```
 PREFIX void:       <http://rdfs.org/ns/void#>
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
