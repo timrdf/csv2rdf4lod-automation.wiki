@@ -126,7 +126,7 @@ TODO: demonstrate query that accesses dataset's data based on it's enhancement p
 
 ### MetaDatasets
 
-Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded (by `$CSV2RDF4LOD/[bin/util/cr-virtuoso-load-metadataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadataset.sh)) into a special named graph so they can be accessed to augment dataset descriptions. 
+Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded (by `$CSV2RDF4LOD/`[bin/util/cr-virtuoso-load-metadataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadataset.sh)) into a special named graph so they can be accessed to augment dataset descriptions. 
 
 [source/data-gov/92/version/data_gov_catalog.csv.e1.params.ttl](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov/92/version/data_gov_catalog.csv.e1.params.ttl) adds the types `a conversion:DatasetCatalog, conversion:MetaDataset;` in its global enhancement parameters:
 
