@@ -8,9 +8,9 @@ All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql
 
 Each type of aggregation is described below and is performed by `$CSV2RDF4LOD_HOME/`[bin/util/cr-virtuoso-load-metadata.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadata.sh), whose behavior is controlled by changing certain [[CSV2RDF4LOD environment variables]]:
 
-* `CSV2RDF4LOD_CONVERT_DATA_ROOT` - the [data root](csv2rdf4lod data root) from which to aggregate and publish.
+* `CSV2RDF4LOD_CONVERT_DATA_ROOT` - the [data root](csv2rdf4lod data root) from which to aggregate and publish. See [this](Publishing conversion results with a Virtuoso triplestore), too.
 * `CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WWW_ROOT` - the /var/www directory that publishes files to the web.
-* `CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT` - the endpoint that `${CSV2RDF4LOD_HOME}/`[bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) populates.
+* [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]] - the endpoint that `${CSV2RDF4LOD_HOME}/`[bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) populates.
 
 ### Datasets' Conversion Metadata
 
