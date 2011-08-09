@@ -56,7 +56,8 @@ csv2rdf4lod-source-me-when-publishing-via-virtuoso.sh (an activity)
 Grab them:
 
 ```
-svn checkout https://scm.escience.rpi.edu/svn/private/projects/logd/config/ /mnt/raid/logd/svn/config/
+svn checkout https://scm.escience.rpi.edu/svn/private/projects/logd/config/        /mnt/raid/logd/svn/config/
+svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/ /mnt/raid/logd/svn/source/
 ```
 
 Source (in `~/.bashrc`) the right mix based on what machine you're on, what project you're working on, and who you are:
