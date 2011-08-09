@@ -38,3 +38,22 @@ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/sourc
     * Totally? lean to **NOT** add.
     * Dunno? lean to **add**. (so they can grab your materials and do other things with it)
     * Dunno? lean to **NOT** add. (you can let them do more if you give them [[Automated creation of a new Versioned Dataset]]).
+
+### Project-level cockpit
+
+```
+/opt/virtuoso # This is where virtuoso gets installed.
+/opt/csv2rdf4lod-automation # This is from a git clone; updates via git pull
+/opt/logd/ # what software DOES logd offer?
+/srv/logd/data/csv2rdf4lod-source-me-for-virtuoso-credentials.sh (SOFT link to config/...r-virtuoso-credentials.sh)# contains port/user/pass of virtuoso endpoint.
+/srv/logd/data/source/ # Under PUBLIC version control
+/srv/logd/data/source/*source-me*.sh # Here to be in your face, maximize reproducability while minimizing "steps to setup"
+/srv/logd/data/source/data-gov/92
+/srv/logd/data/dev/lebot/source/data-gov/92 # These are TINY working copies of the Public SVN
+/srv/logd/data/dev/difranzo/source/census-gov/nutrion # These are TINY working copies of the Public SVN
+/srv/logd/data/dev/wangp/source/epa-gov/nwis # These are TINY working copies of the Public SVN
+/srv/logd/config/triple-store/virtuoso/csv2rdf4lod-source-me-for-virtuoso-credentials.sh # under PRIVATE version control
+/srv/logd/config/triple-store/virtuoso/virtuoso.ini # a SOFT link for self-documentation
+/srv/logd/config/triple-store/virtuoso/isql # SOFT link for self-documentation
+/srv/logd/config/triple-store/virtuoso/virtuoso.log # SOFT link for self-documentation
+```
