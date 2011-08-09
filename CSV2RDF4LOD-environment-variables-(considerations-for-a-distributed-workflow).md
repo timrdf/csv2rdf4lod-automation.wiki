@@ -28,7 +28,7 @@ We recommend including these comments in your source-mes so people have pointers
 ```
 #3 <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
 #3     rdfs:seeAlso 
-#3     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
+#3     <http://purl.org/twc/page/csv2rdf4lod/distributed_env_vars>,
 #3     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
 ```
 
