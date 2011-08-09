@@ -60,7 +60,7 @@ svn checkout https://scm.escience.rpi.edu/svn/private/projects/logd/config/     
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/ /mnt/raid/logd/svn/source/
 ```
 
-Note that the second call is getting the entire **as well as** the configurations.
+Note that the second call is getting the entire [data root](csv2rdf4lod data root) **as well as** the configurations.
 
 Source (in `~/.bashrc`) the right mix based on what machine you're on, what project you're working on, and who you are:
 
