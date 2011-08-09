@@ -38,13 +38,18 @@ We recommend that you version control all source-mes. See [[Version control stra
 
 ### Example
 
-The following source-mes are on [TWC's SVN](https://scm.escience.rpi.edu/svn/private/projects/logd/config/), which is private because it contains ports, usernames, and passwords for the endpoint administration.
+The following source-mes are on [TWC's SVN](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/), which is public so that others can reproduce the conversions.
 
 ```
 csv2rdf4lod-source-me-for-logd.sh                     (a project)
 csv2rdf4lod-source-me-on-gemini.sh                    (a machine)
 csv2rdf4lod-source-me-on-sam.sh                       (a machine)
 csv2rdf4lod-source-me-as-lebot.sh                     (a person)
+```
+
+The following source-mes are on [TWC's SVN](https://scm.escience.rpi.edu/svn/private/projects/logd/config/), which is private because it contains ports, usernames, and passwords for the endpoint administration.
+
+```
 csv2rdf4lod-source-me-when-publishing-via-virtuoso.sh (an activity)
 ```
 
