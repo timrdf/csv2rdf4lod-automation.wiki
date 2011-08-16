@@ -4,6 +4,8 @@
 
 ### Notes on SADI for LOBD with Jim McC
 
+Jim McCusker created a python implementation of SADI, which adds to the Java and Perl implementations that already existed for SADI.
+
 * sadi.googlecode.com
 * <http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg>
 * `sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg`
