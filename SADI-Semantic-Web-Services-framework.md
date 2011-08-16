@@ -4,7 +4,7 @@
 
 ### Notes on SADI for LOBD with Jim McC
 
-Jim McCusker created a python implementation of SADI, which adds to the Java and Perl implementations that already existed for SADI.
+Jim McCusker created a python API that can be used to create a SADI service. This adds a third language to the two that already exist (Java and Perl).
 
 * sadi.googlecode.com
 * <http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg>
