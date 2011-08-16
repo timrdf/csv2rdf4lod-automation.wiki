@@ -60,12 +60,14 @@ bash-3.2$ cat input.ttl
 Step 7: Send it off with an HTTP POST to get your greeting (to [me](http://tw.rpi.edu/instances/TimLebo)):
 
 ```
-bash-3.2$ curl -H "Content-type: text/rdf+n3" -H "Accept: text/rdf+n3" -d @input.ttl http://sadiframework.org/examples/hello
-@prefix hello:   <http://sadiframework.org/examples/hello.owl#> .
-
-<http://tw.rpi.edu/instances/TimLebo>
-      a       hello:GreetedIndividual ;
-      hello:greeting "Hello, Tim!" .
+bash-3.2$ curl -H "Content-type: text/rdf+n3" -d @input.ttl http://sadiframework.org/examples/hello
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:hello="http://sadiframework.org/examples/hello.owl#">
+  <hello:GreetedIndividual rdf:about="http://tw.rpi.edu/instances/TimLebo">
+    <hello:greeting>Hello, Tim!</hello:greeting>
+  </hello:GreetedIndividual>
+</rdf:RDF>
 ```
 
 ### Notes on SADI for LOBD with Jim McC
