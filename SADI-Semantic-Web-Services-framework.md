@@ -45,6 +45,8 @@ and find out that `NamedIndividual` needs at least one [foaf:name](http://xmlns.
     ] .
 ```
 
+Gin up some input to feed the service:
+
 ```
 bash-3.2$ cat input.ttl
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
@@ -53,6 +55,11 @@ bash-3.2$ cat input.ttl
    a <http://sadiframework.org/examples/hello.owl#NamedIndividual>; 
    foaf:name "Tim";
 .
+```
+
+And send it off with an HTTP POST to get your greeting (to [me](http://tw.rpi.edu/instances/TimLebo)):
+
+```
 bash-3.2$ curl -H "Content-type: text/rdf+n3" -d @input.ttl http://sadiframework.org/examples/hello
 <rdf:RDF
     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
