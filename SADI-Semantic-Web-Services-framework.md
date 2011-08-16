@@ -2,15 +2,17 @@ Semantic Automated Discovery and Integration ([SADI](http://sadiframework.org)) 
 
 ### SADI's hello world from curl
 
-Find out that <http://sadiframework.org/examples/hello> is a _SADI service_.
+Let's walk through a typical interaction with a SADI service.
 
-Get a Turtle description of the service from the service itself (using [rapper](http://librdf.org/raptor/)):
+Step 1: Find out that <http://sadiframework.org/examples/hello> is a _SADI service_.
+
+Step 2: Get a Turtle description of the service from the service itself (using [rapper](http://librdf.org/raptor/)):
 
 ```
 rapper -i rdfxml -o turtle  http://sadiframework.org/examples/hello > service-interface-definition.ttl
 ```
 
-See what owl:Class it accepts (`NamedIndividual`):
+Step 3: See what owl:Class it accepts (`NamedIndividual`):
 
 ```
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -25,13 +27,13 @@ See what owl:Class it accepts (`NamedIndividual`):
         ] ;
 ```
 
-Grab the description of `NamedIndividual`:
+Step 4: Grab the description of `NamedIndividual`:
 
 ```
 rapper -i rdfxml -o turtle http://sadiframework.org/examples/hello.owl#NamedIndividual > hello.owl
 ```
 
-and find out that `NamedIndividual` needs at least one [foaf:name](http://xmlns.com/foaf/0.1/):
+and (Step 5) find out that `NamedIndividual` needs at least one [foaf:name](http://xmlns.com/foaf/0.1/):
 
 ```
 <http://sadiframework.org/examples/hello.owl#NamedIndividual>
@@ -43,7 +45,7 @@ and find out that `NamedIndividual` needs at least one [foaf:name](http://xmlns.
     ] .
 ```
 
-Gin up some input to feed the service:
+Step 6: Gin up some input to feed the service:
 
 ```
 bash-3.2$ cat input.ttl
@@ -55,7 +57,7 @@ bash-3.2$ cat input.ttl
 .
 ```
 
-And send it off with an HTTP POST to get your greeting (to [me](http://tw.rpi.edu/instances/TimLebo)):
+Step 7: Send it off with an HTTP POST to get your greeting (to [me](http://tw.rpi.edu/instances/TimLebo)):
 
 ```
 bash-3.2$ curl -H "Content-type: text/rdf+n3" -d @input.ttl http://sadiframework.org/examples/hello
