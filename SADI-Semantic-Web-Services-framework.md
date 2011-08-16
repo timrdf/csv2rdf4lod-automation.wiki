@@ -33,7 +33,7 @@ Grab the description of `NamedIndividual`:
 rapper -i rdfxml -o turtle http://sadiframework.org/examples/hello.owl#NamedIndividual > hello.owl
 ```
 
-and see:
+and find out that `NamedIndividual` needs at least one [foaf:name](http://xmlns.com/foaf/0.1/):
 
 ```
 <http://sadiframework.org/examples/hello.owl#NamedIndividual>
@@ -79,7 +79,7 @@ Some python += rdf references:
 * http://diveintopython.org/
 * http://en.wikipedia.org/wiki/RDFLib
 
-protege's SADI plugin or [curl to POST](http://superuser.com/questions/149329/how-do-i-make-a-post-request-with-curl) an RDF file to it.
+protege's SADI plugin or [curl to POST](http://groups.google.com/group/sadi-discuss/browse_thread/thread/feab9db673108d68/e28d4d0e7538cb43?lnk=gst&q=curl#e28d4d0e7538cb43) an RDF file to it.
 
 To find out what the service does, request the service directly:
 
