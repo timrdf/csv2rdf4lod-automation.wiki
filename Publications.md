@@ -103,6 +103,8 @@ doi:http://doi.acm.org/10.1145/1839707.1839755
 
 ### Cited by
 
+Ping Wang TWC-SWQP: A Semantic Portal for Next Generation Environmental Monitoring ISWC 2011
+
 * The Web is My Back-End: Creating Mashups with Linked Open Government Data
 
 A. Graves. [Integrating and publishing public safety data using semantic technologies](http://portal.acm.org/citation.cfm?id=1809874.1809910). In Proceedings of the 11th Annual International Digital Government Research Conference on Public Administration Online: Challenges and Opportunities, pages 193–199. Digital Government Society of North America, 2010.
