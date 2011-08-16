@@ -2,6 +2,64 @@
 * <http://code.google.com/p/sadi/source/browse/#svn%2Ftrunk>
 * <http://sadiframework.org/training/>
 
+### SADI's hello world from curl
+
+Get a Turtle representation of the service from the service itself:
+```
+rapper -i rdfxml -o turtle  http://sadiframework.org/examples/hello > service-interface-definition.ttl
+```
+
+See what owl:Class it accepts:
+
+```
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix mygrid: <http://www.mygrid.org.uk/mygrid-moby-service#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://sadiframework.org/examples/hello>
+    mygrid:hasOperation [
+        mygrid:inputParameter [
+            mygrid:objectType <http://sadiframework.org/examples/hello.owl#NamedIndividual> ;
+            a mygrid:parameter
+        ] ;
+```
+
+Grab the description of `NamedIndividual`:
+
+```
+rapper -i rdfxml -o turtle http://sadiframework.org/examples/hello.owl#NamedIndividual > hello.owl
+```
+
+and see:
+
+```
+<http://sadiframework.org/examples/hello.owl#NamedIndividual>
+    a owl:Class ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:minCardinality "1"^^<http://www.w3.org/2001/XMLSchema#int> ;
+        owl:onProperty <http://xmlns.com/foaf/0.1/name>
+    ] .
+```
+
+```
+bash-3.2$ cat input.ttl
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+<http://tw.rpi.edu/instances/TimLebo> 
+   a <http://sadiframework.org/examples/hello.owl#NamedIndividual>; 
+   foaf:name "Tim";
+.
+bash-3.2$ curl -H "Content-type: text/rdf+n3" -d @input.ttl http://sadiframework.org/examples/hello
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:hello="http://sadiframework.org/examples/hello.owl#">
+  <hello:GreetedIndividual rdf:about="http://tw.rpi.edu/instances/TimLebo">
+    <hello:greeting>Hello, Tim!</hello:greeting>
+  </hello:GreetedIndividual>
+</rdf:RDF>
+```
+
 ### Notes on SADI for LOBD with Jim McC
 
 Jim McCusker created a python API that can be used to create a SADI service. This adds a third language to the two that already exist (Java and Perl).
