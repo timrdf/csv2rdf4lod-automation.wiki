@@ -12,7 +12,7 @@ Get a Turtle description of the service from the service itself:
 rapper -i rdfxml -o turtle  http://sadiframework.org/examples/hello > service-interface-definition.ttl
 ```
 
-See what owl:Class it accepts:
+See what owl:Class it accepts (`NamedIndividual`):
 
 ```
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
