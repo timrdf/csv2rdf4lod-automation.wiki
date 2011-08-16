@@ -57,7 +57,7 @@ bash-3.2$ cat input.ttl
 .
 ```
 
-Step 7: Send it off with an HTTP POST to get your greeting (to [me](http://tw.rpi.edu/instances/TimLebo)):
+Step 7: Send it off with an [HTTP POST](http://groups.google.com/group/sadi-discuss/browse_thread/thread/feab9db673108d68/e28d4d0e7538cb43?lnk=gst&q=curl#e28d4d0e7538cb43) to get your greeting (to [me](http://tw.rpi.edu/instances/TimLebo)):
 
 ```
 bash-3.2$ curl -H "Content-type: text/rdf+n3" -d @input.ttl http://sadiframework.org/examples/hello
