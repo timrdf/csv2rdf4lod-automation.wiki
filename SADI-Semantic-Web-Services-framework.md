@@ -30,6 +30,8 @@ Jim started a collection of services for LOBD in its [google code svn](http://co
 curl -F "file=@post-me.ttl.rdf" http://localhost:9090/HomologeneClusterConsistency
 ```
 
+Listing of SADI services with a SPARQL endpoint: http://sadiframework.org/registry/ (NOT easy to find from their [home page](http://sadiframework.org/registry/validate/)).
+
 ### Attempt 1: Homologene cluster SADI service
 
 http://localhost:9090/HomologeneClusterConsistency
