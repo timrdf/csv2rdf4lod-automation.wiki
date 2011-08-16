@@ -6,7 +6,7 @@
 
 Find out that <http://sadiframework.org/examples/hello> is a _SADI service_.
 
-Get a Turtle description of the service from the service itself:
+Get a Turtle description of the service from the service itself (using [rapper](http://librdf.org/raptor/)):
 
 ```
 rapper -i rdfxml -o turtle  http://sadiframework.org/examples/hello > service-interface-definition.ttl
