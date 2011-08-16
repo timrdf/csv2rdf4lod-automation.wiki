@@ -4,7 +4,7 @@
 
 ### SADI's hello world from curl
 
-Find out that `http://sadiframework.org/examples/hello` is a _SADI service_.
+Find out that <http://sadiframework.org/examples/hello> is a _SADI service_.
 
 Get a Turtle description of the service from the service itself:
 
