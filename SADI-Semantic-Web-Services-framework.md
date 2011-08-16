@@ -54,7 +54,8 @@ It will return an RDF description that cites the owl:Class of instances it input
     a ns1:operation .
 
 <#output>
-    ns1:objectType <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/homologene-consistency/vocab/CorrelatedHomologyCluster> ;
+    ns1:objectType 
+    <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/homologene-consistency/vocab/CorrelatedHomologyCluster> ;
     a ns1:parameter .
 
 <http://tw.rpi.edu>
