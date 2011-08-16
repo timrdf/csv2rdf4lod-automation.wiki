@@ -1,8 +1,4 @@
-Semantic Automated Discovery and Integration (SADI) is the coolest web service framework because it requires so little, and it naturally reuses the semantic web to describe each service.
-
-* <http://sadiframework.org>
-* <http://code.google.com/p/sadi/source/browse/#svn%2Ftrunk>
-* <http://sadiframework.org/training/>
+Semantic Automated Discovery and Integration ([SADI](http://sadiframework.org)) is the coolest web service framework because it requires so little, and it naturally reuses the semantic web to describe each service. Their source code is on [Google code](http://code.google.com/p/sadi/source/browse/#svn%2Ftrunk) and they offer some [training sessions](http://sadiframework.org/training/).
 
 ### SADI's hello world from curl
 
