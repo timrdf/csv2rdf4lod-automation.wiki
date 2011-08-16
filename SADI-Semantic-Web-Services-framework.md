@@ -156,7 +156,7 @@ homologene:homologyCluster_3 a homologene_vocab:HomologyCluster .
 and HTTP POST it to the service:
 
 ```
-curl -F "file=@post-me.ttl.rdf" http://localhost:9090/HomologeneClusterConsistency
+curl -d @post-me.ttl.rdf http://localhost:9090/HomologeneClusterConsistency
 ```
 
 Listing of SADI services with a [SPARQL endpoint](http://sadiframework.org/registry/sparql/): http://sadiframework.org/registry/ (NOT easy to find from their [home page](http://sadiframework.org/registry/validate/)).
