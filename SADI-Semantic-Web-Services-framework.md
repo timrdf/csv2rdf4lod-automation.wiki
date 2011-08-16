@@ -66,6 +66,17 @@ It will return an RDF description that cites the owl:Class of instances it input
 
 Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
 
+So stitch together a `post-me.ttl.rdf`:
+
+```
+@prefix homologene:       <http://logd.tw.rpi.edu/source/ncbi-nlm-nih-gov/dataset/homologene/version/build65/> .
+@prefix homologene_vocab: <http://logd.tw.rpi.edu/source/ncbi-nlm-nih-gov/dataset/homologene/vocab/> .
+
+homologene:homologyCluster_3 a homologene_vocab:HomologyCluster .
+```
+
+and HTTP POST it to the service:
+
 ```
 curl -F "file=@post-me.ttl.rdf" http://localhost:9090/HomologeneClusterConsistency
 ```
