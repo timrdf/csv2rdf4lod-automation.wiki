@@ -10,19 +10,18 @@ Jim McCusker created a python implementation of SADI, which adds to the Java and
 * <http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg>
 * `sudo easy_install http://sadi.googlecode.com/files/sadi-0.1.1-py2.6.egg`
 
-protege's SADI plugin or curl to POST an RDF file to it.
+protege's SADI plugin or [curl to POST](http://superuser.com/questions/149329/how-do-i-make-a-post-request-with-curl) an RDF file to it.
 
+Jim started a collection of services for LOBD in its [google code svn](http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices).
+
+```
 curl -F "file=@post-me.ttl.rdf" http://localhost:9090/HomologeneClusterConsistency
+```
 
+* http://code.google.com/p/rdflib/wiki/Learning
+* http://diveintopython.org/
+* http://en.wikipedia.org/wiki/RDFLib
 
-http://code.google.com/p/rdflib/wiki/Learning
-
-http://diveintopython.org/
-
-http://en.wikipedia.org/wiki/RDFLib
-
-http://superuser.com/questions/149329/how-do-i-make-a-post-request-with-curl
-
-http://code.google.com/p/twc-lobd/source/browse/#svn%2Ftrunk%2Ftwc-lobd%2Fservices%2Fsadi%2Fservices
+### Homologene cluster SADI service
 
 http://localhost:9090/HomologeneClusterConsistency
