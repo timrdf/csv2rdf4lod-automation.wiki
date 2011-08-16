@@ -70,6 +70,16 @@ bash-3.2$ curl -H "Content-type: text/rdf+n3" -d @input.ttl http://sadiframework
 </rdf:RDF>
 ```
 
+Add `-H "Accept: text/rdf+n3"` to get Turtle instead of RDF/XML:
+
+```
+@prefix hello:   <http://sadiframework.org/examples/hello.owl#> .
+
+<http://tw.rpi.edu/instances/TimLebo>
+      a       hello:GreetedIndividual ;
+      hello:greeting "Hello, Tim!" .
+```
+
 ### Notes on SADI for LOBD with Jim McC
 
 Jim McCusker created a python API that can be used to create a SADI service. This adds a third language to the two that already exist (Java and Perl).
