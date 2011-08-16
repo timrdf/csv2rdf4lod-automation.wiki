@@ -33,3 +33,8 @@ curl -F "file=@post-me.ttl.rdf" http://localhost:9090/HomologeneClusterConsisten
 ### Attempt 1: Homologene cluster SADI service
 
 http://localhost:9090/HomologeneClusterConsistency
+
+### TODOs
+
+* wrap prefix.cc?
+* expose PMM
