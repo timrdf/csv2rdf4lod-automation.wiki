@@ -1,6 +1,6 @@
 When RDF triples are produced from tabular data, the [[provenance]] for each can be captured to cite its source.
 
-[Spring 2010 Advanced Semantic Technologies Project - triple-level provenance - Tech Report](https://docs.google.com/Doc?docid=0AbTeDpS4-nUDZGNkYzQydm5fMGdid2Y3NGNx&hl=en)
+The first proof of concept for triple level provenance was the [Spring 2010 Advanced Semantic Technologies Project - triple-level provenance - Tech Report](https://docs.google.com/Doc?docid=0AbTeDpS4-nUDZGNkYzQydm5fMGdid2Y3NGNx&hl=en), which is also described on [inference-web.org](http://inference-web.org/wiki/Behind_the_Data:_Earning_Trust_with_Provenance).
 
 so if you enable triple level provenance, it spews out NodeSets that justify reifications that omit a subject or predicate.
 
