@@ -70,9 +70,7 @@ Enhancements that affect the descriptions of the object of the triple produced:
 
 ### Enhancements by function
 
-* [Structural conversion:Enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow)
-Structural [[conversion:Enhancement]]s:
-
+* Structural [[conversion:Enhancement]]s:
     * [[conversion:HeaderRow]] - to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
     * [[conversion:DataStartRow]] - to specify the first (inclusive) row that contains data.
         * __conversion:delimits_cell__ - to specify the character that terminates a cell.
@@ -81,7 +79,7 @@ Structural [[conversion:Enhancement]]s:
         * [[conversion:repeat_previous]] - to specify a value that indicates repetition (instead of just an [empty value](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Repeat_previous_if_empty_column)).
         * [[conversion:Omitted]] - to specify a column to omit.
     * [[conversion:DataEndRow]] - to specify the last (inclusive) row that contains data.
-* [Vocabulary conversion:Enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of)
+* Vocabulary conversion:Enhancements
     * [[conversion:class_name]]
     * [[conversion:subclass_of]]
     * [[conversion:property_name]]
