@@ -4,7 +4,7 @@ While the rest of [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod
 
 [[Conversion process phase: retrieve]] also shows an example for how `pcurl.sh` is used.
 
-Script location: $[CSV2RDF4LOD_HOME/bin/pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh)
+Script location: $`CSV2RDF4LOD_HOME`[/bin/pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh)
 
 ### Usage
 
