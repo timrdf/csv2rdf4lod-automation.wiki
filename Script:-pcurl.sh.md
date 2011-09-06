@@ -1,6 +1,6 @@
 __pcurl.sh__ is one of the most essential scripts for providing transparency in csv2rdf4lod. 
 
-While the rest of [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) is dedicated to converting and publishing well-structured, highly connected RDF from tabular data, __pcurl.sh__ captures the implicit connection from all of _our local processing results_ to the _original data_ provided by the more authoritative source. Associating our local results to the original data source enables accountability, repeatability, and attribution. `pcurl.sh` helps us fulfill our [[Design Objective: Capturing and Exposing Provenance]].
+While the rest of [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) is dedicated to converting and publishing well-structured, highly connected RDF from tabular data, __pcurl.sh__ captures the implicit connection from all of _our local processing results_ to the _original data_ provided by a more authoritative source organization. Associating our local results to the original data source enables accountability, repeatability, and attribution -- essential aspects for establishing trust in our third party enhancements. `pcurl.sh` helps us fulfill our [[Design Objective: Capturing and Exposing Provenance]].
 
 [[Conversion process phase: retrieve]] also shows an example for how `pcurl.sh` is used.
 
