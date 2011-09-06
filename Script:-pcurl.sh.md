@@ -1,4 +1,4 @@
-__pcurl.sh__ is one of the most essential scripts for providing transparency in csv2rdf4lod.
+__pcurl.sh__ is one of the most essential scripts for providing transparency in csv2rdf4lod. While the rest of csv2rdf4lod-automation is dedicated to converting and publishing well-structured, highly connected RDF from tabular data, __pcurl.sh__ captures the connection from all that local processing we've done to the original data provided by the more authoritative source.
 
 It is our ticket to accountability, repeatability, and attribution because it captures the association between your file on disk and the URL from which you obtained it -- encoded in the Proof Markup Language. `pcurl.sh` helps us fulfill our [[Design Objective: Capturing and Exposing Provenance]].
 
