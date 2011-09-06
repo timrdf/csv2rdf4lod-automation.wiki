@@ -82,6 +82,10 @@ Structural [[conversion:Enhancement]]s:
         * [[conversion:Omitted]] - to specify a column to omit.
     * [[conversion:DataEndRow]] - to specify the last (inclusive) row that contains data.
 * [Vocabulary conversion:Enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of)
+    * [[conversion:class_name]]
+    * [[conversion:subclass_of]]
+    * [[conversion:property_name]]
+    * [[conversion:subproperty_of]]
 * Enhancements that provide owl:sameAs triples
 
 ### Notes
