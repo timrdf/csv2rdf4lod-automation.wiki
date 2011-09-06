@@ -1,4 +1,4 @@
-[[Provenance]]
+When RDF triples are produced from tabular data, the [[provenance]] for each can be captured to cite its source.
 
 [Spring 2010 Advanced Semantic Technologies Project - triple-level provenance - Tech Report](https://docs.google.com/Doc?docid=0AbTeDpS4-nUDZGNkYzQydm5fMGdid2Y3NGNx&hl=en)
 
