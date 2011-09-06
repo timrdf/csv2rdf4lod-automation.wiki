@@ -81,11 +81,6 @@ Structural [[conversion:Enhancement]]s:
         * [[conversion:repeat_previous]] - to specify a value that indicates repetition (instead of just an [empty value](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Repeat_previous_if_empty_column)).
         * [[conversion:Omitted]] - to specify a column to omit.
     * [[conversion:DataEndRow]] - to specify the last (inclusive) row that contains data.
-
-* Enhancements that modify the Subject of a triple
-* Enhancements that modify the Predicate of a triple
-* Enhancements that modify the Object of a triple
-    * [[conversion:links_via]]
 * [Vocabulary conversion:Enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Asubclass_of)
 * Enhancements that provide owl:sameAs triples
 
