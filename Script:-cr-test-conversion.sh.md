@@ -6,7 +6,7 @@ Ultimately, verifying that the conversion meets *your expectations* makes your a
 
 ### Implementation
 
-The script $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) is a start at tackling this challenge. Like virtually all other <code>cr-</code> scripts, it is invoked from any [[conversion cockpit]]. When invoked, it applies a variety of SPARQL queries to verify the converted data.
+The script `$`[[CSV2RDF4LOD_HOME]][/bin/util/cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) is a start at tackling this challenge. Like virtually all other <code>cr-</code> scripts, it is invoked from any [[conversion cockpit]]. When invoked, it applies a variety of SPARQL queries to verify the converted data.
 
 ### Dependencies
 
