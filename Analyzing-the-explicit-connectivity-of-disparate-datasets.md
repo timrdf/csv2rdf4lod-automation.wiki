@@ -73,3 +73,5 @@ WHERE {
   }
 }order by ?params ?layer
 ```
+
+_then every State, for example, would have a unique URI so they'd all be linked, and that URI would be linked to DBPedia (question is how do you count that, 1 link or lots) and then we have things like "foaf:homepage" for every one of the datasets in IOGDC - so those could be considered linked to FOAF - it is this latter that gives us the 100000s of links, but some people wouldn't consider it a link and others would..._
