@@ -124,3 +124,4 @@ whenever you want to create a new versioned dataset by retrieving the data file 
 * [[Script: google2source.sh]]
 * [[Short descriptions for csv2rdf4lod's scripts]]
 * [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] to reduce conversion processing time and output file size.
+* [Script: cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh) to setup and invoke automated testing to [verify](http://en.wikipedia.org/wiki/Verification_and_validation) the conversion output.
