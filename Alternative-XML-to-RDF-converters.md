@@ -2,3 +2,4 @@
 * [[Krextor]] - First time I looked at this page, I skipped passed it. After discussing it with Christoph, I've decided I really should check it out.
 * Jena's [Gloze](http://web.me.com/stevebattle/Gloze/Download.html) [zip](http://sourceforge.net/projects/jena/files/Gloze/) [pdf](http://web.me.com/stevebattle/Gloze/Publications/Entries/2006/4/13_Gloze__XML_to_RDF_and_back_again_files/GlozeJUC.pdf) [jena sourceforge](http://sourceforge.net/projects/jena/files/Gloze/)
 * SparqPlug, [section 8.1.4.3](https://svn.kwarc.info/repos/swim/doc/phd/phd.pdf)
+* Pentaho Data Integration suite (http://kettle.pentaho.com/) for converting from relational DBs to RDF. They also used it to translate from XML to RDF.
