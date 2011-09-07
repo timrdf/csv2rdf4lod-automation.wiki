@@ -2,6 +2,8 @@
 
 Since [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) is being continually developed, it is good to use the latest and greatest version (by using `git pull`). But what if some new behavior of the converter changes, producing your data differently? Well, that's a *problem*. And you need to know about it *ASAP*. Even better, **I** need to know about it *ASAP*. Ideally, **I** would know about the problem and **fix it** before I even release the next version of the converter. That way, you wouldn't have to worry about it. [cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) helps you identify these problems so that you can handle them quickly. At the same time, it helps you share your explicit expectations for the converter so that I can verify that it works for you before I release another version.
 
+Ultimately, verifying that the conversion meets your expectations makes your applications **more stable**.
+
 ### Implementation
 
 The script $[CSV2RDF4LOD_HOME/bin/util/cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) is a start at tackling this challenge. Like virtually all other <code>cr-</code> scripts, it is invoked from any [[conversion cockpit]]. When invoked, it applies a variety of SPARQL queries to verify the converted data.
