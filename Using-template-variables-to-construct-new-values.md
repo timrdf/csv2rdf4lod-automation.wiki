@@ -34,7 +34,7 @@ Operators:
 
 Regex Contextual:
 
-* `[\\1]`            - first capture group of the [[conversion:regex]] on an [[conversion:object_search]].
+* `[\\1]`            - first capture group of the [[conversion:regex]] on an [[conversion:object_search]]. (Note: it is actually `[\1]`, but slashes need to be escaped in Turtle.)
 
 Contextual (not implemented yet):
 
