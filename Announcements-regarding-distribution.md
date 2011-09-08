@@ -1,3 +1,21 @@
+### 2011 Sept 9 - added another java library dependency
+
+Jim McCusker helped add a RDF Abstract Graph digest, which is part of our abstractive provenance work. The digest sits in a separate jar. The digest is always called and will break with a `ClassNotFoundException` if it is not on the CLASSPATH.
+
+So, change:
+
+```
+CLASSPATH="${CLASSPATH}:${CSV2RDF4LOD_HOME}/bin/dup/slf4j-nop-1.5.6.jar"
+```
+
+to become:
+
+```
+CLASSPATH="${CLASSPATH}:${CSV2RDF4LOD_HOME}/bin/dup/slf4j-nop-1.5.6.jar"
+CLASSPATH="${CLASSPATH}:${CSV2RDF4LOD_HOME}/bin/dup/datadigest-1.0-SNAPSHOT.jar"
+```
+
+
 ### 2011 July 9 - added another java library dependency
 
 If you have installed [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) before 2011 July 9, you will need to modify your source-me.sh:
