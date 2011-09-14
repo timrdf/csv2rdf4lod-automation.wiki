@@ -13,7 +13,21 @@ The following command will coordinate the a working copy of the full data skelet
 ```
 mkdir escience-logd-svn
 cd escience-logd-svn
-svn checkout --depth=empty https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
+svn checkout --depth=immediates https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
+```
+
+Then, when you want just a certain dataset:
+
+```
+cd escience-logd-svn/source
+svn update --depth=infinity data-gov/1554
+```
+
+Or, if you want just a certain version of a certain dataset:
+
+```
+cd escience-logd-svn/source
+svn update --depth=infinity data-gov/1554/version/2011-Sep-14
 ```
 
 ### Checking out a single dataset
