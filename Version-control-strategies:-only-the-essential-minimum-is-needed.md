@@ -6,6 +6,16 @@ When the data skeleton is available in a version control system, anyone can reco
 
 The **Linked Open Biomedical Data** project was the first to apply version control to its [csv2rdf4lod data root](csv2rdf4lod-automation data root) and is discussed at <http://code.google.com/p/twc-lobd/>. We are also in the process of evolving the **Linking Open Government Data** project to benefit from the same design. See [[csv2rdf4lod in use]] for a list of other repositories (SVN, git, etc) that contain [data roots](csv2rdf4lod-automation data root).
 
+### Checking out only the "tip" of the data skeleton
+
+The following command will coordinate the a working copy of the full data skeleton without obtaining any of dataset-specific skeletons.
+
+```
+mkdir escience-logd-svn
+cd escience-logd-svn
+svn checkout --depth=empty https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
+```
+
 ### Checking out a single dataset
 
 Although you can check out a single dataset, it should still be situated within the [directory structure](Directory Conventions) that csv2rdf4lod-automation expects. The following pair of commands can be used to fulfill this expectation.
