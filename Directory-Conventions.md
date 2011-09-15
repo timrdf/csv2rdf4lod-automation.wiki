@@ -74,3 +74,19 @@ if [ `${CSV2RDF4LOD_HOME}/bin/util/is-pwd-a.sh $ACCEPTABLE_PWDs` != "yes" ]; the
    exit 1
 fi
 ```
+
+For example, since $[[CSV2RDF4LOD_HOME]]/[bin/cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) only works in directories of type cr:dataset, cr:directory-of-versions, cr:conversion-cockpit, it will use $[[CSV2RDF4LOD_HOME]]/[bin/pwd-not-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pwd-not-a.sh) to provide the following error output:
+
+```
+bash-3.2$ cr-dataset-uri.sh 
+
+  Working directory does not appear to be a dataset. You can run this from a dataset.
+  (e.g. $whatever/source/mySOURCE/myDATASET/).
+
+  Working directory does not appear to be a directory of versions. You can run this from a directory of versions.
+  (e.g. $whatever/source/mySOURCE/myDATASET/version/).
+
+  Working directory does not appear to be a conversion cockpit.
+  You can run this from a conversion cockpit.
+  (e.g. $whatever/source/mySOURCE/myDATASET/version/VVV/).
+``
