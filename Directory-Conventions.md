@@ -36,8 +36,7 @@ Not recognized; see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Direct
 cr:data-root cr:source cr:directory-of-datasets cr:dataset cr:directory-of-versions cr:conversion-cockpit
 ```
 
-Run $[[CSV2RDF4LOD_HOME]][/bin/util/is-pwd-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/is-pwd-a.sh) returns *yes* or *no* for the a given directory type and lists the types with `--types`.
-
+Running $[[CSV2RDF4LOD_HOME]][/bin/util/is-pwd-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/is-pwd-a.sh) will return *yes* if the current directory is of the given type or *no* if it is not. It also lists the possible types with `--types`.
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/pwd-not-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pwd-not-a.sh) returns ... and lists the types with `--types`.
 
