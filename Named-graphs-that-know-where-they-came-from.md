@@ -10,6 +10,29 @@ Named graphs, an official part of SPARQL, can be used to reflect the source of e
 
 For transparency, we load from the same web dump files that everyone else can obtain. By pulling from the web instead of local disk, we're raising the bar for ourselves to the point that everyone else can reproduce what we've done.
 
+### Using pvload.sh to record provenance while loading named graphs
+
+
+```
+$ source /opt/csv2rdf4lod-automation/source-me.sh # Make sure you have CSV2RDF4LOD_HOME set
+$ pvload.sh http://sparql.tw.rpi.edu/source/usgs-gov/file/nwis-sites-vi/version/2011-Mar-20/conversion/usgs-gov-nwis-sites-vi-2011-Mar-20.void.ttl \
+ -ng http://tw.rpi.edu/instances/JinZheng2011Sep16TEST
+```
+
+go to <http://sparql.tw.rpi.edu/virtuoso/sparql> and execute:
+
+```
+select distinct ?Concept 
+where { 
+  graph <http://tw.rpi.edu/instances/JinZheng2011Sep16TEST> {
+    [] a ?Concept
+  }
+}
+```
+
+(pvload can also take a local file just the same)
+
+
 ### pvload chaining
 
 Based on discussions at <http://inference-web.org/wiki/IW_Meeting_2011-04-15>, the named graph shouldn't be the thing justified, instead, the pmlp:Information *contained by* the named graph should be justified. And subsequent loads to the same named graph should be justifying the **new** pmlp:Information with an pmlj:InferenceStep that references the pmlj:NodeSet from the previous pvload as part of its antecedentList (which includes a reference to the latest rdf-file-from-the-web as an additional antecedent). But we still want to associate each Information to the named graph that contained them (because that's how we think about it), so for now we're using skos:broader. This should probably become some [[FRBR]] relation.
