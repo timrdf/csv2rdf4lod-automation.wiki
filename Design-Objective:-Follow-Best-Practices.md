@@ -15,6 +15,7 @@
 * <http://dublincore.org/documents/dcmi-namespace-generic/>
 * <http://www.w3.org/QA/2011/05/hash_uris.html>
 * <http://nuts.geovocab.org/>
+* <http://www.w3.org/DesignIssues/Abstractions.html>
 
 ### 303 Redirects and HTML link
 
