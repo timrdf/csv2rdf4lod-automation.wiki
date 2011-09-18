@@ -1,3 +1,5 @@
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/frbr-narration.png"/>
+
 ### Earlier resources
 
 * <http://www.loc.gov/cds/downloads/FRBR.PDF> - the smallest and most concise introduction to FRBR.
