@@ -1,0 +1,1 @@
+This page is about our submission to [IEEE Intelligent Systems Special Issue on Linked Open Government Data](http://www.computer.org/portal/web/computingnow/iscfp2), which applies [[FRBR]] and cryptographic digests to address some [[provenance]] challenges when integrating data with tools like [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
