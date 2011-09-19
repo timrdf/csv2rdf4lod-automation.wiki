@@ -2,7 +2,8 @@
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py):
 
-```bash-3.2$ fstack.py -h
+```
+bash-3.2$ fstack.py -h
 usage: fstack.py [--help|-h] [--stdout|-c] [--format|-f xml|turtle|n3|nt] [-] [file ...]
 
 Compute Functional Requirements for Bibliographic Resources (FRBR) stacks using cryptograhic digests.
