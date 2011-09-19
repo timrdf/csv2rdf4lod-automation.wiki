@@ -20,6 +20,17 @@ $[[CSV2RDF4LOD_HOME]][/bin/util/pcurl.py](https://github.com/timrdf/csv2rdf4lod-
 <still no usage>
 ```
 
+
+```
+$ pcurl.py http://gbk.eads.usaidallnet.gov/data/files/us_economic_assistance.csv
+```
+
+```
+# TODO: what does the digest here involve?
+<file://be830d90-e30f-11e0-b02f-60334b06e210/Users/lebot/Desktop/us_economic_assistance.csv> a <http://purl.org/vocab/frbr/core#Item>;
+```
+
+
 $[[CSV2RDF4LOD_HOME]][/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py):
 
 ```
