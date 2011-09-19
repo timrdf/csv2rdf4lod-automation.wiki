@@ -12,6 +12,10 @@ The [github repository](https://github.com/timrdf/csv2rdf4lod-automation) contai
 * [1554-frbr-demo-www](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-www/version)
 * [1554-frbr-demo-explore](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version)
 
+### Ontology
+
+The Functional Requirements for Information Resources (FRIR) [ontology](http://purl.org/twc/ontology/frir.owl#) is available at <http://purl.org/twc/ontology/frir.owl#>.
+
 ### Tools
 
 [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) and [fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) are the two utilities that add the features described in the paper. We describe each here, with example usage.
