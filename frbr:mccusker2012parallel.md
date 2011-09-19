@@ -2,7 +2,7 @@ This page is about our submission to [IEEE Intelligent Systems Special Issue on 
 
 ### Use case
 
-The use case begins by two different data integrators retrieving the URLs:
+The use case begins with two different data integrators retrieving the URLs:
 
 * <http://www.data.gov/download/1554/csv> and 
 * <http://explore.data.gov/download/5gah-bvex/CSV>.
