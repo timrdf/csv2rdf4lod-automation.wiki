@@ -14,10 +14,13 @@ The [github repository](https://github.com/timrdf/csv2rdf4lod-automation) contai
 
 ### Tools
 
-$[[CSV2RDF4LOD_HOME]][/bin/util/pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py):
+$[[CSV2RDF4LOD_HOME]][/bin/util/pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) accepts a series of URLs, retrieves them to local disk, and includes an additional file with the FRBR-enhanced provenance of the retrieval.
+
+For usage, run
 
 ```
-<still no usage>
+$ pcurl.py
+TODO <still no usage>
 ```
 
 
