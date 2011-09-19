@@ -23,6 +23,7 @@ $ pcurl.py
 TODO <still no usage>
 ```
 
+To download <http://explore.data.gov/download/5gah-bvex/CSV> while remembering how you got the results, run:
 
 ```
 $ pcurl.py http://gbk.eads.usaidallnet.gov/data/files/us_economic_assistance.csv
@@ -30,6 +31,8 @@ $ ls
 us_economic_assistance.csv
 us_economic_assistance.csv.prov.ttl
 ```
+
+Looking at **us_economic_assistance.csv.prov.ttl**:
 
 ```
 # TODO: what does the digest here involve?
