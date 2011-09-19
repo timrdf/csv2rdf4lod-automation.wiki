@@ -26,6 +26,9 @@ TODO <still no usage>
 
 ```
 $ pcurl.py http://gbk.eads.usaidallnet.gov/data/files/us_economic_assistance.csv
+$ ls
+us_economic_assistance.csv
+us_economic_assistance.csv.prov.ttl
 ```
 
 ```
