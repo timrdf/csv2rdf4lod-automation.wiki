@@ -1,5 +1,7 @@
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/frbr-narration.png" width="80%"/>
 
+See [[frbr:mccusker2012parallel] for a how we applied FRBR to some [[provenance]] challenges in data integration tools like csv2rdf4lod.
+
 ### Background resources
 
 * <http://www.loc.gov/cds/downloads/FRBR.PDF> - the smallest and most concise introduction to FRBR.
