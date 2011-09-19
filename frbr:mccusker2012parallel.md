@@ -33,7 +33,8 @@ us_economic_assistance.csv.prov.ttl
 
 ```
 # TODO: what does the digest here involve?
-<file://be830d90-e30f-11e0-b02f-60334b06e210/Users/lebot/Desktop/us_economic_assistance.csv> a <http://purl.org/vocab/frbr/core#Item>;
+<file://be830d90-e30f-11e0-b02f-60334b06e210/Users/lebot/Desktop/us_economic_assistance.csv> 
+  a <http://purl.org/vocab/frbr/core#Item>; # TODO: is this prov:Entity, too?
 ```
 
 
