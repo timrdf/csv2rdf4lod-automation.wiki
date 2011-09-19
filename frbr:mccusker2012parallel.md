@@ -2,9 +2,13 @@ This page is about our submission to [IEEE Intelligent Systems Special Issue on 
 
 ### Use case
 
-The use case begins by two different data integrators retrieving the URLs <http://www.data.gov/download/1554/csv> and <http://explore.data.gov/download/5gah-bvex/CSV>.
+The use case begins by two different data integrators retrieving the URLs:
+
+* <http://www.data.gov/download/1554/csv> and 
+* <http://explore.data.gov/download/5gah-bvex/CSV>.
 
 The github repository contains the automation required to [automatically retrieve](Automated creation of a new Versioned Dataset) that datasets yourself:
+
 * [1554-frbr-demo-www](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-www/version)
 * [1554-frbr-demo-explore](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version)
 
