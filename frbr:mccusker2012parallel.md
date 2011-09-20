@@ -31,6 +31,8 @@ The Functional Requirements for Information Resources (FRIR) [ontology](http://p
 
 [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) and [fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) are the two utilities that add the features described in the paper. We describe each here, with example usage. While these can be used on their own, csv2rdf4lod-automation requires `CSV2RDF4LOD_CONVERT_PROVENANCE_FRBR=true` to perform this extra provenance capture.
 
+### Tool 1 of 2: pcurl.py
+
 $[[CSV2RDF4LOD_HOME]][/bin/util/pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) accepts a series of URLs, retrieves them to local disk, and includes an additional file with the FRBR-enhanced provenance of the retrieval.
 
 For usage, run
@@ -59,6 +61,8 @@ Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2r
   a <http://purl.org/vocab/frbr/core#Item>; # Note, FRIR says: frbr:Endeavors rdfs:subClass prov:Entitys.
   prov:hasLocation <us_economic_assistance.csv>; # TODO: add this.
 ```
+
+### Tool 2 of 2: fstack.py
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py):
 
