@@ -59,7 +59,7 @@ optional arguments:
 To download <http://explore.data.gov/download/5gah-bvex/CSV> while remembering how you got the results, run:
 
 ```
-$ pcurl.py http://gbk.eads.usaidallnet.gov/data/files/us_economic_assistance.csv
+$ pcurl.py http://explore.data.gov/download/5gah-bvex/CSV
 $ ls
 us_economic_assistance.csv
 us_economic_assistance.csv.prov.ttl
