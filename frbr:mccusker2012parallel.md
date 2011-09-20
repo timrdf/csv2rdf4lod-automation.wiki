@@ -42,8 +42,16 @@ $[[CSV2RDF4LOD_HOME]][/bin/util/pcurl.py](https://github.com/timrdf/csv2rdf4lod-
 For usage, run
 
 ```
-$ pcurl.py
-TODO <still no usage>
+$ pcurl.py --help
+usage: pcurl.py [--help|-h] [--format|-f xml|turtle|n3|nt] [url ...]
+
+Download a URL and compute Functional Requirements for Bibliographic Resources
+(FRBR) stacks using cryptograhic digests for the resulting content.
+
+optional arguments:
+ url            url to compute a FRBR stack for.
+ -h, --help     Show this help message and exit,
+ -f, --format   File format for FRBR stacks. One of xml, turtle, n3, or nt.
 ```
 
 To download <http://explore.data.gov/download/5gah-bvex/CSV> while remembering how you got the results, run:
