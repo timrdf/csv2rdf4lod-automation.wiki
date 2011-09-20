@@ -20,6 +20,8 @@ The Functional Requirements for Information Resources (FRIR) [ontology](http://p
 
 [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) and [fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) are the two utilities that add the features described in the paper. We describe each here, with example usage.
 
+#### pcurl.py
+
 $[[CSV2RDF4LOD_HOME]][/bin/util/pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) accepts a series of URLs, retrieves them to local disk, and includes an additional file with the FRBR-enhanced provenance of the retrieval.
 
 For usage, run
@@ -47,6 +49,7 @@ Looking at **us_economic_assistance.csv.prov.ttl**:
   prov:hasLocation <us_economic_assistance.csv>; # TODO: add this.
 ```
 
+#### fstack.py
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py):
 
