@@ -31,7 +31,7 @@ The Functional Requirements for Information Resources (FRIR) [ontology](http://p
 * Nepomuk's [File Ontology](http://www.semanticdesktop.org/ontologies/2007/03/22/nfo), and 
 * the W3C [Provenance Working Group](http://www.w3.org/2011/prov/wiki)'s current [draft OWL ontology](http://dvcs.w3.org/hg/prov/raw-file/tip/ontology/ProvenanceOntology.owl).
 
-You can [browse the ontology](http://owl.cs.manchester.ac.uk/browser/ontologies/?action=load&clear=true&uri=http://purl.org/twc/ontology/frir.owl#) using Manchester's Ontology Browser.
+You can [browse the ontology](http://owl.cs.manchester.ac.uk/browser/ontologies/?action=load&clear=true&uri=https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology/frir.owl) using Manchester's Ontology Browser.
 
 ### Tools
 
