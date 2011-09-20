@@ -69,14 +69,6 @@ Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2r
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.pdf?raw=true"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.png" width="800px"/></a>
 
-```
-# The UUID is a digest of the machine + current time (TODO: change to last mode time of file)
-<file://be830d90-e30f-11e0-b02f-60334b06e210/Users/lebot/Desktop/us_economic_assistance.csv> 
-  a <http://purl.org/vocab/frbr/core#Item>; # Note, FRIR says: frbr:Endeavors rdfs:subClass prov:Entitys.
-  prov:hasLocation <us_economic_assistance.csv>; # Where the file was when we described it.
-```
-
-
 ### Tool 2 of 2: fstack.py
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py):
