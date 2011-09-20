@@ -15,8 +15,8 @@ This page walks through the technical details that needed to be summarized in th
 
 The [github repository](https://github.com/timrdf/csv2rdf4lod-automation) contains the automation required to [automatically retrieve](Automated creation of a new Versioned Dataset) the datasets yourself. Have csv2rdf4lod-automation [installed](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation) and run the `retrieve.sh`:
 
-* [1554-frbr-demo-www](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-www/version)
-* [1554-frbr-demo-explore](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version)
+* [1554-frbr-demo-www](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-www/version) (creates a version from `http://www.data.gov/download/1554/csv`)
+* [1554-frbr-demo-explore](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version) (creates a version from `http://explore.data.gov/download/5gah-bvex/CSV`)
 
 FRBR-specific versions were created so that we can compare the original provenance to the new FRBR-inspired (crypto-digested) provenance. They are available at:
 
