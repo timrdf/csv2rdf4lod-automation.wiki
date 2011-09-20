@@ -59,6 +59,7 @@ optional arguments:
 To download <http://explore.data.gov/download/5gah-bvex/CSV> while remembering how you got the results, run:
 
 ```
+$ cd source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/
 $ pcurl.py http://explore.data.gov/download/5gah-bvex/CSV
 $ ls
 us_economic_assistance.csv
@@ -72,7 +73,11 @@ Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2r
 Having this bit of metadata is interesting, but how is it *useful*? What if you **have** files on disk and you don't know how you got them, or if you and someone else have similar files but you're not sure how they relate? Let's start by running pcurl.py again and comparing the results. Then, we'll use fstack.py to see how we can reconcile any pcurl.py'd file with any file on disk (whether it has provenance or not).
 
 ```
+$ cd source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/source
 $ pcurl.py http://www.data.gov/download/1554/csv
+$ ls
+us_economic_assistance.csv
+us_economic_assistance.csv.prov.ttl
 ```
 
 Adding the [provenance we got](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl) from this second request to the [provenance we had from the first request](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl), we get a combined, consolidated view of how the results relate:
