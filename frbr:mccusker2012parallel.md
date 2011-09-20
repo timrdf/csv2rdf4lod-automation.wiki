@@ -7,7 +7,7 @@ The use case begins with two different data integrators retrieving the URLs:
 * <http://www.data.gov/download/1554/csv> and 
 * <http://explore.data.gov/download/5gah-bvex/CSV>.
 
-Each integrator does something with what they get and offer up results to a **data consumer** that must choose among the results to use for their analysis.
+Each integrator does something with what they get and offer up results to a **data consumer** that must choose among the results to use for their analysis. Some things that the data integrators do are the same; while some things they do differently. How can **data consumers** easily recognize these commonalities so that they can make more informed decisions about which data to use?
 
 ### Example details
 
