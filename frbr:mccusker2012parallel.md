@@ -5,7 +5,7 @@ This page is about our ([Jim](http://tw.rpi.edu/instances/JamesMcCusker) and [Ti
 The use case begins with two different **data integrators** retrieving the URLs:
 
 * <http://www.data.gov/download/1554/csv> and 
-* <http://explore.data.gov/download/5gah-bvex/CSV> (respectively).
+* <http://explore.data.gov/download/5gah-bvex/CSV>, respectively.
 
 Each integrator does something with what they get and offers up results to a **data consumer** that must choose among the results to use for their analysis. While some of things that the data integrators did were the same; other things they did were different. How can **data consumers** easily recognize these commonalities and distinctions so that they can make a more informed decision about which data to use?
 
