@@ -52,9 +52,9 @@ us_economic_assistance.csv.prov.ttl
 Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl) (see its [diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.pdf?raw=true)):
 
 ```
-# TODO: what does the digest here involve?
+# The UUID is a digest of the machine + current time (TODO: change to last mode time of file)
 <file://be830d90-e30f-11e0-b02f-60334b06e210/Users/lebot/Desktop/us_economic_assistance.csv> 
-  a <http://purl.org/vocab/frbr/core#Item>; # Note that FRIR makes all frbr:Endeavors prov:Entitys.
+  a <http://purl.org/vocab/frbr/core#Item>; # Note, FRIR says: frbr:Endeavors rdfs:subClass prov:Entitys.
   prov:hasLocation <us_economic_assistance.csv>; # TODO: add this.
 ```
 
