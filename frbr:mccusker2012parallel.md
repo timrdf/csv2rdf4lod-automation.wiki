@@ -88,6 +88,8 @@ Looking towards the bottom of the diagram, we see a lot of duplication of Items,
 
 In FRIR, when FRBR stacks share a more concrete endeavor, they implicitly share all more abstract endeavors. For example, both files on disk share the same Manifestation (`filed://e3b5-11e0...`), so they also have to share the same Expression (`hash:Expression/GRAPH_SHA256-3f8407`).
 
+The informational power of FRBR stacks comes when using topic-specific cryptographic hashes to name the individual Endeavors (Work, Expression, Manifestation, and Item). Although the view shown is the result of two independent events, the names used to describe the URL retrieval **align without prior coordination**.
+
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/doc/www-and-explore.prov.nt.rdf.manual.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/doc/www-and-explore.prov.nt.rdf.manual.png" widt="800px"/></a>
 ### Tool 2 of 2: fstack.py
 
