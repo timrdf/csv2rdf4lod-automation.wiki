@@ -31,6 +31,8 @@ The Functional Requirements for Information Resources (FRIR) [ontology](http://p
 * Nepomuk's [File Ontology](http://www.semanticdesktop.org/ontologies/2007/03/22/nfo), and 
 * the W3C [Provenance Working Group](http://www.w3.org/2011/prov/wiki)'s current [draft OWL ontology](http://dvcs.w3.org/hg/prov/raw-file/tip/ontology/ProvenanceOntology.owl).
 
+You can [browse the ontology](http://owl.cs.manchester.ac.uk/browser/ontologies/?action=load&clear=true&uri=http://purl.org/twc/ontology/frir.owl#) using Manchester's Ontology Browser.
+
 ### Tools
 
 [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) and [fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) are the two utilities that add the features described in the paper. We describe each here, with example usage. While each can be used on their own, [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) doesn't apply them unless `CSV2RDF4LOD_CONVERT_PROVENANCE_FRBR=true`.
