@@ -9,7 +9,7 @@ The use case begins with two different **data integrators** retrieving the URLs:
 
 Each integrator does something with what they got and offers up results to a **data consumer** that must choose among the results to use for their analysis. While some of the things the data integrators did were the same; they did other things differently. How can **data consumers** easily recognize these commonalities and distinctions so that they can make an informed decision about which data to use? What can the **data integrators** do to provide assurances that their results are not only *just as good*, but *better* than the original government data?
 
-### Example details
+### Real, concrete example (the details)
 
 This page walks through the technical details that needed to be summarized in the paper. It includes pointers to the ontology, code, and sample output.
 
