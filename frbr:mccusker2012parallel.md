@@ -77,7 +77,7 @@ optional arguments:
 
 ```
 $ fstack.py --print-item --print-manifestation --print-expression --print-work us_economic_assistance.csv
-filed://e34d-11e0-a62f-64b9e8c87fbe/SHA256-6d95b1bb167bc23716716c0e7589a32b0035e5e9be1b3841ec23a4aff67c6e8a/us_economic_assistance.csv
+filed://e34d-11e0-a62f-64b9e8c87fbe/SHA256-6d95b1bb167bc23716...3841ec23a4aff67c6e8a/us_economic_assistance.csv
 hash:Manifestation/SHA256-d7a4442f613aa3a4a8e4a1527a917c4cfa23501ee87e0514a0f10300736b0f57
 hash:Expression/SHA256-d7a4442f613aa3a4a8e4a1527a917c4cfa23501ee87e0514a0f10300736b0f57
 uuid:55103bd3-8dac-4ae7-90c6-b44744a0119f
