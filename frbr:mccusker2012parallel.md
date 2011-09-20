@@ -65,7 +65,7 @@ us_economic_assistance.csv
 us_economic_assistance.csv.prov.ttl
 ```
 
-Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl) (see its [diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.pdf?raw=true)):
+Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl) (see its [diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.pdf?raw=true)), we see a FRBR stack, rooted from the file (Item) to the URL retrieved (Work). The HTTP redirects from the requested URL to the retrieved URL is described. The Manfifestation and Expression are named by performing a cryptographic digest at the file level (MessageDigest) and at the content level (TabularDigest, in this case). The file (Item) is named by hashing the machine, file path, and file last-modified dates and appending the local file name. All of the FRBR Endeavors (Work, Expression, Manifestation, and Item) are also prov:Entities that contextualize the state at the time of retrieval. The HTTP response (an Item) is also represented by associating to the file using the prov:wasGeneratedBy and prov:used associations.
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.pdf?raw=true"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.png" width="800px"/></a>
 
@@ -75,6 +75,7 @@ Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2r
   a <http://purl.org/vocab/frbr/core#Item>; # Note, FRIR says: frbr:Endeavors rdfs:subClass prov:Entitys.
   prov:hasLocation <us_economic_assistance.csv>; # Where the file was when we described it.
 ```
+
 
 ### Tool 2 of 2: fstack.py
 
