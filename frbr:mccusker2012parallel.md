@@ -61,7 +61,7 @@ Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2r
 $[[CSV2RDF4LOD_HOME]][/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py):
 
 ```
-bash-3.2$ fstack.py -h
+$ fstack.py --help
 usage: fstack.py [--help|-h] [--stdout|-c] [--format|-f xml|turtle|n3|nt] [-] [file ...]
 
 Compute Functional Requirements for Bibliographic Resources (FRBR) stacks using cryptograhic digests.
@@ -71,5 +71,14 @@ optional arguments:
  -              read content from stdin and print FRBR stack to stdout.
  -h, --help     Show this help message and exit,
  -c, --stdout   Print frbr stacks to stdout.
+ --no-paths     Only output path hashes, not actual paths (for security purposes).
  -f, --format   File format for FRBR stacks. One of xml, turtle, n3, or nt.
+```
+
+```
+$ fstack.py --print-item --print-manifestation --print-expression --print-work us_economic_assistance.csv
+filed://e34d-11e0-a62f-64b9e8c87fbe/SHA256-6d95b1bb167bc23716716c0e7589a32b0035e5e9be1b3841ec23a4aff67c6e8a/us_economic_assistance.csv
+hash:Manifestation/SHA256-d7a4442f613aa3a4a8e4a1527a917c4cfa23501ee87e0514a0f10300736b0f57
+hash:Expression/SHA256-d7a4442f613aa3a4a8e4a1527a917c4cfa23501ee87e0514a0f10300736b0f57
+uuid:55103bd3-8dac-4ae7-90c6-b44744a0119f
 ```
