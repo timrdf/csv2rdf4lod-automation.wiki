@@ -25,7 +25,7 @@ FRBR-specific versions were created so that we can compare the original provenan
 
 ### Ontology
 
-The Functional Requirements for Information Resources (FRIR) [ontology](http://purl.org/twc/ontology/frir.owl#) is available at <http://purl.org/twc/ontology/frir.owl#>; we recommend using the prefix [frir](http://prefix.cc/frir) (pronounced "friar").
+The Functional Requirements for Information Resources (FRIR) [ontology](http://purl.org/twc/ontology/frir.owl#) is available at <http://purl.org/twc/ontology/frir.owl#>; we recommend using the prefix [frir](http://prefix.cc/frir) (which we pronounce, "friar").
 
 ### Tools
 
