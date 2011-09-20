@@ -73,7 +73,7 @@ Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2r
 # The UUID is a digest of the machine + current time (TODO: change to last mode time of file)
 <file://be830d90-e30f-11e0-b02f-60334b06e210/Users/lebot/Desktop/us_economic_assistance.csv> 
   a <http://purl.org/vocab/frbr/core#Item>; # Note, FRIR says: frbr:Endeavors rdfs:subClass prov:Entitys.
-  prov:hasLocation <us_economic_assistance.csv>; # TODO: add this.
+  prov:hasLocation <us_economic_assistance.csv>; # Where the file was when we described it.
 ```
 
 ### Tool 2 of 2: fstack.py
