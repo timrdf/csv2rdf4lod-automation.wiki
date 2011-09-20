@@ -11,7 +11,7 @@ Each integrator does something with what they got and offers up results to a **d
 
 ### Real, concrete example (the details)
 
-This page walks through the technical details that needed to be summarized in the paper. It includes pointers to the ontology, code, and sample output, and enormous diagrams.
+This page walks through the technical details that needed to be summarized in the paper. It includes pointers to the ontology, code, sample output, and enormous diagrams.
 
 The [github repository](https://github.com/timrdf/csv2rdf4lod-automation) contains the automation required to [automatically retrieve](Automated creation of a new Versioned Dataset) the datasets yourself. Have csv2rdf4lod-automation [installed](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation) and run the `retrieve.sh`:
 
