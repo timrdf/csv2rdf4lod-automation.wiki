@@ -25,7 +25,7 @@ FRBR-specific versions were created so that we can compare the original provenan
 
 ### Ontology
 
-The Functional Requirements for Information Resources (FRIR) [ontology](http://purl.org/twc/ontology/frir.owl#) is available at <http://purl.org/twc/ontology/frir.owl#>; we recommend using the prefix [frir](http://prefix.cc/frir) (which we pronounce, "friar"). The ontology extends Ian Davis' [FRBR ontology](http://purl.org/vocab/frbr/core), Nepomuk's [File Ontology](http://www.semanticdesktop.org/ontologies/2007/03/22/nfo), and the W3C Provenance Working Group's current [draft OWL ontology](http://dvcs.w3.org/hg/prov/raw-file/tip/ontology/ProvenanceOntology.owl).
+The Functional Requirements for Information Resources (FRIR) [ontology](http://purl.org/twc/ontology/frir.owl#) is available at <http://purl.org/twc/ontology/frir.owl#>; we recommend using the prefix [frir](http://prefix.cc/frir) (which we pronounce, "friar"). The ontology extends [Ian Davis](http://data.semanticweb.org/person/ian-davis)' [FRBR ontology](http://purl.org/vocab/frbr/core), Nepomuk's [File Ontology](http://www.semanticdesktop.org/ontologies/2007/03/22/nfo), and the W3C [Provenance Working Group](http://www.w3.org/2011/prov/wiki)'s current [draft OWL ontology](http://dvcs.w3.org/hg/prov/raw-file/tip/ontology/ProvenanceOntology.owl).
 
 ### Tools
 
