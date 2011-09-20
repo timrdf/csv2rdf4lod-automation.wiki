@@ -75,6 +75,8 @@ Having this bit of metadata is interesting, but how is it *useful*? What if you 
 $ pcurl.py http://www.data.gov/download/1554/csv
 ```
 
+Adding the [provenance we get](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl) from this second request to the [provenance we had from the first request](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl), we get a combined, consolidated view of how the results relate:
+
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/doc/www-and-explore.prov.nt.rdf.manual.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/doc/www-and-explore.prov.nt.rdf.manual.png" widt="800px"/></a>
 ### Tool 2 of 2: fstack.py
 
