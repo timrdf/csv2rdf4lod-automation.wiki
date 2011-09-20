@@ -33,7 +33,7 @@ The Functional Requirements for Information Resources (FRIR) [ontology](http://p
 
 ### Tools
 
-[pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) and [fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) are the two utilities that add the features described in the paper. We describe each here, with example usage. While these can be used on their own, [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) doesn't apply them unless `CSV2RDF4LOD_CONVERT_PROVENANCE_FRBR=true`.
+[pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) and [fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) are the two utilities that add the features described in the paper. We describe each here, with example usage. While each can be used on their own, [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) doesn't apply them unless `CSV2RDF4LOD_CONVERT_PROVENANCE_FRBR=true`.
 
 ### Tool 1 of 2: pcurl.py
 
