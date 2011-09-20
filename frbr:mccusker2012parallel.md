@@ -14,7 +14,7 @@ The [github repository](https://github.com/timrdf/csv2rdf4lod-automation) contai
 
 ### Ontology
 
-The Functional Requirements for Information Resources (FRIR) [ontology](http://purl.org/twc/ontology/frir.owl#) is available at <http://purl.org/twc/ontology/frir.owl#>; we recommend using the prefix [frir](http://prefix.cc/frir).
+The Functional Requirements for Information Resources (FRIR) [ontology](http://purl.org/twc/ontology/frir.owl#) is available at <http://purl.org/twc/ontology/frir.owl#>; we recommend using the prefix [frir](http://prefix.cc/frir) (pronounced "friar").
 
 ### Tools
 
