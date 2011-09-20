@@ -27,9 +27,9 @@ FRBR-specific versions were created so that we can compare the original provenan
 
 The Functional Requirements for Information Resources (FRIR) [ontology](http://purl.org/twc/ontology/frir.owl#) is available at <http://purl.org/twc/ontology/frir.owl#>; we encourage using the [frir](http://prefix.cc/frir) prefix, which we pronounce ,"friar". The ontology extends:
 
-* [Ian Davis](http://data.semanticweb.org/person/ian-davis)' [FRBR ontology](http://purl.org/vocab/frbr/core), 
-* Nepomuk's [File Ontology](http://www.semanticdesktop.org/ontologies/2007/03/22/nfo), and 
-* the W3C [Provenance Working Group](http://www.w3.org/2011/prov/wiki)'s current [draft OWL ontology](http://dvcs.w3.org/hg/prov/raw-file/tip/ontology/ProvenanceOntology.owl).
+* [frbrcore](http://prefix.cc/frbrcore) [Ian Davis](http://data.semanticweb.org/person/ian-davis)' [FRBR ontology](http://purl.org/vocab/frbr/core), 
+* [nfo](http://prefix.cc/nfo) Nepomuk's [File Ontology](http://www.semanticdesktop.org/ontologies/2007/03/22/nfo), and 
+* [prov](http://prefix.cc/prov) the W3C [Provenance Working Group](http://www.w3.org/2011/prov/wiki)'s current [draft OWL ontology](http://dvcs.w3.org/hg/prov/raw-file/tip/ontology/ProvenanceOntology.owl).
 
 You can [browse the ontology](http://owl.cs.manchester.ac.uk/browser/ontologies/?action=load&clear=true&uri=https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology/frir.owl) using Manchester's Ontology Browser.
 
