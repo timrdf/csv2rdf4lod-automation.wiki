@@ -44,7 +44,7 @@ us_economic_assistance.csv
 us_economic_assistance.csv.prov.ttl
 ```
 
-Looking at **us_economic_assistance.csv.prov.ttl**:
+Looking at **us_economic_assistance.csv.prov.ttl** (see its [diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.pdf?raw=true)):
 
 ```
 # TODO: what does the digest here involve?
