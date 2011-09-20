@@ -7,6 +7,12 @@ The use case begins with two different data integrators retrieving the URLs:
 * <http://www.data.gov/download/1554/csv> and 
 * <http://explore.data.gov/download/5gah-bvex/CSV>.
 
+Each integrator does something with what they get and offer up results to a **data consumer** that must choose among the results to use for their analysis.
+
+### Example details
+
+This page walks through the technical details that needed to be summarized in the paper. It includes pointers to the ontology, code, and sample output.
+
 The [github repository](https://github.com/timrdf/csv2rdf4lod-automation) contains the automation required to [automatically retrieve](Automated creation of a new Versioned Dataset) the datasets yourself:
 
 * [1554-frbr-demo-www](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-www/version)
