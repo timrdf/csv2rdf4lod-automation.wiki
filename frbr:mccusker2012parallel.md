@@ -69,6 +69,8 @@ Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2r
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.pdf?raw=true"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.png" width="800px"/></a>
 
+Having this bit of metadata is interesting, but how is it *useful*? What if you **have** files on disk and you don't know how you got them, or if you and someone else have similar files but you're not sure how they relate? Let's start by running pcurl.py again and comparing the results. Then, we'll use fstack.py to see how we can reconcile any pcurl.py'd file with any file on disk (whether it has provenance or not).
+
 ### Tool 2 of 2: fstack.py
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py):
