@@ -13,7 +13,7 @@ Each integrator does something with what they get and offers up results to a **d
 
 This page walks through the technical details that needed to be summarized in the paper. It includes pointers to the ontology, code, and sample output.
 
-The [github repository](https://github.com/timrdf/csv2rdf4lod-automation) contains the automation required to [automatically retrieve](Automated creation of a new Versioned Dataset) the datasets yourself:
+The [github repository](https://github.com/timrdf/csv2rdf4lod-automation) contains the automation required to [automatically retrieve](Automated creation of a new Versioned Dataset) the datasets yourself. Have csv2rdf4lod-automation installed and run:
 
 * [1554-frbr-demo-www](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-www/version)
 * [1554-frbr-demo-explore](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version)
@@ -44,7 +44,7 @@ us_economic_assistance.csv
 us_economic_assistance.csv.prov.ttl
 ```
 
-Looking at **us_economic_assistance.csv.prov.ttl** (see its [diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.pdf?raw=true)):
+Looking at [us_economic_assistance.csv.prov.ttl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl) (see its [diagram](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv.prov.ttl.rdf.manual.pdf?raw=true)):
 
 ```
 # TODO: what does the digest here involve?
