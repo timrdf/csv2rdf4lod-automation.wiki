@@ -64,7 +64,7 @@ First, we'd like to show an overview of the events in the use case, the provenan
 * [Event 4](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/at_event_4.ttl) by Data Integrator E
 * [Event 5](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/at_event_5.ttl) by Data Integrator E
 * Event 6, both Data Integrators (E, W) publish their data on the web (links above).
-* Event 7, Data Consumer chooses from the links above.
+* Event 7, Data Consumer chooses from the data file links, with the aid of the frbr provenance metadata just listed.
 
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.png" width="800 px"/></a>
