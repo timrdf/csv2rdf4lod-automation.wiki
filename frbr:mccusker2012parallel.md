@@ -54,6 +54,12 @@ The Functional Requirements for Information Resources (FRIR) [ontology](http://p
 
 You can [browse the ontology](http://owl.cs.manchester.ac.uk/browser/ontologies/?action=load&clear=true&uri=https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology/frir.owl) using Manchester's Ontology Browser.
 
+### Events and the provenance metadata they produce
+
+First, we'd like to show an overview of the events in the use case and the provenance metadata they produce, and where they end up (on the [file system](conversion cockpit)).
+
+<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.png" width="800 px"/></a>
+
 ### Tools
 
 [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) and [fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) are the two utilities that add the features described in the paper. We describe each here, with example usage. While each can be used on their own, [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) doesn't apply them unless `CSV2RDF4LOD_CONVERT_PROVENANCE_FRBR=true`.
