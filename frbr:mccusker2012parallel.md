@@ -24,7 +24,7 @@ The use case is centered around the following events:
     * Choice 4: W's [us_economic_assistance.csv](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/source/us_economic_assistance.csv)
     * Choice 5: E's [us_economic_assistance.csv.raw.ttl](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/automatic/us_economic_assistance.csv.raw.ttl)
     * Choice 6: E's [us_economic_assistance.csv.raw.ttl.rdf](https://raw.github.com/timrdf/csv2rdf4lod-automation/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/automatic/us_economic_assistance.csv.raw.ttl.rdf)
-    * Choice 7: E's us_economic_assistance.csv.e1.ttl
+    * Choice 7: E's [us_economic_assistance.csv.e1.ttl](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/automatic/us_economic_assistance.csv.e1.ttl)
 
 **Which would you choose?** Did you make a mistake? How do you *know*?
 
