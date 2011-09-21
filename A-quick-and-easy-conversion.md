@@ -22,7 +22,7 @@ Hop into `source/` and grab the data (with [pcurl.sh](https://github.com/timrdf/
 
     ~/Desktop/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
     bash-3.2$ cd source/
-    bash-3.2$ pcurl.sh http://scraperwiki.com/scrapers/export/uk-offshore-oil-wells -e csv
+    bash-3.2$ pcurl.sh http://purl.org/twc/query/scraperwiki/uk-offshore-oil-wells -e csv
     bash-3.2$ cd ..
 
 [Make the conversion trigger](Conversion process phase: create conversion trigger), [pull it](Conversion process phase: pull conversion trigger) (if you hit a memory error, see [[FAQ]]), and see [what it did](A guided tour of csv2rdf4lod's Turtle dump file):
