@@ -28,7 +28,7 @@ The use case is centered around the following events:
 
 **Which would you choose?** Did you make a mistake? How do you *know*?
 
-Let's see how adding FRBR stacks named with cryptographic hashes **can help**.
+Let's see how adding **FRBR stacks named with cryptographic hashes can help**.
 
 ### Real, concrete example (the details)
 
