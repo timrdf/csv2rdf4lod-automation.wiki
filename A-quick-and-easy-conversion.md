@@ -38,7 +38,9 @@ There's your RDF `--------^^` as a verbatim interpretation of the tabular litera
 
 ### Letting RDFa drive
 
-These instructions repeat the instructions above, but use some automation driven by parameters available in an RDFa file on the web or local disk. If you did the stuff above, you don't need to do the stuff below. Note that this example requires `rapper`, which is discussed in [[Installing csv2rdf4lod automation - complete]]. If you'd like to get more serious and set up a data skeleton so that anybody can set up their own version of the dataset, check out [[Automated creation of a new Versioned Dataset]].
+These instructions repeat the instructions above, but use some automation driven by parameters available in an RDFa file on the web or local disk. If you did the stuff above, you don't need to do the stuff below. Note that this example requires `rapper`, which is discussed in [[Installing csv2rdf4lod automation - complete]]. 
+
+If you'd like to get more serious and set up a data skeleton so that anybody can set up their own version of the dataset, check out [[Automated creation of a new Versioned Dataset]].
 
     bash-3.2$ cd ~Desktop/source
 
