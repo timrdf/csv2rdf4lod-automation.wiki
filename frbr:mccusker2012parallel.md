@@ -26,6 +26,8 @@ The use case is centered around the following steps:
     * Choice 6: E's [us_economic_assistance.csv.raw.ttl.rdf](https://raw.github.com/timrdf/csv2rdf4lod-automation/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/automatic/us_economic_assistance.csv.raw.ttl.rdf)
     * Choice 7: E's us_economic_assistance.csv.e1.ttl
 
+Which would you choose? Did you make a mistake? Let's see how adding FRBR stacks named with cryptographic hashes can help.
+
 ### Real, concrete example (the details)
 
 This page walks through the technical details that needed to be summarized in the paper. It includes pointers to the ontology, code, sample output, and enormous diagrams.
