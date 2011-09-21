@@ -13,9 +13,10 @@ The use case is centered around the following steps:
 
 * Step 1: Data Integrator **E** retrieves <http://explore.data.gov/download/5gah-bvex/CSV>
 * Step 2: Data Integrator W retrieves <http://www.data.gov/download/1554/csv>
-* Step 3: Data Integrator **E** converts its local `us_economic_assistance.csv` to raw RDF `us_economic_assistance.csv.raw.ttl`
-* Step 4: Data Integrator **E** converts `us_economic_assistance.csv.raw.ttl` to N-TRIPLES `us_economic_assistance.csv.raw.ttl.nt`
-* Step 5: Data Integrator **E** converts its local `us_economic_assistance.csv` to enhanced RDF `us_economic_assistance.csv.e1.ttl`
+* Step 3: Data Integrator **E** converts its local `us_economic_assistance.csv` to raw RDF
+* Step 4: Data Integrator **E** converts the raw RDF to N-TRIPLES 
+* Step 5: Data Integrator **E** converts its local `us_economic_assistance.csv` to enhanced RDF
+* Step 6: Both Data Integrators (E and W) publish their results on the web.
 
 ### Real, concrete example (the details)
 
