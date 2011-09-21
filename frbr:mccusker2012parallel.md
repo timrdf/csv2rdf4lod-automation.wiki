@@ -17,6 +17,14 @@ The use case is centered around the following steps:
 * Step 4: Data Integrator **E** reserializes the raw RDF from Turtle to N-TRIPLES syntax.
 * Step 5: Data Integrator **E** converts its local `us_economic_assistance.csv` to enhanced RDF
 * Step 6: Both Data Integrators (E and W) publish their results on the web.
+* Step 7: Data Consumer **C* must choose between the following:
+    * <http://explore.data.gov/download/5gah-bvex/CSV>
+    * <http://www.data.gov/download/1554/csv>
+    * E's us_economic_assistance.csv
+    * E's us_economic_assistance.csv.raw.ttl
+    * W's us_economic_assistance.csv
+    * E's us_economic_assistance.csv.raw.ttl.nt
+    * E's us_economic_assistance.csv.e1.ttl
 
 ### Real, concrete example (the details)
 
