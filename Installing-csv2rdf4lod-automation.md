@@ -9,15 +9,16 @@ After installing, be sure to check out [[A quick and easy conversion]] by steppi
 
 You can use `git` to get the code, or you can grab the [tarball](https://github.com/timrdf/csv2rdf4lod-automation/tarball/master) or [zip](https://github.com/timrdf/csv2rdf4lod-automation/zip/master). We recommend using `git`, since it more cleanly handles updating (and un-updating). The tarball and zip do provide a crude self-update mechanism (`update-csv2rdf4lod-bin.sh`), but it is not as eloquent. If you're worried about not knowing `git`, **don't worry** -- you only need to know two of its commands (`clone` and `pull`).
 
-    bash-3.2$ cd ~/Desktop
-
-    bash-3.2$ git clone git://github.com/timrdf/csv2rdf4lod-automation.git
-    Cloning into csv2rdf4lod-automation...
-    remote: Counting objects: 420, done.
-    remote: Compressing objects: 100% (246/246), done.
-    remote: Total 420 (delta 223), reused 300 (delta 159)
-    Receiving objects: 100% (420/420), 4.57 MiB | 1.01 MiB/s, done.
-    Resolving deltas: 100% (223/223), done.
+```
+bash-3.2$ cd ~/Desktop
+bash-3.2$ git clone git://github.com/timrdf/csv2rdf4lod-automation.git
+Cloning into csv2rdf4lod-automation...
+remote: Counting objects: 7412, done.
+remote: Compressing objects: 100% (2208/2208), done.
+remote: Total 7412 (delta 4841), reused 7244 (delta 4674)
+Receiving objects: 100% (7412/7412), 71.47 MiB | 1.63 MiB/s, done.
+Resolving deltas: 100% (4841/4841), done.
+```
 
 ### Install
 
