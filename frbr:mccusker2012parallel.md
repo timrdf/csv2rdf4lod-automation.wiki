@@ -58,11 +58,13 @@ You can [browse the ontology](http://owl.cs.manchester.ac.uk/browser/ontologies/
 
 First, we'd like to show an overview of the events in the use case, the provenance metadata they produce, and where they end up (on the [file system](conversion cockpit)). For illustration purposes, we saved slices for each step along the way:
 
-* [event 1](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/at_event_1.ttl) by Data Integrator E
-* [event 2](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/doc/at_event_2.ttl) by Data Integrator W
-* [event 3](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/at_event_3.ttl) by Data Integrator E
-* [event 4](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/at_event_4.ttl) by Data Integrator E
-* [event 5](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/at_event_5.ttl) by Data Integrator E
+* [Event 1](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/at_event_1.ttl) by Data Integrator E
+* [Event 2](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/doc/at_event_2.ttl) by Data Integrator W
+* [Event 3](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/at_event_3.ttl) by Data Integrator E
+* [Event 4](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/at_event_4.ttl) by Data Integrator E
+* [Event 5](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/at_event_5.ttl) by Data Integrator E
+* Event 6, both Data Integrators (E, W) publish their data on the web (links above).
+* Event 7, Data Consumer chooses from the links above.
 
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.png" width="800 px"/></a>
