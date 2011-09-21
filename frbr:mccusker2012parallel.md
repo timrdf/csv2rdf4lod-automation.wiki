@@ -9,15 +9,15 @@ The use case begins with two different **data integrators** retrieving the URLs:
 
 Each integrator does something with what they got and offers up results to a **data consumer** that must choose among the results to use for their analysis, application, demonstration, sales pitch, funding decision, voting decision, etc. While some of the things the data integrators did were the same; they did other things that differed. How can **data consumers** easily recognize these commonalities and distinctions so that they can make an informed decision about which data product is best suited to their needs? Conversely, what can the **data integrators** do to provide assurances that their results are not only *just as good*, but **better than the original government data**?
 
-The use case is centered around the following steps:
+The use case is centered around the following events:
 
-* Step 1: Data Integrator **E** retrieves <http://explore.data.gov/download/5gah-bvex/CSV>
-* Step 2: Data Integrator W retrieves <http://www.data.gov/download/1554/csv>
-* Step 3: Data Integrator **E** converts its local `us_economic_assistance.csv` to raw RDF
-* Step 4: Data Integrator **E** reserializes the raw RDF from Turtle to RDF/XML syntax.
-* Step 5: Data Integrator **E** converts its local `us_economic_assistance.csv` to enhanced RDF
-* Step 6: Both Data Integrators (E and W) publish their results on the web.
-* Step 7: Data Consumer **C** must choose between the following:
+* Event 1: Data Integrator **E** retrieves <http://explore.data.gov/download/5gah-bvex/CSV>
+* Event 2: Data Integrator W retrieves <http://www.data.gov/download/1554/csv>
+* Event 3: Data Integrator **E** converts its local `us_economic_assistance.csv` to raw RDF
+* Event 4: Data Integrator **E** reserializes the raw RDF from Turtle to RDF/XML syntax.
+* Event 5: Data Integrator **E** converts its local `us_economic_assistance.csv` to enhanced RDF
+* Event 6: Both Data Integrators (E and W) publish their results on the web.
+* Event 7: Data Consumer **C** must choose between the following:
     * Choice 1: <http://explore.data.gov/download/5gah-bvex/CSV>
     * Choice 2: <http://www.data.gov/download/1554/csv>
     * Choice 3: E's [us_economic_assistance.csv](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv)
