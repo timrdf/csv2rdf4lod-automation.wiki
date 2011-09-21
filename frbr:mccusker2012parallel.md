@@ -39,7 +39,7 @@ The [github repository](https://github.com/timrdf/csv2rdf4lod-automation) contai
 * [1554-frbr-demo-www](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-www/version) (creates a version from `http://www.data.gov/download/1554/csv`)
 * [1554-frbr-demo-explore](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version) (creates a version from `http://explore.data.gov/download/5gah-bvex/CSV`)
 
-FRBR-specific versions were created so that we can compare the original provenance to the new FRBR-inspired (crypto-digested) provenance. They are available at:
+FRBR-specific versions were created so that we can compare the original provenance to the new FRBR-inspired (crypto-digested) provenance. The `retrieve.sh` will recreate the steps of the use case. They are available at:
 
 * [1554-frbr-demo-www](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-www/version)`/version/`[2011-Sep-19-frbr](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr)
 *  [1554-frbr-demo-explore](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version)`/version/`[2011-Sep-19-frbr](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr)
