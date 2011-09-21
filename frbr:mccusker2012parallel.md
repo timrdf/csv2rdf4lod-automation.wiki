@@ -9,6 +9,14 @@ The use case begins with two different **data integrators** retrieving the URLs:
 
 Each integrator does something with what they got and offers up results to a **data consumer** that must choose among the results to use for their analysis. While some of the things the data integrators did were the same; they did other things differently. How can **data consumers** easily recognize these commonalities and distinctions so that they can make an informed decision about which data to use? What can the **data integrators** do to provide assurances that their results are not only *just as good*, but *better* than the original government data?
 
+The use case is centered around the following steps:
+
+* Step 1: Data Integrator A retrieves <http://explore.data.gov/download/5gah-bvex/CSV>
+* Step 2: Data Integrator B retrieves <http://www.data.gov/download/1554/csv>
+* Step 3: Data Integrator A converts its local `us_economic_assistance.csv` to raw RDF `us_economic_assistance.csv.raw.ttl`
+* Step 4: Data Integrator B converts `us_economic_assistance.csv.raw.ttl` to N-TRIPLES `us_economic_assistance.csv.raw.ttl.nt`
+* Step 5: Data Integrator B converts its local `us_economic_assistance.csv` to enhanced RDF `us_economic_assistance.csv.e1.ttl`
+
 ### Real, concrete example (the details)
 
 This page walks through the technical details that needed to be summarized in the paper. It includes pointers to the ontology, code, sample output, and enormous diagrams.
