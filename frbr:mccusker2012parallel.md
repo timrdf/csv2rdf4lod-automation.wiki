@@ -17,7 +17,7 @@ The use case is centered around the following events:
 * Event 4: Data Integrator **E** reserializes the raw RDF from Turtle to RDF/XML syntax.
 * Event 5: Data Integrator **E** converts its local `us_economic_assistance.csv` to enhanced RDF
 * Event 6: Both Data Integrators (E and W) publish their results on the web.
-* Event 7: Data Consumer **C** must choose between the following:
+* Event 7: Data Consumer **C** must choose from among the following:
     * Choice 1: <http://explore.data.gov/download/5gah-bvex/CSV>
     * Choice 2: <http://www.data.gov/download/1554/csv>
     * Choice 3: E's [us_economic_assistance.csv](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/source/us_economic_assistance.csv)
