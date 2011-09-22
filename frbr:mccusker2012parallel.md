@@ -67,7 +67,7 @@ First, we'd like to show an overview of the events in the use case, the provenan
 * Event 7, the Data Consumer chooses from the data file links, which would be informed by the FRBR provenance metadata listed here.
 
 
-<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.png" width="800 px"/></a>
+<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.png" width="900 px"/></a>
 
 ### Tools
 
