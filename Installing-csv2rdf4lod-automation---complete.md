@@ -24,7 +24,7 @@ You don't need to do anything to set up Saxon and Sesame; they were added to you
 
 ### Dependencies Not Included
 
-[#189]
+[[#189]]
 
 **The following dependencies are NOT included:**
 
