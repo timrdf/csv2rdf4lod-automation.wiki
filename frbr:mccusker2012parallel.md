@@ -69,17 +69,15 @@ First, we'd like to show an overview of the events in the use case, the provenan
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.png" width="900 px"/></a>
 
-
-
-### Comparing two Data Integrator's retrievals of two different URLs that resolve to the same data file:
+### Using FRBR provenance to comparing two Data Integrator's retrievals of two different URLs that resolve to the same data file
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-2.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-2.rdf.png" width="400px"></a>
 
-### Converting the obtained CSV to RDF:
+### FRBR provenance of converting the obtained CSV to RDF
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-3.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-3.rdf.png" width="400px"></a>
 
-### Re-serializing RDF does not change the Expression; only the Manifestation:
+### FRBR provenance of re-serializing RDF; it does not change the Expression, only the Manifestation
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-3-4.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-3-4.rdf.png" width="600px"></a>
 
