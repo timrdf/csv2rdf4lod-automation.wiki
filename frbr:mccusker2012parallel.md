@@ -69,26 +69,27 @@ First, we'd like to show an overview of the events in the use case, the provenan
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.png" width="900 px"/></a>
 
-### Tools
 
-[pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) and [fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) are the two utilities that add the features described in the paper. We describe each here, with example usage. While each can be used on their own, [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) doesn't apply them unless `CSV2RDF4LOD_CONVERT_PROVENANCE_FRBR=true`.
 
-Comparing two Data Integrator's retrievals of two different URLs that resolve to the same data file:
+### Comparing two Data Integrator's retrievals of two different URLs that resolve to the same data file:
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-2.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-2.rdf.png" width="400px"></a>
 
-Converting the obtained CSV to RDF:
+### Converting the obtained CSV to RDF:
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-3.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-3.rdf.png" width="400px"></a>
 
-Re-serializing RDF does not change the Expression; only the Manifestation:
+### Re-serializing RDF does not change the Expression; only the Manifestation:
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-3-4.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-3-4.rdf.png" width="600px"></a>
 
-Enhanced RDF has a different Expression than that of the CSV and Raw RDF:
+### Enhanced RDF has a different Expression than that of the CSV and Raw RDF:
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-3-5.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-3-5.rdf.png" width="600px"></a>
 
+### Tools
+
+[pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) and [fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) are the two utilities that add the features described in the paper. We describe each here, with example usage. While each can be used on their own, [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) doesn't apply them unless `CSV2RDF4LOD_CONVERT_PROVENANCE_FRBR=true`.
 
 ### Tool 1 of 2: pcurl.py
 
