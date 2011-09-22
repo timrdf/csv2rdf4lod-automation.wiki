@@ -24,7 +24,7 @@ You don't need to do anything to set up Saxon and Sesame; they were added to you
 
 ### Dependencies Not Included
 
-[[#189]]
+[issue 189](https://github.com/timrdf/csv2rdf4lod-automation/issues/189) proposes to have a script to run after installation to show what dependencies are met, or still need to be met.
 
 **The following dependencies are NOT included:**
 
