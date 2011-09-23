@@ -3,7 +3,9 @@ bash-3.2$ java edu.rpi.tw.data.csv.util.BinaryTable
 usage: BinaryTable <file> [--comment-character char] [--header-line headerLineNumber] [--delimiter delimiter]
 ```
 
-Column numbers along top, pattern occurrence frequency along right, completeness indication along bottom (for [geonames US zip codes](http://download.geonames.org/export/zip/US.zip)):
+Column numbers along top, pattern occurrence frequency along right, completeness indication along bottom (`|`: all there, `_`: some missing).
+
+The following sample output is applied against [geonames US zip codes](http://download.geonames.org/export/zip/US.zip)):
 
 ```
 bash-3.2$ java edu.rpi.tw.data.csv.util.BinaryTable source/US.txt --header-line 0 --delimiter '\t'
