@@ -14,7 +14,7 @@ On 2011-09-14, <http://www.whitehouse.gov/briefing-room/disclosures/visitor-reco
 
 This version was named `2011-Aug-26` for the following reasons:
 
-* The White House is not providing a clear identifier for this version, like it had in the past (e.g., `0310` and `0511` (`2011` is the closest thing they provide now, but we are concerned that this will not be distinctive enough in the future).
+* The White House is not providing a clear identifier for this version, like it had in the past (e.g., `0310` and `0511`). Although `2011` is the closest thing they provide now, but we are concerned that this will not be distinctive enough in the future.
 * http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0711b.zip was `Last-Modified` 2011-Jul-29.
 * http://www.whitehouse.gov/sites/default/files/visitors/whitehouse-waves-released-2011_part2.csv_.zip was `Last-Modified` 2011-Aug-26.
 * The most recent date of the two data files referenced from [their page](http://www.whitehouse.gov/briefing-room/disclosures/visitor-records) is the best distinctive identifier we have.
