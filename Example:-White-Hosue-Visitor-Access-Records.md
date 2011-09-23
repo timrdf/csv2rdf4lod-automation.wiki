@@ -200,7 +200,7 @@ RELEASE_DATE								RELEASE_DATE
 
 ### Version: 0511
 
-We retrieved <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0511.zip> on 2011-05-27 and got [this](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0511/source/WhiteHouse-WAVES-Released-0511.zip).
+We retrieved <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0511.zip> on 2011-05-27 and got [this](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0511/source/WhiteHouse-WAVES-Released-0511.zip), which uncompressed to [this](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0511/source/WhiteHouse-WAVES-Released-0511.csv).
 
 Government censorship! They removed `CALLER_ROOM` in this release.
 
