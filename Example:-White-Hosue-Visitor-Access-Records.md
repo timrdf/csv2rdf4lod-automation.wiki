@@ -47,6 +47,38 @@ RELEASE_DATE
 
 ### 0510
 
+Only a capitalization/underscore tweak when comparing the 0310 header documentation to the [0510 header documentation](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0510/source/WhiteHouse-WAVES-Key-1209.txt):
+
+```
+NAMELAST								NAMELAST
+NAMEFIRST								NAMEFIRST
+NAMEMID									NAMEMID
+UIN									UIN
+BDGNBR									BDGNBR
+ACCESS_TYPE								ACCESS_TYPE
+TOA									TOA
+POA									POA
+TOD									TOD
+POD									POD
+APPT_MADE_DATE								APPT_MADE_DATE
+APPT_START_DATE								APPT_START_DATE
+APPT_END_DATE								APPT_END_DATE
+APPT_CANCEL_DATE							APPT_CANCEL_DATE
+Total_People								Total_People
+LAST_UPDATEDBY								LAST_UPDATEDBY
+POST									POST
+LastEntryDate								LastEntryDate
+TERMINAL_SUFFIX								TERMINAL_SUFFIX
+visitee_namelast							visitee_namelast
+visitee_namefirst							visitee_namefirst
+MEETING_LOC								MEETING_LOC
+MEETING_ROOM								MEETING_ROOM
+CALLER_NAME_LAST							CALLER_NAME_LAST
+CALLER_NAME_FIRST							CALLER_NAME_FIRST
+CALLER_ROOM								CALLER_ROOM
+description								description
+RELEASE_DATE							    |	Release Date
+```
 ### 0810
 
 ### 0910
