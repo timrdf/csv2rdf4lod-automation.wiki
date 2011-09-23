@@ -23,7 +23,7 @@ This version was named `2011-Aug-26` for the following reasons:
 
 Cached versions of the URLs referenced above are available at:
 
-* [Part 1](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Released-0711b.zip) expands to [](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/whitehouse-waves-released-2011_part2.csv_.zip) expands to [a csv](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Released-0611.csv)
+* [Part 1](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Released-0711b.zip) expands to [a csv](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Released-0611.csv)
 * [Part 2](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/whitehouse-waves-released-2011_part2.csv_.zip) expands to [a csv](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Released-2011_part2.csv)
 * (Documentation for the column headers](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Key-1209.txt)
 
