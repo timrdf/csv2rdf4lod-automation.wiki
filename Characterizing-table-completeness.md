@@ -5,7 +5,7 @@ usage: BinaryTable <file> [--comment-character char] [--header-line headerLineNu
 see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Characterizing-table-completeness
 ```
 
-Column numbers along top, pattern occurrence frequency along right, completeness indication along bottom (`|`: all there, `_`: some missing).
+Column numbers along top, pattern occurrence frequency along right, completeness indication along bottom (`|` indicates that all cells in this column have values in all rows; `_` indicates that come cells in this column are missing values).
 
 The following sample output is applied against [geonames US zip codes](http://download.geonames.org/export/zip/US.zip)). One of the things this says is "41,940 rows have values for all cells except for cells 8 and 9. Three rows have values for all cells except for cells 6, 7, 8 and 9.".
 
