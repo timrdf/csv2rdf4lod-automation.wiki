@@ -83,6 +83,41 @@ RELEASE_DATE							    |	Release Date
 ```
 ### 0810
 
+Data file was available at <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0827.csv> ([retrieved](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0810/source/WhiteHouse-WAVES-Released-0827.csv) on 2010-09-12).
+
+When comparing the headers from 0510 to the headers of 0810, we see that they reverted to the older CAPS_UNDERSCORE naming for `Release Date` and decided that a capital `Description` looked nicer. Looks like we didn't save a copy of the header documentation this time.
+
+```
+NAMELAST								NAMELAST
+NAMEFIRST								NAMEFIRST
+NAMEMID									NAMEMID
+UIN									UIN
+BDGNBR									BDGNBR
+ACCESS_TYPE								ACCESS_TYPE
+TOA									TOA
+POA									POA
+TOD									TOD
+POD									POD
+APPT_MADE_DATE								APPT_MADE_DATE
+APPT_START_DATE								APPT_START_DATE
+APPT_END_DATE								APPT_END_DATE
+APPT_CANCEL_DATE							APPT_CANCEL_DATE
+Total_People								Total_People
+LAST_UPDATEDBY								LAST_UPDATEDBY
+POST									POST
+LastEntryDate								LastEntryDate
+TERMINAL_SUFFIX								TERMINAL_SUFFIX
+visitee_namelast							visitee_namelast
+visitee_namefirst							visitee_namefirst
+MEETING_LOC								MEETING_LOC
+MEETING_ROOM								MEETING_ROOM
+CALLER_NAME_LAST							CALLER_NAME_LAST
+CALLER_NAME_FIRST							CALLER_NAME_FIRST
+CALLER_ROOM								CALLER_ROOM
+description							    |	Description
+Release Date							    |	RELEASE_DATE
+```
+
 ### 0910
 
 ### 2009-2010
