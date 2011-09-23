@@ -8,12 +8,40 @@
 * 0511
 * 2011-Aug-26
 
-
-
-
 ### Version: 0310
 
 This is the earliest version that we saved.
+
+```
+NAMELAST
+NAMEFIRST
+NAMEMID
+UIN
+BDGNBR
+ACCESS_TYPE
+TOA
+POA
+TOD
+POD
+APPT_MADE_DATE
+APPT_START_DATE
+APPT_END_DATE
+APPT_CANCEL_DATE
+Total_People
+LAST_UPDATEDBY
+POST
+LastEntryDate
+TERMINAL_SUFFIX
+visitee_namelast
+visitee_namefirst
+MEETING_LOC
+MEETING_ROOM
+CALLER_NAME_LAST
+CALLER_NAME_FIRST
+CALLER_ROOM
+description
+RELEASE_DATE
+```
 
 ### 0510
 
