@@ -29,7 +29,7 @@ Cached versions of the URLs referenced above are available at:
 
 
 
-The headers are inconsistent:
+The headers of Part 1 and Part 2 are inconsistent:
 
 ```
 NAMELAST								NAMELAST
