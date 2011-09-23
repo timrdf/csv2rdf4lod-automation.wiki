@@ -122,7 +122,9 @@ Release Date							    |	RELEASE_DATE
 
 ### Version: 0910
 
-"Hey! Let's switch to TABS! No, let's keep the [.csv extension](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0910/source/WhiteHouse-WAVES-Released-0910.csv)."
+I really wish I knew who thought, asked, and executed the following thoughts:
+
+    "Hey! Let's switch to TABS! No, let's keep the [.csv extension](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0910/source/WhiteHouse-WAVES-Released-0910.csv)."
 
 No changes to the headers (once you deal with the tabs):
 
