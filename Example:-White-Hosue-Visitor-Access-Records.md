@@ -122,6 +122,41 @@ Release Date							    |	RELEASE_DATE
 
 ### Version: 0910
 
+"Hey! Let's switch to TABS! No, let's keep the [.csv extension](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0910/source/WhiteHouse-WAVES-Released-0910.csv)."
+
+No changes to the headers (once you deal with the tabs):
+
+```
+NAMELAST								NAMELAST
+NAMEFIRST								NAMEFIRST
+NAMEMID									NAMEMID
+UIN									UIN
+BDGNBR									BDGNBR
+ACCESS_TYPE								ACCESS_TYPE
+TOA									TOA
+POA									POA
+TOD									TOD
+POD									POD
+APPT_MADE_DATE								APPT_MADE_DATE
+APPT_START_DATE								APPT_START_DATE
+APPT_END_DATE								APPT_END_DATE
+APPT_CANCEL_DATE							APPT_CANCEL_DATE
+Total_People								Total_People
+LAST_UPDATEDBY								LAST_UPDATEDBY
+POST									POST
+LastEntryDate								LastEntryDate
+TERMINAL_SUFFIX								TERMINAL_SUFFIX
+visitee_namelast							visitee_namelast
+visitee_namefirst							visitee_namefirst
+MEETING_LOC								MEETING_LOC
+MEETING_ROOM								MEETING_ROOM
+CALLER_NAME_LAST							CALLER_NAME_LAST
+CALLER_NAME_FIRST							CALLER_NAME_FIRST
+CALLER_ROOM								CALLER_ROOM
+Description								Description
+RELEASE_DATE								RELEASE_DATE
+```
+
 ### Version: 2009-2010
 
 ### Version: 0511
