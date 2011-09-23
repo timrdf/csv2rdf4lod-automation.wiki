@@ -83,7 +83,7 @@ RELEASE_DATE							    |	Release Date
 ```
 ### 0810
 
-Although the data file had the string `0827`, (presumably a month and day), we used `0810` to be consistent with the "convention" that they were following with "monthyear". Once they set a path with the first step, they change it on the second!
+Although the data file had the string `0827`, (presumably a month and day), we used `0810` to be consistent with the "convention" that they were following with "monthyear". Once they set a path with the first step, they change it on the second step of the journey!
 
 Data file was available at <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0827.csv> ([retrieved](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0810/source/WhiteHouse-WAVES-Released-0827.csv) on 2010-09-12).
 
