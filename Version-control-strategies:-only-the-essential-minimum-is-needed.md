@@ -11,9 +11,19 @@ The **Linked Open Biomedical Data** project was the first to apply version contr
 The following command will coordinate create your working copy of the LOGD's full data skeleton without obtaining any dataset-specific skeletons.
 
 ```
-mkdir escience-logd-svn
-cd escience-logd-svn
-svn checkout --depth=immediates https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
+$mkdir escience-logd-svn
+$cd escience-logd-svn
+$svn checkout --depth=immediates https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
+bash-3.2$ svn checkout --depth=immediates https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
+A    source/opengov-se
+A    source/env-gov-bc-ca
+A    source/toronto-ca
+A    source/data-octo-dc-gov
+...
+A    source/london-ca
+A    source/readme.txt
+A    source/portalu-de
+Checked out revision 3549.
 ```
 
 Then, when you want just a certain dataset:
