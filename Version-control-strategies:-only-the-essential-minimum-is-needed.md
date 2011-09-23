@@ -45,8 +45,8 @@ $ svn update --depth=infinity data-gov/1554/version/2011-Sep-14
 Although you can check out a single dataset, it should still be situated within the [directory structure](Directory Conventions) that csv2rdf4lod-automation expects. The following pair of commands can be used to fulfill this expectation.
 
 ```
-$mkdir -p source/data-medicare-gov/catalog; 
-$svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-medicare-gov/catalog \\
+$ mkdir -p source/data-medicare-gov/catalog; 
+$ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-medicare-gov/catalog \\
                                                                             source/data-medicare-gov/catalog
 ```
 
