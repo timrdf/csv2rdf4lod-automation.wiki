@@ -263,32 +263,32 @@ Cached versions of the URLs referenced above are available at:
 The headers of Part 1 and Part 2 are inconsistent:
 
 ```
-0 NAMELAST								0 NAMELAST
-1 NAMEFIRST								1 NAMEFIRST
-2 NAMEMID								2 NAMEMID
-3 UIN									3 UIN
-4 BDGNBR								4 BDGNBR
-5 ACCESS_TYPE							5 ACCESS_TYPE
-6 TOA									6 TOA
-7 POA									7 POA
-8 TOD									8 TOD
-9 POD									9 POD
-10 APPT_MADE_DATE						10 APPT_MADE_DATE
-11 APPT_START_DATE						11 APPT_START_DATE
-12 APPT_END_DATE						12 APPT_END_DATE
-13 APPT_CANCEL_DATE						13 APPT_CANCEL_DATE
-14 Total_People							14 Total_People
-15 LAST_UPDATEDBY						15 LAST_UPDATEDBY
-16 POST									16 POST
-17 LastEntryDate						17 LastEntryDate
-18 TERMINAL_SUFFIX						18 TERMINAL_SUFFIX
-19 visitee_namelast						19 visitee_namelast
-20 visitee_namefirst					20 visitee_namefirst
-21 MEETING_LOC							21 MEETING_LOC
-22 MEETING_ROOM							22 MEETING_ROOM
-23 CALLER_NAME_LAST						23 CALLER_NAME_LAST
-24 CALLER_NAME_FIRST					24 CALLER_NAME_FIRST
-25 Description					    |	25 CALLER_ROOM
-26 RELEASE_DATE					    |	26 description
-   								    |	27 release_date
+1 NAMELAST								1 NAMELAST
+2 NAMEFIRST								2 NAMEFIRST
+3 NAMEMID								3 NAMEMID
+4 UIN									4 UIN
+5 BDGNBR								5 BDGNBR
+6 ACCESS_TYPE							6 ACCESS_TYPE
+7 TOA									7 TOA
+8 POA									8 POA
+9 TOD									9 TOD
+10 POD									10 POD
+11 APPT_MADE_DATE						11 APPT_MADE_DATE
+12 APPT_START_DATE						12 APPT_START_DATE
+13 APPT_END_DATE						13 APPT_END_DATE
+14 APPT_CANCEL_DATE						14 APPT_CANCEL_DATE
+15 Total_People							15 Total_People
+16 LAST_UPDATEDBY						16 LAST_UPDATEDBY
+17 POST									17 POST
+18 LastEntryDate						18 LastEntryDate
+19 TERMINAL_SUFFIX						19 TERMINAL_SUFFIX
+20 visitee_namelast						20 visitee_namelast
+21 visitee_namefirst					21 visitee_namefirst
+22 MEETING_LOC							22 MEETING_LOC
+23 MEETING_ROOM							23 MEETING_ROOM
+24 CALLER_NAME_LAST						24 CALLER_NAME_LAST
+25 CALLER_NAME_FIRST					25 CALLER_NAME_FIRST
+26 Description					    |	26 CALLER_ROOM
+27 RELEASE_DATE					    |	27 description
+   								    |	28 release_date
 ```
