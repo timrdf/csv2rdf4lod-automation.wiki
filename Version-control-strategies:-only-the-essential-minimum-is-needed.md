@@ -26,14 +26,14 @@ A    source/portalu-de
 Checked out revision 3549.
 ```
 
-Then, when you want just a certain dataset:
+Then, when you want just a [certain dataset](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov/1554):
 
 ```
 $ cd escience-logd-svn/source
 $ svn update --depth=infinity data-gov/1554
 ```
 
-Or, if you want just a certain version of a certain dataset:
+Or, if you want just a [certain version](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov/1554/version/2011-Sep-14) of a certain dataset:
 
 ```
 $ cd escience-logd-svn/source
