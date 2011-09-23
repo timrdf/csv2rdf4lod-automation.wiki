@@ -47,7 +47,7 @@ RELEASE_DATE
 
 ### 0510
 
-Data file was available at <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0510.csv> ([retrieved](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0510/source/WhiteHouse-WAVES-Released-0510.csv) on 2010-07-08).
+We ([retrieved](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0510/source/WhiteHouse-WAVES-Released-0510.csv) <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0510.csv> on 2010-07-08).
 
 Only a capitalization/underscore tweak when comparing the 0310 header documentation to the [0510 header documentation](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0510/source/WhiteHouse-WAVES-Key-1209.txt):
 
