@@ -8,11 +8,9 @@ Seven versions of the dataset are available from SVN at <https://scm.escience.rp
 
 On 2011-09-14, <http://www.whitehouse.gov/briefing-room/disclosures/visitor-records> said:
 
-To download Part 1 of the data released in 2011 in its raw format, [click here](http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0711b.zip). (.zip of a .csv, 7.4MB)
-
-To download Part 2 of the data released in 2011 in its raw format, [click here](http://www.whitehouse.gov/sites/default/files/visitors/whitehouse-waves-released-2011_part2.csv_.zip). (.zip of a .csv, 3.4MB)
-
-To download an explanation of the column headers contained in the raw data file, [click here](http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Key-1209.txt). (.txt, 1.3KB)
+* "To download Part 1 of the data released in 2011 in its raw format, [click here](http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0711b.zip). (.zip of a .csv, 7.4MB)"
+* "To download Part 2 of the data released in 2011 in its raw format, [click here](http://www.whitehouse.gov/sites/default/files/visitors/whitehouse-waves-released-2011_part2.csv_.zip). (.zip of a .csv, 3.4MB)"
+* "To download an explanation of the column headers contained in the raw data file, [click here](http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Key-1209.txt). (.txt, 1.3KB)"
 
 This version was named `2011-Aug-26` for the following reasons:
 
