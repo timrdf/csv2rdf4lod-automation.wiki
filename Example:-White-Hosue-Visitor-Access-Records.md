@@ -12,6 +12,8 @@
 
 This is the earliest version that we saved.
 
+We're *pretty sure* that [WhiteHouse-WAVES-Key-1209.txt](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0310/source/WhiteHouse-WAVES-Key-1209.txt) is a copy of the documentation available in March 2010. The headers in the data file are:
+
 ```
 NAMELAST
 NAMEFIRST
