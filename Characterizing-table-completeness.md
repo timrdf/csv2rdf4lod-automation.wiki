@@ -31,6 +31,5 @@ bash-3.2$ java edu.rpi.tw.data.csv.util.BinaryTable source/US.txt --header-line 
 
 ### See also
 
-* [[Characterizing table completeness]]
 * [[Generating enhancement parameters]]
 * [[Script: cr test conversion.sh]] uses this to gray out columns that are missing values, which helps design the enhancement parameters for [geonames](http://download.geonames.org/export/zip/).
