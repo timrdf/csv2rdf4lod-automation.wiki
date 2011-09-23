@@ -36,4 +36,10 @@ Conversion cockpit directories are situated within the `source/`, `dataset/`, `v
 
 The goofy `/Users/timrdf/Desktop` examples are used to demonstrate that the stuff before `source/` **does not matter**. You get to put your [data root](csv2rdf4lod automation data root) where you want, and you can have multiples hanging around different places.
 
-See also [[Conversion process phase: retrieve]], [[conversion trigger]].
+See also 
+
+### See also 
+
+* [[Conversion process phase: retrieve]]
+* [[Conversion trigger]]
+* [[Directory conventions]]
