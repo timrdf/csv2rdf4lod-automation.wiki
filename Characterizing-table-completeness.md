@@ -1,6 +1,7 @@
 ```
-bash-3.2$ java edu.rpi.tw.data.csv.util.BinaryTable
-usage: BinaryTable <file> [--comment-character char] [--header-line headerLineNumber] [--delimiter delimiter]
+$ java edu.rpi.tw.data.csv.util.BinaryTable
+usage: BinaryTable <file> [--comment-character char] [--header-line headerLineNumber] [--delimiter delimiter] [--column-stop colNumber]
+see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Characterizing-table-completeness
 ```
 
 Column numbers along top, pattern occurrence frequency along right, completeness indication along bottom (`|`: all there, `_`: some missing).
