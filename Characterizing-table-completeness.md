@@ -6,7 +6,8 @@ see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Characterizing-table-c
 ```
 
 * Column numbers along top, 
-* pattern occurrence frequency along right, 
+* Row sparseness pattern indicated with periods (`.`),
+* Pattern occurrence frequency along right, 
 * completeness indication along bottom
     * `|` indicates that all cells in this column have values in all rows; 
     * `_` indicates that come cells in this column are missing values).
