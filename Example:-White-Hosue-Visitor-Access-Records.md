@@ -4,6 +4,8 @@ Seven versions of the dataset are available from SVN at <https://scm.escience.rp
 
 ### Version: 0310
 
+This is the earliest version that we saved.
+
 ### Version 2011-Aug-26
 
 On 2011-09-14, <http://www.whitehouse.gov/briefing-room/disclosures/visitor-records> said:
