@@ -49,7 +49,7 @@ RELEASE_DATE
 
 We [retrieved](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0510/source/WhiteHouse-WAVES-Released-0510.csv) the link <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0510.csv> on 2010-07-08.
 
-Only a capitalization/underscore tweak when comparing the 0310 header documentation to the [0510 header documentation](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0510/source/WhiteHouse-WAVES-Key-1209.txt):
+When comparing the 0310 headers to the [0510 headers](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0510/source/WhiteHouse-WAVES-Key-1209.txt), we only see a capitalization/underscore tweak:
 
 ```
 NAMELAST								NAMELAST
