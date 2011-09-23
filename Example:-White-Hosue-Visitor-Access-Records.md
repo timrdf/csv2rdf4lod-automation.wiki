@@ -20,6 +20,7 @@ This version was named `2011-Aug-26` for the following reasons:
 * The most recent date of the two data files referenced from [their page](http://www.whitehouse.gov/briefing-room/disclosures/visitor-records) is the best distinctive identifier we have.
 
 Cached versions are available at:
+
 * [Part 1](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Released-0711b.zip) expands to [](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/whitehouse-waves-released-2011_part2.csv_.zip)
 * [Part 2](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Released-0711b.zip)
 *
