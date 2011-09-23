@@ -47,7 +47,7 @@ Although you can check out a single dataset, it should still be situated within 
 ```
 $ mkdir -p source/data-medicare-gov/catalog; 
 $ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-medicare-gov/catalog \\
-                                                                            source/data-medicare-gov/catalog
+                                                                             source/data-medicare-gov/catalog
 ```
 
 ### Version controlling CSV2RDF4LOD environment variables
