@@ -1,4 +1,4 @@
-<http://www.whitehouse.gov/briefing-room/disclosures/visitor-records> has been providing links to data files describing visits to the White House. Those links have changed over the years, and the corresponding data provided has also changed. We've cached these over the years, creating the following versions (listed according to date of retrieval). The seven versions of the dataset are available [from RPI's SVN](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/).
+<http://www.whitehouse.gov/briefing-room/disclosures/visitor-records> has been providing links to data files describing visits to the White House. Those links have changed over the years, and the corresponding data provided has also changed. To deal with these changes, we cached the data to create the following versions (listed according to date of retrieval). The seven versions of the dataset are available [from RPI's SVN](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/).
 
 * 0310
 * 0510
