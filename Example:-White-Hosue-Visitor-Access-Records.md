@@ -10,7 +10,7 @@
 
 ### Version: 0310
 
-This is the earliest version that we saved.
+This is the earliest version that we saved. We don't know where we got it, except that we promise that we followed the link that was listed at <http://www.whitehouse.gov/briefing-room/disclosures/visitor-records>. We weren't capturing any [[provenance]].
 
 The headers in the data file are listed below. We're *pretty sure* that [WhiteHouse-WAVES-Key-1209.txt](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0310/source/WhiteHouse-WAVES-Key-1209.txt) is a copy of the documentation available in March 2010.
 
