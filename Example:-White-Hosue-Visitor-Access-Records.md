@@ -283,13 +283,13 @@ The headers of Part 1 and Part 2 are inconsistent:
 17 LastEntryDate						17 LastEntryDate
 18 TERMINAL_SUFFIX						18 TERMINAL_SUFFIX
 19 visitee_namelast						19 visitee_namelast
-20 visitee_namefirst						20 visitee_namefirst
+20 visitee_namefirst					20 visitee_namefirst
 21 MEETING_LOC							21 MEETING_LOC
 22 MEETING_ROOM							22 MEETING_ROOM
 23 CALLER_NAME_LAST						23 CALLER_NAME_LAST
-24 CALLER_NAME_FIRST							24 CALLER_NAME_FIRST
-25 Description							    |	25 CALLER_ROOM
-26 RELEASE_DATE							    |	26 description
+24 CALLER_NAME_FIRST					24 CALLER_NAME_FIRST
+25 Description					    |	25 CALLER_ROOM
+26 RELEASE_DATE					    |	26 description
 27 								    |	27 release_date
 28 									28
 ```
