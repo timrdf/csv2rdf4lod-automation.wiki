@@ -45,7 +45,7 @@ description
 RELEASE_DATE
 ```
 
-### 0510
+### Version: 0510
 
 We [retrieved](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0510/source/WhiteHouse-WAVES-Released-0510.csv) the link <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0510.csv> on 2010-07-08.
 
@@ -81,7 +81,7 @@ CALLER_ROOM								CALLER_ROOM
 description								description
 RELEASE_DATE							    |	Release Date
 ```
-### 0810
+### Version: 0810
 
 Although the data file had the string `0827`, (presumably a month and day), we used `0810` to be consistent with the "convention" that they were following with "monthyear". Once they set a path with the first step, they change it on the second step of the journey!
 
@@ -120,13 +120,13 @@ description							    |	Description
 Release Date							    |	RELEASE_DATE
 ```
 
-### 0910
+### Version: 0910
 
-### 2009-2010
+### Version: 2009-2010
 
-### 0511
+### Version: 0511
 
-### Version 2011-Aug-26
+### Version: 2011-Aug-26
 
 On 2011-09-14, <http://www.whitehouse.gov/briefing-room/disclosures/visitor-records> said:
 
