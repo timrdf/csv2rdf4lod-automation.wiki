@@ -124,9 +124,9 @@ Release Date							    |	RELEASE_DATE
 
 I really wish I knew who thought, asked, and executed the following thoughts:
 
-[anonymous government entity]: "Hey! Let's switch to TABS!"
-[anonymous government entity]: "Totally!"
-[anonymous government entity]: "And we'll keep the [.csv extension](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0910/source/WhiteHouse-WAVES-Released-0910.csv)!"
+* [anonymous government entity]: "Hey! Let's switch to TABS!"
+* [anonymous government entity]: "Totally!"
+* [anonymous government entity]: "And we'll keep the [.csv extension](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0910/source/WhiteHouse-WAVES-Released-0910.csv)!"
 
 No changes to the headers (once you deal with the tabs):
 
