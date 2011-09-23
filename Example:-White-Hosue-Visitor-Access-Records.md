@@ -85,7 +85,7 @@ RELEASE_DATE							    |	Release Date
 
 Data file was available at <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0827.csv> ([retrieved](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0810/source/WhiteHouse-WAVES-Released-0827.csv) on 2010-09-12).
 
-When comparing the headers from 0510 to the headers of 0810, we see that they reverted to the older CAPS_UNDERSCORE naming for `Release Date` and decided that a capital `Description` looked nicer. Looks like we didn't save a copy of the header documentation this time.
+When comparing the headers from 0510 to the headers of 0810, we see that they reverted to the older CAPS_UNDERSCORE naming for `Release Date` and decided that a capital `Description` looked nicer. Looks like we didn't save a copy of the header documentation this time; probably because the headers didn't change *too much*.
 
 ```
 NAMELAST								NAMELAST
