@@ -11,9 +11,9 @@ The **Linked Open Biomedical Data** project was the first to apply version contr
 The following command will create your working copy of [LOGD's full data skeleton](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source) without obtaining any dataset-specific data, enhancement parameters, documentation, or custom code. This will effectively "list the source organizations", both as the svn's console output and as an empty directory on local disk.
 
 ```
-$mkdir escience-logd-svn
-$cd escience-logd-svn
-$svn checkout --depth=immediates https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
+$ mkdir escience-logd-svn
+$ cd escience-logd-svn
+$ svn checkout --depth=immediates https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
 bash-3.2$ svn checkout --depth=immediates https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
 A    source/opengov-se
 A    source/env-gov-bc-ca
@@ -29,15 +29,15 @@ Checked out revision 3549.
 Then, when you want just a certain dataset:
 
 ```
-cd escience-logd-svn/source
-svn update --depth=infinity data-gov/1554
+$ cd escience-logd-svn/source
+$ svn update --depth=infinity data-gov/1554
 ```
 
 Or, if you want just a certain version of a certain dataset:
 
 ```
-cd escience-logd-svn/source
-svn update --depth=infinity data-gov/1554/version/2011-Sep-14
+$ cd escience-logd-svn/source
+$ svn update --depth=infinity data-gov/1554/version/2011-Sep-14
 ```
 
 ### Checking out a single dataset
@@ -45,9 +45,9 @@ svn update --depth=infinity data-gov/1554/version/2011-Sep-14
 Although you can check out a single dataset, it should still be situated within the [directory structure](Directory Conventions) that csv2rdf4lod-automation expects. The following pair of commands can be used to fulfill this expectation.
 
 ```
-mkdir -p source/data-medicare-gov/catalog; 
-svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-medicare-gov/catalog \\
-                                                                           source/data-medicare-gov/catalog
+$mkdir -p source/data-medicare-gov/catalog; 
+$svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-medicare-gov/catalog \\
+                                                                            source/data-medicare-gov/catalog
 ```
 
 ### Version controlling CSV2RDF4LOD environment variables
