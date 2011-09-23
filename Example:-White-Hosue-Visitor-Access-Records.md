@@ -6,6 +6,24 @@ Seven versions of the dataset are available from SVN at <https://scm.escience.rp
 
 ### Version 2011-Aug-26
 
+To download Part 1 of the data released in 2011 in its raw format, [click here](http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0711b.zip). (.zip of a .csv, 7.4MB)
+To download Part 2 of the data released in 2011 in its raw format, [click here](http://www.whitehouse.gov/sites/default/files/visitors/whitehouse-waves-released-2011_part2.csv_.zip). (.zip of a .csv, 3.4MB)
+To download an explanation of the column headers contained in the raw data file, [click here](http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Key-1209.txt). (.txt, 1.3KB)
+
+This version was named `2011-Aug-26` for the following reasons:
+
+* The White House is not providing a clear identifier for this version (`2011`, but we are concerned that this will not be distinctive enough)
+* http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0711b.zip was `Last-Modified` 2011-Jul-29
+* http://www.whitehouse.gov/sites/default/files/visitors/whitehouse-waves-released-2011_part2.csv_.zip was `Last-Modified` 2011-Aug-26
+* The most recent date of the two data files referenced from [their page] is the best distinctive identifier we have.
+
+Cached versions are available at:
+* [Part 1](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Released-0711b.zip) expands to [](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/whitehouse-waves-released-2011_part2.csv_.zip)
+* [Part 2](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Released-0711b.zip)
+*
+
+
+
 The headers are inconsistent:
 
 ```
