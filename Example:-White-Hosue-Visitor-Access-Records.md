@@ -291,5 +291,4 @@ The headers of Part 1 and Part 2 are inconsistent:
 25 Description					    |	25 CALLER_ROOM
 26 RELEASE_DATE					    |	26 description
 27 								    |	27 release_date
-28 									28
 ```
