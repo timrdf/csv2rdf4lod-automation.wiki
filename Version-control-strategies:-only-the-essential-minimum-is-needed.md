@@ -8,7 +8,7 @@ The **Linked Open Biomedical Data** project was the first to apply version contr
 
 ### Checking out only the "tip" of the data skeleton
 
-The following command will coordinate the a working copy of the full data skeleton without obtaining any of dataset-specific skeletons.
+The following command will coordinate create your working copy of the LOGD's full data skeleton without obtaining any dataset-specific skeletons.
 
 ```
 mkdir escience-logd-svn
