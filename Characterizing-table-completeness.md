@@ -7,7 +7,7 @@ see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Characterizing-table-c
 
 Column numbers along top, pattern occurrence frequency along right, completeness indication along bottom (`|`: all there, `_`: some missing).
 
-The following sample output is applied against [geonames US zip codes](http://download.geonames.org/export/zip/US.zip)):
+The following sample output is applied against [geonames US zip codes](http://download.geonames.org/export/zip/US.zip)). One of the things this says is "41,940 rows have values for all cells except for cells 8 and 9. Three rows have values for all cells except for cells 6, 7, 8 and 9.".
 
 ```
 bash-3.2$ java edu.rpi.tw.data.csv.util.BinaryTable source/US.txt --header-line 0 --delimiter '\t'
