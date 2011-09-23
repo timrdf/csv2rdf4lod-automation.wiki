@@ -268,7 +268,7 @@ The headers of Part 1 and Part 2 are inconsistent:
 2 NAMEMID								2 NAMEMID
 3 UIN									3 UIN
 4 BDGNBR								4 BDGNBR
-5 ACCESS_TYPE								5 ACCESS_TYPE
+5 ACCESS_TYPE							5 ACCESS_TYPE
 6 TOA									6 TOA
 7 POA									7 POA
 8 TOD									8 TOD
@@ -280,13 +280,13 @@ The headers of Part 1 and Part 2 are inconsistent:
 14 Total_People							14 Total_People
 15 LAST_UPDATEDBY						15 LAST_UPDATEDBY
 16 POST									16 POST
-17 LastEntryDate							17 LastEntryDate
-18 TERMINAL_SUFFIX							18 TERMINAL_SUFFIX
-19 visitee_namelast							19 visitee_namelast
-20 visitee_namefirst							20 visitee_namefirst
-21 MEETING_LOC								21 MEETING_LOC
-22 MEETING_ROOM								22 MEETING_ROOM
-23 CALLER_NAME_LAST							23 CALLER_NAME_LAST
+17 LastEntryDate						17 LastEntryDate
+18 TERMINAL_SUFFIX						18 TERMINAL_SUFFIX
+19 visitee_namelast						19 visitee_namelast
+20 visitee_namefirst						20 visitee_namefirst
+21 MEETING_LOC							21 MEETING_LOC
+22 MEETING_ROOM							22 MEETING_ROOM
+23 CALLER_NAME_LAST						23 CALLER_NAME_LAST
 24 CALLER_NAME_FIRST							24 CALLER_NAME_FIRST
 25 Description							    |	25 CALLER_ROOM
 26 RELEASE_DATE							    |	26 description
