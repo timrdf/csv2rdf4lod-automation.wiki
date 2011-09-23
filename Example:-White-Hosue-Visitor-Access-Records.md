@@ -263,32 +263,33 @@ Cached versions of the URLs referenced above are available at:
 The headers of Part 1 and Part 2 are inconsistent:
 
 ```
-NAMELAST								NAMELAST
-NAMEFIRST								NAMEFIRST
-NAMEMID									NAMEMID
-UIN									UIN
-BDGNBR									BDGNBR
-ACCESS_TYPE								ACCESS_TYPE
-TOA									TOA
-POA									POA
-TOD									TOD
-POD									POD
-APPT_MADE_DATE								APPT_MADE_DATE
-APPT_START_DATE								APPT_START_DATE
-APPT_END_DATE								APPT_END_DATE
-APPT_CANCEL_DATE							APPT_CANCEL_DATE
-Total_People								Total_People
-LAST_UPDATEDBY								LAST_UPDATEDBY
-POST									POST
-LastEntryDate								LastEntryDate
-TERMINAL_SUFFIX								TERMINAL_SUFFIX
-visitee_namelast							visitee_namelast
-visitee_namefirst							visitee_namefirst
-MEETING_LOC								MEETING_LOC
-MEETING_ROOM								MEETING_ROOM
-CALLER_NAME_LAST							CALLER_NAME_LAST
-CALLER_NAME_FIRST							CALLER_NAME_FIRST
-Description							    |	CALLER_ROOM
-RELEASE_DATE							    |	description
-								    >	release_date
+0 NAMELAST								0 NAMELAST
+1 NAMEFIRST								1 NAMEFIRST
+2 NAMEMID								2 NAMEMID
+3 UIN									3 UIN
+4 BDGNBR								4 BDGNBR
+5 ACCESS_TYPE								5 ACCESS_TYPE
+6 TOA									6 TOA
+7 POA									7 POA
+8 TOD									8 TOD
+9 POD									9 POD
+10 APPT_MADE_DATE							10 APPT_MADE_DATE
+11 APPT_START_DATE							11 APPT_START_DATE
+12 APPT_END_DATE							12 APPT_END_DATE
+13 APPT_CANCEL_DATE							13 APPT_CANCEL_DATE
+14 Total_People								14 Total_People
+15 LAST_UPDATEDBY							15 LAST_UPDATEDBY
+16 POST									16 POST
+17 LastEntryDate							17 LastEntryDate
+18 TERMINAL_SUFFIX							18 TERMINAL_SUFFIX
+19 visitee_namelast							19 visitee_namelast
+20 visitee_namefirst							20 visitee_namefirst
+21 MEETING_LOC								21 MEETING_LOC
+22 MEETING_ROOM								22 MEETING_ROOM
+23 CALLER_NAME_LAST							23 CALLER_NAME_LAST
+24 CALLER_NAME_FIRST							24 CALLER_NAME_FIRST
+25 Description							    |	25 CALLER_ROOM
+26 RELEASE_DATE							    |	26 description
+27 								    |	27 release_date
+28 									28
 ```
