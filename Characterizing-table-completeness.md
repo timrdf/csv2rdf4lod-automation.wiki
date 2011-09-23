@@ -1,6 +1,7 @@
 ```
 $ java edu.rpi.tw.data.csv.util.BinaryTable
-usage: BinaryTable <file> [--comment-character char] [--header-line headerLineNumber] [--delimiter delimiter] [--column-stop colNumber]
+usage: BinaryTable <file> [--comment-character char] [--header-line headerLineNumber] [--delimiter delimiter]
+                          [--column-stop colNumber]
 see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Characterizing-table-completeness
 ```
 
