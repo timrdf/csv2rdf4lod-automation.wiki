@@ -79,7 +79,7 @@ CALLER_NAME_LAST					CALLER_NAME_LAST
 CALLER_NAME_FIRST					CALLER_NAME_FIRST
 CALLER_ROOM							CALLER_ROOM
 description							description
-RELEASE_DATE					    |	Release Date
+RELEASE_DATE				    |	Release Date
 ```
 ### Version: 0810
 
