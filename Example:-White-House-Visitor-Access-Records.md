@@ -52,21 +52,21 @@ We retrieved <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WA
 When comparing the 0310 headers to the [0510 headers](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/0510/source/WhiteHouse-WAVES-Key-1209.txt), we only see a capitalization/underscore tweak:
 
 ```
-NAMELAST								NAMELAST
-NAMEFIRST								NAMEFIRST
-NAMEMID									NAMEMID
+NAMELAST							NAMELAST
+NAMEFIRST							NAMEFIRST
+NAMEMID								NAMEMID
 UIN									UIN
-BDGNBR									BDGNBR
-ACCESS_TYPE								ACCESS_TYPE
+BDGNBR								BDGNBR
+ACCESS_TYPE							ACCESS_TYPE
 TOA									TOA
 POA									POA
 TOD									TOD
 POD									POD
-APPT_MADE_DATE								APPT_MADE_DATE
-APPT_START_DATE								APPT_START_DATE
-APPT_END_DATE								APPT_END_DATE
-APPT_CANCEL_DATE							APPT_CANCEL_DATE
-Total_People								Total_People
+APPT_MADE_DATE							APPT_MADE_DATE
+APPT_START_DATE							APPT_START_DATE
+APPT_END_DATE							APPT_END_DATE
+APPT_CANCEL_DATE						APPT_CANCEL_DATE
+Total_People							Total_People
 LAST_UPDATEDBY								LAST_UPDATEDBY
 POST									POST
 LastEntryDate								LastEntryDate
