@@ -70,9 +70,9 @@ Total_People						Total_People
 LAST_UPDATEDBY						LAST_UPDATEDBY
 POST								POST
 LastEntryDate						LastEntryDate
-TERMINAL_SUFFIX							TERMINAL_SUFFIX
-visitee_namelast						visitee_namelast
-visitee_namefirst						visitee_namefirst
+TERMINAL_SUFFIX						TERMINAL_SUFFIX
+visitee_namelast					visitee_namelast
+visitee_namefirst					visitee_namefirst
 MEETING_LOC							MEETING_LOC
 MEETING_ROOM							MEETING_ROOM
 CALLER_NAME_LAST						CALLER_NAME_LAST
