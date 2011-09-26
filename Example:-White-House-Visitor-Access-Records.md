@@ -131,12 +131,12 @@ I really wish I knew who thought, asked, and executed the following thoughts:
 No changes to the headers (once you deal with the tabs):
 
 ```
-NAMELAST								NAMELAST
-NAMEFIRST								NAMEFIRST
-NAMEMID									NAMEMID
+NAMELAST							NAMELAST
+NAMEFIRST							NAMEFIRST
+NAMEMID								NAMEMID
 UIN									UIN
-BDGNBR									BDGNBR
-ACCESS_TYPE								ACCESS_TYPE
+BDGNBR								BDGNBR
+ACCESS_TYPE							ACCESS_TYPE
 TOA									TOA
 POA									POA
 TOD									TOD
