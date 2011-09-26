@@ -457,3 +457,26 @@ Column:
                            .| (27) 1
 ____________________________  <-- Column always has a value? '|': yes, '_': no.
 ```
+
+We can't assume that the last name uniquely identifies the visitee:
+
+```
+<http://localhost/source/whitehouse-gov/dataset/visitor-records/typed/visitee/harris/chad>
+<http://localhost/source/whitehouse-gov/dataset/visitor-records/typed/visitee/harris/john>
+<http://localhost/source/whitehouse-gov/dataset/visitor-records/typed/visitee/harris/kevin>
+<http://localhost/source/whitehouse-gov/dataset/visitor-records/typed/visitee/harris/kim>
+<http://localhost/source/whitehouse-gov/dataset/visitor-records/typed/visitee/harris/kimberley>
+<http://localhost/source/whitehouse-gov/dataset/visitor-records/typed/visitee/harris/kojetin>
+<http://localhost/source/whitehouse-gov/dataset/visitor-records/typed/visitee/harris/r108628c21reference>
+<http://localhost/source/whitehouse-gov/dataset/visitor-records/typed/visitee/harris/r108629c21reference>
+```
+
+* Does reference by only last name indicate importance? e.g. `visitee/adams/jonathon` (10), `visitee/alcantara/joseph` (3), one of the `visitee/alvarez/` (12), `visitee/arboleda/edwin` (13),  `visitee/brewster/bill` (18), `visitee/cooper/ryan` (dozens ), `visitee/murphy/james`, `visitee/potus` (TODO: write the SPARQL query for this)
+
+```
+DATE FAILED: "MEETING" !~ 2 patterns @ :source/whitehouse-gov/dataset/visitor-records/part-1/version/2011-Aug-26/visit_268039 :release_date
+```
+
+```
+DateTimeValueHandler FAILED: "40626.39058" !~ 2 patterns @ :source/whitehouse-gov/dataset/visitor-records/part-1/version/2011-Aug-26/visit_426415 :time_of_arrival
+```
