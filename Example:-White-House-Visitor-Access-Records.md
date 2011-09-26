@@ -293,6 +293,8 @@ The headers of Part 1 and Part 2 are inconsistent:
    								    |	28 release_date
 ```
 
+[[Characterizing table completeness]] of [2011-Aug-26 part 1](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/2011-Aug-26/source/WhiteHouse-WAVES-Released-0611.csv):
+
 ```
 Column:
          1         2           Number of values missing:
