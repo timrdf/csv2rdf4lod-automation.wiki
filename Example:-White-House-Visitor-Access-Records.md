@@ -106,18 +106,18 @@ APPT_END_DATE						APPT_END_DATE
 APPT_CANCEL_DATE					APPT_CANCEL_DATE
 Total_People						Total_People
 LAST_UPDATEDBY						LAST_UPDATEDBY
-POST									POST
-LastEntryDate								LastEntryDate
-TERMINAL_SUFFIX								TERMINAL_SUFFIX
-visitee_namelast							visitee_namelast
-visitee_namefirst							visitee_namefirst
-MEETING_LOC								MEETING_LOC
-MEETING_ROOM								MEETING_ROOM
-CALLER_NAME_LAST							CALLER_NAME_LAST
-CALLER_NAME_FIRST							CALLER_NAME_FIRST
-CALLER_ROOM								CALLER_ROOM
-description							    |	Description
-Release Date							    |	RELEASE_DATE
+POST								POST
+LastEntryDate						LastEntryDate
+TERMINAL_SUFFIX						TERMINAL_SUFFIX
+visitee_namelast					visitee_namelast
+visitee_namefirst					visitee_namefirst
+MEETING_LOC							MEETING_LOC
+MEETING_ROOM						MEETING_ROOM
+CALLER_NAME_LAST					CALLER_NAME_LAST
+CALLER_NAME_FIRST					CALLER_NAME_FIRST
+CALLER_ROOM						CALLER_ROOM
+description					    |	Description
+Release Date					    |	RELEASE_DATE
 ```
 
 ### Version: 0910
