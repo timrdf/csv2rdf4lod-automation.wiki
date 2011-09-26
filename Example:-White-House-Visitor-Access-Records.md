@@ -90,12 +90,12 @@ We retrieved <http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WA
 When comparing the headers from 0510 to the headers of 0810, we see that they reverted to the older CAPS_UNDERSCORE naming for `Release Date` and decided that a capital `Description` looked nicer. Looks like we didn't save a copy of the header documentation this time; probably because the headers didn't change *enough*.
 
 ```
-NAMELAST								NAMELAST
-NAMEFIRST								NAMEFIRST
-NAMEMID									NAMEMID
+NAMELAST							NAMELAST
+NAMEFIRST							NAMEFIRST
+NAMEMID								NAMEMID
 UIN									UIN
-BDGNBR									BDGNBR
-ACCESS_TYPE								ACCESS_TYPE
+BDGNBR								BDGNBR
+ACCESS_TYPE							ACCESS_TYPE
 TOA									TOA
 POA									POA
 TOD									TOD
