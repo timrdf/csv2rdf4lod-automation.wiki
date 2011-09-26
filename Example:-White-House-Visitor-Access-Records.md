@@ -1,4 +1,4 @@
->President Obama sat down with FOX News host Bill O'Reilly on Sunday for a live interview that aired during pre-game coverage of the Super Bowl on local FOX broadcast stations. [1](http://voices.washingtonpost.com/44/2011/02/bill-oreilly-interviews-presid.html)
+>President Obama sat down with FOX News host Bill O'Reilly on Sunday for a live interview that aired during pre-game coverage of the Super Bowl on local FOX broadcast stations. (02/06/2011) [1](http://voices.washingtonpost.com/44/2011/02/bill-oreilly-interviews-presid.html)
 
 
 <http://www.whitehouse.gov/briefing-room/disclosures/visitor-records> has been providing links to data files describing visits to the White House. Those links have changed over the years, and the corresponding data provided has also changed. To deal with these changes, we cached the data to create the following versions (listed according to date of retrieval). The seven versions of the dataset are available [from RPI's SVN](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/whitehouse-gov/visitor-records/version/).
