@@ -170,34 +170,34 @@ This appears to be some aggregate of the previous releases.
 No header changes from 910:
 
 ```
-NAMELAST								NAMELAST
-NAMEFIRST								NAMEFIRST
-NAMEMID									NAMEMID
+NAMELAST							NAMELAST
+NAMEFIRST							NAMEFIRST
+NAMEMID								NAMEMID
 UIN									UIN
-BDGNBR									BDGNBR
-ACCESS_TYPE								ACCESS_TYPE
+BDGNBR								BDGNBR
+ACCESS_TYPE							ACCESS_TYPE
 TOA									TOA
 POA									POA
 TOD									TOD
 POD									POD
-APPT_MADE_DATE								APPT_MADE_DATE
-APPT_START_DATE								APPT_START_DATE
-APPT_END_DATE								APPT_END_DATE
-APPT_CANCEL_DATE							APPT_CANCEL_DATE
-Total_People								Total_People
-LAST_UPDATEDBY								LAST_UPDATEDBY
-POST									POST
-LastEntryDate								LastEntryDate
-TERMINAL_SUFFIX								TERMINAL_SUFFIX
-visitee_namelast							visitee_namelast
-visitee_namefirst							visitee_namefirst
-MEETING_LOC								MEETING_LOC
-MEETING_ROOM								MEETING_ROOM
-CALLER_NAME_LAST							CALLER_NAME_LAST
-CALLER_NAME_FIRST							CALLER_NAME_FIRST
-CALLER_ROOM								CALLER_ROOM
-Description								Description
-RELEASE_DATE								RELEASE_DATE
+APPT_MADE_DATE						APPT_MADE_DATE
+APPT_START_DATE						APPT_START_DATE
+APPT_END_DATE						APPT_END_DATE
+APPT_CANCEL_DATE					APPT_CANCEL_DATE
+Total_People						Total_People
+LAST_UPDATEDBY						LAST_UPDATEDBY
+POST								POST
+LastEntryDate						LastEntryDate
+TERMINAL_SUFFIX						TERMINAL_SUFFIX
+visitee_namelast					visitee_namelast
+visitee_namefirst					visitee_namefirst
+MEETING_LOC						MEETING_LOC
+MEETING_ROOM							MEETING_ROOM
+CALLER_NAME_LAST					CALLER_NAME_LAST
+CALLER_NAME_FIRST					CALLER_NAME_FIRST
+CALLER_ROOM						CALLER_ROOM
+Description							Description
+RELEASE_DATE							RELEASE_DATE
 ```
 
 ### Version: 0511
