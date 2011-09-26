@@ -1,5 +1,6 @@
 >President Obama sat down with FOX News host Bill O'Reilly on Sunday for a live interview that aired during pre-game coverage of the Super Bowl on local FOX broadcast stations. (02/06/2011) [1](http://voices.washingtonpost.com/44/2011/02/bill-oreilly-interviews-presid.html)
 
+
 >As part of President Obama's commitment to government transparency, we are providing records of White House visitors on an ongoing basis online. In December 2009, we will begin posting all White House visitor records for the period from September 15th onwards under the terms of our new voluntary disclosure policy. [2](http://www.whitehouse.gov/briefing-room/disclosures/visitor-records)
 
 
