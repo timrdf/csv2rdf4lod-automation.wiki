@@ -231,9 +231,9 @@ visitee_namefirst					visitee_namefirst
 MEETING_LOC							MEETING_LOC
 MEETING_ROOM						MEETING_ROOM
 CALLER_NAME_LAST					CALLER_NAME_LAST
-CALLER_NAME_FIRST						CALLER_NAME_FIRST
-CALLER_ROOM					    <
-Description						Description
+CALLER_NAME_FIRST					CALLER_NAME_FIRST
+CALLER_ROOM						    <
+Description							Description
 RELEASE_DATE						RELEASE_DATE
 ```
 
