@@ -85,6 +85,8 @@ Enhancements that affect the descriptions of the object of the triple produced:
     * [[conversion:property_name]]
     * [[conversion:subproperty_of]]
 * Enhancements that provide owl:sameAs triples
+    * [[conversion:links_via]] - cites lod-link files that can be used to assert owl:sameAs from the subject or object.
+    * [[conversion:subject_of]] - identifies the predicate in the lod-link file that should behave as a owl:InverseFunctionalProperty.
 
 ### Notes
 
