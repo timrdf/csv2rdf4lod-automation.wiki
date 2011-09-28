@@ -12,3 +12,5 @@ The advantage here is that the process of domain modeling is difficult, but can 
 
 
 <http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0018657>
+
+<http://www.slideshare.net/ldodds/the-rdf-report-card-beyond-the-triple-count>
