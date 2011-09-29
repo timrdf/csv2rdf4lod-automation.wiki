@@ -10,7 +10,7 @@ An illustration of the [full vocabulary](http://www.w3.org/ns/sparql-service-des
 
 An illustration of the example provided at <http://www.w3.org/TR/sparql11-service-description/#example-turtle>:
 
-<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.png" width="70%"></a>
+<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.png" width="60%"></a>
 
 ### Getting started
 
