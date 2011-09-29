@@ -2,8 +2,8 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 
 Titanpad for this talk: <http://twc.titanpad.com/164>
 
-* <a href="#slides"/>
-* <a href="#demonstration"/>
+* <a href="#slides">Slides</a>
+* <a href="#demonstration">Demonstration</a>
 
 ### <a href="#slides">Slides</a>
 
