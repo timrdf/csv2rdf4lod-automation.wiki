@@ -59,7 +59,15 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 
 <http://prefix.cc/rdfs>
 
+<http://prefix.cc/owl>
+
+<http://prefix.cc/wgs>
+
 <http://prefix.cc/con>
+
+<http://prefix.cc/dbpedia>
+
+<http://prefix.cc/govtrackus>
 </center>
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg20.ppt.png">
