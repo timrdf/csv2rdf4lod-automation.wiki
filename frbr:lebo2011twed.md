@@ -31,7 +31,6 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 <http://dbpedia.org/resource/Hawaii>
 
 
-<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg11.ppt.png">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg12.ppt.png">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg13.ppt.png">
 
