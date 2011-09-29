@@ -30,7 +30,11 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg20.ppt.png">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg21.ppt.png">
 
+<center>
+<http://purl.org/twc/vocab/conversion/Enhancement>
+
 <https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement>
+</center>
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg25.ppt.png">
 
