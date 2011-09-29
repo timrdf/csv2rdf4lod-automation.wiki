@@ -2,6 +2,9 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 
 * <a href="#slides">slides</a> ([video](http://www.ustream.tv/recorded/17563968))
 * <a href="#demonstration">demonstration</a>
+   * Farmers' Market
+        * Raw
+   * TWC LOGD's Instance Hub
 * [titanpad](http://twc.titanpad.com/164) from audience.
 
 ### <a href="#slides">slides</a>
