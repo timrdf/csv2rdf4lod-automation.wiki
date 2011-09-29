@@ -4,7 +4,11 @@ However, I need to give the `sd:NamedGraph` a URI so that I can refer to it when
 
 ### SPARQL Service Description
 
+An illustration of the [full vocabulary](http://www.w3.org/ns/sparql-service-description#):
+
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.png"></a>
+
+An illustration of the example provided at <http://www.w3.org/TR/sparql11-service-description/#example-turtle>:
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.png" width="70%"></a>
 
