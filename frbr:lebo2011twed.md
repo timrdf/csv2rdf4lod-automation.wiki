@@ -1,11 +1,11 @@
 This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s [Presentation](Presentations) for the [TWed](http://tw.rpi.edu/web/TWed) talk series, September 28, 2011.
 
-* [video](http://www.ustream.tv/recorded/17563968) hosted on UStream.
 * <a href="#slides">slides</a>
 * <a href="#demonstration">demonstration</a>
+* [video](http://www.ustream.tv/recorded/17563968) hosted on UStream.
 * [titanpad](http://twc.titanpad.com/164) from audience.
 
-### <a href="#slides">dlides</a>
+### <a href="#slides">slides</a>
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg02.ppt.png">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg03.ppt.png">
