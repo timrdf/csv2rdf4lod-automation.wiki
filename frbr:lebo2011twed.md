@@ -1,11 +1,11 @@
 This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s [Presentation](Presentations) for the [TWed](http://tw.rpi.edu/web/TWed) talk series, September 28, 2011.
 
 * [video](http://www.ustream.tv/recorded/17563968) hosted on UStream.
-* <a href="#slides">Slides</a>
-* <a href="#demonstration">Demonstration</a>
+* <a href="#slides">dlides</a>
+* <a href="#demonstration">demonstration</a>
 * [titanpad](http://twc.titanpad.com/164) from audience.
 
-### <a href="#slides">Slides</a>
+### <a href="#slides">dlides</a>
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg02.ppt.png">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg03.ppt.png">
@@ -30,4 +30,4 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg25.ppt.png">
 
 
-### <a name="demonstration">Demonstration: Farmers' Markets</a>
+### <a name="demonstration">demonstration: Farmers' Markets</a>
