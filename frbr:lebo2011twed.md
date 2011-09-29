@@ -43,6 +43,13 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg14.ppt.png">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg15.ppt.png">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg16.ppt.png">
+
+<center>
+<http://www.data.gov/details/1095>
+
+<http://www.data.gov/details/4383>
+</center>
+
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg17.ppt.png">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg18.ppt.png">
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011.09.28_lebo-csv2rdf4lod-twed-short/png/2011.09.28_lebo-csv2rdf4lod-twed-short-pg19.ppt.png">
