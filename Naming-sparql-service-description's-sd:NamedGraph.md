@@ -6,7 +6,7 @@ However, I need to give the `sd:NamedGraph` a URI so that I can refer to it when
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.png"></a>
 
-<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.png"></a>
+<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.png" width="70%"></a>
 
 ### Getting started
 
