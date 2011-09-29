@@ -89,7 +89,7 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 
 ### <a href="#hub">TWC LOGD's Instance Hub</a>
 
-[Dominic](http://tw.rpi.edu/instances/DominicDiFranzo) stated a preference for "directly" using external URIs instead of having using an local, indirect URI with an `owl:sameAs` to associate the local to the global URIs. The discussion was centered around the States and Territories Instance Hub, which is part of <http://logd.tw.rpi.edu>.
+[Dominic](http://tw.rpi.edu/instances/DominicDiFranzo) stated a preference for "directly" using external URIs instead of using an local, indirect URI with an `owl:sameAs` to associate the local to the global URIs. The discussion was centered around the States and Territories Instance Hub, which is part of <http://logd.tw.rpi.edu>.
 
 * [instance-hub-us-states-and-territories](https://docs.google.com/spreadsheet/ccc?key=0Al9lLCZTXJQ2dDlRSDQ0Uy1fRDYtNEZRUE9DTTgxQkE&hl=en_US#gid=0) Google Doc
 * [enhancement parameters](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/twc-rpi-edu/instance-hub-us-states-and-territories/version/instance-hub-us-states-and-territories.csv.e1.params.ttl)
