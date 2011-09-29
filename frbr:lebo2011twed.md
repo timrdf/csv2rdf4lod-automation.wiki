@@ -1,8 +1,7 @@
 This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s [Presentation](Presentations) for the [TWed](http://tw.rpi.edu/web/TWed) talk series, September 28, 2011.
 
-* <a href="#slides">slides</a>
+* <a href="#slides">slides</a> ([video](http://www.ustream.tv/recorded/17563968))
 * <a href="#demonstration">demonstration</a>
-* [video](http://www.ustream.tv/recorded/17563968) hosted on UStream.
 * [titanpad](http://twc.titanpad.com/164) from audience.
 
 ### <a href="#slides">slides</a>
