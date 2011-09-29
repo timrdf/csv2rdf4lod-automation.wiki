@@ -6,6 +6,8 @@ However, I need to give the `sd:NamedGraph` a URI so that I can refer to it when
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.png"></a>
 
+<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.ppdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.png"></a>
+
 ### Getting started
 
 `sparql-service-descriptions.xsl` queries a SPARQL endpoint for all named graphs and returns a [SPARQL Service Description](http://www.w3.org/TR/2010/WD-sparql11-service-description-20100126/).
