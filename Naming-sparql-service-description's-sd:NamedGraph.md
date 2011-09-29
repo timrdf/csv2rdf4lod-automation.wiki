@@ -2,7 +2,7 @@
 
 However, I need to give the `sd:NamedGraph` a URI so that I can refer to it when describing the [[provenance]] of data loaded into the named graph. Is there a "good" URI we can use? **YES**! This page describes how to create a canonical URI for a `sd:NamedGraph` that conforms to Linked Data principles and nicely uses the SPARQL service itself to provide the functionality. The approach reuses the SPARQL endpoint's namespace to provide a nice canonical method to name any of its named graphs -- without inappropriately [stomping on someone else's namespace](http://linkeddatabook.com/editions/1.0/#htoc38).
 
-### SPARQL Service Description - the parts we need.
+### SPARQL Service Description
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.png"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/ontology-diagrams/sparql-service-description-2010-10-31.png"></a>
 
