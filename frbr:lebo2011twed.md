@@ -1,4 +1,4 @@
-This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s [Presentations](Presentation) for the [TWed](http://tw.rpi.edu/web/TWed) talk series, September 28, 2011.
+This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s [Presentation](Presentations) for the [TWed](http://tw.rpi.edu/web/TWed) talk series, September 28, 2011.
 
 Titanpad for this talk: <http://twc.titanpad.com/164>
 
