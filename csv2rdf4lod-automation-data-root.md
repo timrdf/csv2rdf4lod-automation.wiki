@@ -1,9 +1,11 @@
 A "data root" is a directory that contains your data and organizes it according to the [[directory conventions]]. Although [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) expects the data root to follow these conventions when it invokes any of its commands, the convention is **very** useful when sharing data with other people, since they will already be familiar with how things are organized!
 
-All data roots can be anywhere, as long as they end in `source/`
+All data roots can be anywhere, as long as they end in `source/`. For example, here are paths to three different data roots. All that matters is that it is named `source/`.
 
 ```
 wherever_you_want/source/
+some_other_location/source/
+yet_another_project/data/source/
 ```
 
 Data roots contain structures following the [[directory conventions]], which follow the "source, dataset, version" pattern: 
