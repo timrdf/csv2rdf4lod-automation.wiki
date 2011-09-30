@@ -56,6 +56,7 @@ e.g. [data-gov's 1147 dataset](http://logd.tw.rpi.edu/source/data-gov/dataset/11
                               <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>,
                               <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>;
          conversion:subject_of dcterms:identifier;
+         # a conversion:DirectSameAsEnhancement; # This will reference any matching external URIs, too.
       ];
    ];
 .
