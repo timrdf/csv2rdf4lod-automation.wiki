@@ -7,6 +7,8 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
    * <a href="#hub">TWC LOGD's Instance Hub</a>
 * [titanpad](http://twc.titanpad.com/164) from audience.
 
+(bitly for this page: <http://bit.ly/lebo_twed>)
+
 ### <a href="#slides">slides</a>
 
 <center>
