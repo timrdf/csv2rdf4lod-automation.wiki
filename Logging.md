@@ -8,6 +8,10 @@ A log file is created every time the [[conversion trigger]] is pulled. It is pla
 
 The number of logs in this directory is asserted as [[conversion:num_invocation_logs]] in the aggregated data dump Turtle file `publish/<dataset-id>-<version-id>.ttl`
 
+### Trimming logs
+
+Although having the number of logs around is useful, they can get big. We can trim them down so they take up less space, but are still around to indicate the amount of effort put into enhancing it.
+
 When we are at the [data root](csv2rdf4lod automation data root):
 
 ```
