@@ -61,7 +61,11 @@ doc/logs/csv2rdf4lod_log_raw_2011-03-21T14_20_41.txt   40 -> 12
 Note: did not trim logs. Use cr-trim-logs.sh -w to modify doc/logs/*.txt
 ...
 ...
+```
 
+We can see the sizes of the logs, in case we want to verify that they ARE taking up a lot of space:
+
+```
 $ cr-trim-logs.sh | grep total
 604K doc/logs total
 116K doc/logs total
@@ -72,7 +76,36 @@ $ cr-trim-logs.sh | grep total
 12K doc/logs total
 24K doc/logs total
 24K doc/logs total
+```
 
+When you're ready to trim the files (and save space), use `-w` to write:
+
+```
+$ cr-trim-logs.sh -w | grep total
+604K doc/logs total
+116K doc/logs total
+319M doc/logs total
+216K doc/logs total
+136K doc/logs total
+16K doc/logs total
+12K doc/logs total
+24K doc/logs total
+24K doc/logs total
+```
+
+Then you can see the new smaller sizes:
+
+```
+$ cr-trim-logs.sh | grep total
+552K doc/logs total
+96K doc/logs total
+160M doc/logs total # This is still huge b/c it was committed to svn before trimming. Bad!
+136K doc/logs total
+136K doc/logs total
+16K doc/logs total
+12K doc/logs total
+12K doc/logs total
+12K doc/logs total
 ```
 
 ### Loading and Deleting a graph.
