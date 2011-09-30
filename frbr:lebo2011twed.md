@@ -1,4 +1,4 @@
-This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s [Presentation](Presentations) for the [TWed](http://tw.rpi.edu/web/TWed) talk series, September 28, 2011.
+This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s [Presentation](Presentations) for the [TWed](http://tw.rpi.edu/web/TWed) talk series, September 28, 2011. This page's bitly is <http://bit.ly/lebo_twed>.
 
 * <a href="#slides">slides</a> ([video](http://www.ustream.tv/recorded/17563968))
 * <a href="#demonstration">demonstration</a>
@@ -6,8 +6,6 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
         * Raw
    * <a href="#hub">TWC LOGD's Instance Hub</a>
 * [titanpad](http://twc.titanpad.com/164) from audience.
-
-(bitly for this page: <http://bit.ly/lebo_twed>)
 
 ### <a href="#slides">slides</a>
 
