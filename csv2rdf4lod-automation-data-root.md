@@ -8,10 +8,12 @@ some_other_location/source/
 yet_another_project/data/source/
 ```
 
-Data roots contain structures following the [[directory conventions]], which follow the "source, dataset, version" pattern: 
+Data roots contain structures following the [[directory conventions]], which follow the "source, dataset, version" pattern (`SS1`, `DD1`, `VV1`, etc. are generic names for your sources, datasets, and versions): 
 
 ```
-wherever_you_want/source/SSS/DDD/version/VVV/source/their.csv
+       wherever_you_want/source/SS1/DD1/version/VV1/source/their.csv
+     some_other_location/source/SS1/DD2/version/VV1/source/their.csv
+yet_another_project/data/source/SS2/DD1/version/VV1/source/their.csv
 ```
 
 For example,
