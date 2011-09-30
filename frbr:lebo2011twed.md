@@ -86,6 +86,7 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 
 ### <a name="demonstration">demonstration: Farmers' Markets</a>
 
+[This zip](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/presentations/2011-09-28-twed/2011-09-28-twed-data-root.zip) contains the [data root](csv2rdf4lod automation data root) that we ended up with at the end of the talk.
 
 ### <a name="hub">TWC LOGD's Instance Hub</a>
 
