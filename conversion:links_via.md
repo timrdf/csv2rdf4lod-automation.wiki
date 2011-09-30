@@ -51,7 +51,7 @@ e.g. [data-gov's 1147 dataset](http://logd.tw.rpi.edu/source/data-gov/dataset/11
          a conversion:TypedResourcePromotionEnhancement;
          conversion:range_name    "state";
  
-         a conversion:ObjectSameAsEnhancement;
+         a conversion:ObjectSameAsEnhancementViaLookup;
          conversion:links_via <http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>,
                               <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>,
                               <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>;
