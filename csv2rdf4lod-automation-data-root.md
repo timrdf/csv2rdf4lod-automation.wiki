@@ -22,4 +22,4 @@ For example,
 wherever_you_want/source/whitehouse-gov/visitor-records/version/1510/source/their.csv
 ```
 
-[This page](List of SPARQL endpoints containing datasets produced by csv2rdf4lod) lists some real-world **csv2rdf4lod automation data roots** that are being used for different projects.
+[This page](List of SPARQL endpoints containing datasets produced by csv2rdf4lod) lists some real-world **data roots** that are being used for different projects.
