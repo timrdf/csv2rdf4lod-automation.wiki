@@ -1,4 +1,4 @@
-The directory that holds your data and organizes it according to the [[directory conventions]] that [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) expects when it invokes any of its commands.
+A "data root" is a directory that contains your data and organizes it according to the [[directory conventions]]. Although [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) expects the the data root to follow these conventions when it invokes any of its commands, the convention is also very useful when sharing data with others, since they will already know how it is organized.
 
 All data roots can be anywhere, as long as they end in `source/`
 
