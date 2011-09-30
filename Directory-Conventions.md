@@ -73,6 +73,8 @@ if [ `${CSV2RDF4LOD_HOME}/bin/util/is-pwd-a.sh $ACCEPTABLE_PWDs` != "yes" ]; the
    ${CSV2RDF4LOD_HOME}/bin/util/pwd-not-a.sh $ACCEPTABLE_PWDs
    exit 1
 fi
+
+TEMP="_"`basename $0``date +%s`_$$.tmp
 ```
 
 For example, since $[[CSV2RDF4LOD_HOME]]/[bin/cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) only works in directories of type cr:dataset, cr:directory-of-versions, cr:conversion-cockpit, it will use $[[CSV2RDF4LOD_HOME]]/[bin/pwd-not-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pwd-not-a.sh) to provide the following error output:
