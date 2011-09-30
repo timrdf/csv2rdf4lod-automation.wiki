@@ -8,7 +8,7 @@ some_other_location/source/
 yet_another_project/data/source/
 ```
 
-Data roots contain structures following the [[directory conventions]], which follow the "source, dataset, version" pattern. The following paths show where data was retrieved for datasets within different data roots  (`SS1`, `DD1`, `VV1`, etc. are generic names for your sources, datasets, and versions): 
+Data roots contain structures following the [[directory conventions]], which follow the "source, dataset, version" pattern. The following paths show where data would be retrieved for datasets within different data roots  (`SS1`, `DD1`, `VV1`, etc. are generic names for your sources, datasets, and versions): 
 
 ```
        wherever_you_want/source/SS1/DD1/version/VV1/source/a.csv
