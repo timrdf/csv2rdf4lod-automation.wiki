@@ -92,3 +92,5 @@ bash-3.2$ cr-dataset-uri.sh
   You can run this from a conversion cockpit.
   (e.g. $whatever/source/mySOURCE/myDATASET/version/VVV/).
 ```
+
+$[[CSV2RDF4LOD_HOME]][/bin/util/cr-trim-logs.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-trim-logs.sh) is an initial example for how to use the is-pwd-a.sh pattern to recursively process the entire data skeleton.
