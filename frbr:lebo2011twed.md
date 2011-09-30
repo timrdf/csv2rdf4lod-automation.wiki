@@ -87,7 +87,7 @@ This is the supplemental page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo
 ### <a name="demonstration">demonstration: Farmers' Markets</a>
 
 
-### <a name="#hub">TWC LOGD's Instance Hub</a>
+### <a name="hub">TWC LOGD's Instance Hub</a>
 
 [Dominic](http://tw.rpi.edu/instances/DominicDiFranzo) stated a preference for "directly" using external URIs instead of using an local, indirect URI with an `owl:sameAs` to associate the local to the global URIs. The discussion was centered around the States and Territories Instance Hub, which is part of <http://logd.tw.rpi.edu>. Tim has created [an issue](https://github.com/timrdf/csv2rdf4lod-automation/issues/234) on github to track his request.
 
