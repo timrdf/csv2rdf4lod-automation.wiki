@@ -8,10 +8,16 @@ A log file is created every time the [[conversion trigger]] is pulled. It is pla
 
 The number of logs in this directory is asserted as [[conversion:num_invocation_logs]] in the aggregated data dump Turtle file `publish/<dataset-id>-<version-id>.ttl`
 
+When we are at the [data root](csv2rdf4lod automation data root):
+
 ```
 $ cr-pwd.sh 
 source/
+```
 
+We can run $[[CSV2RDF4LOD_HOME]][/bin/util/cr-trim-logs.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-trim-logs.sh) and skim through the sizes of the logs, and the size it will become if we trim it:
+
+```
 $ cr-trim-logs.sh
 ...
 ...
@@ -69,9 +75,9 @@ $ cr-trim-logs.sh | grep total
 
 These are in tmp b/c Virtuoso needs permission to write.
 
-`$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) stores logs to `$CSV2RDF4LOD_HOME/tmp/vload-tmp/input-files/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vload-tmp/input-files/latest.log`.
+$[[CSV2RDF4LOD_HOME]][/bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) stores logs to `$CSV2RDF4LOD_HOME/tmp/vload-tmp/input-files/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vload-tmp/input-files/latest.log`.
 
-`$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/latest.log`.
+[[$CSV2RDF4LOD_HOME]][/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete-tmp/latest.log`.
 
 ### populate-endpoint.sh
 
