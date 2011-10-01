@@ -1,1 +1,7 @@
-d
+The [International Open Government Data Search](http://logd.tw.rpi.edu/demo/international_dataset_catalog_search) (IOGDS) project developed their own publishing scripts instead of using the publishing scripts provided by [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
+
+This page is a collection of notes about what they needed that csv2rdf4lod-automation didn't provide, so that we can incorporate it back into the rest of the core automation.
+
+IOGDS used the [[directory conventions]] of the [data root](csv2rdf4lod automation data root), they used the [enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) to specify how to transform scraped CSV to RDF, and they used the [[conversion trigger]] to invoke the core converter. This got them to the point of having RDF conversion results in [manual/]() and [publish/]()
+
+IOGDS's replacement for conversion cockpits' `publish/bin/publish.sh` was placed in the [data root](csv2rdf4lod automation data root) at [source/logd-iogdc-exec.php](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/logd-iogdc-exec.php).
