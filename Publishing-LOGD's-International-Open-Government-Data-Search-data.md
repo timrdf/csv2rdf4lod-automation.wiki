@@ -8,4 +8,4 @@ IOGDS used the [[directory conventions]] of the [data root](csv2rdf4lod automati
 
 ### What they didn't use
 
-IOGDS did not use the conversion cockpits' `publish/bin/publish.sh` to publish into named graphs that corresponded to the VoID dataset URIs, nor did the use the Metadataset conventions described in [[Aggregating subsets of converted datasets]]. Instead, they created a [stand-alone php](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/logd-iogdc-exec.php) that they placed in the [data root](csv2rdf4lod automation data root): `source/logd-iogdc-exec.php`.
+IOGDS did not use the conversion cockpits' `publish/bin/publish.sh` to publish into the converted RDF into named graphs named after the VoID datasets' URIs, nor did the use the Metadataset conventions described in [[Aggregating subsets of converted datasets]]. Instead, they created a [stand-alone php](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/logd-iogdc-exec.php) that they placed in the [data root](csv2rdf4lod automation data root): `source/logd-iogdc-exec.php`.
