@@ -8,7 +8,7 @@
 
 **NOTE** changing cell delimiters can be done with enhancement parameters and should **NOT** be done manually. See [[Conversion process phase: create conversion trigger]].
 
-The results of any manual tweaks of original `source/` data should be stored in the conversion cockpit's `manual/` directory. If no tweaks need to be made, the source data can be converted directly from `source/`.
+The [[conversion cockpit]]'s `manual/` directory should be used to store the results of any manual tweaks of original `source/` data. If no tweaks need to be made, the source data can be converted directly from `source/`.
 
 ### `source/` vs. `manual/`
 
