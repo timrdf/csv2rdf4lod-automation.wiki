@@ -16,6 +16,10 @@ The [[conversion cockpit]]'s `manual/` directory should be used to store the res
 
 As discussed in [[Conversion process phase: retrieve]], a  [[conversion cockpit]]'s `source/` directory holds an **unmodified** copy of the data that you received from the `source` (e.g. `rpi-edu-lebot`, `whitehouse-gov`). If you used [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh), then you also captured the provenance justifying the file on disk by citing the authoritative URL from which it came. You __SHOULD NOT__ modify any of the files you get from your `source`. If you need to, make a modified copy in `manual/`.
 
+### What if it already __is__ a tabular file?
+
+If the file that you obtained is already in the CSV format, then you do __NOT__ need to duplicate the file into `manual/`. You can create the [[conversion trigger]] directly from the files in `source/`. Check out the next phase [[Conversion process phase: create conversion trigger]] for more about that.
+
 ### How do I csv-ify?
 
 A simple example of this is to convert a tab or pipe delimited file into csv:
@@ -29,9 +33,7 @@ we use a convention to append the new file extension (`.csv`) to the entire file
 
 This creates `manual/some.tsv.csv.pml.ttl` and records that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit`.
 
-### What if it already __is__ a CSV?
 
-If the file that you obtained is already in the CSV format, then you do __NOT__ need to duplicate the file into `manual/`. You can create the [[conversion trigger]] directly from the files in `source/`. Check out the next phase [[Conversion process phase: create conversion trigger]] for more about that.
 
 ### What's next?
 
