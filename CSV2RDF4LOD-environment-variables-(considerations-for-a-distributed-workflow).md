@@ -40,12 +40,11 @@ We recommend that you version control all source-mes. See [[Version control stra
 
 The following [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh)s are on [TWC's SVN](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/), which is public so that others can reproduce the conversions.
 
-```
-csv2rdf4lod-source-me-for-logd.sh                     (a project)
-csv2rdf4lod-source-me-on-gemini.sh                    (a machine)
-csv2rdf4lod-source-me-on-sam.sh                       (a machine)
-csv2rdf4lod-source-me-as-lebot.sh                     (a person)
-```
+
+* [csv2rdf4lod-source-me-for-logd.sh](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/csv2rdf4lod-source-me-for-logd.sh)                     (a project)
+* csv2rdf4lod-source-me-on-gemini.sh                    (a machine)
+* csv2rdf4lod-source-me-on-sam.sh                       (a machine)
+* csv2rdf4lod-source-me-as-lebot.sh                     (a person)
 
 The source-mes above can be checked out using the command:
 
