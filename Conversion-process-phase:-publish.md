@@ -96,7 +96,8 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
 
 The `publish/` directory in the [[conversion cockpit]] contains files *ready to be released* into the wild. Some options for what to do with it:
 
-* [[Publishing conversion results with a Virtuoso triplestore]]
+* Generic: [[Publishing conversion results with a Virtuoso triplestore]]
+* Use Case: [[Publishing LOGD's International Open Government Data Search data]]
 
 ### Avoiding this dataset from being listed
 
