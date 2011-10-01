@@ -16,9 +16,11 @@ The [[conversion cockpit]]'s `manual/` directory should be used to store the res
 
 As discussed in [[Conversion process phase: retrieve]], a  [[conversion cockpit]]'s `source/` directory holds an **unmodified** copy of the data that you received from the `source` (e.g. `rpi-edu-lebot`, `whitehouse-gov`). If you used [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh), then you also captured the provenance justifying the file on disk by citing the authoritative URL from which it came. You __SHOULD NOT__ modify any of the files you get from your `source`. If you need to, make a modified copy in `manual/`.
 
-### What if it already __is__ a tabular file?
+### Do we **have** to tweak?
 
-If the file that you obtained is already in the CSV format, then you do __NOT__ need to duplicate the file into `manual/`. You can create the [[conversion trigger]] directly from the files in `source/`. Check out the next phase [[Conversion process phase: create conversion trigger]] for more about that.
+If the file that you obtained is already in the tabular format, then you do __NOT__ need to duplicate the file into `manual/`. You can create the [[conversion trigger]] directly from the files in `source/`. Check out the next phase [[Conversion process phase: create conversion trigger]] for more about that.
+
+PLEASE resist the temptation to "clean up" the structure of the table. Do NOT worry if the headers are not on the first line, or if the headers should be "called something else". Don't worry if it is tab-delimited instead of comma-delimited. Do not worry if there are values that don't make sense. Virtually ALL of these situations can be handled using the [enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) that you can encode as RDF and give to the converter. Before you tweak a tablular file to handle these kinds of mundane issues, check out the enhancements -- especially the [structural enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow).
 
 ### Associating tweaked `manual/` files back to their originals in `source/`
 
