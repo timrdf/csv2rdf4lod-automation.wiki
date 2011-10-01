@@ -1,5 +1,7 @@
 [up](Conversion process phases)
 
+(this should be renamed to "Conversion process phase: tweak source data")
+
 ## What's first?
 
 * [[Installing csv2rdf4lod automation]]
