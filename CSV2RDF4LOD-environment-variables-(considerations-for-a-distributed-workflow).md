@@ -95,7 +95,7 @@ $[[CSV2RDF4LOD_HOME]]/[bin/util/cr-where-was-envvar-set.sh](https://github.com/t
 $ cr-where-was-envvar-set.sh --help
 usage: cr-where-was-envvar-set.sh [-rc ~/.bashrc] [ [--list] | [CSV2RDF4LOD_var] [--only] ]
                 -rc : the rc (.bashrc, .login, etc.) file used to source all csv2rdf4lod-source-mes.
-              -list : show the source-mes that are used to set up the environment.
+             --list : show the source-mes that are used to set up the environment.
   [CSV2RDF4LOD_var] : a CSV2RDF4LOD_ environment variable name.
                       All variables are listed by running cr-vars.sh.
                       If not specified, defaults to CSV2RDF4LOD_HOME.
