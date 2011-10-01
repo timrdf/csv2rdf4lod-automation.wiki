@@ -86,3 +86,25 @@ CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
 ```
 
 Since the conversion trigger is version-specific, you can apply it to all future versions in the source/SSS/DDD/version/2source.sh. See [[Automated creation of a new Versioned Dataset]].
+
+### Tracking down where a CSV2RDF4LOD environment variable is being set
+
+$[[CSV2RDF4LOD_HOME]][bin/util/cr-where-was-envvar-set.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-where-was-envvar-set.sh) will dig through all of the [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh)s to show you where a particular environment variable is set:
+
+```
+$ cr-where-was-envvar-set.sh --help
+usage: cr-where-was-envvar-set.sh [-rc ~/.bashrc] [CSV2RDF4LOD_var]
+  -rc - the rc (.bashrc, .login, etc.) file used to source all csv2rdf4lod-source-mes
+  [CSV2RDF4LOD_var] - a CSV2RDF4LOD_ environment variable name.
+                      All variables are listed by running cr-vars.sh
+                      If not specified, defaults to CSV2RDF4LOD_HOME
+
+see https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables
+    https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh
+```
+
+For example, the following command will show where `CSV2RDF4LOD_PUBLISH_VIRTUOSO` is set, while omitting the variables `CSV2RDF4LOD_PUBLISH_VIRTUOSO_HOME`, `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT`, etc.
+
+```
+cr-where-was-envvar-set.sh -rc ~/.bashrc CSV2RDF4LOD_PUBLISH_VIRTUOSO | grep -v "SO_"
+```
