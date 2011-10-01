@@ -22,18 +22,19 @@ If the file that you obtained is already in the CSV format, then you do __NOT__ 
 
 ### Associating tweaked `manual/` files back to their originals in `source/`
 
-**NOTE** changing tabular cell delimiters can be done with enhancement parameters and should **NOT** be done manually.
+If we manually tweak any of the original data files that we retrieved, we are adding another step in the chain from final results back to their original. Associating the files we create to their originals ensures that we can provide a level of transparency.
 
 A simple example of this is to convert a tab or pipe delimited file into csv:
 
     bash-3.2$ cat source/some.tsv | sed -e 's/^/"/' -e 's/|/","/g' -e 's/$/"/' > manual/some.tsv.csv
 
-Note that we are making a new file in `manual/` that parallels the original file in `source/`. When naming the new file,
-we use a convention to append the new file extension (`.csv`) to the entire file name of the original file (`some.tsv`). This helps one to trace the lineage using only file names and without any overhead of metadata. However, the metadata is still useful, so we can generate it using:
+**NOTE** changing tabular cell delimiters can be done with enhancement parameters and should **NOT** be done manually.
+
+Here, we are making a new file in `manual/` *that parallels* the original file in `source/`. When naming the new file, we use a convention of appending the new file extension (`.csv`) to the entire file name of the original file (`some.tsv`). This helps others trace the lineage using only file names and without any overhead of digging through metadata. To be explicit, so also generate the metadata by running:
 
     bash-3.2$ justify.sh source/some.tsv manual/some.tsv.csv redelimit
 
-This creates `manual/some.tsv.csv.pml.ttl` and records that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit`.
+This creates `manual/some.tsv.csv.pml.ttl` and records that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit` (and that *you* did it).
 
 ### What's next?
 
