@@ -93,20 +93,21 @@ $[[CSV2RDF4LOD_HOME]]/[bin/util/cr-where-was-envvar-set.sh](https://github.com/t
 
 ```
 $ cr-where-was-envvar-set.sh --help
-usage: cr-where-was-envvar-set.sh [-rc ~/.bashrc] [CSV2RDF4LOD_var]
-  -rc - the rc (.bashrc, .login, etc.) file used to source all csv2rdf4lod-source-mes
-  [CSV2RDF4LOD_var] - a CSV2RDF4LOD_ environment variable name.
+usage: cr-where-was-envvar-set.sh [-rc ~/.bashrc] [CSV2RDF4LOD_var] [--only]
+                -rc : the rc (.bashrc, .login, etc.) file used to source all csv2rdf4lod-source-mes
+  [CSV2RDF4LOD_var] : a CSV2RDF4LOD_ environment variable name.
                       All variables are listed by running cr-vars.sh
                       If not specified, defaults to CSV2RDF4LOD_HOME
+             --only : omit the CSV2RDF4LOD_ variables that are more specific than the one specified.
 
 see https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables
     https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh
 ```
 
-For example, the following command will show where `CSV2RDF4LOD_PUBLISH_VIRTUOSO` is set, while omitting the variables `CSV2RDF4LOD_PUBLISH_VIRTUOSO_HOME`, `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT`, etc.
+For example, the following command will show where `CSV2RDF4LOD_PUBLISH_VIRTUOSO` is set, while omitting the variables `CSV2RDF4LOD_PUBLISH_VIRTUOSO_HOME`, `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT`, etc. If you want to see all "children" variables, omit the `--only` parameter.
 
 ```
-$cr-where-was-envvar-set.sh -rc ~/.bashrc CSV2RDF4LOD_PUBLISH_VIRTUOSO | grep -v "SO_"
+$cr-where-was-envvar-set.sh -rc ~/.bashrc CSV2RDF4LOD_PUBLISH_VIRTUOSO --only
 
 /srv/logd/data/source/csv2rdf4lod-source-me-for-logd.sh:export CSV2RDF4LOD_PUBLISH_VIRTUOSO="true"
 /srv/logd/data/source/csv2rdf4lod-source-me-for-logd.sh:export CSV2RDF4LOD_PUBLISH_VIRTUOSO="false" 
