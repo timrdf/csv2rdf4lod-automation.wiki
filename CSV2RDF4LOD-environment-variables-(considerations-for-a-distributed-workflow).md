@@ -106,5 +106,9 @@ see https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environmen
 For example, the following command will show where `CSV2RDF4LOD_PUBLISH_VIRTUOSO` is set, while omitting the variables `CSV2RDF4LOD_PUBLISH_VIRTUOSO_HOME`, `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT`, etc.
 
 ```
-cr-where-was-envvar-set.sh -rc ~/.bashrc CSV2RDF4LOD_PUBLISH_VIRTUOSO | grep -v "SO_"
+$cr-where-was-envvar-set.sh -rc ~/.bashrc CSV2RDF4LOD_PUBLISH_VIRTUOSO | grep -v "SO_"
+
+/srv/logd/data/source/csv2rdf4lod-source-me-for-logd.sh:export CSV2RDF4LOD_PUBLISH_VIRTUOSO="true"
+/srv/logd/data/source/csv2rdf4lod-source-me-for-logd.sh:export CSV2RDF4LOD_PUBLISH_VIRTUOSO="false" 
+/srv/logd/config/triple-store/virtuoso/csv2rdf4lod-source-me-for-virtuoso-credentials.sh:export CSV2RDF4LOD_PUBLISH_VIRTUOSO="false" #
 ```
