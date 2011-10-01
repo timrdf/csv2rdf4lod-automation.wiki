@@ -89,7 +89,7 @@ Since the conversion trigger is version-specific, you can apply it to all future
 
 ### Tracking down where a CSV2RDF4LOD environment variable is being set
 
-$[[CSV2RDF4LOD_HOME]][bin/util/cr-where-was-envvar-set.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-where-was-envvar-set.sh) will dig through all of the [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh)s to show you where a particular environment variable is set:
+$[[CSV2RDF4LOD_HOME]]/[bin/util/cr-where-was-envvar-set.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-where-was-envvar-set.sh) will dig through all of the [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh)s to show you where a particular environment variable is set:
 
 ```
 $ cr-where-was-envvar-set.sh --help
