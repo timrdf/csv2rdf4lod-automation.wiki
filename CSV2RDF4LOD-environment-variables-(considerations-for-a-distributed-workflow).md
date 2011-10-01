@@ -42,9 +42,10 @@ The following [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/
 
 
 * [csv2rdf4lod-source-me-for-logd.sh](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/csv2rdf4lod-source-me-for-logd.sh)                     (a project)
-* csv2rdf4lod-source-me-on-gemini.sh                    (a machine)
-* csv2rdf4lod-source-me-on-sam.sh                       (a machine)
-* csv2rdf4lod-source-me-as-lebot.sh                     (a person)
+* [csv2rdf4lod-source-me-on-gemini.sh](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/csv2rdf4lod-source-me-on-gemini.sh)                    (a machine)
+* [csv2rdf4lod-source-me-on-sam.sh](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/csv2rdf4lod-source-me-on-sam.sh)                       (a machine)
+* [csv2rdf4lod-source-me-as-lebot.sh](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/csv2rdf4lod-source-me-as-lebot.sh)                     (a person)
+* [csv2rdf4lod-source-me-when-publishing.sh](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/csv2rdf4lod-source-me-when-publishing.sh)                     (an activity)
 
 The source-mes above can be checked out using the command:
 
