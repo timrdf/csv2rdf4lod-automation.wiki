@@ -34,7 +34,7 @@ Here, we are making a new file in `manual/` *that parallels* the original file i
 
     bash-3.2$ justify.sh source/some.tsv manual/some.tsv.csv redelimit
 
-This creates `manual/some.tsv.csv.pml.ttl` and records that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit` (and that *you* did it).
+This creates `manual/some.tsv.csv.pml.ttl` and records that `manual/some.tsv.csv` came from `source/some.tsv` using a method known as `redelimit` (and that [you](CSV2RDF4LOD_CONVERT_PERSON_URI) did it).
 
 ### What's next?
 
