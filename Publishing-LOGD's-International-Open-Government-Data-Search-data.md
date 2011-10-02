@@ -70,7 +70,7 @@ It's using the deprecated vdelete (replaced by [vdelete](https://github.com/timr
 run_command ( "sudo /opt/virtuoso/scripts/vdelete " . $params["load-uri-target"] );
 ```
 
-Fortunately, we can eliminate the hard-coded requirements and switch over to the latest without a hitch:
+Fortunately, we can eliminate the hard-coded requirements (there's more than meets the eye - the script above also hard codes all virtuoso parameters...) and switch over to the latest without a hitch:
 
 ```
 run_command ( '$CSV2RDF4LOD_HOME/bin/util/virtuoso/vdelete ' . $params["load-uri-target"] );
