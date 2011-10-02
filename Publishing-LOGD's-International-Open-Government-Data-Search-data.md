@@ -70,6 +70,12 @@ It's using the deprecated vdelete (replaced by [vdelete](https://github.com/timr
 run_command ( "sudo /opt/virtuoso/scripts/vdelete " . $params["load-uri-target"] );
 ```
 
+It is deleting named graph `http://purl.org/twc/vocab/conversion/MetaDataset`:
+
+```
+[load-uri-target] => http://purl.org/twc/vocab/conversion/MetaDataset
+```
+
 ### What S2S needed
 
 The [[S2S Framework]] needs an OpenSearch web service to obtain data, which is provided by <http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php> (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php). The [OpenSearch XML](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) describes the service, which accepts OpenSearch requests and fulfills them by executing SPARQL queries against the [LOGD triple store](http://logd.tw.rpi.edu/sparql).
