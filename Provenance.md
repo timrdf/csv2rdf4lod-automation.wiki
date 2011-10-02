@@ -232,3 +232,21 @@ formerly called the Household Survey on Drug Abuse (NHSDA)
 * <http://lab.linkeddata.deri.ie/2011/grefine-ckan/>
 * the CIDOC-CRM Ontology that is used by Museums for Art Collections and Cultural Heritage - see http://www.cidoc-crm.org/.  The URL for the specification is http://www.cidoc-crm.org/docs/cidoc_crm_version_5.0.2.pdf CIDOC-CRM has a treatment of provenance - being an ontology of artifacts, it has to.  Tracing the provenance of a Work of Art is also a good use case.
 * good comments from Michel and Helena <http://lists.w3.org/Archives/Public/public-semweb-lifesci/2011Oct/0001.html>
+
+
+http://lists.w3.org/Archives/Public/public-rdf-prov/2011Oct/0000.html
+```
+How do I refer to the quads that state that a triple was published at a web address yesterday?
+
+Why would you use quads for that? You use triples. You put the triples into a named graph. The name of that graph can be used to refer to the assertion. For example, :G1 below is a name for the graph containing triples that state that {:s1 :p1 :o1.} was published yesterday at <http://example.com/>.
+
+:G1 {
+ [] a :Publishing;
+    :date "2011-09-30"^^xsd:date;
+    :webAddress <http://example.com/>;
+    :triples :G2.
+}
+:G2 {
+ :s1 :p1 :o1.
+}
+```
