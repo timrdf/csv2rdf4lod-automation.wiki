@@ -1,1 +1,1 @@
-Eric Rozell's <http://tw.rpi.edu/web/project/SeSF/workinggroups/s2s>
+Eric Rozell's [S2S Framework](http://tw.rpi.edu/web/project/SeSF/workinggroups/s2s) allows you to quickly make faceted browsers of [OpenSearch](http://www.opensearch.org) web services.
