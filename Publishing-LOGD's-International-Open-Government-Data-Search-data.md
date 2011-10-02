@@ -99,6 +99,11 @@ It then runs through all of the version directories listed (80ish) and gears up 
 <and all of $params, which contains the above two values>
 ```
 
+`run_case_task` hops into the [[conversion cockpit]], unzips the conversion, copies it to a tmp directory and loads it to the triple store:
+
+```
+/tmp/data-gov/iogdc-dump-ttl/portalu-de-catalog-2011-Sep-13.ttl -> http://purl.org/twc/vocab/conversion/MetaDataset
+```
 
 ### What S2S needed
 
