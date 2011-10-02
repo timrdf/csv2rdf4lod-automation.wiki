@@ -21,6 +21,29 @@ gemini$ cd /work/data-gov/csv2rdf4lod-automation/data/source
 gemini$ ./logd-iogdc-exec.php load
 ```
 
+When invoking the above, the following parameters are set:
+
+```
+    [time-start]                   => 1317517576
+    [time]                         => 2011-10-01T21:06:16-04:00
+    [dir-pwd]                      => /mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source
+    [dir-temp]                     => /tmp/data-gov/iogdc-dump-ttl
+    [filename-temp-all]            => iogdc-dump-all.tar.gz
+    [uri-base]                     => http://logd.tw.rpi.edu
+    [enhancement-id]               => 1
+    [uri-metadata-graph]           => http://purl.org/twc/vocab/conversion/MetaDataset
+    [uri-metadata-graph-test]      => http://purl.org/twc/vocab/conversion/MetaDataset-test
+    [filename-metadata-graph]      => /tmp/data-gov/iogdc-dump-ttl/metadata-graph.ttl
+    [filename-metadata-graph-test] => /tmp/data-gov/iogdc-dump-ttl/metadata-graph-test.ttl
+    [namespace-dgtwc]              => http://data-gov.tw.rpi.edu/2009/data-gov-twc.rdf#
+    [uri-metadata-logd]            => http://data-gov.tw.rpi.edu/2009/data-gov-twc.rdf#metadata-logd
+    [uri-metadata-logd-test]       => http://data-gov.tw.rpi.edu/2009/data-gov-twc.rdf#metadata-logd-test
+    [filename-metadata-logd]       => /tmp/data-gov/iogdc-dump-ttl/metadata-logd.ttl
+    [filename-metadata-logd-test]  => /tmp/data-gov/iogdc-dump-ttl/metadata-logd-test.ttl
+    [option]                       => load
+    [dir-start]                    => /mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source
+```
+
 (This is in the old [data root](csv2rdf4lod automation data root), which has been superseded by `/srv/logd/data/source`)
 
 ### What S2S needed
