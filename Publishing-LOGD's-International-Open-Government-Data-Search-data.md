@@ -91,6 +91,15 @@ It is deleting named graph `http://purl.org/twc/vocab/conversion/MetaDataset`:
 [load-uri-target] => http://purl.org/twc/vocab/conversion/MetaDataset
 ```
 
+It then runs through all of the version directories listed (80ish) and gears to call `run_case_task` by feeding it:
+
+```
+/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/portalu-de/catalog/version/2011-Sep-13
+/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source
+<and all of $params>
+```
+
+
 ### What S2S needed
 
 The [[S2S Framework]] needs an OpenSearch web service to obtain data, which is provided by <http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php> (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php). The [OpenSearch XML](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) describes the service, which accepts OpenSearch requests and fulfills them by executing SPARQL queries against the [LOGD triple store](http://logd.tw.rpi.edu/sparql).
