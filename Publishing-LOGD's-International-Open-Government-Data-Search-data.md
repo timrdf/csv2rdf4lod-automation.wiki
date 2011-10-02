@@ -66,7 +66,7 @@ It then switches on the `load` parameter and says that it will:
 load conversion results into dump dir and then put all into one named graph in triple store - http://purl.org/twc/vocab/conversion/MetaDataset
 ```
 
-It's using the deprecated vdelete (replaced by [vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) in May 2011 to eliminate need for `sudo`, eliminate needless file copying before load, add logging, and parametrize the virtuoso configuration parameters instead of hard-coded bindings.):
+It's using the deprecated vdelete (replaced by [vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) in May 2011 to eliminate need for `sudo`, add logging, and parametrize the virtuoso configuration parameters instead of hard-coded bindings.):
 
 ```
 run_command ( "sudo /opt/virtuoso/scripts/vdelete " . $params["load-uri-target"] );
