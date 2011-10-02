@@ -46,6 +46,18 @@ When invoking the above, the following parameters are set:
 
 (This is in the old [data root](csv2rdf4lod automation data root), which has been superseded by `/srv/logd/data/source`)
 
+It then determines a list of version directories that should be part of the load:
+
+```
+  0 => '/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/portalu-de/catalog/version/2011-Sep-13',
+  1 => '/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/datanest-fair-play-sk/catalog/version/2011-Sep-13',
+  2 => '/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/ottawa-ca/catalog/version/2011-Sep-13',
+  ...
+  ...
+  81 => '/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/datagm-org-uk/catalog/version/2011-Sep-14',
+  82 => '/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/data-vic-gov-au/catalog/version/2011-Sep-15',
+```
+
 ### What S2S needed
 
 The [[S2S Framework]] needs an OpenSearch web service to obtain data, which is provided by <http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php> (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php). The [OpenSearch XML](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) describes the service, which accepts OpenSearch requests and fulfills them by executing SPARQL queries against the [LOGD triple store](http://logd.tw.rpi.edu/sparql).
