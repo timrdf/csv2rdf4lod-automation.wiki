@@ -70,6 +70,12 @@ It's using the deprecated vdelete (replaced by [vdelete](https://github.com/timr
 run_command ( "sudo /opt/virtuoso/scripts/vdelete " . $params["load-uri-target"] );
 ```
 
+Fortunately, we can eliminate the hard-coded requirements and switch over to the latest without a hitch:
+
+```
+run_command ( '$CSV2RDF4LOD_HOME/bin/util/virtuoso/vdelete ' . $params["load-uri-target"] );
+```
+
 It is deleting named graph `http://purl.org/twc/vocab/conversion/MetaDataset`:
 
 ```
