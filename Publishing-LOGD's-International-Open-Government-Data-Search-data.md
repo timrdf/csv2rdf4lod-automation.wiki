@@ -1,6 +1,6 @@
 The [International Open Government Data Search](http://logd.tw.rpi.edu/demo/international_dataset_catalog_search) (IOGDS) project developed their own publishing scripts instead of using the publishing scripts provided by [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
-This page is a collection of notes about what they needed that csv2rdf4lod-automation didn't provide, so that we can incorporate it back into the rest of the core automation. The issues that IOGDS has raised against csv2rdf4lod-automation's are listed [here](https://github.com/timrdf/csv2rdf4lod-automation/issues?milestone=10&state=open).
+This page is a collection of notes about what they needed that csv2rdf4lod-automation didn't provide, so that we can incorporate it back into the rest of the core automation. The issues that IOGDS has raised against csv2rdf4lod-automation are listed [here](https://github.com/timrdf/csv2rdf4lod-automation/issues?milestone=10&state=open).
 
 ### What they did use
 
