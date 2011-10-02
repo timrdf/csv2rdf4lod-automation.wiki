@@ -2,11 +2,11 @@ The [International Open Government Data Search](http://logd.tw.rpi.edu/demo/inte
 
 This page is a collection of notes about what they needed that csv2rdf4lod-automation didn't provide, so that we can incorporate it back into the rest of the core automation.
 
-### What they used
+### What they did use
 
 IOGDS used the [[directory conventions]] of the [data root](csv2rdf4lod automation data root), they used the [enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) to specify how to transform their CSV scrapings to RDF, and they used the [[conversion trigger]] to invoke the core converter. This got them to the point of having per-file RDF conversion results in [manual/](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-csv-ify) and their aggregations in [publish/](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-publish).
 
-### What they didn't use
+### What they did not use
 
 IOGDS did not use the conversion cockpits' `publish/bin/publish.sh` to publish into the converted RDF into named graphs named after the VoID datasets' URIs, nor did thet use the Metadataset conventions described in [[Aggregating subsets of converted datasets]]. Instead, they created a [stand-alone php](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/logd-iogdc-exec.php) that they placed in the [data root](csv2rdf4lod automation data root): `source/logd-iogdc-exec.php`.
 
