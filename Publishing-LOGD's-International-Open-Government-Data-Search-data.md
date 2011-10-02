@@ -58,6 +58,12 @@ It then determines a list of version directories that should be part of the load
   82 => '/mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/data-vic-gov-au/catalog/version/2011-Sep-15',
 ```
 
+It then switches on the `load` parameter and says that it will:
+
+```
+load conversion results into dump dir and then put all into one named graph in triple store - http://purl.org/twc/vocab/conversion/MetaDataset
+```
+
 ### What S2S needed
 
 The [[S2S Framework]] needs an OpenSearch web service to obtain data, which is provided by <http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php> (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php). The [OpenSearch XML](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) describes the service, which accepts OpenSearch requests and fulfills them by executing SPARQL queries against the [LOGD triple store](http://logd.tw.rpi.edu/sparql).
