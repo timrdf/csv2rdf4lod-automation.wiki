@@ -15,3 +15,8 @@ So, the step that they recreated on their own:
 ```
  conversion results on disk -> conversion results in triple store named graph
 ```
+
+### What S2S needed
+
+[[S2S Framework]] needs an OpenSearch web service to obtain data, which is provided by <http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php> (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php). The [OpenSearch XML](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) describing the service. This service accepts OpenSearch requests and fulfills them by executing SPARQL queries against the [LOGD triple store](http://logd.tw.rpi.edu/sparql).
+
