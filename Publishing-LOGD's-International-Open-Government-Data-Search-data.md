@@ -66,7 +66,7 @@ It then switches on the `load` parameter and says that it will:
 load conversion results into dump dir and then put all into one named graph in triple store - http://purl.org/twc/vocab/conversion/MetaDataset
 ```
 
-It's using the deprecated vdelete (replaced by [vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) in May 2011):
+It's using the deprecated vdelete (replaced by [vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) in May 2011 to eliminate need for `sudo`, eliminate needless file copying before load, add logging, and parametrize the virtuoso configuration parameters instead of hard-coded bindings.):
 
 ```
 run_command ( "sudo /opt/virtuoso/scripts/vdelete " . $params["load-uri-target"] );
@@ -105,7 +105,7 @@ It then runs through all of the version directories listed (80ish) and gears up 
 /tmp/data-gov/iogdc-dump-ttl/portalu-de-catalog-2011-Sep-13.ttl -> http://purl.org/twc/vocab/conversion/MetaDataset
 ```
 
-... with the deprecated vload (replaced by [vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) in May 2011):
+... with the deprecated vload (replaced by [vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) in May 2011 to eliminate need for `sudo`, eliminate needless file copying before load, add logging, and parametrize the virtuoso configuration parameters instead of hard-coded bindings.):
 
 ```
 run_command ( "sudo /opt/virtuoso/scripts/vload ttl "
