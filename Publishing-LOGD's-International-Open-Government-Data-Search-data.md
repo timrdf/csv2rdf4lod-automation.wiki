@@ -96,7 +96,7 @@ It then runs through all of the version directories listed (80ish) and gears up 
 ```
 /mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/portalu-de/catalog/version/2011-Sep-13
 /mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source
-<and all of $params, which contains the above two values>
+<all of $params, which contains the above two values>
 ```
 
 `run_case_task` hops into the [[conversion cockpit]], unzips the conversion, copies it to a tmp directory and loads it to the triple store:
