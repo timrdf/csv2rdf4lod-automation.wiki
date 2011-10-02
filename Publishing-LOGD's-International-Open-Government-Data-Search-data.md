@@ -4,7 +4,7 @@ This page is a collection of notes about what they needed that csv2rdf4lod-autom
 
 ### What they did use
 
-IOGDS used the [[directory conventions]] of the [data root](csv2rdf4lod automation data root), they used the [enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) to specify how to transform their CSV scrapings to RDF, and they used the [[conversion trigger]] to invoke the core converter. This got them to the point of having per-file RDF conversion results in [manual/](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-csv-ify) and their aggregations in [publish/](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-publish) (for all 80 some of their datasets).
+IOGDS used the [[directory conventions]] of the [data root](csv2rdf4lod automation data root), they used the [enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) to specify how to transform their CSV scrapings to RDF, and they used the [[conversion trigger]] to invoke the core converter. This got them to the point of having per-file RDF conversion results in [manual/](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-csv-ify) and their aggregations in [publish/](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-publish) (for all 80ish of their datasets).
 
 ### What they did not use
 
