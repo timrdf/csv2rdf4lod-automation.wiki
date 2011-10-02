@@ -123,3 +123,12 @@ svn checkout http://data-gov-wiki.googlecode.com/svn/trunk/web/logd.tw.rpi.edu/w
 ```
 
 Besides the primary `OGDSearch.php`, `phpOGDSearch.php` and `phpWebUtil.php` are also "interesting".
+
+### Testing S2S IOGDS demo with development data.
+
+The is an S2S SearchService instance that points to the [OpenSearch description document](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch-test.xml) (a.k.a. [OpenSearch XML](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch-test.xml)). Looking at these service descriptions, one can see that the service
+<http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch-test.php> is called to fulfill IOGDS's OpenSearch queries.
+
+I'm sure we can just tweak that service, or point the OpenSearch XML file at whatever service you set up for development.
+
+The URI for the IOGDC test S2S SearchService instance is `http://logd.tw.rpi.edu/s2s/1/1/TestLogdIntlSearchService`, which is not dereferenceable; it is only used to identify the service when calling the `init(serviceURI)` JavaScript function.
