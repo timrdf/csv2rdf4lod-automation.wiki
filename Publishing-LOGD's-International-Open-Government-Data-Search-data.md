@@ -91,7 +91,7 @@ It is deleting named graph `http://purl.org/twc/vocab/conversion/MetaDataset`:
 [load-uri-target] => http://purl.org/twc/vocab/conversion/MetaDataset
 ```
 
-It then runs through all of the version directories listed (80ish) and gears to call `run_case_task` by feeding it the following three values:
+It then runs through all of the version directories listed (80ish) and gears up to call `run_case_task` by feeding it the following three values:
 
 ```
 /mnt/raid/data-gov/svn/logd-csv2rdf4lod/data/source/portalu-de/catalog/version/2011-Sep-13
