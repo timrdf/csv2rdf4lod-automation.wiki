@@ -105,7 +105,7 @@ It then runs through all of the version directories listed (80ish) and gears up 
 /tmp/data-gov/iogdc-dump-ttl/portalu-de-catalog-2011-Sep-13.ttl -> http://purl.org/twc/vocab/conversion/MetaDataset
 ```
 
-... with the old vload (replaced by [vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) in May 2011):
+... with the deprecated vload (replaced by [vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) in May 2011):
 
 ```
 run_command ( "sudo /opt/virtuoso/scripts/vload ttl "
