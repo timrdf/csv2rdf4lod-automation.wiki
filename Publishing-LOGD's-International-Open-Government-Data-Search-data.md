@@ -16,6 +16,8 @@ So, the step that they recreated on their own:
  conversion results on disk -> conversion results in triple store named graph
 ```
 
+Which they achieved by running the following commands:
+
 ```
 gemini$ cd /work/data-gov/csv2rdf4lod-automation/data/source
 gemini$ ./logd-iogdc-exec.php load
