@@ -76,6 +76,13 @@ Fortunately, we can eliminate the hard-coded requirements (there's more than mee
 run_command ( '$CSV2RDF4LOD_HOME/bin/util/virtuoso/vdelete ' . $params["load-uri-target"] );
 ```
 
+Now, we can switch to a development triple store without this php knowing, by switching the [[CSV2RDF4LOD environment variables]] (portion of [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh)'s output shown):
+
+```
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT       1112
+CSV2RDF4LOD_PUBLISH_VIRTUOSO_INI_PATH   /srv/logd/config/triple-store/virtuoso/development.ini
+```
+
 It is deleting named graph `http://purl.org/twc/vocab/conversion/MetaDataset`:
 
 ```
