@@ -133,6 +133,18 @@ There is an S2S SearchService instance that points to the [OpenSearch descriptio
 
 The URI for the IOGDC test S2S SearchService instance is `http://logd.tw.rpi.edu/s2s/1/1/TestLogdIntlSearchService`, which is not dereferenceable; it is only used to identify the service when calling the `init(serviceURI)` JavaScript function.
 
+Diffing <http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php> and <http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch-test.php>:
+
+```
+@gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1$ diff OGDSearch.php OGDSearch-test.php
+74,75c74,75
+< $svc->params_config[OGDSearch::CONFIG_FIELD_TITLE] = "OGDSearch";
+< $svc->params_config[OGDSearch::CONFIG_FIELD_URI_METADATASET] = "<http://purl.org/twc/vocab/conversion/MetaDataset>";
+---
+> $svc->params_config[OGDSearch::CONFIG_FIELD_TITLE] = "OGDSearch-test";
+> $svc->params_config[OGDSearch::CONFIG_FIELD_URI_METADATASET] = "<http://purl.org/twc/vocab/conversion/MetaDataset-test>";
+```
+
 ### And then there was Drupal...
 
 The "production demonstration" is currently at <http://logd.tw.rpi.edu/demo/international_dataset_catalog_search>.
