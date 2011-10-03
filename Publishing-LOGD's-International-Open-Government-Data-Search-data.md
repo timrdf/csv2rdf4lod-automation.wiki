@@ -176,6 +176,8 @@ Diffing <http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php> and <http://logd.tw.
 > $svc->params_config[OGDSearch::CONFIG_FIELD_URI_METADATASET] = "<http://purl.org/twc/vocab/conversion/MetaDataset-test>";
 ```
 
+<a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/iogds/TestLogdIntlSearchService.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/iogds/TestLogdIntlSearchService.rdf.png"/></a>
+
 ### And then there was Drupal...
 
 The "production demonstration" is currently at <http://logd.tw.rpi.edu/demo/international_dataset_catalog_search>.
