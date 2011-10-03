@@ -120,7 +120,9 @@ It then runs through all of the version directories listed (80ish) and gears up 
 run_command ( "sudo /opt/virtuoso/scripts/vload ttl "
 ```
 
-### S2S gets RDF-encoded configurations from a its own triple store
+### S2S gets RDF-encoded configurations from its own triple store
+
+<https://scm.escience.rpi.edu/svn/public/s2s/trunk/src/rdf/logd-s2s.owl> is under version control and is loaded into <http://aquarius.tw.rpi.edu:2022> in the default graph. This RDF description of the OpenSearch service, which IOGDS needs, is illustrated here:
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/iogds/LogdIntlSearchService.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/iogds/LogdIntlSearchService.rdf.png"/></a>
 
