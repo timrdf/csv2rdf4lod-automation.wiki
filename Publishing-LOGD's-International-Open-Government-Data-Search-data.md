@@ -135,8 +135,14 @@ The URI for the IOGDC test S2S SearchService instance is `http://logd.tw.rpi.edu
 
 ### And then there was Drupal...
 
-<http://logd.tw.rpi.edu/node/9903/edit>
+The "production demonstration" is currently at <http://logd.tw.rpi.edu/demo/international_dataset_catalog_search>.
+
+Editing it (<http://logd.tw.rpi.edu/node/9903/edit>), we can see how the S2S 
 
 ```
+...
+<script src="/s2s/scripts/core/logd-S2SWidget.js" type="text/javascript"></script>
+...
 <script src="http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch-test.php?request=TotalDataset"></script>
+...
 ```
