@@ -159,8 +159,8 @@ const CONFIG_FIELD_URI_METADATASET =  "config uri metadataset"; // "<http://purl
 
 ### Testing S2S IOGDS demo with development data
 
-There is an S2S SearchService instance that points to the [OpenSearch XML description document](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch-test.xml) (<-- gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/opensearch-test.xml <--  ). Looking at these service descriptions, one can see that the service
-<http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch-test.php> (<-- gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch-test.php <-- [google svn](http://code.google.com/p/data-gov-wiki/source/browse/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1/opensearch-test.xml)) is called to fulfill IOGDS's OpenSearch queries.
+There is an S2S SearchService instance that points to the [OpenSearch XML description document](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch-test.xml) (<-- gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/opensearch-test.xml <-- [google svn](http://code.google.com/p/data-gov-wiki/source/browse/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1/opensearch-test.xml) ). Looking at these service descriptions, one can see that the service
+<http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch-test.php> (<-- gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch-test.php <-- [google svn](http://code.google.com/p/data-gov-wiki/source/browse/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch-test.php)) is called to fulfill IOGDS's OpenSearch queries.
 
 The URI for the IOGDC test S2S SearchService instance is `http://logd.tw.rpi.edu/s2s/1/1/TestLogdIntlSearchService`, which is not dereferenceable; it is only used to identify the service when calling the `init(serviceURI)` JavaScript function.
 
