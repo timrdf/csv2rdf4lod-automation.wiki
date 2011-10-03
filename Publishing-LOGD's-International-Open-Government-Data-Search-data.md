@@ -133,6 +133,14 @@ svn checkout http://data-gov-wiki.googlecode.com/svn/trunk/web/logd.tw.rpi.edu/w
 
 The forward-facing [OGDSearch.php](http://code.google.com/p/data-gov-wiki/source/browse/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php) depends on [phpOGDSearch.php](http://code.google.com/p/data-gov-wiki/source/browse/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1/phpOGDSearch.php) and [phpWebUtil.php](http://code.google.com/p/data-gov-wiki/source/browse/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1/phpWebUtil.php).
 
+
+[phpOGDSearch.php](http://code.google.com/p/data-gov-wiki/source/browse/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1/phpOGDSearch.php) specifies the endpoint that it queries:
+
+```
+const CONFIG_SPARQL_ENDPOINT= "http://gemini.tw.rpi.edu:8890/sparql";
+```
+
+
 ### Testing S2S IOGDS demo with development data
 
 There is an S2S SearchService instance that points to the [OpenSearch description document](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch-test.xml) (a.k.a. [OpenSearch XML](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch-test.xml)). Looking at these service descriptions, one can see that the service
