@@ -120,8 +120,7 @@ It then runs through all of the version directories listed (80ish) and gears up 
 run_command ( "sudo /opt/virtuoso/scripts/vload ttl "
 ```
 
-
-### What S2S needed
+### Fulfilling OpenSearch queries (what S2S needed) with SPARQL queries (what LOGD had)
 
 The [[S2S Framework]] needs an OpenSearch web service to obtain data, which is provided by <http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php> (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php; [google svn](http://code.google.com/p/data-gov-wiki/source/browse/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php)). The [OpenSearch XML](http://logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) (gemini:/var/www/html/logd.tw.rpi.edu/ws/iogdc/1.1/opensearch.xml) describes the service, which accepts OpenSearch requests and fulfills them by executing SPARQL queries against the [LOGD triple store](http://logd.tw.rpi.edu/sparql).
 
