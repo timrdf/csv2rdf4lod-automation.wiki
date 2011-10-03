@@ -7,7 +7,7 @@ NOTE:
 ```
 These are notes on reverse engineering the code that is laying around - 
 it is not intended to be an authoritative explanation of how IOGDS was constructed. 
-It is scraps of evidence put together by an outsider).
+It is scraps of evidence put together by an outsider.
 ```
 
 (<http://logd.tw.rpi.edu/lab/project/logd_internaltional_ogd_catalog> some documentation)
