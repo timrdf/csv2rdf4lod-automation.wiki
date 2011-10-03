@@ -120,6 +120,29 @@ It then runs through all of the version directories listed (80ish) and gears up 
 run_command ( "sudo /opt/virtuoso/scripts/vload ttl "
 ```
 
+### Knowing which datasets are part of IOGDS
+
+Datasets' layers are typed to `conversion:DatasetCatalog` during enhancement, so the following SPARQL query will list the abstract datasets that should be part of IOGDS (this is the crux of the [automation to create the void:subset assertions](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/twc-rpi-edu/iogdc/version/retrieve.sh).
+
+```
+PREFIX void:       <http://rdfs.org/ns/void#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?abstract
+WHERE {
+  GRAPH ?g  {
+    ?abstract 
+       a conversion:AbstractDataset;
+       void:subset ?versioned .
+
+    ?versioned 
+       a conversion:VersionedDataset;
+       void:subset ?layer .
+
+    ?layer a conversion:DatasetCatalog .
+  }
+} 
+```
+
 ### S2S gets RDF-encoded configurations from its own triple store
 
 <https://scm.escience.rpi.edu/svn/public/s2s/trunk/src/rdf/logd-s2s.owl> is a version-controlled RDF description of the [OpenSearch service](http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php) that S2S needs to run the [IOGDS demonstration](http://logd.tw.rpi.edu/demo/international_dataset_catalog_search). [logd-s2s.owl](https://scm.escience.rpi.edu/svn/public/s2s/trunk/src/rdf/logd-s2s.owl) is loaded into the default graph of a [TDB+Joseki triple store](http://aquarius.tw.rpi.edu:2022). The RDF description is illustrated here:
