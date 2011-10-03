@@ -131,7 +131,7 @@ The [[S2S Framework]] needs an OpenSearch web service to obtain data, which is p
 svn checkout http://data-gov-wiki.googlecode.com/svn/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1
 ```
 
-Besides the primary `OGDSearch.php`, `phpOGDSearch.php` and `phpWebUtil.php` are also "interesting".
+The forward-facing `OGDSearch.php` depends on [phpOGDSearch.php](http://code.google.com/p/data-gov-wiki/source/browse/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1/phpOGDSearch.php) and [phpWebUtil.php](http://code.google.com/p/data-gov-wiki/source/browse/trunk/web/logd.tw.rpi.edu/ws/iogdc/1.1/phpWebUtil.php).
 
 ### Testing S2S IOGDS demo with development data
 
