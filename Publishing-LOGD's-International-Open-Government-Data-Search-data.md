@@ -143,6 +143,28 @@ WHERE {
 } 
 ```
 
+At some point, they wanted to expose the dump files, so they manually set up <http://logd.tw.rpi.edu/2011/iogdc-dump-all-v20110907/>. This could already have been fulfilled with the following query ([results](http://logd.tw.rpi.edu/sparql.php?query-option=text&query=PREFIX+void%3A+++++++%3Chttp%3A%2F%2Frdfs.org%2Fns%2Fvoid%23%3E%0D%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0ASELECT+distinct+%3Fversioned+%3Fdump%0D%0AWHERE+{%0D%0A++GRAPH+%3Fg++{%0D%0A++++%3Fabstract+%0D%0A+++++++a+conversion%3AAbstractDataset%3B%0D%0A+++++++void%3Asubset+%3Fversioned+.%0D%0A%0D%0A++++%3Fversioned+%0D%0A+++++++a+conversion%3AVersionedDataset%3B%0D%0A+++++++void%3Asubset+%3Flayer+.%0D%0A++++optional{+%3Fversioned+void%3AdataDump+%3Fdump+}%0D%0A%0D%0A++++%3Flayer+a+conversion%3ADatasetCatalog+.%0D%0A++}%0D%0A}+%0D%0A&service-uri=&output=html&callback=&tqx=&tp=)):
+
+```
+PREFIX void:       <http://rdfs.org/ns/void#>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+SELECT distinct ?versioned ?dump
+WHERE {
+  GRAPH ?g  {
+    ?abstract 
+       a conversion:AbstractDataset;
+       void:subset ?versioned .
+
+    ?versioned 
+       a conversion:VersionedDataset;
+       void:subset ?layer .
+    optional{ ?versioned void:dataDump ?dump }
+
+    ?layer a conversion:DatasetCatalog .
+  }
+} 
+```
+
 ### S2S gets RDF-encoded configurations from its own triple store
 
 <https://scm.escience.rpi.edu/svn/public/s2s/trunk/src/rdf/logd-s2s.owl> is a version-controlled RDF description of the [OpenSearch service](http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php) that S2S needs to run the [IOGDS demonstration](http://logd.tw.rpi.edu/demo/international_dataset_catalog_search). [logd-s2s.owl](https://scm.escience.rpi.edu/svn/public/s2s/trunk/src/rdf/logd-s2s.owl) is loaded into the default graph of a [TDB+Joseki triple store](http://aquarius.tw.rpi.edu:2022). The RDF description is illustrated here:
