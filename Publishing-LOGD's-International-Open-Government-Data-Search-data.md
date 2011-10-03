@@ -2,7 +2,6 @@ The [International Open Government Data Search](http://logd.tw.rpi.edu/demo/inte
 
 This page is a collection of notes about what they needed that csv2rdf4lod-automation didn't provide, so that we can incorporate it back into the rest of the core automation. The issues that IOGDS has raised against csv2rdf4lod-automation are listed [here](https://github.com/timrdf/csv2rdf4lod-automation/issues?milestone=10&state=open).
 
-NOTE: 
 
 ```
 These are notes on reverse engineering the code that is laying around - 
