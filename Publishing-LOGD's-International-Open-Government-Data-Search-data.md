@@ -2,6 +2,8 @@ The [International Open Government Data Search](http://logd.tw.rpi.edu/demo/inte
 
 This page is a collection of notes about what they needed that csv2rdf4lod-automation didn't provide, so that we can incorporate it back into the rest of the core automation. The issues that IOGDS has raised against csv2rdf4lod-automation are listed [here](https://github.com/timrdf/csv2rdf4lod-automation/issues?milestone=10&state=open).
 
+(<http://logd.tw.rpi.edu/lab/project/logd_internaltional_ogd_catalog> some documentation)
+
 ### What they did use
 
 IOGDS used the [[directory conventions]] of the [data root](csv2rdf4lod automation data root), they used the [enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) to specify how to transform their CSV scrapings to RDF, and they used the [[conversion trigger]] to invoke the core converter. This got them to the point of having per-file RDF conversion results in [manual/](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-csv-ify) and their aggregations in [publish/](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-publish) (for all 80ish of their datasets).
@@ -130,3 +132,11 @@ There is an S2S SearchService instance that points to the [OpenSearch descriptio
 <http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch-test.php> is called to fulfill IOGDS's OpenSearch queries.
 
 The URI for the IOGDC test S2S SearchService instance is `http://logd.tw.rpi.edu/s2s/1/1/TestLogdIntlSearchService`, which is not dereferenceable; it is only used to identify the service when calling the `init(serviceURI)` JavaScript function.
+
+### And then there was Drupal...
+
+<http://logd.tw.rpi.edu/node/9903/edit>
+
+```
+<script src="http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch-test.php?request=TotalDataset"></script>
+```
