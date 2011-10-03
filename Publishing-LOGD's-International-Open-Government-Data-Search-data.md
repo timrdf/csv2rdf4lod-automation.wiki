@@ -4,7 +4,7 @@ This page is a collection of notes about what they needed that csv2rdf4lod-autom
 
 
 ```
-These are notes on reverse engineering the code that is laying around - 
+These are notes on reverse engineering the code that is lying around - 
 it is not intended to be an authoritative explanation of how IOGDS was constructed. 
 It is scraps of evidence put together by an outsider.
 ```
