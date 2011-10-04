@@ -1,4 +1,4 @@
-$[CSV2RDF4LOD_HOME][/bin/util/tic.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/tic.sh):
+$[[CSV2RDF4LOD_HOME]][/bin/util/tic.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/tic.sh):
 
 ```
 #/bin/bash
