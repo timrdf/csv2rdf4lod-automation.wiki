@@ -167,7 +167,7 @@ WHERE {
 
 ### S2S gets RDF-encoded configurations from its own triple store
 
-<https://scm.escience.rpi.edu/svn/public/s2s/trunk/src/rdf/logd-s2s.owl> is a version-controlled RDF description of the [OpenSearch service](http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php) that S2S needs to run the [IOGDS demonstration](http://logd.tw.rpi.edu/demo/international_dataset_catalog_search). [logd-s2s.owl](https://scm.escience.rpi.edu/svn/public/s2s/trunk/src/rdf/logd-s2s.owl) is loaded into the default graph of a [TDB+Joseki triple store](http://aquarius.tw.rpi.edu:2022). The RDF description is illustrated here:
+<https://scm.escience.rpi.edu/svn/public/s2s/trunk/src/rdf/logd-s2s.owl> is a version-controlled RDF description of the [OpenSearch service](http://logd.tw.rpi.edu/ws/iogdc/1.1/OGDSearch.php) that S2S needs to run the [IOGDS demonstration](http://logd.tw.rpi.edu/demo/international_dataset_catalog_search). [logd-s2s.owl](https://scm.escience.rpi.edu/svn/public/s2s/trunk/src/rdf/logd-s2s.owl) is loaded into the default graph of a [TDB+Joseki triple store](http://aquarius.tw.rpi.edu:2022). S2S is invoked by providing it the URI of the service <http://logd.tw.rpi.edu/s2s/1/1/LogdIntlSearchService>. The RDF description is illustrated here:
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/iogds/LogdIntlSearchService.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/iogds/LogdIntlSearchService.rdf.png"/></a>
 
