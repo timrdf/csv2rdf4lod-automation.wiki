@@ -8,10 +8,10 @@ Global variables:
 * `[/s]`   - *base_uri*`/source/`*source_identifier*
 * `[/sd]`  - *base_uri*`/source/`*source_identifier*`/dataset/`*dataset_identifier*
 * `[/sdv]` - *base_uri*`/source/`*source_identifier*`/dataset/`*dataset_identifier*`/version`/*version_identifier*
-* `[v]` - `version_identifier`
-* `[e]`    - the dataset's enhancement_identifier
-* `[/sD]`  - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]
-* `[/sDv]` - base_uri/source/source_identifier/dataset/dataset_identifier[/subjectDiscriminator]/version/dataset_version
+* `[v]` - the dataset's *version_identifier*
+* `[e]`    - the dataset's *enhancement_identifier*
+* `[/sD]`  - *base_uri*`/source/`*source_identifier*`/dataset/`*dataset_identifier*[`/`*subjectDiscriminator*]
+* `[/sDv]` - *base_uri*`/source/`*source_identifier*`/dataset/`*dataset_identifier*[`/`*subjectDiscriminator*]`/version/`*dataset_version*
 
 Contextual:
 
