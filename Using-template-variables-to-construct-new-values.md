@@ -4,9 +4,9 @@ See [[conversion:Enhancement]].
 
 Global variables:
 
-* `[/]`    - base_uri/
-* `[/s]`   - base_uri/source/source_identifier
-* `[/sd]`  - base_uri/source/source_identifier/dataset/dataset_identifier
+* `[/]`    - base_uri`/`
+* `[/s]`   - *base_uri*`/source/`*source_identifier*
+* `[/sd]`  - *base_uri*`/source/`*source_identifier*`/dataset/`*dataset_identifier*
 * `[/sdv]` - *base_uri*`/source/`*source_identifier*`/dataset/`*dataset_identifier*`/version`/*version_identifier*
 * `[v]` - `version_identifier`
 * `[e]`    - the dataset's enhancement_identifier
