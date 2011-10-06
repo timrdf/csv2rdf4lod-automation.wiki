@@ -239,3 +239,5 @@ Editing it (<http://logd.tw.rpi.edu/node/9903/edit>), we can see how the S2S
 ...
 <body onload="javascript:init('http://logd.tw.rpi.edu/s2s/1/1/LogdIntlSearchService');
 ```
+
+development mirror: <http://logd.tw.rpi.edu/demo/development/iogds_development_mirror>
