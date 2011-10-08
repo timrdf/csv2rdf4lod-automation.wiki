@@ -23,7 +23,7 @@ we see a directory for each version of abstract dataset <http://logd.tw.rpi.edu/
 2011-Mar-31/
 ```
 
-We can set up future versions by creating a script `2source.sh` with contents:
+We can set up future versions by creating a script `retrieve.sh` with contents:
 
 ```
 #!/bin/bash
@@ -32,10 +32,10 @@ google2source.sh -w t9QH44S-_D6-4FQPOCM81BA auto
 
 Running [google2source.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-google2source.sh) will describe it's usage. The `-w` indicates to *actually* create the version directory (instead of a dry run), `t9QH44S-_D6-4FQPOCM81BA` is the Google spreadsheet key that can be copied from the URL when viewing it, and `auto` says to use a default name for the local file created when retrieving the spreadsheet.
 
-Remember to `chmod +x 2source.sh` the first time, then run:
+Remember to `chmod +x retrieve.sh` the first time, then run:
 
 ```
-./2source.sh
+./retrieve.sh
 ```
 
 whenever you want to create a new versioned dataset by retrieving another copy of the Google spreadsheet. When doing so, the initial raw conversion will be run automatically and any enhancement conversions will be run if the [global enhancement parameters are in place](Reusing enhancement parameters for multiple versions or datasets) (e.g., `/source/twc-rpi-edu/instance-hub-us-states-and-territories/version/`).
@@ -69,7 +69,7 @@ we see a directory for each version of abstract dataset <http://health.tw.rpi.ed
 2011-Apr-16/
 ```
 
-We can set up future versions by creating a script `2source.sh` with contents:
+We can set up future versions by creating a script `retrieve.sh` with contents:
 
 ```
 #!/bin/bash
@@ -96,10 +96,10 @@ usage: cr-create-versioned-dataset-dir.sh version-identifier URL [--comment-char
    URL               : URL to retrieve the data file.
 ```
 
-Remember to `chmod +x 2source.sh` the first time, then run:
+Remember to `chmod +x retrieve.sh` the first time, then run:
 
 ```
-./2source.sh
+./retrieve.sh
 ```
 
 whenever you want to create a new versioned dataset by retrieving the data file URL. When doing so, the initial raw conversion will be run automatically and any enhancement conversions will be run if the [global enhancement parameters are in place](Reusing enhancement parameters for multiple versions or datasets) (e.g., [/source/ncbi-nlm-nih-gov/gene2ensembl/version/gene2ensembl.e1.params.ttl](http://code.google.com/p/twc-lobd/source/browse/trunk/twc-lobd/data/source/ncbi-nlm-nih-gov/gene2ensembl/version/gene2ensembl.e1.params.ttl)).
@@ -111,7 +111,7 @@ whenever you want to create a new versioned dataset by retrieving the data file 
 #
 # Script to prepare data retrieved in source/ for conversion (results in manual/).
 # Script also constructs the conversion trigger.
-# Invoked by global 2source.sh with the conversion cockpit as the current working directory.
+# Invoked by global retrieve.sh with the conversion cockpit as the current working directory.
 #
 # See https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset
 #     https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-trigger
