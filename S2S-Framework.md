@@ -4,3 +4,4 @@ Eric Rozell's [S2S Framework](http://tw.rpi.edu/web/project/SeSF/workinggroups/s
 
 * <https://github.com/timrdf/csv2rdf4lod-automation/issues/236>
 * [[Publishing LOGD's International Open Government Data Search data]]
+* <http://data.oceandrilling.org/labs/s2s/>
