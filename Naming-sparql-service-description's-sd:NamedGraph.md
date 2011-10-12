@@ -2,6 +2,8 @@
 
 However, I need to give the `sd:NamedGraph` a URI so that I can refer to it when describing the [[provenance]] of data loaded into the named graph. Is there a "good" URI we can use? **YES**! This page describes how to create a canonical URI for a `sd:NamedGraph` that conforms to Linked Data principles and nicely uses the SPARQL service itself to provide the functionality. The approach reuses the SPARQL endpoint's namespace to provide a nice canonical method to name any of its named graphs -- without inappropriately [stomping on someone else's namespace](http://linkeddatabook.com/editions/1.0/#htoc38).
 
+TODO: discuss <http://www.w3.org/TR/sparql11-http-rdf-update/#indirect-graph-identification>
+
 ### SPARQL Service Description
 
 An illustration of the [full vocabulary](http://www.w3.org/ns/sparql-service-description#):
@@ -65,5 +67,3 @@ and [normalizing its white space](http://www.w3.org/TR/xpath/#function-normalize
 <http://logd.tw.rpi.edu:8890/sparql?query=PREFIX%20sd%3A%20%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fsparql-service-description%23%3E%20CONSTRUCT%20%7B%20%3Fendpoints_named_graph%20%3Fp%20%3Fo%20%7D%20WHERE%20%7B%20GRAPH%20%3Chttps%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2FNaming-sparql-service-description%2527s-sd%253ANamedGraph%3E%20%7B%20%5B%5D%20sd%3Aurl%20%3Chttp%3A%2F%2Flogd.tw.rpi.edu%3A8890%2Fsparql%3E%3B%20sd%3AdefaultDatasetDescription%20%5B%20sd%3AnamedGraph%20%3Fendpoints_named_graph%20%5D%20.%20%3Fendpoints_named_graph%20sd%3Aname%20%3Chttps%3A%2F%2Fgithub.com%2Ftimrdf%2Fcsv2rdf4lod-automation%2Fwiki%2FNaming-sparql-service-description%2527s-sd%253ANamedGraph%3E%3B%20%3Fp%20%3Fo%20.%20%7D%20%7D>
 
 Now, if the SPARQL service has the named graph, and a [service description](http://www.w3.org/TR/sparql11-service-description) is within this named graph describing itself, then a snippet of RDF will be returned when requesting the named graph's URI. Note that the service description doesn't actually *need* to be in the named graph for the URI to be "valid" (since "valid" doesn't even make sense) -- it just means that **IF** it were there, **THEN** we'd get some "interesting" RDF back describing it. The *perfect* canonical URI, created by anyone and responsive without modification to the SPARQL service implementation.
-
-<http://www.w3.org/TR/sparql11-http-rdf-update/#indirect-graph-identification>
