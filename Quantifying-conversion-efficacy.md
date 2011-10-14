@@ -127,3 +127,9 @@ context.
 best,
 Andrea Splendiani
 ```
+
+From Bob Ferris via pedantic web
+
+* http://semwebquality.org
+* http://qualitywebdata.org/
+* http://sourceforge.net/apps/mediawiki/trdf/index.php?title=Quality_Criteria_for_Linked_Data_sources
