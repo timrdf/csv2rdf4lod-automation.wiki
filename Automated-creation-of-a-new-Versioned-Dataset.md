@@ -48,7 +48,8 @@ If global enhancement parameters are established and the raw layer is useless to
 #3> @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 #3> <>
 #3> rdfs:comment "Script to retrieve and convert a new version of the dataset.";
-#3> rdfs:seeAlso <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>;
+#3> rdfs:seeAlso 
+#3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>;
 #3> .
 
 export CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
