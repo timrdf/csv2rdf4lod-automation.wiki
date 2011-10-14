@@ -27,6 +27,17 @@ We can set up future versions by creating a script `retrieve.sh` with contents:
 
 ```
 #!/bin/bash
+#
+#3> @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+#3> <>
+#3> rdfs:comment 
+#3> "Script to retrieve and convert a new version of the dataset.";
+#3> rdfs:seeAlso 
+#3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>,
+#3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments>;
+#3> .
+
+export CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
 google2source.sh -w t9QH44S-_D6-4FQPOCM81BA auto
 ```
 
@@ -42,20 +53,7 @@ whenever you want to create a new versioned dataset by retrieving another copy o
 
 If global enhancement parameters are established and the raw layer is useless to you, include [[CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER]]:
 
-```
-#!/bin/bash
-#
-#3> @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-#3> <>
-#3> rdfs:comment 
-#3> "Script to retrieve and convert a new version of the dataset.";
-#3> rdfs:seeAlso 
-#3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>;
-#3> .
 
-export CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
-google2source.sh -w t9QH44S-_D6-4FQPOCM81BA auto
-```
 
 If Google returns an empty row before the header, use [[conversion:HeaderRow]].
 
