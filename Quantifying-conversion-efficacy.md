@@ -133,3 +133,8 @@ From Bob Ferris via pedantic web
 * http://semwebquality.org
 * http://qualitywebdata.org/
 * http://sourceforge.net/apps/mediawiki/trdf/index.php?title=Quality_Criteria_for_Linked_Data_sources
+
+
+
+
+DQM-Vocabulary  http://lists.w3.org/Archives/Public/public-semweb-lifesci/2011Oct/0044.html
