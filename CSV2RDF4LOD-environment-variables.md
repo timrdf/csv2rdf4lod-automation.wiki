@@ -89,5 +89,10 @@ Some variables are discussed beyond the authoritative comments in $[[CSV2RDF4LOD
 * [[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]]
 * [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]]
 
+### See also
+
+* [[Script: source me.sh]] - the canonical script to set all CSV2RDF4LOD environment variables.
+* [Further considerations for distributed environments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29) - for more advance uses of the environment variables when working with multiple systems, projects, and people.
+
 ### Misc.
 <http://code.google.com/p/data-gov-wiki/issues/detail?id=47>
