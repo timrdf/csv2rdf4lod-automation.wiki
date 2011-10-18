@@ -6,7 +6,7 @@ Use `git` to check out <https://github.com/timrdf/csv2rdf4lod-automation/tree/ma
 $ cd $CSV2RDF4LOD_HOME/doc/examples/source/iodp-org/scientific-ocean-drilling-repository-dspace/version
 ```
 
-(Note that this example is a special case - it is within the converter. For your normal projects, your [data root](csv2rdf4lod-automation data root) should be outside of the converter installation.)
+(Note that this example is a special case - it is bundled as part of the converter directory. For your normal projects, your [data root](csv2rdf4lod-automation data root) should be outside of the converter installation.)
 
 ```
 $ ./retrieve.sh
