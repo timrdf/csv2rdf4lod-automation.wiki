@@ -1,5 +1,9 @@
 See [[conversion:Enhancement]].
 
+### Introduction
+
+Objects that are [promoted to Resources](conversion:range rdfs:Resource) may be linked to external resources. A list of RDF files containing mappings and a list of predicates to query those mappings may be specified (with __conversion:links_via__ and [[conversion:subject_of]], respectively). All predicates listed by `conversion:subject_of` will be used in all files listed by `conversion:links_via`. To express more granular control, use multiple ObjectSameAsEnhancements listing different files and predicates.
+
 ### Example
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/csv2rdf4lod-lod-linking.png" alt="diagram showing two datasets lod-linked to the same entity" width="60%"/>
@@ -17,9 +21,7 @@ WHERE {
 }order by ?g ?maine
 ```
 
-### Introduction
 
-Objects that are [promoted to Resources](conversion:range rdfs:Resource) may be linked to external resources. A list of RDF files containing mappings and a list of predicates to query those mappings may be specified (with __conversion:links_via__ and [[conversion:subject_of]], respectively). All predicates listed by `conversion:subject_of` will be used in all files listed by `conversion:links_via`. To express more granular control, use multiple ObjectSameAsEnhancements listing different files and predicates.
 
 ### Relationship to `owl:InverseFunctionalProperty`
 __convesion:links_via__ cites lod-link files that should be used to perform locally scoped `owl:InverseFunctionalProperty` or `owl:FunctionalProperty` reasoning to derive an `owl:sameAs` for the subject or object of a triple created during conversion.
