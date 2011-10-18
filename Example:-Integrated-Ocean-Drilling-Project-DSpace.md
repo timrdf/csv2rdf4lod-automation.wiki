@@ -96,3 +96,5 @@ we can see the results of the first data row:
    dcterms:type "Image" ;
    ov:csvRow "2"^^xsd:integer .
 ```
+
+[Comparing the enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/commit/d6259b83796708c112acfc06ec4a126d61bb6ebd#doc/examples/source/iodp-org/scientific-ocean-drilling-repository-dspace/version/e1.params.ttl) shows how little they needed to be changed from the default to create the "better" RDF above (it's using DCTerms, has typed dates and dateTimes, and are rdf:typed). The enhancement parameters can to change to suit specific use cases; this enhancement was done without any specific use in mind (other than general RDF consumption).
