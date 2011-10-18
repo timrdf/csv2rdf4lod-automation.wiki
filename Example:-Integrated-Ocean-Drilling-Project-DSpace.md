@@ -52,16 +52,16 @@ and create the following publishing options (also described [here](Conversion pr
 ```
 $ ls publish/bin/
 
-4store-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
-joseki-config-anterior-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.ttl
-ln-to-www-root-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
-lod-materialize-apache-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
-lod-materialize-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18-void.sh
-lod-materialize-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
 publish.sh
+ln-to-www-root-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
 tdbloader-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
 virtuoso-delete-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
 virtuoso-load-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
+4store-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
+joseki-config-anterior-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.ttl
+lod-materialize-apache-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
+lod-materialize-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18-void.sh
+lod-materialize-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
 ```
 
 and run them according to the values of your [[CSV2RDF4LOD environment variables]].
