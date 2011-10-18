@@ -98,3 +98,41 @@ we can see the results of the first data row:
 ```
 
 [Comparing the enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/commit/d6259b83796708c112acfc06ec4a126d61bb6ebd#doc/examples/source/iodp-org/scientific-ocean-drilling-repository-dspace/version/e1.params.ttl) shows how little they needed to be changed from the default to create the "better" RDF above (it's using DCTerms, has typed dates and dateTimes, and are rdf:typed). The enhancement parameters can to change to suit specific use cases; this enhancement was done without any specific use in mind (other than general RDF consumption).
+
+Since four unit tests are included in the data skeleton, we can check to see ifsubsequent conversions of the same or similar data conform to intended structures:
+
+```
+bash-3.2$ cr-test-conversion.sh --setup -v
+publish/iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.e1.sample.ttl
+publish/iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.e1.ttl
+publish/iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.pml.ttl
+publish/iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.ttl
+publish/iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.void.ttl
+ WARN [main] (FactoryGraphTDB.java:241) - No BGP optimizer
+Load: publish/iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.ttl
+3,593 triples: loaded in 1.0 seconds [3,673.8 triples/s]
+................................................................................
+../../rq/test/ask/absent/huge-date.rq (Ask => No)
+
+      ?item e1:dc_date_issued "2189-07-09"^^xsd:date
+
+-\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           \ \ \ FAIL / /
+../../rq/test/ask/absent/squashing-uri-bad.rq (Ask => Yes)
+
+      ?item e1:in_collection <http://hdl.handle.net/123456789_3> # should be http://hdl.handle.net/123456789/3
+      # see https://github.com/timrdf/csv2rdf4lod-automation/issues/246
+
+................................................................................
+../../rq/test/ask/present/dcterms-title.rq (Ask => Yes)
+
+      ?item e1:dc_title_en_us "JR Cross Section"; # Default predicate
+            dcterms:title     "JR Cross Section"  # More commonly recognized predicate
+
+-\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           \ \ \ FAIL / / /           \ \ \ FAIL / / /           \ \ \ FAIL / / /
+../../rq/test/ask/present/reuse-subject-uri.rq (Ask => No)
+
+      <http://hdl.handle.net/123456789/4> e1:dc_identifier_uri <http://hdl.handle.net/123456789/4>
+
+--------------------------------------------------------------------------------
+2 of 4 passed
+```
