@@ -194,6 +194,11 @@ where {
   }
 } group by ?lodlinks order by desc(?count)
 ```
+### Case Insensitivity
+
+```
+a conversion:CaseInsensitiveLODLink;
+```
 
 ### See also
 
