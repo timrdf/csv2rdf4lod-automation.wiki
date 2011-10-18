@@ -65,3 +65,34 @@ lod-materialize-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18
 ```
 
 and run them according to the values of your [[CSV2RDF4LOD environment variables]].
+
+Looking at the complete RDF data file:
+
+```
+vi publish/iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.e1.ttl
+```
+
+we can see the results of the first data row:
+
+```
+:dougDSpaceItem_2 
+  dcterms:isReferencedBy 
+  <http://localhost/source/iodp-org/dataset/scientific-ocean-drilling-repository-dspace/version/2011-Oct-18> ;
+   void:inDataset 
+  <http://localhost/source/iodp-org/dataset/scientific-ocean-drilling-repository-dspace/version/2011-Oct-18> ;
+   a owl:Thing , local_vocab:DougDSpaceItem ;
+   dcterms:identifier "2" ;
+   e1:in_collection <http://hdl.handle.net/123456789_3> ;
+   e1:dc_date_accessioned "2011-09-22T07:46:08-04:00"^^xsd:dateTime ;
+   e1:dc_date_available "2011-09-22T07:46:08-04:00"^^xsd:dateTime ;
+   e1:dc_date_issued "2011-09-22"^^xsd:date ;
+   e1:dc_description_provenance_en """Submitted by Douglas Fil...ksum: 9a0e7e1fcbbebfe8342842fb10264b6b (MD5)""" ;
+   e1:dc_identifier_uri <http://hdl.handle.net/123456789/4> ;
+   e1:dc_subject_en_us "JR" ;
+   dcterms:subject "JR" ;
+   e1:dc_title_en_us "JR Cross Section" ;
+   dcterms:title "JR Cross Section" ;
+   e1:dc_type_en_us "Image" ;
+   dcterms:type "Image" ;
+   ov:csvRow "2"^^xsd:integer .
+```
