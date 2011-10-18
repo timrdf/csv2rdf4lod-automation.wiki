@@ -28,7 +28,7 @@ total 584
 -rw-r--r--  1 lebot  staff   59505 Oct 18 10:14 sandboxMeta.csv.e1.sample.ttl
 ```
 
-running the publish script:
+Running the publish script:
 
 ```
 $ publish/bin/publish.sh
