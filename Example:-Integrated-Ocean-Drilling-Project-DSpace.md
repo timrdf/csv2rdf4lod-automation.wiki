@@ -1,7 +1,67 @@
-Use git to check out <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/iodp-org/scientific-ocean-drilling-repository-dspace>. Since this is in [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki)'s examples, you can just update the converter.
+<http://data.oceandrilling.org/xmlui> is a DSpace installation for <http://www.iodp.org/> that dumps CSV of its contents. This example shows how to convert its dump to RDF.
+
+Use `git` to check out <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/iodp-org/scientific-ocean-drilling-repository-dspace>. Since this is in [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki)'s examples, you can just update the converter.
 
 ```
 $ cd $CSV2RDF4LOD_HOME/doc/examples/source/iodp-org/scientific-ocean-drilling-repository-dspace/version
 ```
 
-(Note that this example is a special case - it is within the converter. For your normal projects, your [data root](csv2rdf4lod-automation data root) should be outside of the converter installation)
+(Note that this example is a special case - it is within the converter. For your normal projects, your [data root](csv2rdf4lod-automation data root) should be outside of the converter installation.)
+
+```
+$ ./retrieve.sh
+```
+
+will [create a new version](Automated creation of a new Versioned Dataset) using the data file [sandboxMeta.csv](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/iodp-org/scientific-ocean-drilling-repository-dspace/version/2011-Oct-17/source/sandboxMeta.csv), which I cached from Doug's email. This can be changed to the DSpace URL that provides the dynamic CSV.
+
+```
+$ cd 2011-Oct-18/
+```
+
+puts you into the [[conversion cockpit]] for the version just created, which already has the conversion results:
+
+```
+$ l automatic/
+total 584
+-rw-r--r--  1 lebot  staff  179406 Oct 18 10:14 sandboxMeta.csv.e1.ttl
+-rw-r--r--  1 lebot  staff   43495 Oct 18 10:14 sandboxMeta.csv.e1.void.ttl
+-rw-r--r--  1 lebot  staff   59505 Oct 18 10:14 sandboxMeta.csv.e1.sample.ttl
+```
+
+running the publish script:
+
+```
+$ publish/bin/publish.sh
+```
+
+will aggregate the conversions (which is described [here](Conversion process phase: publish))
+
+```
+$ ls publish/
+
+iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.ttl
+iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.e1.ttl
+iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.e1.sample.ttl
+iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.void.ttl
+iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.pml.ttl
+iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.nt.graph
+```
+
+and create the following publishing options (also described [here](Conversion process phase: publish)):
+
+```
+$ ls publish/bin/
+
+4store-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
+joseki-config-anterior-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.ttl
+ln-to-www-root-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
+lod-materialize-apache-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
+lod-materialize-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18-void.sh
+lod-materialize-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
+publish.sh
+tdbloader-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
+virtuoso-delete-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
+virtuoso-load-iodp-org-scientific-ocean-drilling-repository-dspace-2011-Oct-18.sh
+```
+
+and run them according to the values of your [[CSV2RDF4LOD environment variables]].
