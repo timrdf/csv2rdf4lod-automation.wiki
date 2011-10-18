@@ -1,4 +1,4 @@
-<http://data.oceandrilling.org/xmlui> is a DSpace installation for <http://www.iodp.org/> that dumps CSV of its contents. This example shows how to convert its dump to RDF.
+The [Integrated Ocean Drilling Project](http://www.iodp.org/) has a prototype DSpace installation at <http://data.oceandrilling.org/xmlui>, which dumps CSV of its contents. This example shows how to convert its dump to RDF.
 
 Use `git` to check out <https://github.com/timrdf/csv2rdf4lod-automation/tree/master/doc/examples/source/iodp-org/scientific-ocean-drilling-repository-dspace>. Since this is in [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki)'s examples, you can just update the converter.
 
