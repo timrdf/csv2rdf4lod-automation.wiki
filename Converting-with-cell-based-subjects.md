@@ -2,7 +2,7 @@
 
 ### Introduction 
 
-csv2rdf4lod is about parameterized specifications for how to interpret a tabular structure to produce well formed RDF that closely corresponds to the domain we are trying to model. Beyond providing a more natural structure for the resulting RDF, it provides very nice defaults for the URI naming scheme for entities mentioned within datasets and offers the flexibility to change the naming conventions used. This allows a bottom-up, incremental, and backward-compatible approach to integrating datasets from multiple datasets from multiple sources.
+csv2rdf4lod lets you specify parameter for how one can interpret a tabular structure, so that anyone can produce well formed RDF that closely corresponds to the domain being modeled. Beyond providing a more natural structure for the resulting RDF, it provides very nice defaults for the URI naming scheme for entities mentioned within datasets and offers the flexibility to change the naming conventions used. This allows a bottom-up, incremental, and backward-compatible approach to integrating datasets from multiple datasets from multiple sources.
 
 ### Background: binary vs. n-ary
 
