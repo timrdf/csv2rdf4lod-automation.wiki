@@ -136,7 +136,7 @@ If everybody could publish "as the project" from their development sandbox, then
 The current logic is `if [[ `pwd` == */dev/[^/]*/source/* ]];`, which is encapsulated by calling [[CSV2RDF4LOD_HOME]][/bin/util/is-pwd-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/is-pwd-a.sh):
 
 ```
-gemini:/mnt/raid/srv/logd/data/source/data-rpi-edu/research-centers/version/2011-Oct-18$ is-pwd-a.sh cr:dev
+gemini:/srv/logd/data/source/data-rpi-edu/research-centers/version/2011-Oct-18$ is-pwd-a.sh cr:dev
 no
 
 gemini:/srv/logd/data/dev/lebot/source/data-rpi-edu/research-centers/version/2011-Oct-18$ is-pwd-a.sh cr:dev
