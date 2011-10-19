@@ -1,5 +1,7 @@
 see [[Logging]]
 
+When running the [[conversion trigger]], the screen output is mirrored to a file in `doc/logs/`. If we count the number of logs in `docs/logs/`, we have a measure for how much effort people have spent enhancing the retrieved data. For example,
+
 ```
 $ ls /srv/logd/data/source/data-rpi-edu/research-centers/version/2011-Oct-18/doc/logs/csv2rdf4lod_log_*.txt
 
@@ -18,13 +20,15 @@ doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_56_49.txt
 ...
 ```
 
-```
-cr-trim-logs.sh -w
-```
+When publishing the data, the automation includes a triple in `publish/data-rpi-edu-research-centers-2011-Oct-18.void.ttl`:
 
 ```
 <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Oct-18> 
   <http://purl.org/twc/vocab/conversion/num_invocation_logs> 93 .
+```
+
+```
+cr-trim-logs.sh -w
 ```
 
 ### Queries
