@@ -129,6 +129,20 @@ $cr-where-was-envvar-set.sh -rc ~/.bashrc CSV2RDF4LOD_PUBLISH_VIRTUOSO --only
 
 ### cr:dev and refusing to publish
 
+In multi-developer environments, it is useful to have development sandboxes and a single production data root. In the canonical directory structure for a project (e.g., `logd`), the data root should be at `/srv/logd/data/source`, while development sandboxes should be at `/srv/logd/data/dev/lebot/source`, `/srv/logd/data/dev/sym/source`, or `/srv/logd/data/dev/difrad/source` (depending on the user).
+
+If everybody could publish "as the project" from their development sandbox, then it becomes very difficult to trace where published data "came from". So, we would like to prevent people from publishing from their sandboxes.
+
+The current logic is `if [[ `pwd` == */dev/[^/]*/source/* ]];`, which is encapsulated by calling [[CSV2RDF4LOD_HOME]][/bin/util/is-pwd-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/is-pwd-a.sh):
+
+```
+gemini:/mnt/raid/srv/logd/data/source/data-rpi-edu/research-centers/version/2011-Oct-18# is-pwd-a.sh cr:dev
+no
+
+gemini:/srv/logd/data/dev/lebot/source/data-rpi-edu/research-centers/version/2011-Oct-18$ is-pwd-a.sh cr:dev
+yes
+```
+
 <https://github.com/timrdf/csv2rdf4lod-automation/issues/248>
 
 <https://github.com/timrdf/csv2rdf4lod-automation/commit/03e0d19ba72650bd36b2b780767868b49ac8bb5f>
