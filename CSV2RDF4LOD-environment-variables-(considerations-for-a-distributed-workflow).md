@@ -129,7 +129,7 @@ $cr-where-was-envvar-set.sh -rc ~/.bashrc CSV2RDF4LOD_PUBLISH_VIRTUOSO --only
 
 ### cr:dev and refusing to publish
 
-In multi-developer environments, it is useful to have development sandboxes and a single production data root. In the canonical directory structure for a project (e.g., `logd`), the data root should be at `/srv/logd/data/source`, while development sandboxes should be at `/srv/logd/data/dev/lebot/source`, `/srv/logd/data/dev/sym/source`, or `/srv/logd/data/dev/difrad/source` (depending on the user).
+In multi-developer environments, it is useful to have development sandboxes and a single production [data root](csv2rdf4lod automation data root). In the canonical directory structure for a project (e.g., `logd`), the data root should be at `/srv/logd/data/source`, while development sandboxes should be at `/srv/logd/data/dev/lebot/source`, `/srv/logd/data/dev/sym/source`, or `/srv/logd/data/dev/difrad/source` (depending on the user).
 
 If everybody could publish "as the project" from their development sandbox, then it becomes very difficult to trace where published data "came from". So, we would like to prevent people from publishing from their sandboxes.
 
