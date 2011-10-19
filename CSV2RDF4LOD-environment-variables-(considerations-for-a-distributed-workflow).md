@@ -131,7 +131,7 @@ $cr-where-was-envvar-set.sh -rc ~/.bashrc CSV2RDF4LOD_PUBLISH_VIRTUOSO --only
 
 In multi-developer environments, it is useful to have development sandboxes and a single production [data root](csv2rdf4lod automation data root). In the canonical directory structure for a project (e.g., `logd`), the data root should be at:
 
-*  `/srv/logd/data/source`, 
+*  `/srv/logd/data/source` (which is at [svn](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/)), 
 
 while development sandboxes should be at:
 
