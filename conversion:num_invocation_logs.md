@@ -15,6 +15,7 @@ doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_45_07.txt
 doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_54_08.txt
 doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_55_49.txt
 doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_56_49.txt
+...
 ```
 
 ```
