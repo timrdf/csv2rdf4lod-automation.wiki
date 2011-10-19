@@ -128,4 +128,5 @@ $cr-where-was-envvar-set.sh -rc ~/.bashrc CSV2RDF4LOD_PUBLISH_VIRTUOSO --only
 
 
 ### cr:dev and refusing to publish
-<div id="devrefuse"/>
+
+<https://github.com/timrdf/csv2rdf4lod-automation/issues/248>
