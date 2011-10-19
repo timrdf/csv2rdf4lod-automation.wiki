@@ -1,6 +1,23 @@
 see [[Logging]]
 
 ```
+$ ls /srv/logd/data/source/data-rpi-edu/research-centers/version/2011-Oct-18/doc/logs/csv2rdf4lod_log_*.txt
+
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_10_18.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_13_27.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_14_42.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_20_35.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_21_11.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_22_35.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_42_46.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_43_33.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_45_07.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_54_08.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_55_49.txt
+doc/logs/csv2rdf4lod_log_e1_2011-10-18T17_56_49.txt
+```
+
+```
 cr-trim-logs.sh -w
 ```
 
