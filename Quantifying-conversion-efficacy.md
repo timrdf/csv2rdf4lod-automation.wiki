@@ -138,3 +138,5 @@ From Bob Ferris via pedantic web
 
 
 DQM-Vocabulary  http://lists.w3.org/Archives/Public/public-semweb-lifesci/2011Oct/0044.html
+
+http://ckan.org/2011/01/20/data-quality-what-is-it/
