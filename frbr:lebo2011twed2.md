@@ -15,6 +15,37 @@ For this talk, I promised to cover the converter's "advanced features". Before w
     * [conversion:range_name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:range_name) to rdf:type the resources created from table cells.
     * [conversion:links_via](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:links_via) to assert owl:sameAs to DBPedia, GovTrack, and GeoNames.
 
+By the end of the night, we got to:
+
+```
+      #conversion:interpret [                                       |           conversion:enhance [
+      #   conversion:symbol        "";                              |              ov:csvRow 5;
+      #   conversion:interpretation conversion:null;                |              a conversion:HeaderRow;
+      #];                                                           |           ];
+      #conversion:enhance [                                         |         conversion:interpret [
+                                                                    >            conversion:symbol        "";
+                                                                    >            conversion:interpretation conversion:null; 
+                                                                    >         ];
+                                                                    >         conversion:enhance [
+      #   conversion:domain_template "tool_[r]";                              #   conversion:domain_template "tool_[r]";
+      #   conversion:domain_name     "Tool";                        |            conversion:domain_name     "FarmersMarket";
+      #];                                                           |         ];
+      #conversion:enhance [                                                   #conversion:enhance [
+      #   conversion:class_name "Tool";                                       #   conversion:class_name "Tool";
+      #   conversion:subclass_of <http://purl.org/...>;                       #   conversion:subclass_of <http://purl.org/...>;
+      #];                                                                     #];
+      conversion:enhance [                                                    conversion:enhance [
+         ov:csvCol          1;                                                   ov:csvCol          1;
+         ov:csvHeader       "Geographic Coordinates for U.S. Farme  |            ov:csvHeader       "locaddstate";
+         #conversion:label   "Geographic Coordinates for U.S. Farm  |            conversion:comment "State that the farmers' market is in.
+         conversion:comment "";                                     |            conversion:range   rdfs:Resource; # was rdfs:Literal
+         conversion:range   todo:Literal;                           |            conversion:range_name "State"; # was rdfs:Literal
+                                                                    >            # Lod-linking:(owl:sameAs)
+                                                                    >            conversion:links_via <http://www.rpi.edu/~lebot/lod-links
+                                                                    >                                 <http://www.rpi.edu/~lebot/lod-links
+                                                                    >                                 <http://www.rpi.edu/~lebot/lod-links
+                                                                    >            conversion:subject_of dcterms:identifier;
+```
 On the agenda for tonight:
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
