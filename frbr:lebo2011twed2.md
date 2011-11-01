@@ -91,7 +91,7 @@ Which got us from RDF that looked like:
 
 ds4383:thing_1367 
    dcterms:isReferencedBy <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
-   void:inDataset <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
+   void:inDataset         <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
    raw:column_1 "Hawaii" ;
    raw:column_2 "Alii Garden Market Place" ;
    raw:column_3 "75-6129 Alii Drive" ;
@@ -111,7 +111,7 @@ to RDF that looked like:
 
 ds4383:farmersMarket_1367 
    dcterms:isReferencedBy <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
-   void:inDataset <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
+   void:inDataset         <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
    a ds4383_vocab:FarmersMarket ;
    e1:locaddstate typed_state:Hawaii ;
    e1:mktname    "Alii Garden Market Place" ;
