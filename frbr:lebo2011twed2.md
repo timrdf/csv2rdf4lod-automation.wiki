@@ -39,7 +39,7 @@ By the end of the tutorial that night, we got the enhancement parameters from th
       ];
 ```
 
-to something that produces better RDF:
+to something that produces (slightly) better RDF:
 
 ```
       conversion:enhance [
