@@ -137,6 +137,8 @@ Although the above enhanced RDF that we got during the tutorial is better than t
 
 ```
 @prefix con: <http://www.w3.org/2000/10/swap/pim/contact#> .
+@prefix implicit_address: 
+ <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-27/http_www_w3_org_2000_10_swap_pim_contact_address/> .
 
 ds4383:farmersMarket_1367 
    dcterms:isReferencedBy <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-27> ;
