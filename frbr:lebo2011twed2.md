@@ -15,6 +15,20 @@ For this talk, I promised to cover the converter's "advanced features". Before w
     * [conversion:range_name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:range_name) to rdf:type the resources created from table cells.
     * [conversion:links_via](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:links_via) to assert owl:sameAs to DBPedia, GovTrack, and GeoNames.
 
+On the agenda for tonight:
+
+* [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
+* [[Automated creation of a new Versioned Dataset]]
+* [[Converting with cell based subjects]]
+* https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of
+* [publishing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish)
+* [[Named graph organization]]
+* [[Aggregating subsets of converted datasets]]
+* [[Patterns versus Templates]]
+* https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh
+* [[Using template variables to construct new values]]
+* [Version control strategies: only the essential minimum is needed](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed)
+
 [research_centers_web_v3_with_3yr_ave](https://docs.google.com/spreadsheet/ccc?key=0ApV67TM6Ml_wdEI3al9MaUI2WXVyVTZ1dE1OLUFKMkE&hl=en_US#gid=0)
 
 
