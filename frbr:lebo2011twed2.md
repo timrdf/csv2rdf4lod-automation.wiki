@@ -15,7 +15,7 @@ For this talk, I promised to cover the converter's "advanced features". Before w
     * [conversion:range_name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:range_name) to rdf:type the resources created from table cells.
     * [conversion:links_via](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:links_via) to assert owl:sameAs to DBPedia, GovTrack, and GeoNames.
 
-By the end of the night, we got from:
+By the end of the tutorial that night, we got from:
 
 ```
       #conversion:interpret [
