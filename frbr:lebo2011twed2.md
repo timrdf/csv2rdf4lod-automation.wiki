@@ -133,7 +133,7 @@ typed_state:Hawaii
    owl:sameAs <http://sws.geonames.org/5855797/> , govtrackusgov:HI , dbpedia:Hawaii .
 ```
 
-Although the enhanced RDF shown above is better than the raw, the following is even better because it reuses existing vocabulary that is recognized by existing systems:
+Although the above enhanced RDF that we got during the tutorial is better than the raw, the following is even better because it reuses existing vocabulary that is recognized by existing systems:
 
 ```
 @prefix con: <http://www.w3.org/2000/10/swap/pim/contact#> .
