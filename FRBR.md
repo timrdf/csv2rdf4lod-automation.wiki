@@ -11,6 +11,8 @@ See [[frbr:mccusker2012parallel]] to see how we combined FRBR and cryptographic 
 * <http://tw.rpi.edu/web/inside/ideas/SPAREvaluation>
 * <http://tw.rpi.edu/proj/portal.wiki/images/9/98/Frbr-core.rdf.manual.graffle.pdf>
 * [[frbr:lebo2011swpm]]
+* http://citeseer.ist.psu.edu/viewdoc/summary?doi=10.1.1.58.3198
+* http://manu.sporny.org/tmp/json-ld.org/spec/ED/rdf-graph-normalization/20111016/
 *  Who to follow
     * @LibrarianLite
     * @paradoxstar
