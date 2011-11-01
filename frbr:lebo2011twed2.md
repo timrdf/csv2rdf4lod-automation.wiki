@@ -1,6 +1,6 @@
 This page has materials for my second [TWed talk](http://tw.rpi.edu/web/TWed), which continues the introduction to [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) during [last month's TWed talk](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:lebo2011twed2).
 
-I promised to discuss "advanced features" of the converter. Before we do that, let's review the features we covered last time:
+I promised to cover the converter's "advanced features" Before we do that, let's review the features we covered last time:
 
 * Integration stages: name, retrieve, *[adjust]*, convert, *[enhance]*, publish, *[enhance]*.
 * The "Big Three" identifiers used to name a dataset: Source, Dataset, and Version.
