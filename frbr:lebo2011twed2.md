@@ -133,6 +133,36 @@ typed_state:Hawaii
    owl:sameAs <http://sws.geonames.org/5855797/> , govtrackusgov:HI , dbpedia:Hawaii .
 ```
 
+Although the enhanced RDF shown above is better than the raw, the following is even better because it reuses existing vocabulary that is recognized by existing systems:
+
+```
+@prefix con: <http://www.w3.org/2000/10/swap/pim/contact#> .
+
+ds4383:farmersMarket_1367 
+   dcterms:isReferencedBy <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-27> ;
+   void:inDataset         <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-27> ;
+   a ds4383_vocab:FarmersMarket ;
+   con:address   implicit_address:address_1367 ;
+   dcterms:title "Alii Garden Market Place" ;
+   wgs:lat "-155.9819183"^^xsd:decimal ;
+   wgs:long "19.61436844"^^xsd:decimal ;
+   ov:csvRow "1367"^^xsd:integer .
+
+implicit_address:address_1367 
+   a con:Address ;
+   con:stateOrProvince typed_state:Hawaii , 
+                       <http://sws.geonames.org/5855797/> , 
+                       govtrackusgov:HI , dbpedia:Hawaii ;
+   con:street "75-6129 Alii Drive" ;
+   con:city   "Kailua-Kona" ;
+   con:zip    "96740" .
+
+typed_state:Hawaii 
+   dcterms:identifier "Hawaii" ;
+   a ds4383_vocab:State ;
+   rdfs:label "Hawaii" ;
+   owl:sameAs <http://sws.geonames.org/5855797/> , govtrackusgov:HI , dbpedia:Hawaii .
+```
 On the agenda for tonight:
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
