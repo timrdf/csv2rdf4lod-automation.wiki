@@ -121,6 +121,12 @@ ds4383:farmersMarket_1367
    wgs:long      "-155.9819183"^^xsd:decimal ;
    wgs:lat       "19.61436844"^^xsd:decimal ;
    ov:csvRow     "1367"^^xsd:integer .
+
+typed_state:Hawaii 
+   dcterms:identifier "Hawaii" ;
+   a ds4383_vocab:State ;
+   rdfs:label "Hawaii" ;
+   owl:sameAs <http://sws.geonames.org/5855797/> , govtrackusgov:HI , dbpedia:Hawaii .
 ```
 
 On the agenda for tonight:
