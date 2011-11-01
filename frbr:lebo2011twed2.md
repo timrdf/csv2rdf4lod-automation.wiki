@@ -11,6 +11,6 @@ I promised to discuss "advanced features" of the converter. Before we do that, l
 
 * http://logd.tw.rpi.edu/demo/rpidemo/start.html
 * http://logd.tw.rpi.edu/demo/rpidemo/static/research.html
-** NOTE that AFAIK, no one has made the second one "live" (in terms of
+    * NOTE that AFAIK, no one has made the second one "live" (in terms of
 being driven by live queries rather than static JSON). Alvaro's center
 detail pages are, however.
