@@ -1,4 +1,4 @@
-This page has materials for my second [TWed talk](http://tw.rpi.edu/web/TWed), which continues the introduction to csv2rdf4lod during [last month's talk](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:lebo2011twed2).
+This page has materials for my second [TWed talk](http://tw.rpi.edu/web/TWed), which continues the introduction to [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) during [last month's TWed talk](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:lebo2011twed2).
 
 I promised to discuss "advanced features" of the converter. Before we do that, let's review the features we covered last time:
 
