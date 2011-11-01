@@ -106,8 +106,9 @@ ds4383:thing_1367
 to RDF that looked like:
 
 ```
-@prefix ds4383: <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28/> .
-@prefix e1:     <http://localhost/source/data-gov/dataset/4383/vocab/enhancement/1/> .
+@prefix ds4383:       <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28/> .
+@prefix ds4383_vocab: <http://localhost/source/data-gov/dataset/4383/vocab/> .
+@prefix e1:           <http://localhost/source/data-gov/dataset/4383/vocab/enhancement/1/> .
 
 ds4383:farmersMarket_1367 
    dcterms:isReferencedBy <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
