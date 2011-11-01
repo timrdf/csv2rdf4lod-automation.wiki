@@ -15,7 +15,7 @@ For this talk, I promised to cover the converter's "advanced features". Before w
     * [conversion:range_name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:range_name) to rdf:type the resources created from table cells.
     * [conversion:links_via](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:links_via) to assert owl:sameAs to DBPedia, GovTrack, and GeoNames.
 
-By the end of the tutorial that night, we got from:
+By the end of the tutorial that night, we got the enhancement parameters from the default:
 
 ```
       #conversion:interpret [
@@ -39,7 +39,7 @@ By the end of the tutorial that night, we got from:
       ];
 ```
 
-to:
+to something that produces better RDF:
 
 ```
       conversion:enhance [
@@ -83,7 +83,7 @@ to:
       ];
 ```
 
-Which got us from RDF that looked like:
+The enhancement parameters above got us from raw RDF that looked like:
 
 ```
 @prefix ds4383: <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28/> .
@@ -103,7 +103,7 @@ ds4383:thing_1367
    ov:csvRow "1367"^^xsd:integer .
 ```
 
-to RDF that looked like:
+to enhanced RDF that looks like:
 
 ```
 @prefix ds4383:       <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28/> .
