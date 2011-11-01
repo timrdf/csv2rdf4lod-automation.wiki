@@ -83,6 +83,46 @@ to:
       ];
 ```
 
+Which got us from RDF that looked like:
+
+```
+@prefix ds4383: <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28/> .
+@prefix raw:    <http://localhost/source/data-gov/dataset/4383/vocab/raw/> .
+
+ds4383:thing_1367 
+   dcterms:isReferencedBy <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
+   void:inDataset <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
+   raw:column_1 "Hawaii" ;
+   raw:column_2 "Alii Garden Market Place" ;
+   raw:column_3 "75-6129 Alii Drive" ;
+   raw:column_4 "Kailua-Kona" ;
+   raw:column_5 "96740" ;
+   raw:column_6 "-155.9819183" ;
+   raw:column_7 "19.61436844" ;
+   raw:column_8 "" ;
+   ov:csvRow "1367"^^xsd:integer .
+```
+
+to RDF that looked like:
+
+```
+@prefix ds4383: <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28/> .
+@prefix e1:     <http://localhost/source/data-gov/dataset/4383/vocab/enhancement/1/> .
+
+ds4383:farmersMarket_1367 
+   dcterms:isReferencedBy <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
+   void:inDataset <http://localhost/source/data-gov/dataset/4383/version/2011-Sep-28> ;
+   a ds4383_vocab:FarmersMarket ;
+   e1:locaddstate typed_state:Hawaii ;
+   e1:mktname    "Alii Garden Market Place" ;
+   e1:locaddst   "75-6129 Alii Drive" ;
+   e1:locaddcity "Kailua-Kona" ;
+   e1:locaddzip  "96740" ;
+   wgs:long      "-155.9819183"^^xsd:decimal ;
+   wgs:lat       "19.61436844"^^xsd:decimal ;
+   ov:csvRow     "1367"^^xsd:integer .
+```
+
 On the agenda for tonight:
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
