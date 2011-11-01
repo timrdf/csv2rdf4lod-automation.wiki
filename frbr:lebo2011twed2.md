@@ -7,12 +7,13 @@ I promised to discuss "advanced features" of the converter. Before we do that, l
 * Smart, naive bootstrap to contextualize the names of entities, and predicates, and classes.
 * Raw versus Enhanced: two Layers describing the same entities.
 * Enhancement parameters: declarative, RDF, lightweight, domain-independent, re-apply.
-    * Structural enhancements: [conversion:HeaderRow](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:HeaderRow)
-    * symbol/interpretation conversion:null ([doc](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret))
-    * [conversion:domain_name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:domain_name)
-    * [conversion:comment](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:comment)
-    * [conversion:range](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:range) rdfs:Literal and rdfs:Resource
-    * [conversion:range_name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:range_name)
+    * Structural enhancements: [conversion:HeaderRow](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:HeaderRow) because the header was on the fifth row.
+    * symbol/interpretation conversion:null ([doc](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret)) to prevent empty cells from producing empty triples.
+    * [conversion:domain_name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:domain_name) to rdf:type the rows.
+    * [conversion:comment](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:comment) to add an rdfs:comment to the resulting predicate.
+    * [conversion:range](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:range) rdfs:Resource to promote a cell value to a URI.
+    * [conversion:range_name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:range_name) to rdf:type the resources created from table cells.
+    * [conversion:links_via](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:links_via) to assert owl:sameAs to DBPedia, GovTrack, and GeoNames.
 
 [research_centers_web_v3_with_3yr_ave](https://docs.google.com/spreadsheet/ccc?key=0ApV67TM6Ml_wdEI3al9MaUI2WXVyVTZ1dE1OLUFKMkE&hl=en_US#gid=0)
 
