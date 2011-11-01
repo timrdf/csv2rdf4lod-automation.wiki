@@ -6,7 +6,7 @@ For this talk, I promised to cover the converter's "advanced features". Before w
 * The "Big Three" identifiers used to [name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name) a dataset: Source, Dataset, and Version.
 * Smart, naive bootstrap to contextualize the names of entities, and predicates, and classes.
 * Raw versus Enhanced: two Layers describing the **same** entities.
-* Enhancement parameters: declarative, RDF, lightweight, domain-independent, re-apply.
+* [Enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement): declarative, RDF, lightweight, domain-independent, re-apply.
     * Structural enhancements: [conversion:HeaderRow](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:HeaderRow) because the header was on the fifth row.
     * symbol/interpretation conversion:null ([doc](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret)) to prevent empty cells from producing empty triples.
     * [conversion:domain_name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:domain_name) to rdf:type the rows.
