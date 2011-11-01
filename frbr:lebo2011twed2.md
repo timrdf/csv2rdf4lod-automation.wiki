@@ -123,6 +123,9 @@ ds4383:farmersMarket_1367
    wgs:lat       "19.61436844"^^xsd:decimal ;
    ov:csvRow     "1367"^^xsd:integer .
 
+@prefix govtrackusgov: <http://www.rdfabout.com/rdf/usgov/geo/us/> .
+@prefix dbpedia:       <http://dbpedia.org/resource/> .
+
 typed_state:Hawaii 
    dcterms:identifier "Hawaii" ;
    a ds4383_vocab:State ;
