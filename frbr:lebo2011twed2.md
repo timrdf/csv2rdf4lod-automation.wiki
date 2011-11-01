@@ -70,6 +70,17 @@ to:
                               <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>;
          conversion:subject_of dcterms:identifier;
       ];
+      ...
+      conversion:enhance [
+         ov:csvCol          6;
+         conversion:equivalent_property wgs:long;
+         conversion:range   xsd:decimal;
+      ];
+      conversion:enhance [
+         ov:csvCol          7;
+         conversion:equivalent_property wgs:lat;
+         conversion:range   xsd:decimal;
+      ];
 ```
 
 On the agenda for tonight:
