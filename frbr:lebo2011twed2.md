@@ -2,7 +2,7 @@ This page has materials for my second [TWed talk](http://tw.rpi.edu/web/TWed), w
 
 I promised to discuss "advanced features" of the converter. Before we do that, let's review the features we covered last time:
 
-* Integration stages: (name, retrieve, [adjust], convert, [enhance], publish, [enhance])
+* Integration stages: name, retrieve, *[adjust]*, convert, *[enhance]*, publish, *[enhance]*.
 * The "Big Three" identifiers used to name a dataset: Source, Dataset, and Version.
 * Smart, naive bootstrap to contextualize the names of entities, and predicates, and classes.
 * Raw versus Enhanced: two Layers describing the same entities.
