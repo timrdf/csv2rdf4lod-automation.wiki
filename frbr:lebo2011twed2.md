@@ -260,6 +260,28 @@ will end up with:
 5 of 7 passed
 ```
 
+Enhancement Layer 1 looks like:
+
+```
+research-centers:researchCenter_16 
+   dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02> ;
+   void:inDataset         <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02> ;
+   a foaf:Organization , research-centers_vocab:ResearchCenter ;
+   e1:fund_home_organization_description value_of_fund_home_organization_description:Computational_Center_for_Nanotechnology_Innovations ;
+   e1:fund_home_portfolio_description "Vice President of Research" ;
+   e1:expenditures "1094012"^^xsd:integer ;
+   foaf:member typed_person:Chris_Carothers , typed_person:Mark_Shephard , typed_person:Catalin_Picu , typed_person:Assad_Oberai ;
+   e1:core_facilities typed_facility:CCNI , typed_facility:SCOREC ;
+   e1:signature_thrust typed_thrust:Nanotech , typed_thrust:Energy_Envt , typed_thrust:Biotech , typed_thrust:Media_Arts , typed_thrust:Comp_IT ;
+   e1:school typed_school:School_of_Science_School_of_Engineering ;
+   foaf:member typed_person:James_Myers , typed_person:Catalin_R_Picu , typed_person:Christopher_D_Carothers , typed_person:Saroj_K_Nayak , typed_person:Mark_S_Shephard , typed_person:Onkar_Sahni , typed_person:Kenneth_Jansen , typed_person:Tong_Zhang ;
+   e1:funding_source_distribution "Corp 100%" ;
+   e1:corporation "100"^^xsd:decimal ;
+   e1:average_expenditures "1,094,012" ;
+   e1:average_oh "134,468" ;
+   e1:acronym "CCNI" ;
+   ov:csvRow "16"^^xsd:integer .
+```
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [[Converting with cell based subjects]]
 * https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of
