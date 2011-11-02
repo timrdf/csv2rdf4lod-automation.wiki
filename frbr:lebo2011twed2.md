@@ -359,6 +359,35 @@ results in:
     rdfs:label         "Center for Advanced Interconnect Systems Technologies";
 ```
 
+* More LOD-Linking with [conversion:links_via](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:links_via), this time with a SPARQL query against our Abstract Person Instance Hub named graph.
+
+```
+      conversion:enhance [
+         ov:csvCol          4, 9, 10, 11;
+         conversion:equivalent_property foaf:member;
+         conversion:range_template "[/sd]typed/person/[.]";
+         rdfs:comment "lod-links from <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/instance-hub-people>";
+         a conversion:CaseInsensitiveLODLink;
+         conversion:links_via # Sesame doesn't like redirects?: <http://purl.org/twc/query/instance-hub/intranet/people>;
+<http://logd.tw.rpi.edu:8890/sparql?default-graph-uri=&query=PREFIX+foaf%3A++++%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%2F%3E%0D%0APREFIX+dcterms%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+owl%3A+++++%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E%0D%0ACONSTRUCT+{+%3Fperson+dcterms%3Aidentifier+%3Fid+}%0D%0AWHERE+{%0D%0A++GRAPH+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Ftwc-rpi-edu%2Fdataset%2Finstance-hub-people%3E++{%0D%0A++++%3Fp+a+foaf%3APerson%3B+owl%3AsameAs+%3Fperson+%3B+dcterms%3Aidentifier+%3Fid%0D%0A++}%0D%0A}&debug=on&timeout=&format=application%2Frdf%2Bxml>;
+         conversion:subject_of dcterms:identifier;
+         conversion:range rdfs:Resource;
+      ];
+```
+
+which uses this SPARQL query:
+
+```
+PREFIX foaf:    <http://xmlns.com/foaf/0.1/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX owl:     <http://www.w3.org/2002/07/owl#>
+CONSTRUCT { ?person dcterms:identifier ?id }
+WHERE {
+  GRAPH <http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/instance-hub-people>  {
+    ?p a foaf:Person; owl:sameAs ?person ; dcterms:identifier ?id
+  }
+}
+```
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [publishing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish)
 * [[Named graph organization]] and [[Aggregating subsets of converted datasets]]
