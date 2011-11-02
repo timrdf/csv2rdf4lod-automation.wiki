@@ -263,8 +263,10 @@ will end up with:
 Enhancement Layer 1 looks like:
 
 ```
-@prefix research-centers: <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02/> .
-@prefix typed_person:     <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/typed/person/> .
+@prefix research-centers: 
+  <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02/> .
+@prefix typed_person:     
+  <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/typed/person/> .
 
 research-centers:researchCenter_16 
   dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
