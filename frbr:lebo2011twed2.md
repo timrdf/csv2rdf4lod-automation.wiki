@@ -172,6 +172,7 @@ typed_state:Hawaii
 ### On the agenda for tonight:
 
 * Finish up Farmers Market example
+    * Reconstruct (and verify) the RDF
 * Start and Finish RPI Research Center example
     * Reconstruct (and verify) the RDF
     * Layer 1 versus Layer 2 (cell-based qb)
