@@ -289,6 +289,11 @@ value_of_fund_home_organization_description:Computational_Center_for_Nanotechnol
    e1:average_oh "134,468" ;
    e1:acronym "CCNI" ;
    ov:csvRow "16"^^xsd:integer .
+
+typed_person:Chris_Carothers 
+   dcterms:identifier "Chris Carothers" ;
+   a research-centers_vocab:Faculty , foaf:Person ;
+   owl:sameAs typed_person:Christopher_D_Carothers .
 ```
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [[Converting with cell based subjects]]
