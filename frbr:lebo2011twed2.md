@@ -353,8 +353,8 @@ results in:
 
 ```
  typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies 
-    a research-centers_vocab:ResearchCenter, 
-      foaf:Organization;
+    a research-centers_vocab:ResearchCenter, # <- A local class just created.
+      foaf:Organization;                     # <- A class that "everyone" recognizes.
     dcterms:identifier "Center for Advanced Interconnect Systems Technologies";
     rdfs:label         "Center for Advanced Interconnect Systems Technologies";
 ```
