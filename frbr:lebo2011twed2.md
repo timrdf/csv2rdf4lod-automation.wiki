@@ -301,7 +301,7 @@ Running `./convert-research-centers.sh -e 2` will produce Enhancement Layer 2:
 ```
 research-centers:expenditureProportion_5_14 
   dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
-  void:inDataset <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02> ;
+   void:inDataset        <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
    a research-centers_vocab:ExpenditureProportion ;
 
    e2:research_center typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies ;
@@ -316,8 +316,8 @@ research-centers:expenditureProportion_5_14
    e2:acronym "CAIST" .
 
 research-centers:expenditureProportion_5_16 
-  dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
-   void:inDataset <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02> ;
+   dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
+   void:inDataset        <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
    a research-centers_vocab:ExpenditureProportion ;
 
    e2:research_center typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies ;
@@ -332,7 +332,7 @@ research-centers:expenditureProportion_5_16
 
 research-centers:expenditureProportion_5_18 
    dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
-   void:inDataset <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02> ;
+   void:inDataset         <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
    a research-centers_vocab:ExpenditureProportion ;
 
    e2:research_center typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies ;
