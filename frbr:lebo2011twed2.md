@@ -213,7 +213,9 @@ will end up at:
 2 of 2 passed
 ```
 
-This enhanced layer is used in Alvaro's [Farmers Markets demo](http://graves.cl/farmersmarket/zipcode.html)
+This enhanced layer is used in Alvaro's [Farmers Markets demo](http://graves.cl/farmersmarket/zipcode.html):
+
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/4383/version/2010-Oct-22/doc/alvaro-farmers-markets.png" alt="farmers markets in 12180"/>
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [[Converting with cell based subjects]]
