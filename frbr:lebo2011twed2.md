@@ -174,6 +174,10 @@ On the agenda for tonight:
 ```
 mkdir ~/Desktop/reproduce; cd ~/Desktop/reproduce
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov/4383 source/data-gov/4383
+cd source/data-gov/4383/version/
+./retrieve.sh
+cd 2011-Nov-02
+cr-test-conversion.sh --setup -v
 ```
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
