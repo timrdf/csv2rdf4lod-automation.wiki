@@ -272,7 +272,8 @@ research-centers:researchCenter_5
   dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
   void:inDataset <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
    a foaf:Organization , research-centers_vocab:ResearchCenter ;
-   e1:fund_home_organization_description value_of_fund_home_organization_description:Center_for_Advanced_Interconnect_Systems_Technologies ;
+   e1:fund_home_organization_description 
+value_of_fund_home_organization_description:Center_for_Advanced_Interconnect_Systems_Technologies ;
    e1:fund_home_portfolio_description "Vice President of Research" ;
    e1:expenditures "113670"^^xsd:integer ;
    foaf:member typed_person:Toh-Ming_Lu , 
