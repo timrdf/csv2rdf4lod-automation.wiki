@@ -177,10 +177,15 @@ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/sourc
 cd source/data-gov/4383/version/
 ./retrieve.sh
 cd 2011-Nov-02
+```
+
+The above commands will retrieve and enhance the original tabular data (skipping the raw layer, b/c that is useless). But how do we know we "got it right"? We can use [cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh) to run SPARQL query unit tests that are version controlled in the data root along with `retrieve.sh` and the enhancement parameters:
+
+```
 cr-test-conversion.sh --setup -v
 ```
 
-will end up at:
+will populate a TDB triple store in a local directory and run the unit tests against it:
 
 ```
 ../../rq/test/ask/present/alabama-lod-linked-directly-referenced.rq (Ask => Yes)
@@ -262,7 +267,6 @@ will end up with:
 * [[Named graph organization]]
 * [[Aggregating subsets of converted datasets]]
 * [[Patterns versus Templates]]
-* https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh
 * [[Using template variables to construct new values]]
 
 
