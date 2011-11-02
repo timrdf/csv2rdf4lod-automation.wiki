@@ -225,6 +225,7 @@ New dataset: RPI administration handed us a spreadsheet a couple of weeks ago an
 ```
 mkdir ~/Desktop/reproduce; cd ~/Desktop/reproduce
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-rpi-edu/research-centers/ source/data-rpi-edu/research-centers
+cd source/data-rpi-edu/research-centers/version/
 ```
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
