@@ -308,8 +308,6 @@ research-centers:expenditureProportion_5_14
 
    ov:csvRow "5"^^xsd:integer ;
    ov:csvCol "14"^^xsd:integer ;
-   e2:average_expenditures "113,670" ;
-   e2:average_oh "8,500" ;
    e2:acronym "CAIST" .
 
 research-centers:expenditureProportion_5_16 
@@ -323,8 +321,6 @@ research-centers:expenditureProportion_5_16
 
    ov:csvRow "5"^^xsd:integer ;
    ov:csvCol "16"^^xsd:integer ;
-   e2:average_expenditures "113,670" ;
-   e2:average_oh "8,500" ;
    e2:acronym "CAIST" .
 
 research-centers:expenditureProportion_5_18 
@@ -338,8 +334,6 @@ research-centers:expenditureProportion_5_18
 
    ov:csvRow "5"^^xsd:integer ;
    ov:csvCol "18"^^xsd:integer ;
-   e2:average_expenditures "113,670" ;
-   e2:average_oh "8,500" ;
    e2:acronym "CAIST" .
 ```
 
