@@ -331,7 +331,7 @@ research-centers:expenditureProportion_5_16
    e2:acronym "CAIST" .
 
 research-centers:expenditureProportion_5_18 
-  dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
+   dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
    void:inDataset <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02> ;
    a research-centers_vocab:ExpenditureProportion ;
 
