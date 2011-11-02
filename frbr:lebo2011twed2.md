@@ -267,7 +267,12 @@ will end up with:
 * [[Named graph organization]] and [[Aggregating subsets of converted datasets]]
 * [[Patterns versus Templates]] and [[Using template variables to construct new values]]
 
+Preserve backward compatibility:
 
+```
+cd source/data-rpi-edu/research-centers/version/2011-Nov-02
+./convert-research-centers.sh -e 3
+```
 
 ### Web apps
 
