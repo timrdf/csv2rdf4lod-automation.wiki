@@ -186,7 +186,8 @@ will end up at:
 ../../rq/test/ask/present/alabama-lod-linked-directly-referenced.rq (Ask => Yes)
 
       ?address 
-         con:stateOrProvince typed_state:Alabama, dbpedia:Alabama , govtrackus:AL , <http://sws.geonames.org/4829764/> ;
+         con:stateOrProvince typed_state:Alabama, dbpedia:Alabama , govtrackus:AL , 
+                             <http://sws.geonames.org/4829764/> ;
          con:zip "36420";
       .
       typed_state:Alabama 
