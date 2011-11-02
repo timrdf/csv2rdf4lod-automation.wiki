@@ -388,11 +388,12 @@ WHERE {
   }
 }
 ```
+
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [publishing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish)
 * [[Named graph organization]] and [[Aggregating subsets of converted datasets]]
 
-<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-rpi-edu/research-centers/version/2011-Oct-22/doc/named-graph-organization.png" width="50%" alt="void:dataDumps are loaded into the SPARQL endpoint">
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-rpi-edu/research-centers/version/2011-Oct-22/doc/named-graph-organization.png" width="800 px" alt="void:dataDumps are loaded into the SPARQL endpoint">
 
 Preserve backward compatibility:
 
