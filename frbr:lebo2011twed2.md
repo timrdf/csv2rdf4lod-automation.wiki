@@ -294,9 +294,7 @@ research-centers:researchCenter_5
    ov:csvRow "5"^^xsd:integer .
 ```
 
-Running `./convert-research-centers.sh -e 2` will produce Enhancement Layer 2:
-
-
+Running `./convert-research-centers.sh -e 2` will produce Enhancement Layer 2, which [converts with cell based subjects](Converting with cell based subjects) to create VoID-friendly RDF:
 
 ```
 research-centers:expenditureProportion_5_14 
@@ -346,7 +344,6 @@ research-centers:expenditureProportion_5_18
 ```
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
-* [[Converting with cell based subjects]]
 * https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of
 * [publishing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish)
 * [[Named graph organization]] and [[Aggregating subsets of converted datasets]]
