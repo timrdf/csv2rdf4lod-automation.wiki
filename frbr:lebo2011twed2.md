@@ -380,7 +380,7 @@ Questions:
 
 ### Web apps
 
-<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-rpi-edu/research-centers/version/2011-Oct-22/doc/overview.png" alt="pie chart node link diagram of RPI research centers funding and interconnection by shared members"/>
+<a href="http://logd.tw.rpi.edu/demo/rpidemo/static/research.html"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-rpi-edu/research-centers/version/2011-Oct-22/doc/overview.png" alt="pie chart node link diagram of RPI research centers funding and interconnection by shared members"/></a>
 
 * http://logd.tw.rpi.edu/demo/rpidemo/start.html
 * http://logd.tw.rpi.edu/demo/rpidemo/static/research.html
