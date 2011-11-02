@@ -213,6 +213,8 @@ will end up at:
 2 of 2 passed
 ```
 
+This enhanced layer is used in Alvaro's [Farmers Markets demo](http://graves.cl/farmersmarket/zipcode.html)
+
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [[Converting with cell based subjects]]
 * https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of
