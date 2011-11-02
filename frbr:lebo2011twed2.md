@@ -300,6 +300,7 @@ typed_person:Chris_Carothers
    a research-centers_vocab:Faculty , foaf:Person ;
    owl:sameAs typed_person:Christopher_D_Carothers .
 ```
+
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [[Converting with cell based subjects]]
 * https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of
