@@ -337,7 +337,7 @@ research-centers:expenditureProportion_5_18
    e2:acronym "CAIST" .
 ```
 
-* https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of
+* [conversion:subclass_of](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of) is an enhancement that connects local vocabulary to popular vocabulary, making our data more interoperable.
 
 ```
       conversion:enhance [
