@@ -7,7 +7,7 @@ For this talk, I promised to cover the converter's "advanced features". Before w
 * Smart, naive bootstrap to contextualize the names of entities, and predicates, and classes.
     * incrementally "peel away" context to increase interoperability.
 * Raw versus Enhanced: two Layers describing the **same** entities.
-    * incremental and backward compatible.
+    * incremental and backward compatible (i.e., monotonic).
 * [Enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) are declarative, RDF, lightweight, domain-independent, and re-applicable. We covered seven of them:
     * Structural enhancements: [conversion:HeaderRow](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:HeaderRow) because the header was on the fifth row.
     * symbol/interpretation conversion:null ([doc](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret)) to prevent empty cells from producing empty triples.
