@@ -217,7 +217,9 @@ will end up at:
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/4383/version/2010-Oct-22/doc/alvaro-farmers-markets.png" alt="farmers markets in 12180"/>
 
-New dataset: [research_centers_web_v3_with_3yr_ave](https://docs.google.com/spreadsheet/ccc?key=0ApV67TM6Ml_wdEI3al9MaUI2WXVyVTZ1dE1OLUFKMkE&hl=en_US#gid=0)
+New dataset: 
+* Google Spreadsheet: [research_centers_web_v3_with_3yr_ave](https://docs.google.com/spreadsheet/ccc?key=0ApV67TM6Ml_wdEI3al9MaUI2WXVyVTZ1dE1OLUFKMkE&hl=en_US#gid=0)
+* Version controlled [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root): [research-centers](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-rpi-edu/research-centers/)
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [[Converting with cell based subjects]]
