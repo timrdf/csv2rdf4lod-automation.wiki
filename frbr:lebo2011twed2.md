@@ -299,7 +299,51 @@ Running `./convert-research-centers.sh -e 2` will produce Enhancement Layer 2:
 
 
 ```
+research-centers:expenditureProportion_5_14 
+  dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
+  void:inDataset <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02> ;
+   a research-centers_vocab:ExpenditureProportion ;
 
+   e2:research_center typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies ;
+   e2:funding_type 
+<http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/funding-type/Corporation> ;
+   rdf:value "0.16399999999999998"^^xsd:decimal ;
+
+   ov:csvRow "5"^^xsd:integer ;
+   ov:csvCol "14"^^xsd:integer ;
+   e2:average_expenditures "113,670" ;
+   e2:average_oh "8,500" ;
+   e2:acronym "CAIST" .
+
+research-centers:expenditureProportion_5_16 
+  dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
+   void:inDataset <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02> ;
+   a research-centers_vocab:ExpenditureProportion ;
+
+   e2:research_center typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies ;
+   e2:funding_type <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/funding-type/State> ;
+   rdf:value "0.8088"^^xsd:decimal ;
+
+   ov:csvRow "5"^^xsd:integer ;
+   ov:csvCol "16"^^xsd:integer ;
+   e2:average_expenditures "113,670" ;
+   e2:average_oh "8,500" ;
+   e2:acronym "CAIST" .
+
+research-centers:expenditureProportion_5_18 
+  dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02>;
+   void:inDataset <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/version/2011-Nov-02> ;
+   a research-centers_vocab:ExpenditureProportion ;
+
+   e2:research_center typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies ;
+   e2:funding_type <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/funding-type/Other> ;
+   rdf:value "0.027200000000000002"^^xsd:decimal ;
+
+   ov:csvRow "5"^^xsd:integer ;
+   ov:csvCol "18"^^xsd:integer ;
+   e2:average_expenditures "113,670" ;
+   e2:average_oh "8,500" ;
+   e2:acronym "CAIST" .
 ```
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
