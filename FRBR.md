@@ -14,6 +14,7 @@ See [[frbr:mccusker2012parallel]] to see how we combined FRBR and cryptographic 
 * http://citeseer.ist.psu.edu/viewdoc/summary?doi=10.1.1.58.3198 (@gcarothers)
 * http://manu.sporny.org/tmp/json-ld.org/spec/ED/rdf-graph-normalization/20111016/ (@gcarothers)
     * http://appft1.uspto.gov/netacgi/nph-Parser?Sect1=PTO1&Sect2=HITOFF&d=PG01&p=1&u=%2Fnetahtml%2FPTO%2Fsrchnum.html&r=1&f=G&l=50&s1=%2220040098670%22.PGNR.&OS=DN/20040098670&RS=DN/20040098670 which includes awk and wasn't granted (@gcarothers)
+* This post references two papers about the "nature of files" <http://hardware.slashdot.org/story/11/11/01/1249224/rethinking-the-nature-of-files>
 *  Who to follow
     * @LibrarianLite
     * @paradoxstar
