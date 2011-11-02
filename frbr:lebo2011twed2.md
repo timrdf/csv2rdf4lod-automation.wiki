@@ -294,7 +294,7 @@ research-centers:researchCenter_5
    ov:csvRow "5"^^xsd:integer .
 ```
 
-Running `./convert-research-centers.sh -e 2` will produce Enhancement Layer 2, which [converts with cell based subjects](Converting with cell based subjects) to create VoID-friendly RDF:
+Running `./convert-research-centers.sh -e 2` will produce Enhancement Layer 2, which [converts with cell based subjects](Converting with cell based subjects) to create [RDF Data Cube](http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html)-friendly RDF:
 
 ```
 research-centers:expenditureProportion_5_14 
