@@ -305,8 +305,7 @@ research-centers:expenditureProportion_5_14
    a research-centers_vocab:ExpenditureProportion ;
 
    e2:research_center typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies ;
-   e2:funding_type 
-<http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/funding-type/Corporation> ;
+   e2:funding_type <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/funding-type/Corporation> ;
    rdf:value "0.16399999999999998"^^xsd:decimal ;
 
    ov:csvRow "5"^^xsd:integer ;
