@@ -337,11 +337,32 @@ research-centers:expenditureProportion_5_18
    e2:acronym "CAIST" .
 ```
 
-* [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of
+
+```
+      conversion:enhance [
+         conversion:domain_name "ResearchCenter";
+      ];
+      conversion:enhance [
+         conversion:class_name "ResearchCenter";
+         conversion:subclass_of foaf:Organization;
+      ];
+```
+
+results in:
+
+```
+typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies 
+   a research-centers_vocab:ResearchCenter, 
+     foaf:Organization;
+   dcterms:identifier "Center for Advanced Interconnect Systems Technologies";
+   rdfs:label         "Center for Advanced Interconnect Systems Technologies";
+```
+
+* [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [publishing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish)
 * [[Named graph organization]] and [[Aggregating subsets of converted datasets]]
-* [[Patterns versus Templates]] and [[Using template variables to construct new values]]
+
 
 Preserve backward compatibility:
 
@@ -350,9 +371,12 @@ cd source/data-rpi-edu/research-centers/version/2011-Nov-02
 ./convert-research-centers.sh -e 3
 ```
 
+* [[Patterns versus Templates]] and [[Using template variables to construct new values]]
+
 Questions:
 
 * For each research center, how many foaf:members does it have?
+* Number of members versus funding amount for each researcher?
 
 ### Web apps
 
