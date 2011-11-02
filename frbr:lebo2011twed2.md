@@ -172,8 +172,8 @@ On the agenda for tonight:
 * [[Automated creation of a new Versioned Dataset]]
 
 ```
-$ mkdir ~/Desktop/reproduce; cd ~/Desktop/reproduce
-$ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov/4383 source/data-gov/4383
+mkdir ~/Desktop/reproduce; cd ~/Desktop/reproduce
+svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov/4383 source/data-gov/4383
 ```
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
