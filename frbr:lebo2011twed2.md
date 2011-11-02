@@ -226,6 +226,29 @@ New dataset: RPI administration handed us a spreadsheet a couple of weeks ago an
 mkdir ~/Desktop/reproduce; cd ~/Desktop/reproduce
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-rpi-edu/research-centers/ source/data-rpi-edu/research-centers
 cd source/data-rpi-edu/research-centers/version/
+./retrieve.sh
+ cd 2011-Nov-02
+cr-test-conversion.sh --setup --verbose
+```
+
+will end up with:
+
+```
+................................................................................
+../../rq/test/ask/present/people-lod-link.rq (Ask => Yes)
+
+      <http://logd.tw.rpi.edu/source/data-rpi-edu/dataset/research-centers/typed/person/James_Hendler> 
+         a research-centers_vocab:Faculty , foaf:Person ;
+         dcterms:identifier "James Hendler" ;
+         owl:sameAs <http://dbpedia.org/resource/James_Hendler> .
+
+-\-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-*-!-!-!-*-!-!-/           \ \ \ FAIL / / /
+../../rq/test/ask/present/person-not-a-person.rq (Ask => No)
+
+      <http://logd.tw.rpi.edu/demo/rpidemo/typed/person/Lucy_T_Zhang> a foaf:Person .
+
+--------------------------------------------------------------------------------
+5 of 7 passed
 ```
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
