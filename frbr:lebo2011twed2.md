@@ -274,6 +274,10 @@ cd source/data-rpi-edu/research-centers/version/2011-Nov-02
 ./convert-research-centers.sh -e 3
 ```
 
+Questions:
+
+* For each research center, how many foaf:members does it have?
+
 ### Web apps
 
 * http://logd.tw.rpi.edu/demo/rpidemo/start.html
