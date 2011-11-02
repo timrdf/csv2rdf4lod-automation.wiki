@@ -264,10 +264,8 @@ will end up with:
 * [[Converting with cell based subjects]]
 * https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of
 * [publishing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish)
-* [[Named graph organization]]
-* [[Aggregating subsets of converted datasets]]
-* [[Patterns versus Templates]]
-* [[Using template variables to construct new values]]
+* [[Named graph organization]] and [[Aggregating subsets of converted datasets]]
+* [[Patterns versus Templates]] and [[Using template variables to construct new values]]
 
 
 
