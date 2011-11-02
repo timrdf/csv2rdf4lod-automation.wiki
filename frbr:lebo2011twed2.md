@@ -352,11 +352,11 @@ research-centers:expenditureProportion_5_18
 results in:
 
 ```
-typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies 
-   a research-centers_vocab:ResearchCenter, 
-     foaf:Organization;
-   dcterms:identifier "Center for Advanced Interconnect Systems Technologies";
-   rdfs:label         "Center for Advanced Interconnect Systems Technologies";
+ typed_researchcenter:Center_for_Advanced_Interconnect_Systems_Technologies 
+    a research-centers_vocab:ResearchCenter, 
+      foaf:Organization;
+    dcterms:identifier "Center for Advanced Interconnect Systems Technologies";
+    rdfs:label         "Center for Advanced Interconnect Systems Technologies";
 ```
 
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
