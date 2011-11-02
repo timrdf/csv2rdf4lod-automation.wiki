@@ -171,6 +171,18 @@ typed_state:Hawaii
 
 ### On the agenda for tonight:
 
+* Finish up Farmers Market example
+* Start and Finish RPI Research Center example
+    * Reconstruct (and verify) the RDF
+    * Layer 1 versus Layer 2 (cell-based qb)
+    * Subclass enhancement
+    * Templates to consolidate People
+    * LOD-Linking from SPARQL query
+    * SPARQL Named graph organization
+    * Publish/bin/*
+
+### Finishing up Farmers Market
+
 * [[Automated creation of a new Versioned Dataset]]
 
 Since someone (me) already went through the effort to specify the enhancement parameters, others (us) can reapply them to reconstruct the same RDF. We can reconstruct it using the following commands.
