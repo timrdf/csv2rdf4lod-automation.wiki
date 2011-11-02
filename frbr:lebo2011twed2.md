@@ -217,6 +217,8 @@ will end up at:
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/4383/version/2010-Oct-22/doc/alvaro-farmers-markets.png" alt="farmers markets in 12180"/>
 
+New dataset: [research_centers_web_v3_with_3yr_ave](https://docs.google.com/spreadsheet/ccc?key=0ApV67TM6Ml_wdEI3al9MaUI2WXVyVTZ1dE1OLUFKMkE&hl=en_US#gid=0)
+
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [[Converting with cell based subjects]]
 * https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of
@@ -227,8 +229,6 @@ will end up at:
 * https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh
 * [[Using template variables to construct new values]]
 * [Version control strategies: only the essential minimum is needed](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed)
-
-[research_centers_web_v3_with_3yr_ave](https://docs.google.com/spreadsheet/ccc?key=0ApV67TM6Ml_wdEI3al9MaUI2WXVyVTZ1dE1OLUFKMkE&hl=en_US#gid=0)
 
 
 ### Web apps
