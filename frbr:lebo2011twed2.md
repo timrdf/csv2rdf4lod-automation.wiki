@@ -378,19 +378,19 @@ Questions:
 * For each research center, how many foaf:members does it have?
 * Number of members versus funding amount for each researcher?
 
-### Web apps
+### Research Center Web Applications
+
+Using the enhanced RDF created above, two web applications were created and connected by their common topic:
+
+* http://logd.tw.rpi.edu/demo/rpidemo/start.html was created first to allow traditional navigation
+* http://logd.tw.rpi.edu/demo/rpidemo/static/research.html was created to provide an overview
+    * this overview provided links according to their URIs, which resolved to the pages at http://logd.tw.rpi.edu/demo/rpidemo/start.html
+    * Currently, this second demo is not "live" (in terms of being driven by live queries rather than static JSON). Alvaro's center detail pages are, however.
 
 <a href="http://logd.tw.rpi.edu/demo/rpidemo/static/research.html"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-rpi-edu/research-centers/version/2011-Oct-22/doc/overview.png" alt="pie chart node link diagram of RPI research centers funding and interconnection by shared members"/></a>
 
-* http://logd.tw.rpi.edu/demo/rpidemo/start.html
-* http://logd.tw.rpi.edu/demo/rpidemo/static/research.html
-    * NOTE that AFAIK, no one has made the second one "live" (in terms of
-being driven by live queries rather than static JSON). Alvaro's center
-detail pages are, however.
+Clicking on "Center for Flow Physics and Control" will resolve its URI and redirect to HTML:
 
-
-<a href="http://logd.tw.rpi.edu/demo/rpidemo/static/research.html"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-rpi-edu/research-centers/version/2011-Oct-22/doc/research-center.png" alt="pie chart node link diagram of RPI research centers funding and interconnection by shared members"/></a>
-
-
+<a href="http://logd.tw.rpi.edu/demo/rpidemo/version/2011-Oct-17/researchCenter_26"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-rpi-edu/research-centers/version/2011-Oct-22/doc/research-center.png" alt="pie chart node link diagram of RPI research centers funding and interconnection by shared members"/></a>
 
 
