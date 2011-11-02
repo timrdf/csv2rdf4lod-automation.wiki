@@ -173,6 +173,8 @@ typed_state:Hawaii
 
 * [[Automated creation of a new Versioned Dataset]]
 
+Since someone (me) already went through the effort to specify the enhancement parameters, others (us) can reapply them to reconstruct the same RDF. We can reconstruct it using the following commands.
+
 ```
 mkdir ~/Desktop/reproduce; cd ~/Desktop/reproduce
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov/4383 source/data-gov/4383
@@ -181,9 +183,10 @@ cd source/data-gov/4383/version/
 cd 2011-Nov-02
 ```
 
-The above commands will retrieve and enhance the original tabular data (skipping the raw layer, b/c that is useless). But how do we know we "got it right"? We can use [cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh) to run SPARQL query unit tests that are version controlled in the data root along with `retrieve.sh` and the enhancement parameters:
+The above commands will retrieve and enhance the original tabular data (skipping the raw layer, b/c that is useless). But how do we know we "got it right"? We can use [cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh) to run SPARQL query unit tests that are version controlled in the data skeleton, along with `retrieve.sh` and the enhancement parameters. Testing is done within the [[conversion cockpit]], just like conversion.
 
 ```
+cd 2011-Nov-02
 cr-test-conversion.sh --setup -v
 ```
 
@@ -397,12 +400,6 @@ WHERE {
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-rpi-edu/research-centers/version/2011-Oct-22/doc/named-graph-organization.png" width="800 px" alt="void:dataDumps are loaded into the SPARQL endpoint">
 
-Preserve backward compatibility:
-
-```
-cd source/data-rpi-edu/research-centers/version/2011-Nov-02
-./convert-research-centers.sh -e 3
-```
 
 * [[Patterns versus Templates]] and [[Using template variables to construct new values]]
 
@@ -427,3 +424,13 @@ Clicking on "Center for Flow Physics and Control" will resolve its URI and redir
 <a href="http://logd.tw.rpi.edu/demo/rpidemo/version/2011-Oct-17/researchCenter_26"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-rpi-edu/research-centers/version/2011-Oct-22/doc/research-center.png" alt="pie chart node link diagram of RPI research centers funding and interconnection by shared members"/></a>
 
 
+### Enhancement Layer 3
+
+csv2rdf4lod is designed to allow third parties to incrementally improve the RDF representation of tabular data. The layering design that csv2rdf4lod embodies permits backward compatibility by ensuring monotonic assertions with subsequent layers. Since the demonstrations above already use layers 1 and 2, we don't want to prematurely change that structure.
+
+But since they were created, we realized a better way to model the structure. We can press on and start a layer 3:
+
+```
+cd source/data-rpi-edu/research-centers/version/2011-Nov-02
+./convert-research-centers.sh -e 3
+```
