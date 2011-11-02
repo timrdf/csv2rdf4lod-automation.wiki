@@ -213,7 +213,7 @@ will end up at:
 2 of 2 passed
 ```
 
-This enhanced layer is used in Alvaro's [Farmers Markets demo](http://graves.cl/farmersmarket/zipcode.html):
+[This enhanced layer](logd.tw.rpi.edu/source/data-gov/dataset/4383/version/2010-Oct-22/conversion/enhancement/1) is used in Alvaro's [Farmers Markets demo](http://graves.cl/farmersmarket/zipcode.html):
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/4383/version/2010-Oct-22/doc/alvaro-farmers-markets.png" alt="farmers markets in 12180"/>
 
