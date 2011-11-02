@@ -222,7 +222,7 @@ New dataset: RPI administration handed us a spreadsheet a couple of weeks ago an
 * Google Spreadsheet: [research_centers_web_v3_with_3yr_ave](https://docs.google.com/spreadsheet/ccc?key=0ApV67TM6Ml_wdEI3al9MaUI2WXVyVTZ1dE1OLUFKMkE&hl=en_US#gid=0)
 * Version controlled data root: [research-centers](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-rpi-edu/research-centers/) (from here, you can see it has unit tests, a retrieve.sh, and existing enhancement paramters)
 
-Following [[Automated creation of a new Versioned Dataset]] again, we can follow the retrieve, convert, test pattern:
+Following [[Automated creation of a new Versioned Dataset]] again, we can follow the retrieve, convert, test cycle:
 
 ```
 mkdir ~/Desktop/reproduce; cd ~/Desktop/reproduce
