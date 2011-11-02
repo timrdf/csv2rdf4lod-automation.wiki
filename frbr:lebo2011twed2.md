@@ -180,6 +180,38 @@ cd 2011-Nov-02
 cr-test-conversion.sh --setup -v
 ```
 
+will end up at:
+
+```
+../../rq/test/ask/present/alabama-lod-linked-directly-referenced.rq (Ask => Yes)
+
+      ?address 
+         con:stateOrProvince typed_state:Alabama, dbpedia:Alabama , govtrackus:AL , <http://sws.geonames.org/4829764/> ;
+         con:zip "36420";
+      .
+      typed_state:Alabama 
+         dcterms:identifier "Alabama";
+         rdfs:label         "Alabama";
+         owl:sameAs dbpedia:Alabama , govtrackus:AL , <http://sws.geonames.org/4829764/> 
+      .
+
+................................................................................
+../../rq/test/ask/present/alabama-lod-linked-indirectly-referenced.rq (Ask => Yes)
+
+      ?address 
+         con:stateOrProvince typed_state:Alabama;
+         con:zip "36420";
+      .
+      typed_state:Alabama 
+         dcterms:identifier "Alabama";
+         rdfs:label         "Alabama";
+         owl:sameAs dbpedia:Alabama , govtrackus:AL , <http://sws.geonames.org/4829764/> 
+      .
+
+--------------------------------------------------------------------------------
+2 of 2 passed
+```
+
 * [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) and ([[CSV2RDF4LOD environment variables]])
 * [[Converting with cell based subjects]]
 * https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subclass_of
