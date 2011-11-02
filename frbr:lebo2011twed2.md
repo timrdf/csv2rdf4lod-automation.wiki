@@ -220,7 +220,9 @@ will end up at:
 New dataset: RPI administration handed us a spreadsheet a couple of weeks ago and said, "show it to us!"
 
 * Google Spreadsheet: [research_centers_web_v3_with_3yr_ave](https://docs.google.com/spreadsheet/ccc?key=0ApV67TM6Ml_wdEI3al9MaUI2WXVyVTZ1dE1OLUFKMkE&hl=en_US#gid=0)
-* Version controlled data root: [research-centers](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-rpi-edu/research-centers/) (from here, you can see it has unit tests, a retrieve.sh, and existing enhancement paramters)
+* Version controlled data root: [research-centers](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-rpi-edu/research-centers/) 
+    * from here^^, you can see it has unit tests, a retrieve.sh, and existing enhancement parameters
+    * read more at [Version control strategies: only the essential minimum is needed](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed)
 
 Following [[Automated creation of a new Versioned Dataset]] again, we can follow the retrieve, convert, test cycle:
 
@@ -262,7 +264,7 @@ will end up with:
 * [[Patterns versus Templates]]
 * https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh
 * [[Using template variables to construct new values]]
-* [Version control strategies: only the essential minimum is needed](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed)
+
 
 
 ### Web apps
