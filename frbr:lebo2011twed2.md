@@ -387,3 +387,10 @@ Questions:
     * NOTE that AFAIK, no one has made the second one "live" (in terms of
 being driven by live queries rather than static JSON). Alvaro's center
 detail pages are, however.
+
+
+<a href="http://logd.tw.rpi.edu/demo/rpidemo/static/research.html"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-rpi-edu/research-centers/version/2011-Oct-22/doc/research-center.png" alt="pie chart node link diagram of RPI research centers funding and interconnection by shared members"/></a>
+
+
+
+
