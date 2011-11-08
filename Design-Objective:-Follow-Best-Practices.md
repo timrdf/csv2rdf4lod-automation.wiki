@@ -26,3 +26,18 @@
 ```
 <link rel="alternate" type="application/rdf+xml" href="/individual/n1225880055/n1225880055.rdf" /> 
 ```
+
+
+### LOC example
+
+<link rel="alternate" type="application/rdf+xml" href="http://id.loc.gov/vocabulary/countries.rdf"/>
+
+```
+rapper -q -g -o turtle http://id.loc.gov/vocabulary/countries.html
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix : <http://www.w3.org/1999/xhtml> .
+
+<http://id.loc.gov/vocabulary/countries.html>
+    <http://www.w3.org/1999/xhtml/vocab#alternate> <http://id.loc.gov/vocabulary/countries.json>, <http://id.loc.gov/vocabulary/countries.nt>, <http://id.loc.gov/vocabulary/countries.rdf>, <http://id.loc.gov/vocabulary/countries/feed/1> ;
+    <http://www.w3.org/1999/xhtml/vocab#stylesheet> <http://id.loc.gov/static/css/loc_print_v2.css>, <http://id.loc.gov/static/css/loc_standard_v2.css> .
+```
