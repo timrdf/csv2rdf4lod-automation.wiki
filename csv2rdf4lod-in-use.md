@@ -29,6 +29,7 @@ These files can be referenced by [[conversion:links_via]] to assert entities wit
 
 * Countries
     * <http://www.cs.utoronto.ca/~mfazel/lod-links/country-dbpedia.ttl>
+    * http://id.loc.gov/vocabulary/countries.html
 * U.S. States/Territories
     * <http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>
     * <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>
