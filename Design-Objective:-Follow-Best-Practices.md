@@ -16,6 +16,8 @@
 * <http://www.w3.org/QA/2011/05/hash_uris.html>
 * <http://nuts.geovocab.org/>
 * <http://www.w3.org/DesignIssues/Abstractions.html>
+* http://www.companieshouse.gov.uk/about/miscellaneous/URI.shtml
+* http://blog.opencorporates.com/2011/10/24/why-we-helped-design-the-new-uk-companies-house-uris/
 
 ### 303 Redirects and HTML link
 
