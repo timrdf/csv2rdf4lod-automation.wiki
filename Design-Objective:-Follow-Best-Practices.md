@@ -30,7 +30,9 @@
 
 ### LOC example
 
+```
 <link rel="alternate" type="application/rdf+xml" href="http://id.loc.gov/vocabulary/countries.rdf"/>
+```
 
 ```
 rapper -q -g -o turtle http://id.loc.gov/vocabulary/countries.html
