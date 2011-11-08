@@ -202,6 +202,8 @@ a conversion:CaseInsensitiveLODLink;
 
 ### See also
 
+* [[csv2rdf4lod in use]] for a list of lod-link files.
+
 See also [[conversion:range_template]] to control the URI produced for an object. This allows direct connection because the URI for the new entity will be identical to the URI of the external entity. [[conversion:domain_template]] does the same thing for naming the subject.
 
 P. Bouquet, H. Stoermer, and D. Giacomuzzi. OKKAM: Enabling a Web of Entities.	In I3: Identity, Identifiers, Identification. Proceedings of the WWW2007 Workshop on Entity-Centric Approaches to Information and Knowledge Management on the Web, Banff, Canada, May 8, 2007., CEUR Workshop Proceedings, ISSN 1613-0073, May 2007. online <http://CEUR-WS.org/Vol-249/submission_150.pdf>.
