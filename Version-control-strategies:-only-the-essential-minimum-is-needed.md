@@ -14,7 +14,6 @@ The following command will create your working copy of [LOGD's full data skeleto
 $ mkdir escience-logd-svn
 $ cd escience-logd-svn
 $ svn checkout --depth=immediates https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
-bash-3.2$ svn checkout --depth=immediates https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source
 A    source/opengov-se
 A    source/env-gov-bc-ca
 A    source/toronto-ca
