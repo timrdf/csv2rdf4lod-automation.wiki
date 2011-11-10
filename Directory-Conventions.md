@@ -94,3 +94,9 @@ bash-3.2$ cr-dataset-uri.sh
 ```
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/cr-trim-logs.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-trim-logs.sh) is an initial example for how to use the is-pwd-a.sh pattern to recursively process the entire data skeleton.
+
+```
+sourceID=`is-pwd-a.sh  cr:bone --id-of source`
+datasetID=`is-pwd-a.sh cr:bone --id-of dataset`
+versionID=`is-pwd-a.sh cr:bone --id-of version`
+```
