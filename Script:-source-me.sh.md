@@ -1,3 +1,10 @@
+```
+# <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
+#     rdfs:seeAlso 
+#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
+#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
+```
+
 `source-me.sh` has been renamed to `my-csv2rdf4lod-source-me.sh` to help make it clear that it sets up [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) **for your** system. `my-csv2rdf4lod-source-me.sh` should go under version control with the rest of your project, along with the [data root](csv2rdf4lod data root) and skeleton.
 
 ### Simple use
