@@ -42,7 +42,9 @@ Not having the following dependencies available will cause varying degrees of fa
 * SuRF and rdflib 3.x - used by pcurl.py and friends ([Jim McCusker](https://github.com/jimmccusker)'s contributions).
     * `easy_install -U surf surf.sesame2 surf.sparql_protocol surf.rdflib`
 * tdbloader / tdbquery
-    * d
+    * [tdb-0.8.2.zip](http://sourceforge.net/projects/jena/files/TDB/TDB-0.8.2/tdb-0.8.2.zip/download)
+    * http://tw.rpi.edu/portal/Configuring_Joseki_%2B_Pellet_%2B_TDB
+    * http://tw.rpi.edu/web/inside/endpoints/installing-tdb-and-joseki
 
 ### Rolling back with git
 
