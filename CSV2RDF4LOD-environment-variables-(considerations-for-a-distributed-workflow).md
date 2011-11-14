@@ -23,7 +23,7 @@ csv2rdf4lod-source-me-when-ACTIVITYNAME.sh
 
 ### Including documentation pointers
 
-We recommend including these comments in your source-mes so people have pointers to the latest information about what they are for and how to use them.
+We recommend including these comments in your [source-mes](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh) so people have pointers to the latest information about what they are for and how to use them.
 
 ```
 #3 <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
