@@ -319,3 +319,32 @@ WHERE {
   }
 }
 ```
+
+### Dump files for most recent versions of an abstract dataset
+
+```
+PREFIX dcterms:    <http://purl.org/dc/terms/>
+PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
+# Get the dump files for the most recently modified versions of any MetaDataset
+# Omit the dump files for any version of the same abstract dataset that is older than another version.
+SELECT ?versioned ?modified (MIN(?d) AS ?dump)
+WHERE {
+   {
+       SELECT ?abstract (MAX(?m) AS ?modified)
+       WHERE {
+           GRAPH ?g {
+               ?abstract void:subset [ void:subset [ a conversion:LayerDataset, conversion:MetaDataset ]; dcterms:modified ?m ]
+           }
+       }
+       GROUP BY ?abstract
+   }
+   GRAPH ?g {
+       ?abstract void:subset ?versioned .
+       ?versioned void:subset [ a conversion:LayerDataset, conversion:MetaDataset ];
+           dcterms:modified ?modified;
+           void:dataDump ?d
+   }
+}
+GROUP BY ?versioned ?modified
+ORDER BY ?versioned ?modified
+```
