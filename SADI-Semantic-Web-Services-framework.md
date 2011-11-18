@@ -1,4 +1,4 @@
-**Semantic Automated Discovery and Integration** ([SADI](http://sadiframework.org)) is the coolest way to do web services. It requires so little, and naturally reuses the semantic web to communicate what each service *does* in terms of OWL semantics for its inputs and outputs. Their source code is on [google code](http://code.google.com/p/sadi/source/browse/#svn%2Ftrunk) and they offer some [training sessions](http://sadiframework.org/training/), which have some very straightforward and concise introduction materials.
+**Semantic Automated Discovery and Integration** ([SADI](http://sadiframework.org)) is the coolest way to do web services. It requires so little, and naturally reuses the semantic web to communicate what each service *does* by using OWL semantics for its inputs and outputs. If OWL is too heavyweight, then you can also just use RDFS. Their source code is on [google code](http://code.google.com/p/sadi/source/browse/#svn%2Ftrunk) and they offer some [training sessions](http://sadiframework.org/training/), which have some very straightforward and concise introduction materials.
 
 ### SADI's hello world from curl
 
