@@ -30,7 +30,7 @@ Step 3: See what owl:Class it accepts (`NamedIndividual`):
 Step 4: Grab the description of `NamedIndividual`:
 
 ```
-rapper -i rdfxml -o turtle http://sadiframework.org/examples/hello.owl#NamedIndividual > hello.owl
+rapper -g -o turtle http://sadiframework.org/examples/hello.owl#NamedIndividual > hello.owl
 ```
 
 and (Step 5) find out that `NamedIndividual` needs at least one [foaf:name](http://xmlns.com/foaf/0.1/):
