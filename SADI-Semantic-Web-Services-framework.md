@@ -84,3 +84,6 @@ Add `-H "Accept: text/rdf+n3"` to get Turtle instead of RDF/XML:
 
 There is a [SADI plugin](http://sadi.googlecode.com/svn/trunk/sadi.protege/doc/sadi_plugin.html) for Protege that lets you invoke a SADI service using instances in a currently loaded ontology.
 
+### What next?
+
+See the [page on DataFAQs wiki](https://github.com/timrdf/DataFAQs/wiki/SADI%20Semantic%20Web%20Services%20framework) for how to write your first SADI service in python.
