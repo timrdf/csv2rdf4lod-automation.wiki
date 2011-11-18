@@ -120,6 +120,12 @@ whenever you want to create a new versioned dataset by retrieving the data file 
 
 Use the retrieve.sh template.
 
+```
+cd source/contactingthecongress/directory-for-the-112th-congress/version
+cp $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh retrieve.sh
+```
+
+
 ### Codifying intermediate tweaks with a global 2manual.sh
 
 ```
