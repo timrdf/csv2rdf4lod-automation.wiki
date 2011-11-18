@@ -80,6 +80,10 @@ Add `-H "Accept: text/rdf+n3"` to get Turtle instead of RDF/XML:
       hello:greeting "Hello, Tim!" .
 ```
 
+### Using Protege's SADI plugin to get a greeting
+
+There is a [SADI plugin](http://sadi.googlecode.com/svn/trunk/sadi.protege/doc/sadi_plugin.html) for Protege that lets you invoke a SADI service using instances in a currently loaded ontology.
+
 ### Notes on SADI for LOBD with Jim McC
 
 Jim McCusker created a python API that can be used to create a SADI service. This adds a third language to the two that already exist (Java and Perl).
