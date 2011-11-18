@@ -9,7 +9,7 @@ Step 1: Find out that <http://sadiframework.org/examples/hello> is a _SADI servi
 Step 2: Get a Turtle description of the service from the service itself (using the RDF pocketknife [rapper](http://librdf.org/raptor/)):
 
 ```
-rapper -i rdfxml -o turtle  http://sadiframework.org/examples/hello > service-interface-definition.ttl
+rapper -g -o turtle  http://sadiframework.org/examples/hello > service-interface-definition.ttl
 ```
 
 Step 3: See what owl:Class it accepts (`NamedIndividual`):
