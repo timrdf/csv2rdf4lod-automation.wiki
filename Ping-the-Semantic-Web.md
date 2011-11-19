@@ -1,3 +1,7 @@
+Must be done from a machine whose IP is registered at pingthesemanticweb.com
+
+### Success 1 
+
 <http://homepages.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>
 
 ```
@@ -8,11 +12,23 @@ curl http://pingthesemanticweb.com/rest/?url=http%3A%2F%2Fhomepages.rpi.edu%2F~l
 </response>
 ```
 
-Must be done from a machine whose IP is registered at pingthesemanticweb.com
+### Success 2
+
+<http://homepages.rpi.edu/~lebot/lebot.foaf>
+
+```
+curl http://pingthesemanticweb.com/rest/?url=http%3A%2F%2Fhomepages.rpi.edu%2F~lebot%2Flebot.foaf
+<response>
+	<message>Thanks for pinging Ping the Semantic Web.</message>
+	<flerror>0</flerror>
+</response>
+```
+
+### Failures
 
 Would not work on:
 
-* https://raw.github.com/timrdf/csv2rdf4lod-automation/master/doc/instances/person/lebot.foaf
+* https://raw.github.com/timrdf/csv2rdf4lod-automation/master/doc/instances/person/lebot.foaf (scheme? domain? it's the same file as above.)
 * http://logd.tw.rpi.edu/source/twc-rpi-edu/file/iogds/version/2011-Nov-15/conversion/twc-rpi-edu-iogds-2011-Nov-15.void.ttl
 
 ```
