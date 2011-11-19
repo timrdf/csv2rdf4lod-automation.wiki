@@ -1,3 +1,5 @@
+[[CSV2RDF4LOD_HOME]][/bin/util/ptsw.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/ptsw.sh) returns the URLs required to notify Ping the Semantic Web about the RDF documents listed.
+
 Must be done from a machine whose IP is registered at pingthesemanticweb.com
 
 ### Success 1 
