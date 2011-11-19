@@ -9,3 +9,14 @@ curl http://pingthesemanticweb.com/rest/?url=http%3A%2F%2Fhomepages.rpi.edu%2F~l
 ```
 
 Must be done from a machine whose IP is registered at pingthesemanticweb.com
+
+Would not work on:
+* https://raw.github.com/timrdf/csv2rdf4lod-automation/master/doc/instances/person/lebot.foaf
+* http://logd.tw.rpi.edu/source/twc-rpi-edu/file/iogds/version/2011-Nov-15/conversion/twc-rpi-edu-iogds-2011-Nov-15.void.ttl
+
+```
+<response>
+	<message>Ping the Semantic Web is not allowed to index this URL.</message>
+	<flerror>1</flerror>
+</response>
+```
