@@ -4,6 +4,23 @@ Since [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) is be
 
 Ultimately, verifying that the conversion meets *your expectations* makes your applications **more stable**.
 
+### Running the unit tests
+
+Make sure tdbloader is installed and on your path:
+
+```
+$ which tdbloader
+/opt/tdb/TDB-0.8.2/bin/tdbloader
+```
+
+From your [[conversion cockpit]], run:
+
+```
+cr-test-conversion.sh --setup --verbose
+```
+
+This will use `tdbloader` to load the `publish/*` dump files into `publish/tdb/` and run the unit tests at `../../rq` or `rq/`.
+
 ### Implementation
 
 The script $[[CSV2RDF4LOD_HOME]][/bin/util/cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) is a start at tackling this challenge. Like virtually all other <code>cr-</code> scripts, it is invoked from any [[conversion cockpit]]. When invoked, it applies a variety of SPARQL queries to verify the converted data.
