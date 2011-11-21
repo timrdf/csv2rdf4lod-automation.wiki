@@ -72,6 +72,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * [Linked Data Integration Framework](http://www4.wiwiss.fu-berlin.de/bizer/ldif/) (uses R2R Mapping and SILK)
 * [Spotfire](http://spotfire.tibco.com/) "[Spreadsheets in Spotfire as Linked Open Data](http://semanticommunity.info/@api/deki/files/13040/=BrandNiemann07282011.pptx)"
 * Pentaho Data Integration suite (http://kettle.pentaho.com/) for converting from relational DBs to RDF. They also used it to translate from XML to RDF.
+* Populous (http://populous.org.uk) uses the ontology pre-processing language (OPPL) to convert spreadsheet data in OWL/RDF. It also supports validating spreadsheet content against existing ontologies. Populous is a spawn of RightField (http://rightfield.org.uk). RightField allows the creation of spreadsheets that have ontology terms embedded within them for data validation. -Simon Jupp
 
 ### DataLift
 
