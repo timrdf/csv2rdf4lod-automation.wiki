@@ -18,6 +18,7 @@
 * <http://www.w3.org/DesignIssues/Abstractions.html>
 * http://www.companieshouse.gov.uk/about/miscellaneous/URI.shtml
 * http://blog.opencorporates.com/2011/10/24/why-we-helped-design-the-new-uk-companies-house-uris/
+* http://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven
 
 ### 303 Redirects and HTML link
 
