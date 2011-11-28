@@ -30,7 +30,7 @@ Our aggregation process captures provenance during the following activities:
 
 ----  
 
-The trace illustrated below is captured using the data.gov-specific script <code>dg-create-dataset-dir.sh</code>, which is run from the directory __/source/data-gov/__ using csv2rdf4lod's directory structure convention. The script combines <code>pcurl.sh</code> (described below) and a custom data.gov details page scrapper that asserts the <code>irw:refersTo</code> relationship between the details page and the data file download link. This same approach can be applied to dataset listing pages from organizations other than data.gov to produce the same type of connections.  
+The trace illustrated below is captured using the data.gov-specific script $[[CSV2RDF4LOD_HOME]][/bin/dg-create-dataset-dir.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dg-create-dataset-dir.sh), which is run from the directory __/source/data-gov/__ using csv2rdf4lod's [directory structure convention](Directory Conventions). The script combines $[[CSV2RDF4LOD_HOME]][/bin/util/pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh) (described below) and a custom data.gov details page scrapper that asserts the `irw:refersTo` relationship between the details page and the data file download link. This same approach can be applied to dataset listing pages from organizations other than data.gov to produce the same type of connections.  
 
 ----  
 
