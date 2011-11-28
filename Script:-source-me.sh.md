@@ -20,13 +20,16 @@ The script [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Sc
 When invoking the [[conversion trigger]] from the [[conversion cockpit]], the variables in `csv2rdf4lod-source-me.sh` will be set for to apply to this specific project.
 
 ```
-bash-3.2$ cr-pwd.sh 
+$ cr-pwd.sh 
 source/data-rpi-edu/research-centers/version/2011-Oct-18
 
-bash-3.2$ cr-vars.sh | grep COMPRESS
+$ cr-pwd-type.sh 
+cr:conversion-cockpit
+
+$ cr-vars.sh | grep COMPRESS
 CSV2RDF4LOD_PUBLISH_COMPRESS  true         # This will be overridden by ../csv2rdf4lod-source-me.sh 
 
-bash-3.2$ cat ../csv2rdf4lod-source-me.sh 
+$ cat ../csv2rdf4lod-source-me.sh 
 CSV2RDF4LOD_PUBLISH_COMPRESS="false"       # This will be used when converting
 ```
 
