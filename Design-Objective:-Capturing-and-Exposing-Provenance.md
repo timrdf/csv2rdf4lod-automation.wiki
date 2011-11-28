@@ -58,6 +58,7 @@ $ ls
   > WhiteHouse-WAVES-Released-0910.csv.pml.ttl
 ``` 
 
+
 The results of these commands can be found on LOGD at <a href="http://logd.tw.rpi.edu/source/whitehouse-gov/provenance_file/visitor-records/version/0910/source/WhiteHouse-WAVES-Released-0910.csv">WhiteHouse-WAVES-Released-0910.csv</a> and <a href="http://logd.tw.rpi.edu/source/whitehouse-gov/provenance_file/visitor-records/version/0910/source/WhiteHouse-WAVES-Released-0910.csv.pml.ttl">WhiteHouse-WAVES-Released-0910.csv.pml.ttl</a>. For a more detailed discussion on dataset naming, dataset versioning, and the file directory structure used by csv2rdf4lod, see <a href="http://logd.tw.rpi.edu/tutorial/getting_started_csv2rdf4lod_create_verbatim_rdf_conversions_tabular_data">
 Getting started with csv2rdf4lod to create verbatim RDF conversions of tabular data</a>.
 
