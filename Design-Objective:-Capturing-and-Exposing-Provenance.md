@@ -38,7 +38,7 @@ The trace illustrated below is captured using the data.gov-specific script [bin/
 
 <font color="#FF0000">2</font> - Retrieving the data file  
 ==  
-The provenance of data file downloads is captured by csv2rdf4lod's utility [bin/util/pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh), which wraps the unix <code>curl</code> command to provide the same functionality with one addition -- the creation of an additional metadata file for each download requested. The additional file contains the provenance of the extracted file including:
+The provenance of data file downloads is captured by csv2rdf4lod's utility [bin/util/pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh), which wraps the unix <code>curl</code> command to provide the same functionality with one addition -- the creation of an additional metadata file for each download requested. The metadata file contains the provenance of the retrieved file including:
 
 * Original URL request, its HTTP header, and its reported last-modified dateTime.
 * Final URL redirect, its HTTP header, and its reported last-modified dateTime.
