@@ -47,7 +47,7 @@ The provenance of data file downloads is captured by csv2rdf4lod's utility [bin/
 * An association between the downloaded file and the final URL from which it was retrieved.
 * The md5 of the downloaded file.  
 
-The following commands illustrate how to use <code>pcurl.sh</code> to capture the retrieval of the white house visitor list. First, the __source/__ directory is created to contain an exact copy of what we retrieved from the White House. Although the location of this directory follows csv2rdf4lod's "source - dataset - version" naming convention, <code>pcurl.sh</code> can be used anywhere to request any URL. Next, we go into the source directory and call <code>pcurl.sh</code> like we would call <code>curl</code>. After it completes, we see the retrieved file and its provenance in the same directory. <code>pcurl.sh</code> also accepts the <code>-I</code> parameter to only retrieve the HTTP header information.  
+The following commands illustrate how to use <code>pcurl.sh</code> to capture the retrieval of the white house visitor list. First, the __source/__ directory is created to hold an exact copy of the file we retrieved from the White House (see [[Conversion cockpit]]). Although the location of this directory follows csv2rdf4lod's "source - dataset - version" naming convention, <code>pcurl.sh</code> can be used anywhere to request any URL. Next, we go into the source directory and call <code>pcurl.sh</code> like we would call <code>curl</code>. After it completes, we see the retrieved file and its provenance in the same directory. <code>pcurl.sh</code> also accepts the <code>-I</code> parameter to only retrieve the HTTP header information.  
 
 ----  
 
