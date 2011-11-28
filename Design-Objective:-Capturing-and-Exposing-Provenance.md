@@ -30,7 +30,7 @@ Our aggregation process captures provenance during the following activities:
 
 ----  
 
-The trace illustrated below is captured using the data.gov-specific script [bin/dg-create-dataset-dir.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dg-create-dataset-dir.sh), which is run from the directory __/source/data-gov/__ using csv2rdf4lod's [directory structure convention](Directory Conventions). The script combines [bin/util/pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh) (described below) and a custom data.gov details page scrapper that asserts the `irw:refersTo` relationship between the details page and the data file download link. This same approach can be applied to dataset listing pages from organizations other than data.gov to produce the same type of connections.  
+The trace illustrated below is captured using the data.gov-specific script [bin/dg-create-dataset-dir.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dg-create-dataset-dir.sh), which is run from the directory __/source/data-gov/__ using csv2rdf4lod's [directory structure convention](Directory Conventions). The script combines [bin/util/pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh) and a custom data.gov details page scrapper that asserts the `irw:refersTo` relationship between the details page and the data file download link. This same approach can be applied to dataset listing pages from organizations other than data.gov to produce the same type of connections.  
 
 ----  
 
@@ -38,7 +38,7 @@ The trace illustrated below is captured using the data.gov-specific script [bin/
 
 <font color="#FF0000">2</font> - Retrieving the data file  
 ==  
-The provenance of data file downloads is captured by csv2rdf4lod's utility <code>pcurl.sh</code>, which wraps the unix <code>curl</code> command to provide the same functionality with one addition -- the creation of an additional file for each download requested. The additional file contains the provenance of the extracted file including:
+The provenance of data file downloads is captured by csv2rdf4lod's utility [bin/util/pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh), which wraps the unix <code>curl</code> command to provide the same functionality with one addition -- the creation of an additional metadata file for each download requested. The additional file contains the provenance of the extracted file including:
 
 * Original URL request, its HTTP header, and its reported last-modified dateTime.
 * Final URL redirect, its HTTP header, and its reported last-modified dateTime.
