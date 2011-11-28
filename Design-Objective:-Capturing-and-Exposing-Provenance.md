@@ -28,11 +28,7 @@ Our aggregation process captures provenance during the following activities:
 
 <a href="http://logd.tw.rpi.edu/demo/datagov_survey_dataset_modification_dates">Data.gov survey: data source modification dates</a> describes an example of how URL redirects are followed from data.gov's details page (e.g. http://www.data.gov/details/1000) to the actual data URL available from the hosting government agency (e.g. <a href="http://www.epa.gov/enviro/html/frs_demo/geospatial_data/state_files/state_single_nm.zip">http://www.epa.gov/enviro/html/frs_demo/geospatial_data/state_files/state_single_nm.zip</a>). The figure used in the discussion is reproduced below. This trace provides justification for its connection to data.gov and shows how we came to find the data that we retrieved. On a more practical level, it also allows us to associate the dataset to data.gov in a general fashion. Since csv2rdf4lod is agnostic to the source of information, it does not hard-code a dataset as being "from data.gov" or any other source you may be interested in curating -- it simply accepts short identifiers for the source, dataset, and version so that it can construct URIs for the entities it creates. Although the source identifier is used to create a URI for the source that can be described in detail later, and csv2rdf4lod allows for direct annotation within enhancement parameters itself, it would require an unreasonable amount of time to manually complete for thousands of datasets. With provenance, the connection from a __downloaded file__ (and its resulting dataset) to __how we found out about the file__ in the first place provides that connection with minimal effort.  
 
-----  
-
 The trace illustrated below is captured using the data.gov-specific script [bin/dg-create-dataset-dir.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dg-create-dataset-dir.sh), which is run from the directory __/source/data-gov/__ using csv2rdf4lod's [directory structure convention](Directory Conventions). The script combines [bin/util/pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh) and a custom data.gov details page scrapper that asserts the `irw:refersTo` relationship between the details page and the data file download link. This same approach can be applied to dataset listing pages from organizations other than data.gov to produce the same type of connections.  
-
-----  
 
 <img src="http://data-gov.tw.rpi.edu/w/images/3/37/Data.gov-survey-pml.png" width="800px"/>
 
@@ -75,8 +71,6 @@ The provenance of data files extracted from a zip archive is captured by csv2rdf
 
 The following commands illustrate how to use <code>punzip.sh</code> to capture the extraction of files from a zip archive of the data.gov's dataset 1000 (EPA Facility Registry System Facilities for the State of New Mexico). 
 
-----  
-
 ```
 $ cd /source/data-gov/1000/version/2010-Aug-30/source
 $ ls
@@ -92,8 +86,6 @@ $ ls
   > STATE_SINGLE_NM.CSV.pml.ttl
 ```
 
-----
-
 The results of these commands can be found on LOGD at <a href="http://logd.tw.rpi.edu/source/data-gov/provenance_file/1000/version/2010-Aug-30/source/STATE_SINGLE_NM.CSV.pml.ttl">STATE_SINGLE_NM.CSV.pml.ttl</a> and <a href="http://logd.tw.rpi.edu/source/data-gov/provenance_file/1000/version/2010-Aug-30/source/Facility_State_File_Documentation_0401_2010.pdf.pml.ttl">Facility_State_File_Documentation_0401_2010.pdf.pml.ttl</a>.
 
 
@@ -101,15 +93,10 @@ The results of these commands can be found on LOGD at <a href="http://logd.tw.rp
 ==
 It is a primary objective in our aggregation process to minimize the amount of manual modifications throughout the process. The [structure assistance parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow) provided by <a href="https://github.com/timrdf/csv2rdf4lod-automation/wiki">csv2rdf4lod</a> allow us to describe which non-data regions of an original tabular file should be avoided and how certain common interpretations should be applied -- including adding or renaming column headers. This declarative-based approach reduces the amount of manual labor, preserves the state of original data _as we received it_, and decreases the risk of human error.
 
-----  
-
 Unfortunately, not all modifications are supported, and manual effort is required to continue development of the dataset. As an example, the most recent (<a href="http://www.whitehouse.gov/blog/2010/09/24/over-700000-records">24 September, 2010</a>) White House Visitors list changed from a comma-separated file to a tab-separated. In previous versions, we were able to apply csv2rdf4lod interpretations directly to the source file, but because the (tab) delimiter is not a current parameter in csv2rdf4lod, manual replacement was required. An extra step is required, and we need to account for this in the provenance of our conversion. 
-
-----  
 
 The following four unix commands illustrate how this is achieved. First, the __manual/__ directory is created to contain any data files that required manual intervention before continuing to the conversion process. Next, the original data file that we obtained from the White House website is used to create a modified analog in the __manual__ directory. Next, we note the association between the original and modified analog using the justify.sh script, which produces the justifications in __manual/WhiteHouse-WAVES-Released-0910.csv.pml.ttl__.
 
-----  
 
 ```
 $ mkdir manual
@@ -117,8 +104,6 @@ $ cat source/WhiteHouse-WAVES-Released-0910.csv | tr '\t' ',' > manual/WhiteHous
 $ justify.sh source/WhiteHouse-WAVES-Released-0910.csv manual/WhiteHouse-WAVES-Released-0910.csv tab2comma
 $ less manual/WhiteHouse-WAVES-Released-0910.csv.pml.ttl
 ```
-
-----
 
 The results of these commands can be found on LOGD at <a href="http://logd.tw.rpi.edu/source/whitehouse-gov/provenance_file/visitor-records/version/0910/manual/WhiteHouse-WAVES-Released-0910.csv.pml.ttl">WhiteHouse-WAVES-Released-0910.csv.pml.ttl</a>
 
