@@ -51,14 +51,14 @@ The following commands illustrate how to use <code>pcurl.sh</code> to capture th
 
 ----  
 
-<codeblock>
-   $ mkdir -p /source/whitehouse-gov/visitor-records/version/0910/source
-   $ cd /source/whitehouse-gov/visitor-records/version/0910/source
-   $ pcurl.sh http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0910.csv
-   $ ls
-     > WhiteHouse-WAVES-Released-0910.csv
-     > WhiteHouse-WAVES-Released-0910.csv.pml.ttl
-</codeblock>
+```
+$ mkdir -p /source/whitehouse-gov/visitor-records/version/0910/source
+$ cd /source/whitehouse-gov/visitor-records/version/0910/source
+$ pcurl.sh http://www.whitehouse.gov/files/disclosures/visitors/WhiteHouse-WAVES-Released-0910.csv
+$ ls
+  > WhiteHouse-WAVES-Released-0910.csv
+  > WhiteHouse-WAVES-Released-0910.csv.pml.ttl
+```
 
 ----  
 
@@ -81,20 +81,20 @@ The following commands illustrate how to use <code>punzip.sh</code> to capture t
 
 ----  
 
-<code>
- $ cd /source/data-gov/1000/version/2010-Aug-30/source
- $ ls
-   > state_single_nm.zip
-   > state_single_nm.zip.pml.ttl
- $ punzip.sh state_single_nm.zip
- $ ls
-   > state_single_nm.zip
-   > state_single_nm.zip.pml.ttl
-   > Facility_State_File_Documentation_0401_2010.pdf
-   > Facility_State_File_Documentation_0401_2010.pdf.pml.ttl
-   > STATE_SINGLE_NM.CSV 
-   > STATE_SINGLE_NM.CSV.pml.ttl
-</code>  
+```
+$ cd /source/data-gov/1000/version/2010-Aug-30/source
+$ ls
+  > state_single_nm.zip
+  > state_single_nm.zip.pml.ttl
+$ punzip.sh state_single_nm.zip
+$ ls
+  > state_single_nm.zip
+  > state_single_nm.zip.pml.ttl
+  > Facility_State_File_Documentation_0401_2010.pdf
+  > Facility_State_File_Documentation_0401_2010.pdf.pml.ttl
+  > STATE_SINGLE_NM.CSV 
+  > STATE_SINGLE_NM.CSV.pml.ttl
+```
 
 ----
 
@@ -115,12 +115,12 @@ The following four unix commands illustrate how this is achieved. First, the __m
 
 ----  
 
-<code>
-   $ mkdir manual
-   $ cat source/WhiteHouse-WAVES-Released-0910.csv | tr '\t' ',' > manual/WhiteHouse-WAVES-Released-0910.csv
-   $ justify.sh source/WhiteHouse-WAVES-Released-0910.csv manual/WhiteHouse-WAVES-Released-0910.csv tab2comma
-   $ less manual/WhiteHouse-WAVES-Released-0910.csv.pml.ttl
-</code>
+```
+$ mkdir manual
+$ cat source/WhiteHouse-WAVES-Released-0910.csv | tr '\t' ',' > manual/WhiteHouse-WAVES-Released-0910.csv
+$ justify.sh source/WhiteHouse-WAVES-Released-0910.csv manual/WhiteHouse-WAVES-Released-0910.csv tab2comma
+$ less manual/WhiteHouse-WAVES-Released-0910.csv.pml.ttl
+```
 
 ----
 
