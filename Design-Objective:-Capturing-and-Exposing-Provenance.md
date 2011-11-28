@@ -99,7 +99,7 @@ The results of these commands can be found on LOGD at <a href="http://logd.tw.rp
 
 <font color="#FF0000">4</font> - Manual modification of original data file (coarse level)  
 ==
-It is a primary objective in our aggregation process to minimize the amount of manual modifications throughout the process. The _structure assistance parameters_ provided by <a href="http://logd.tw.rpi.edu/tutorial/getting_started_csv2rdf4lod_create_verbatim_rdf_conversions_tabular_data">csv2rdf4lod</a> allow us to describe which non-data regions of an original tabular file should be avoided and how certain common interpretations should be applied -- including adding or renaming column headers. This declarative-based approach reduces the amount of manual labor, preserves the state of original data _as we received it_, and decreases the risk of human error.
+It is a primary objective in our aggregation process to minimize the amount of manual modifications throughout the process. The [structure assistance parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow) provided by <a href="https://github.com/timrdf/csv2rdf4lod-automation/wiki">csv2rdf4lod</a> allow us to describe which non-data regions of an original tabular file should be avoided and how certain common interpretations should be applied -- including adding or renaming column headers. This declarative-based approach reduces the amount of manual labor, preserves the state of original data _as we received it_, and decreases the risk of human error.
 
 ----  
 
