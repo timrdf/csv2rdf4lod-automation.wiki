@@ -115,8 +115,8 @@ As described in [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-autom
 
 * RDF property definitions (e.g. `e1:frs_facility_detail_report_url a rdf:Property`)
 * RDFS class definitions (e.g. `ds1008_vocab:EPA_Region a rdfs:Class , owl:Class .`)
-* VoID dataset hierarchy (e.g. <http://logd.tw.rpi.edu/source/data-gov/dataset/1008> void:subset <<http://logd.tw.rpi.edu/source/data-gov/dataset/1008/version/2010-Aug-30>)
-* Creation and modification dates (dcterms:modified "2011-11-28T15:13:44.627-05:00"^^xsd:dateTime)
+* VoID dataset hierarchy (e.g. <http://logd.tw.rpi.edu/source/data-gov/dataset/1008> `void:subset` <<http://logd.tw.rpi.edu/source/data-gov/dataset/1008/version/2010-Aug-30>)
+* Creation and modification dates (`dcterms:modified "2011-11-28T15:13:44.627-05:00"^^xsd:dateTime`)
 * Preferred namespace prefixes (e.g. `[] vann:preferredNamespacePrefix "pmlp"; vann:preferredNamespaceUri "http://inference-web.org/2.0/pml-provenance.owl#"`)
 * Provenance of the conversion process (inputs, outputs, DOAP of conversion utility, time of invocation)
 * Copy of conversion parameters
