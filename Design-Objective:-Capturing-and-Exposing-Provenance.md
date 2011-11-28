@@ -158,7 +158,7 @@ e1:frs_facility_detail_report_url
 ==
 
 This is a prototype feature that needs motivation and use cases to develop. The [CSV2RDF4LOD environment variable](CSV2RDF4LOD environment variables) `CSV2RDF4LOD_CONVERT_PROVENANCE_GRANULAR` enables it, but has not been exercised since the proof of concept <a href="http://logd.tw.rpi.edu/demo/transparent_funding_using_provenance_justify_mashup_values">
-Transparent funding: Using provenance to justify mashup values</a>.
+Transparent funding: Using provenance to justify mashup values</a>. The demonstration is also discussed [on inference-web.org](http://inference-web.org/wiki/Behind_the_Data:_Earning_Trust_with_Provenance).
 
 <font color="#FF0000">8</font> - Populating named graph in LOGD SPARQL endpoint
 ==
