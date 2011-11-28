@@ -110,6 +110,18 @@ The results of these commands can be found on LOGD at <a href="http://logd.tw.rp
 
 <font color="#FF0000">5</font> - Associating the RDF dump file from csv2rdf4lod's invocation with its tabular data file and parameter inputs
 ==
+
+As described in [conversion cockpit](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit), the RDF from the conversion is placed in the `automatic/` directory in a file named to correspond to the input file from either `source/` or `manual/`. For example, when converting `source/STATE_SINGLE_PW.CSV` using the conversion parameters `manual/STATE_SINGLE_PW.CSV.e1.params.ttl`, the output appears in `automatic/STATE_SINGLE_PW.CSV.e1.ttl` and `STATE_SINGLE_PW.CSV.e1.ttl.pml.ttl` after pulling the [[conversion trigger]]. The first file contains the RDF created from the tabular input, while the `.pml.ttl` file contains metadata describing the conversion process. This includes:
+
+* RDF property definitions (e.g. `e1:frs_facility_detail_report_url a rdf:Property`)
+* RDFS class definitions (e.g. `ds1008_vocab:EPA_Region a rdfs:Class , owl:Class .`)
+* VoID dataset hierarchy (e.g. <http://logd.tw.rpi.edu/source/data-gov/dataset/1008> void:subset <<http://logd.tw.rpi.edu/source/data-gov/dataset/1008/version/2010-Aug-30>)
+* Creation and modification dates (dcterms:modified "2011-11-28T15:13:44.627-05:00"^^xsd:dateTime)
+* Preferred namespace prefixes (e.g. `[] vann:preferredNamespacePrefix "pmlp"; vann:preferredNamespaceUri "http://inference-web.org/2.0/pml-provenance.owl#"`)
+* Provenance of the conversion process (inputs, outputs, DOAP of conversion utility, time of invocation)
+* Copy of conversion parameters
+* Count of number of triples in dataset
+
 csv2rdf4lod, implicit part of dataset and kept as separate subset.
 
 
