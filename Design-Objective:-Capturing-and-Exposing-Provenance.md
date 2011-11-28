@@ -136,6 +136,23 @@ csv2rdf4lod, implicit part of dataset and kept as separate subset.
 ==
 <a href="http://logd.tw.rpi.edu/sparql.php?query-option=text&query=prefix+rdfs%3A+++++++%3Chttp%3A%2F%2Fwww.w3.org%2F2000%2F01%2Frdf-schema%23%3E%0D%0Aprefix+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0D%0A%0D%0Aselect+distinct+%3Fenhanced_predicate+%3Fraw_predicate%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fepa-gov%2Fdataset%2Fair-quality-system%2Fversion%2Fmashathon%3E+{%0D%0A++++%3Fdataset++++++++++++conversion%3Auses_predicate+%3Fenhanced_predicate+.%0D%0A++++%3Fenhanced_predicate+conversion%3Aenhances+++++++%3Fraw_predicate+.%0D%0A++}%0D%0A}%0D%0A&service-uri=&output=html&callback=&tqx=&tp=">mashathon example</a>
 
+The `conversion:enhances raw:location_address` in the following description of `e1:location_address` allows any system working with `raw:location_address` to find out that newer layers are used to describe the same resources described in the original table.
+
+These descriptions are in the same `automatic/*.e1.void.ttl` metadata file as described in the last section.
+
+```
+e1:location_address a rdf:Property ;
+        ov:csvRow "1"^^xsd:integer ;
+        ov:csvCol "4"^^xsd:integer ;
+        ov:csvHeader "LOCATION_ADDRESS" ;
+        conversion:enhancement_layer "1" ;
+        dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/data-gov/dataset/1008/version/2010-Aug-30/conversion/enhancement/1> ;
+        rdfs:label "LOCATION_ADDRESS" ;
+        rdfs:range rdfs:Literal ;
+        conversion:enhances raw:location_address
+```
+
+
 <font color="#FF0000">7</font> - Associating data triples to the tabular cell that caused them
 ==
 <a href="http://logd.tw.rpi.edu/demo/transparent_funding_using_provenance_justify_mashup_values">
