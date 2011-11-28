@@ -30,6 +30,7 @@ $ cr-vars.sh | grep COMPRESS
 CSV2RDF4LOD_PUBLISH_COMPRESS  true         # This will be overridden by ../csv2rdf4lod-source-me.sh 
 
 $ cat ../csv2rdf4lod-source-me.sh 
+CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
 CSV2RDF4LOD_PUBLISH_COMPRESS="false"       # This will be used when converting
 ```
 
