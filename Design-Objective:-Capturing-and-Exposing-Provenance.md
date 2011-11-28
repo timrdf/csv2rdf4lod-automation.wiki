@@ -157,7 +157,7 @@ e1:frs_facility_detail_report_url
 <font color="#FF0000">7</font> - Associating data triples to the tabular cell that caused them
 ==
 
-This is a prototype feature that needs motivation and use cases to develop. The [CSV2RDF4LOD environment variable](CSV2RDF4LOD environment variables] `CSV2RDF4LOD_CONVERT_PROVENANCE_GRANULAR` enables it, but has not been exercised since the proof of concept <a href="http://logd.tw.rpi.edu/demo/transparent_funding_using_provenance_justify_mashup_values">
+This is a prototype feature that needs motivation and use cases to develop. The [CSV2RDF4LOD environment variable](CSV2RDF4LOD environment variables) `CSV2RDF4LOD_CONVERT_PROVENANCE_GRANULAR` enables it, but has not been exercised since the proof of concept <a href="http://logd.tw.rpi.edu/demo/transparent_funding_using_provenance_justify_mashup_values">
 Transparent funding: Using provenance to justify mashup values</a>.
 
 <font color="#FF0000">8</font> - Populating named graph in LOGD SPARQL endpoint
