@@ -61,7 +61,7 @@ The results of these commands can be found on LOGD at <a href="http://logd.tw.rp
 <font color="#FF0000">3</font> -  Extracting files from a zip file  
 ==
 
-The provenance of data files extracted from a zip archive is captured by csv2rdf4lod's utility <code>punzip.sh</code>, which wraps the unix <code>unzip</code> command in the same way that <code>pcurl.sh</code> wraps <code>curl</code> as described above -- it creates an additional file for each file extracted. The additional file contains the provenance of the download including:
+The provenance of data files extracted from a zip archive is captured by csv2rdf4lod's utility <code>punzip.sh</code>, which wraps the unix <code>unzip</code> command in the same way that <code>pcurl.sh</code> wraps <code>curl</code> as described above -- it creates an metadata file for each file extracted. The metadata file contains the provenance of the extracted file, including:
 
 * The zip archive last-modified dateTime.
 * The version and md5 of the <code>punzip</code> used to extract the file.
