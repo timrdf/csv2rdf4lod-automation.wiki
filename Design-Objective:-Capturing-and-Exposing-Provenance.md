@@ -108,6 +108,7 @@ $ mkdir manual/
 $ xls2csv.sh source/STELPRDC5087258.xls -od manual/
  (creates manual/STELPRDC5087258_tblFMDirectory2011.xls.csv)
 $ justify.sh source/STELPRDC5087258.xls manual/STELPRDC5087258_tblFMDirectory2011.xls.csv xls2csv
+ (creates manual/STELPRDC5087258_tblFMDirectory2011.xls.csv.pml.ttl)
 ```
 
 ---- 
