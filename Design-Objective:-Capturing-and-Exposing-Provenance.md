@@ -93,7 +93,25 @@ The results of these commands can be found on LOGD at <a href="http://logd.tw.rp
 ==
 It is a primary objective in our aggregation process to minimize the amount of manual modifications throughout the process. The [structure assistance parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AHeaderRow) provided by <a href="https://github.com/timrdf/csv2rdf4lod-automation/wiki">csv2rdf4lod</a> allow us to describe which non-data regions of an original tabular file should be avoided and how certain common interpretations should be applied -- including adding or [renaming column headers](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Alabel). This declarative-based approach reduces the amount of manual labor, preserves the state of original data _as we received it_, and decreases the risk of human error.
 
-Unfortunately, not all modifications are supported, and situations may require manual effort to continue curating a dataset. As an example, the most recent (<a href="http://www.whitehouse.gov/blog/2010/09/24/over-700000-records">24 September, 2010</a>) White House Visitors list changed from a comma-separated file to a tab-separated. In previous versions, we were able to apply csv2rdf4lod interpretations directly to the source file, and before the [cell delimiter](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:delimits_cell) became a parameter in csv2rdf4lod, manual replacement was required. Because an extra step is involved, we need to account for this in the provenance of our conversion. 
+Unfortunately, not all modifications are supported, and situations may require manual effort to continue curating a dataset. 
+
+---- 
+
+For example, because csv2rdf4lod requires [3-star data](http://lab.linkeddata.deri.ie/2010/star-scheme-by-example/) and not proprietary 2-star data, $[[CSV2RDF4LOD_HOME]][bin/util/xls2csv.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/xls2csv.sh) can be used to convert Excel formats to CSV. The following commands will retrieve (with provenance) an Excel file, convert it to CSV, and record the provenance of the CSV file.
+
+```
+$ cd source/data-gov/4383/version/2011-Nov-29/source
+$ pcurl.sh http://explore.data.gov/download/wfna-38ey/XLS -n STELPRDC5087258 -e xls
+ (creates STELPRDC5087258.xls and STELPRDC5087258.xls.pml.ttl)
+$ cd source/data-gov/4383/version/2011-Nov-29/
+$ mkdir manual/
+$ xls2csv.sh source/STELPRDC5087258.xls -od manual/
+ (creates manual/STELPRDC5087258_tblFMDirectory2011.xls.csv)
+$ justify.sh source/STELPRDC5087258.xls manual/STELPRDC5087258_tblFMDirectory2011.xls.csv xls2csv
+```
+
+---- 
+As an example, the (<a href="http://www.whitehouse.gov/blog/2010/09/24/over-700000-records">24 September, 2010</a>) White House Visitors list changed from a comma-separated file to a tab-separated. In previous versions, we were able to apply csv2rdf4lod interpretations directly to the source file, and before the [cell delimiter](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:delimits_cell) became a parameter in csv2rdf4lod, manual replacement was required. Because an extra step is involved, we need to account for this in the provenance of our conversion. 
 
 The following four unix commands illustrate how this is achieved. First, the __manual/__ directory is created to contain any data files that required manual intervention before continuing to the conversion process. Next, the original data file that we obtained from the White House website is used to create a modified analog in the __manual__ directory. Next, we note the association between the original and modified analog using the justify.sh script, which produces the justifications in __manual/WhiteHouse-WAVES-Released-0910.csv.pml.ttl__.
 
