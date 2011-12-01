@@ -143,3 +143,8 @@ WHERE {
 ```
 
 For some more details on implementation and utilities, see [[Codebook enhancements]].
+
+### See also
+
+* $[[CSV2RDF4LOD_HOME]][bin/util/distinct-values-2-symbol-interps.pl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/distinct-values-2-symbol-interps.pl) to query a SPARQL endpoint for distinct values of a predicate and produce an eparams template with symbol/interpretations.
+* $[[CSV2RDF4LOD_HOME]][/bin/util/symbol-interpretation.awk](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/symbol-interpretation.awk) to accept `416,"Wage Stabilization Board"` and output symbol/interpretation eparams.
