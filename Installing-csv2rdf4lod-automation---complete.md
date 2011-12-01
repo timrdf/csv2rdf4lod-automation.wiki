@@ -41,16 +41,16 @@ Not having the following dependencies available will cause varying degrees of fa
 * [tidy](http://tidy.sourceforge.net) - used when scraping HTML. (Used to parse data.gov info pages in `dg-create-dataset-dir.sh`)
 * RDF::Trine - used by lod-materialize when publishing lod materializations; see [[How csv2rdf4lod uses RDF::Trine]].
 * URI::Escape - used by pvload.sh and cache-queries.sh.
-    * perl -MCPAN -e shell
-    * install YAML
-    * install URI::Escape
-    * install Data::Dumper
-    * install LWP::UserAgent
-    *     sudo apt-cache search perl LWP::UserAgent
-    *     sudo apt-get install liblwp-useragent-determined-perl
-    *     OR cpan -f -i LWP::UserAgent
-    * install IO::Socket::SSL
-    * install Text::CSV
+    * `perl -MCPAN -e shell`
+    * `install YAML`
+    * `install URI::Escape`
+    * `install Data::Dumper`
+    * `install LWP::UserAgent`
+        * `sudo apt-cache search perl LWP::UserAgent`
+        * `sudo apt-get install liblwp-useragent-determined-perl`
+        * OR `cpan -f -i LWP::UserAgent`
+    * `install IO::Socket::SSL`
+    * `install Text::CSV`
 * SuRF and rdflib 3.x - used by pcurl.py and friends ([Jim McCusker](https://github.com/jimmccusker)'s contributions).
     * `easy_install -U surf surf.sesame2 surf.sparql_protocol surf.rdflib`
 * tdbloader / tdbquery
