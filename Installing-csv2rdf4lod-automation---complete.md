@@ -45,6 +45,7 @@ Not having the following dependencies available will cause varying degrees of fa
     * `install YAML`
     * `install URI::Escape`
     * `install Data::Dumper`
+    * `install HTTP:Config`
     * `install LWP::UserAgent`
         * `sudo apt-cache search perl LWP::UserAgent`
         * `sudo apt-get install liblwp-useragent-determined-perl`
