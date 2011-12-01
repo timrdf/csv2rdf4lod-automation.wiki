@@ -1,6 +1,8 @@
 See [[conversion:Enhancement]].
 
-### Example 
+If a cell value contains multiple values, they can be separated into distinct triples:
+
+### Example 1
     :dataset a void:Dataset;
     conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
     conversion:source_identifier  "epa-gov-mcmahon-ethan";
@@ -54,7 +56,7 @@ environmental-reports-enviro-reports-and-indicators:report_206
    e1:environmental_indicator_scale "Municipality" , "County" , "State" , "Regional" , "Watershed";
 ```
 
-### Example - promoting delimited values to Resources
+### Example 2 - promoting delimited values to Resources
 
 Input data:
 
@@ -75,6 +77,22 @@ to:
 ```
           conversion:range  rdfs:Resource;
 ```
+
+### Example 3
+
+```
+   raw:committee "Senate Special Committee on Aging|Senate Committee on Appropriations|Subcommittee on Commerce, Justice, and Science, and Related Agencies|Subcommittee on Defense|Subcommittee on Energy and Water Development|Subcommittee on Homeland Security|Subcommittee on Labor, Health and Human Services, Education, and Related Agencies|Subcommittee on Transportation, Housing and Urban Development, and Related Agencies|Senate Committee on Banking, Housing, and Urban Affairs|Senate Committee on Rules and Administration" ;
+```
+
+```
+conversion:delimits_object "\\|";
+```
+
+```
+   e1:committee 
+typed_committee:Subcommittee_on_Homeland_Security , typed_committee:Subcommittee_on_Labor_Health_and_Human_Services_Education_and_Related_Agencies , typed_committee:Subcommittee_on_Transportation_Housing_and_Urban_Development_and_Related_Agencies , typed_committee:Subcommittee_on_Energy_and_Water_Development , typed_committee:Subcommittee_on_Commerce_Justice_and_Science_and_Related_Agencies , typed_committee:Subcommittee_on_Defense , typed_committee:Senate_Committee_on_Rules_and_Administration , typed_committee:Senate_Committee_on_Banking_Housing_and_Urban_Affairs , typed_committee:Senate_Committee_on_Appropriations , typed_committee:Senate_Special_Committee_on_Aging ;
+```
+
 
 ### How many datasets use __conversion:delimits_object__?
 
