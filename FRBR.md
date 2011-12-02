@@ -4,6 +4,7 @@ See [[frbr:mccusker2012parallel]] to see how we combined FRBR and cryptographic 
 
 ### Background resources
 
+* [Linked Science 2011 workshop paper](http://ceur-ws.org/Vol-783/paper4.pdf)
 * <http://www.loc.gov/cds/downloads/FRBR.PDF> - the smallest and most concise introduction to FRBR.
 * <http://www.ifla.org/en/publications/functional-requirements-for-bibliographic-records>
 * <http://people.lis.illinois.edu/~renear/renearcv.html>
