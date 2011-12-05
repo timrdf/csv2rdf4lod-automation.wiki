@@ -6,7 +6,7 @@ When the data skeleton is available in a version control system, anyone can reco
 
 The **Linked Open Biomedical Data** project was the first to apply version control to its [csv2rdf4lod data root](csv2rdf4lod-automation data root) and is discussed at <http://code.google.com/p/twc-lobd/>. The **Linking Open Government Data** project is also using the same version control strategy for its data. See [[csv2rdf4lod in use]] for a list of other repositories (SVN, git, etc) that contain [data roots](csv2rdf4lod-automation data root).
 
-This pages shows how to consume a csv2rdf4lod data root that is under version control. Although the examples use svn, similar operations can be applied using other version control systems. We'll cover:
+This page shows how to consume a csv2rdf4lod data root that is under version control. Although the examples use svn, similar operations can be applied using other version control systems. We'll cover:
 
 * Checking out only the "tip" of the data skeleton (to list the sources)
 * Checking out a single dataset
