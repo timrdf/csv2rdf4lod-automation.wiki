@@ -16,7 +16,7 @@ This page shows how to consume a csv2rdf4lod data root that is under version con
 
 ### Checking out only the "tip" of the data skeleton
 
-The following command will create your working copy of [LOGD's full data skeleton](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source) without obtaining any dataset-specific data, enhancement parameters, documentation, or custom code. This will effectively "list the source organizations", both as the svn's console output and as an empty directory on local disk.
+The following command will create your working copy of [LOGD's full data skeleton](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source) **without** obtaining any dataset-specific data, enhancement parameters, documentation, or custom code. This is a low-bandwidth way to effectively "list the source organizations". The directories appearing in the `source/` directory correspond to `conversion:source_identifiers` of the datasets available in this data root.
 
 ```
 $ mkdir escience-logd-svn
