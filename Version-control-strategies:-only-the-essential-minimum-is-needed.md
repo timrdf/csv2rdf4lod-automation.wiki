@@ -6,6 +6,13 @@ When the data skeleton is available in a version control system, anyone can reco
 
 The **Linked Open Biomedical Data** project was the first to apply version control to its [csv2rdf4lod data root](csv2rdf4lod-automation data root) and is discussed at <http://code.google.com/p/twc-lobd/>. **Linking Open Government Data** project is also using the same version control strategy for its data. See [[csv2rdf4lod in use]] for a list of other repositories (SVN, git, etc) that contain [data roots](csv2rdf4lod-automation data root).
 
+This pages shows how to consume a csv2rdf4lod data root that is under version control. The examples use svn and similar operations can be applied using other version control systems.
+
+* Checking out only the "tip" of the data skeleton (to list the sources)
+* Checking out a single dataset
+
+
+
 ### Checking out only the "tip" of the data skeleton
 
 The following command will create your working copy of [LOGD's full data skeleton](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source) without obtaining any dataset-specific data, enhancement parameters, documentation, or custom code. This will effectively "list the source organizations", both as the svn's console output and as an empty directory on local disk.
