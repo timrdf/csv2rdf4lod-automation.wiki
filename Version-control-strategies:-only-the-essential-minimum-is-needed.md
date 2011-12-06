@@ -111,7 +111,7 @@ When [[installing csv2rdf4lod automation]], a single [csv2rdf4lod-source-me.sh](
 
 ### Project-level cockpit
 
-We recommend organizing your data and dependencies using the following directory structure. Replace `logd` with your project name.
+We recommend organizing your data and dependencies using the following directory structure. Replace `logd` with your project name and 'lebot`, `difranzo`, and `wangp` for usernames of your development team.
 
 ```
 # This is where virtuoso gets installed.
