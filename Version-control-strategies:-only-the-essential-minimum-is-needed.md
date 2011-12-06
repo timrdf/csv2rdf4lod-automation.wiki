@@ -14,6 +14,7 @@ This page shows how to consume a csv2rdf4lod data root that is under version con
 * New considerations for the [[CSV2RDF4LOD environment variables]]
 * Considerations for what to put under version control
 * Suggestions for how to organize your data project on your deployment server
+* Transitioning data downloads and conversions to a new server
 
 ### Checking out only the "tip" of the data skeleton
 
@@ -152,3 +153,7 @@ We recommend organizing your data and dependencies using the following directory
 /srv/logd/config/triple-store/virtuoso/isql 
 /srv/logd/config/triple-store/virtuoso/virtuoso.log
 ```
+
+### Transitioning data downloads and conversions to a new server
+
+If you've created a [[csv2rdf4lod data root]] on a local machine without version control and want to deploy it to a server by means *other than* version control, you can follow these suggestions. **However**, we encourage you to use version control so that you can avoid headaches as your project becomes larger and more people begin to expect things from it on a consistent basis. The **last** thing you want to start wrestling with is duplication and *which is the latest* management. Use version control. Start using version control, yesterday.
