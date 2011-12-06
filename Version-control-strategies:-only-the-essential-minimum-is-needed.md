@@ -157,3 +157,4 @@ We recommend organizing your data and dependencies using the following directory
 ### Transitioning data downloads and conversions to a new server
 
 If you've created a [csv2rdf4lod data root](csv2rdf4lod automation data root) on a local machine without version control and want to deploy it to a server by means *other than* version control, you can follow these suggestions. **However**, we encourage you to use version control so that you can avoid headaches as your project becomes larger and more people begin to expect things from it on a consistent basis. The **last** thing you want to start wrestling with as a deadline approaches is duplicate directory structures and managing *which-is-the-latest* syndrome. Use version control. Start using version control, yesterday.
+
