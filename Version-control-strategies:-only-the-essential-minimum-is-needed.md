@@ -53,10 +53,25 @@ $ svn update --depth=infinity data-gov/1554/version/2011-Sep-14
 Although you can check out a single dataset, it should still be situated within the [directory structure](Directory Conventions) that csv2rdf4lod-automation expects. The following pair of commands can be used to fulfill this expectation.
 
 ```
-$ mkdir -p source/data-medicare-gov/catalog; 
-$ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-medicare-gov/catalog \\
-                                                                             source/data-medicare-gov/catalog
+$ cd escience-logd-svn
+$ svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/data-gov/4383 \\
+                                                                             source/data-gov/4383
 ```
+
+Going in to take a look, we see the retrieval script that will fetch the original data from data.gov, some dataset-specific environment variables (that avoid making a raw conversion and keep the result uncompressed), the [enhancement parameters](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3AEnhancement) that describe how to convert the table to good RDF, and a cached version from October that keeps a copy from data-gov (in case they remove or change it).
+
+```
+bash-3.2$ cd source/data-gov/4383/version/
+bash-3.2$ ls
+retrieve.sh
+csv2rdf4lod-source-me.sh
+e1.params.ttl
+2010-Oct-22/
+```
+
+The retrieve.sh follows the convention for [[Automated creation of a new Versioned Dataset]].
+
+After retrieving and converting it, you can use the version-controlled unit tests to verify that your results suit the curators' original intent. This follows the convention described by [cr test conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh)
 
 ### Version controlling CSV2RDF4LOD environment variables
 
