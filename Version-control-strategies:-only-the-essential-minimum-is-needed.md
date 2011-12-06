@@ -129,15 +129,17 @@ When [[installing csv2rdf4lod automation]], a single [csv2rdf4lod-source-me.sh](
 
 # Here to be in your face, maximize reproducability while minimizing "steps to setup"
 /srv/logd/data/source/*source-me*.sh 
+
+# data/source is the production data root, from which conversions get deployed.
 /srv/logd/data/source/data-gov/92
 
-# These are TINY working copies of the Public SVN
+# data/dev contains development working copies of the same data root in the Public SVN
 /srv/logd/data/dev/lebot/source/data-gov/92 
 
-# These are TINY working copies of the Public SVN
+# data/dev contains development working copies of the same data root in the Public SVN
 /srv/logd/data/dev/difranzo/source/census-gov/nutrition 
 
-# These are TINY working copies of the Public SVN
+# data/dev contains development working copies of the same data root in the Public SVN
 /srv/logd/data/dev/wangp/source/epa-gov/nwis 
 
 # under PRIVATE version control (b/c it has user/pass)
