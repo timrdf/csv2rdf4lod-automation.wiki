@@ -71,7 +71,20 @@ e1.params.ttl
 
 The retrieve.sh follows the convention for [[Automated creation of a new Versioned Dataset]].
 
-After retrieving and converting it, you can use the version-controlled unit tests to verify that your results suit the curators' original intent. This follows the convention described by [cr test conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh)
+After retrieving and converting it, you can use the version-controlled unit tests to verify that your results suit the curators' original intent. Unit testing follows the convention described by [cr test conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh). The output for testing dataset 4383 is shown below (add `--verbose` for more output).
+
+```
+bash-3.2$ cr-test-conversion.sh --setup
+...
+Load: publish/data-gov-4383-2011-Dec-05.ttl
+Add: 50,000 triples  (Batch: 11,579 / Run: 11,579)
+Add: 100,000 triples  (Batch: 23,651 / Run: 15,547)
+110,412 triples: loaded in 7.3 seconds [15,189.4 triples/s]
+                  ../../rq/test/ask/present/alabama-lod-linked-directly-referenced.rq Ask => Yes
+                  ../../rq/test/ask/present/alabama-lod-linked-indirectly-referenced.rq Ask => Yes
+--------------------------------------------------------------------------------
+2 of 2 passed
+```
 
 ### Version controlling CSV2RDF4LOD environment variables
 
