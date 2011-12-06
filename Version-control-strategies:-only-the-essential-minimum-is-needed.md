@@ -158,3 +158,21 @@ We recommend organizing your data and dependencies using the following directory
 
 If you've created a [csv2rdf4lod data root](csv2rdf4lod automation data root) on a local machine without version control and want to deploy it to a server by means *other than* version control, you can follow these suggestions. **However**, we encourage you to use version control so that you can avoid headaches as your project becomes larger and more people begin to expect things from it on a consistent basis. The **last** thing you want to start wrestling with as a deadline approaches is duplicate directory structures and managing *which-is-the-latest* syndrome. Use version control. Start using version control, yesterday.
 
+```
+server:$ mkdir -p /srv/tim-test-project/data/
+server:$ chown -R lebot:tw /srv/tim-test-project
+
+local:$ ls source/data-gov/4383/version/2011-Dec-05/automatic/
+4383.xls.csv.e1.sample.ttl
+4383.xls.csv.e1.ttl
+4383.xls.csv.e1.void.ttl
+4383.xls.csv.raw.params.ttl
+
+local:$ rsync -auvz source server.tw.rpi.edu:/srv/tim-test-project/data --exclude .DS_Store
+
+server:$ cd /srv/tim-test-project/data/source/data-gov/4383/version/2011-Dec-05/
+
+server:$ publish/bin/ln-to-www-root-data-gov-4383-2011-Dec-05.sh
+```
+
+Dump files will be published to web, e.g. http://server.tw.rpi.edu/source/data-gov/file/4383/version/2011-Dec-05/conversion/data-gov-4383-2011-Dec-05.ttl.
