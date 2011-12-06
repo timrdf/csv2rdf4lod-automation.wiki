@@ -10,6 +10,7 @@ This page shows how to consume a csv2rdf4lod data root that is under version con
 
 * Checking out only the "tip" of the data skeleton (to list the sources)
 * Checking out a single dataset
+* Reconstructing the RDF conversion *from source*.
 * New considerations for the [[CSV2RDF4LOD environment variables]]
 * Considerations for what to put under version control
 * Suggestions for how to organize your data project on your deployment server
