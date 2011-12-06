@@ -126,13 +126,25 @@ When [[installing csv2rdf4lod automation]], a single [csv2rdf4lod-source-me.sh](
 
 # Under PUBLIC version control
 /srv/logd/data/source/ 
-/srv/logd/data/source/*source-me*.sh # Here to be in your face, maximize reproducability while minimizing "steps to setup"
+
+# Here to be in your face, maximize reproducability while minimizing "steps to setup"
+/srv/logd/data/source/*source-me*.sh 
 /srv/logd/data/source/data-gov/92
-/srv/logd/data/dev/lebot/source/data-gov/92 # These are TINY working copies of the Public SVN
-/srv/logd/data/dev/difranzo/source/census-gov/nutrion # These are TINY working copies of the Public SVN
-/srv/logd/data/dev/wangp/source/epa-gov/nwis # These are TINY working copies of the Public SVN
-/srv/logd/config/triple-store/virtuoso/csv2rdf4lod-source-me-for-virtuoso-credentials.sh # under PRIVATE version control
-/srv/logd/config/triple-store/virtuoso/virtuoso.ini # a SOFT link for self-documentation
-/srv/logd/config/triple-store/virtuoso/isql # SOFT link for self-documentation
-/srv/logd/config/triple-store/virtuoso/virtuoso.log # SOFT link for self-documentation
+
+# These are TINY working copies of the Public SVN
+/srv/logd/data/dev/lebot/source/data-gov/92 
+
+# These are TINY working copies of the Public SVN
+/srv/logd/data/dev/difranzo/source/census-gov/nutrition 
+
+# These are TINY working copies of the Public SVN
+/srv/logd/data/dev/wangp/source/epa-gov/nwis 
+
+# under PRIVATE version control (b/c it has user/pass)
+/srv/logd/config/triple-store/virtuoso/csv2rdf4lod-source-me-for-virtuoso-credentials.sh 
+
+# a SOFT link for self-contained documentation
+/srv/logd/config/triple-store/virtuoso/virtuoso.ini 
+/srv/logd/config/triple-store/virtuoso/isql 
+/srv/logd/config/triple-store/virtuoso/virtuoso.log
 ```
