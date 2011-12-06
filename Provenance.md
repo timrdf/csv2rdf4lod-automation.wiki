@@ -232,6 +232,7 @@ formerly called the Household Survey on Drug Abuse (NHSDA)
 * <http://lab.linkeddata.deri.ie/2011/grefine-ckan/>
 * the CIDOC-CRM Ontology that is used by Museums for Art Collections and Cultural Heritage - see http://www.cidoc-crm.org/.  The URL for the specification is http://www.cidoc-crm.org/docs/cidoc_crm_version_5.0.2.pdf CIDOC-CRM has a treatment of provenance - being an ontology of artifacts, it has to.  Tracing the provenance of a Work of Art is also a good use case.
 * good comments from Michel and Helena <http://lists.w3.org/Archives/Public/public-semweb-lifesci/2011Oct/0001.html>
+* http://river.styx.org/ww/2010/10/ldstat/
 
 
 http://lists.w3.org/Archives/Public/public-rdf-prov/2011Oct/0000.html
@@ -250,3 +251,4 @@ Why would you use quads for that? You use triples. You put the triples into a na
  :s1 :p1 :o1.
 }
 ```
+
