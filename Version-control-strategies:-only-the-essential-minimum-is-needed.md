@@ -112,11 +112,20 @@ When [[installing csv2rdf4lod automation]], a single [csv2rdf4lod-source-me.sh](
 ### Project-level cockpit
 
 ```
-/opt/virtuoso # This is where virtuoso gets installed.
-/opt/csv2rdf4lod-automation # This is from a git clone; updates via git pull
-/opt/logd/ # what software DOES logd offer?
-/srv/logd/data/csv2rdf4lod-source-me-for-virtuoso-credentials.sh (SOFT link to config/...r-virtuoso-credentials.sh)# contains port/user/pass of virtuoso endpoint.
-/srv/logd/data/source/ # Under PUBLIC version control
+# This is where virtuoso gets installed.
+/opt/virtuoso 
+
+# This is from a git clone; updates via git pull
+/opt/csv2rdf4lod-automation 
+
+# what software DOES logd offer?
+/opt/logd/ 
+
+# contains port/user/pass of virtuoso endpoint.
+/srv/logd/data/csv2rdf4lod-source-me-for-virtuoso-credentials.sh (SOFT link to config/...r-virtuoso-credentials.sh)
+
+# Under PUBLIC version control
+/srv/logd/data/source/ 
 /srv/logd/data/source/*source-me*.sh # Here to be in your face, maximize reproducability while minimizing "steps to setup"
 /srv/logd/data/source/data-gov/92
 /srv/logd/data/dev/lebot/source/data-gov/92 # These are TINY working copies of the Public SVN
