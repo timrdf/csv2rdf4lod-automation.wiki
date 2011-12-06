@@ -111,6 +111,8 @@ When [[installing csv2rdf4lod automation]], a single [csv2rdf4lod-source-me.sh](
 
 ### Project-level cockpit
 
+We recommend organizing your data and dependencies using the following directory structure. Replace `logd` with your project name.
+
 ```
 # This is where virtuoso gets installed.
 /opt/virtuoso 
@@ -124,13 +126,13 @@ When [[installing csv2rdf4lod automation]], a single [csv2rdf4lod-source-me.sh](
 # contains port/user/pass of virtuoso endpoint.
 /srv/logd/data/csv2rdf4lod-source-me-for-virtuoso-credentials.sh (SOFT link to config/...r-virtuoso-credentials.sh)
 
-# Under PUBLIC version control
+# Working copy of the PUBLIC version controlled data root
 /srv/logd/data/source/ 
 
-# Here to be in your face, maximize reproducability while minimizing "steps to setup"
+# Here to be in your face, maximize reproducibility while minimizing "steps to setup"
 /srv/logd/data/source/*source-me*.sh 
 
-# data/source is the production data root, from which conversions get deployed.
+# data/source is the production data root, from which conversions get deployed
 /srv/logd/data/source/data-gov/92
 
 # data/dev contains development working copies of the same data root in the Public SVN
