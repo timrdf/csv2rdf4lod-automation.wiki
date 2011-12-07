@@ -175,6 +175,8 @@ local:$ ls source/data-gov/4383/version/2011-Dec-05/automatic/
 4383.xls.csv.raw.params.ttl
 ```
 
+Consider using $[[CSV2RDF4LOD_HOME]][/bin/util/cr-trim-reproducible-output.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-trim-reproducible-output.sh) to reduce the data transfer size. If you do, you'll need to reproduce the RDF conversion using the source data and enhancement parameters ($[[CSV2RDF4LOD_home]][/bin/cr-pull-conversion-triggers.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pull-conversion-triggers.sh) can help).
+
 Send your local data root to the server at `server.tw.rpi.edu`, into the directory you just created:
 
 ```
