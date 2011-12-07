@@ -110,9 +110,9 @@ When [[installing csv2rdf4lod automation]], a single [csv2rdf4lod-source-me.sh](
     * Dunno? lean to **add**. (so they can grab your materials and do other things with it)
     * Dunno? lean to **NOT** add. (you can let them do more if you give them [[Automated creation of a new Versioned Dataset]]).
 
-### Project-level cockpit
+### Project-level directory organization
 
-We recommend organizing your data and dependencies using the following directory structure. Replace `logd` with your project name and 'lebot`, `difranzo`, and `wangp` for usernames of your development team.
+We recommend organizing your data and dependencies using the following directory structure. Replace `logd` with your project name and `lebot`, `difranzo`, and `wangp` for usernames of your development team.
 
 ```
 # This is where virtuoso gets installed.
