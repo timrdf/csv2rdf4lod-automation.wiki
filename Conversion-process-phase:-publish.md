@@ -14,7 +14,7 @@
 
 ### Background
 
-When using the [[conversion trigger]] to convert tabular data from the `source/` or `manual/` directories, the RDF conversion output is stored in the `automatic/` directory. The output files in `automatic/` are named to correspond to the input file names. This is done so you can easily find the output file that corresponds to a given input file.
+When using the [[conversion trigger]] to convert tabular data from the `source/` or `manual/` directories, the RDF conversion output is stored in the `automatic/` directory. The output files in `automatic/` are named to correspond to the names of the input files. This is done so you can easily find the output file that corresponds to a given input file.
 
 When publishing, *all* files are aggregated into a single VoID dataset. This is because the *original* file names are less important after they have been transformed to RDF (because the *original* file groupings are reflected in the VoID dataset descriptions created during conversion; we aren't losing structure when we aggregate.) . The aggregation file in `source/` is created from the conversion files in `automatic/` and named using its source, dataset, and version identifiers. The files in `publish/` are **ready for publication**, but **are not** published yet.
 
