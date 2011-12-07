@@ -195,6 +195,3 @@ Note that publishing to virtuoso requires some configuration, which is described
 
 * `export CSV2RDF4LOD_CONVERT_DATA_ROOT=/srv/YOUR-PROJECT-NAME/data/source/` in your project-level [csv2rdf4lod-source-me.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh) as discussed [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29).
 * Add the path `/srv/YOUR-PROJECT-NAME/data/source` to the `DirsAllowed` parameter in your virtuoso.ini, which should be soft linked from `/srv/logd/config/triple-store/virtuoso/virtuoso.ini` when virtuoso was set up for your project.
-
-
-Dump files will be published to web, e.g. http://server.tw.rpi.edu/source/data-gov/file/4383/version/2011-Dec-05/conversion/data-gov-4383-2011-Dec-05.ttl.
