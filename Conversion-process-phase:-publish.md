@@ -20,7 +20,8 @@ When publishing, *all* files are aggregated into a single VoID dataset. This is 
 
 ### How do I publish my converted data?
 
-<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/source-manual-automatic-publish.png" alt="workflow of downloading a file into source/, manual modifications into manual/, automatic conversions into automatic/, aggregate results into publish/ and publishing to /var/www/ and a SPARQL endpoint"/>
+<img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/source-manual-automatic-publish.png" alt="workflow of downloading a file into source/, manual modifications into manual/, automatic conversions into automatic/, aggregate results into publish/ and publishing to /var/www/ and a SPARQL endpoint" width="80%"/>
+
 If `CSV2RDF4LOD_PUBLISH` is "`true`", the [[conversion trigger]] will aggregate the output from `automatic/*` into `publish/*` and publish the aggregates in a variety of forms (dump files, endpoint, etc) according to the current values of the [CSV2RDF4LOD_ environment variables](Controlling automation using CSV2RDF4LOD_ environment variables).
 
 If you've already converted the data and just want to publish the aggregates in an additional way, the scripts in `publish/bin/*.sh` can be used to bypass the state of the environment variables and **just do it**. The naming of the scripts follows the pattern `action`-`source`-`dataset`-`version`.sh. `publish/bin/publish.sh` can be used to aggregate and publish according to the environment variables, just like the [[conversion trigger]] would do.
