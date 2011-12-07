@@ -18,9 +18,9 @@ When using the [[conversion trigger]] to convert tabular data from the `source/`
 
 When publishing, *all* files are aggregated into a single VoID dataset. This is because the *original* file names are less important after they have been transformed to RDF (because the *original* file groupings are reflected in the VoID dataset descriptions created during conversion; we aren't losing structure when we aggregate.) . The aggregation file in `source/` is created from the conversion files in `automatic/` and named using its source, dataset, and version identifiers. The files in `publish/` are **ready for publication**, but **are not** published yet.
 
-### How do I publish my converted data?
-
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/source-manual-automatic-publish.png" alt="workflow of downloading a file into source/, manual modifications into manual/, automatic conversions into automatic/, aggregate results into publish/ and publishing to /var/www/ and a SPARQL endpoint" width="80%"/>
+
+### How do I publish my converted data?
 
 If `CSV2RDF4LOD_PUBLISH` is "`true`", the [[conversion trigger]] will aggregate the output from `automatic/*` into `publish/*` and publish the aggregates in a variety of forms (dump files, endpoint, etc) according to the current values of the [CSV2RDF4LOD_ environment variables](Controlling automation using CSV2RDF4LOD_ environment variables).
 
