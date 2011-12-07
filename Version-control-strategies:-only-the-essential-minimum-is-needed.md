@@ -158,21 +158,42 @@ We recommend organizing your data and dependencies using the following directory
 
 If you've created a [csv2rdf4lod data root](csv2rdf4lod automation data root) on a local machine without version control and want to deploy it to a server by means *other than* version control, you can follow these suggestions. **However**, we encourage you to use version control so that you can avoid headaches as your project becomes larger and more people begin to expect things from it on a consistent basis. The **last** thing you want to start wrestling with as a deadline approaches is duplicate directory structures and managing *which-is-the-latest* syndrome. Use version control. Start using version control, yesterday.
 
+First, create a place on the server for your data root. The recommended location is `/srv/`**your-project-name**`/data/`:
+
 ```
 server:$ mkdir -p /srv/tim-test-project/data/
 server:$ chown -R lebot:tw /srv/tim-test-project
+```
 
+Go to the directory containing your local data root. Here, we look into one of the conversion cockpit's output directory to make sure the `source/` directory *is* a data root following the [[directory conventions]]:
+
+```
 local:$ ls source/data-gov/4383/version/2011-Dec-05/automatic/
 4383.xls.csv.e1.sample.ttl
 4383.xls.csv.e1.ttl
 4383.xls.csv.e1.void.ttl
 4383.xls.csv.raw.params.ttl
+```
 
+Send your local data root to the server at `server.tw.rpi.edu`, into the directory you just created:
+
+```
 local:$ rsync -auvz source server.tw.rpi.edu:/srv/tim-test-project/data --exclude .DS_Store
+```
 
+Next, you can go into a [[conversion cockpit]] and [publish](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish) the dataset that you already converted. First, we publish the dump files on the web. Then, we load into virtuoso.
+
+```
 server:$ cd /srv/tim-test-project/data/source/data-gov/4383/version/2011-Dec-05/
 
 server:$ publish/bin/ln-to-www-root-data-gov-4383-2011-Dec-05.sh
+
+server:$ publish/bin/virtuoso-load-data-gov-4383-2011-Dec-05.sh
 ```
+
+Note that publishing to virtuoso requires some configuration, which is described [here](Publishing conversion results with a Virtuoso triplestore). As a summary, make sure to:
+* `export CSV2RDF4LOD_CONVERT_DATA_ROOT=/srv/YOUR-PROJECT-NAME/data/source/` in your project-level [csv2rdf4lod-source-me.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh) as discussed [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29).
+* Add the path `/srv/YOUR-PROJECT-NAME/data/source` to the DirsAllowed parameter in your virtuoso.ini, which should be soft linked from `/srv/logd/config/triple-store/virtuoso/virtuoso.ini` when virtuoso was set up for your project.
+
 
 Dump files will be published to web, e.g. http://server.tw.rpi.edu/source/data-gov/file/4383/version/2011-Dec-05/conversion/data-gov-4383-2011-Dec-05.ttl.
