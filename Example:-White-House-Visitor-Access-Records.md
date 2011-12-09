@@ -481,3 +481,9 @@ DATE FAILED: "MEETING" !~ 2 patterns @ :source/whitehouse-gov/dataset/visitor-re
 ```
 DateTimeValueHandler FAILED: "40626.39058" !~ 2 patterns @ :source/whitehouse-gov/dataset/visitor-records/part-1/version/2011-Aug-26/visit_426415 :time_of_arrival
 ```
+
+### Version: 2011-Nov-28
+
+* source/WhiteHouse-WAVES-Released-0611.csv  9/8/2009 to 
+* source/WhiteHouse-WAVES-Released-1210.csv  
+* source/WhiteHouse-WAVES-Released-2011_part2.csv
