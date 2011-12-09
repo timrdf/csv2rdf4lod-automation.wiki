@@ -484,6 +484,36 @@ DateTimeValueHandler FAILED: "40626.39058" !~ 2 patterns @ :source/whitehouse-go
 
 ### Version: 2011-Nov-28
 
-* source/WhiteHouse-WAVES-Released-0611.csv  9/8/2009 to 
-* source/WhiteHouse-WAVES-Released-1210.csv  
-* source/WhiteHouse-WAVES-Released-2011_part2.csv
+* source/WhiteHouse-WAVES-Released-0611.csv  1/20/2009 to 3/9/2011
+
+```
+NAMELAST
+NAMEFIRST
+NAMEMID
+UIN
+BDGNBR
+ACCESS_TYPE
+TOA
+POA
+TOD
+POD
+APPT_MADE_DATE
+APPT_START_DATE
+APPT_END_DATE
+APPT_CANCEL_DATE
+Total_People
+LAST_UPDATEDBY
+POST
+LastEntryDate
+TERMINAL_SUFFIX
+visitee_namelast
+visitee_namefirst
+MEETING_LOC
+MEETING_ROOM
+CALLER_NAME_LAST
+CALLER_NAME_FIRST
+Description
+RELEASE_DATE
+```
+* source/WhiteHouse-WAVES-Released-1210.csv  1/30/2009 to 9/30/2010
+* source/WhiteHouse-WAVES-Released-2011_part2.csv 1/29/2009 to 8/31/2011
