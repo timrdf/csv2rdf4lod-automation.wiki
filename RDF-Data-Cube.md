@@ -1,4 +1,4 @@
-ttp://groups.google.com/group/publishing-statistical-data?hl=en_US
+ttp://groups.google.com/group/publishing-statistical-data?hl=en_US Curran inquiry 14 dec 2011
 
 
 http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html
