@@ -1,5 +1,36 @@
+ttp://groups.google.com/group/publishing-statistical-data?hl=en_US
+
+
 http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html
 
 http://opendatacommunities.org/datasets
 
 http://wiki.planet-data.eu/web/Datasets
+
+Environment Agency Bathing Water
+Quality data uses the cube vocabulary. For a starting set of links see:
+http://www.epimorphics.com/web/projects/bathing-water-quality
+
+http://sns.linkedscotland.org/
+
+ESDS International has recently completed a project where they looked at using the Data Cube Vocabulary to describe world back data, here’s the link to that data.
+
+ 
+
+http://www.esds.ac.uk/international/access/LDaccess.asp
+
+
+In [1], we have used QB with Mondrian and XML/A clients.
+
+Momentarily, we are working on an OLAP4J implementation [2] to allow common
+OLAP clients to access QB data. So far, for visualization, we have been
+thinking of using Saiku [3], which connects to the OLAP4J API. As soon as I
+have a demo, I can post it here.
+
+Regards,
+
+Benedikt
+
+[1] <http://www.aifb.kit.edu/web/Inproceedings3211>
+[2] <http://www.olap4j.org/>
+[3] <http://analytical-labs.com/>
