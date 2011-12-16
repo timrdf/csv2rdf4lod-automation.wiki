@@ -51,7 +51,7 @@ Not having the following dependencies available will cause varying degrees of fa
         * `sudo apt-get install liblwp-useragent-determined-perl`
         * OR `cpan -f -i LWP::UserAgent`
     * `install IO::Socket::SSL`
-    * `install Text::CSV_XS and `install Text::CSV`
+    * `install Text::CSV_XS` and `install Text::CSV`
 * SuRF and rdflib 3.x - used by pcurl.py and friends ([Jim McCusker](https://github.com/jimmccusker)'s contributions).
     * `easy_install -U surf surf.sesame2 surf.sparql_protocol surf.rdflib`
 * tdbloader / tdbquery
