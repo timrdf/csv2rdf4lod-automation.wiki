@@ -34,7 +34,7 @@ Not having the following dependencies available will cause varying degrees of fa
 * curl - used to fetch URLs. (Used in at least [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh) and `dg-create-dataset-dir.sh`)
     *  If curl can't handle https, try installing libssl-dev and re-building curl; building curl with ssl support needs header files such as `ldap_ssl.h` which requires the installation of the developer version of libssl. (Thanks to Linyun Fu for this note)
 * [rapper](http://download.librdf.org/source/) - a must-have for any semantic web practitioner; changes among different RDF serializations.
-    * See [install page](http://librdf.org/raptor/INSTALL.html), but go to <http://download.librdf.org/source/> and grab the [latest tarball](http://download.librdf.org/source/raptor2-2.0.4.tar.gz).
+    * See [install page](http://librdf.org/raptor/INSTALL.html), but go to <http://download.librdf.org/source/> and grab the [latest tarball](http://download.librdf.org/source/raptor2-2.0.6.tar.gz).
     * Untar it, cd into it, and run `./configure; make; sudo make install`
     * Get `utils/rapper` on your path.
     * or try `sudo apt-get install raptor-utils`
