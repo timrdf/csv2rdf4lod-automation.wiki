@@ -69,19 +69,19 @@ First, we'd like to show an overview of the events in the use case, the provenan
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/use-case-7-steps.png" width="900 px"/></a>
 
-### Using FRBR provenance to comparing two Data Integrator's retrievals of two different URLs that resolve to the same data file
+### Using FRBR provenance to comparing two Data Integrator's retrievals of two different URLs that resolve to the same data file ("comparison file 1" in paper)
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-2.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-2.rdf.png" width="400px"></a>
 
-### FRBR provenance of converting the obtained CSV to RDF
+### FRBR provenance of converting the obtained CSV to RDF ("comparison file 2" in paper)
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-3.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-3.rdf.png" width="400px"></a>
 
-### FRBR provenance of re-serializing RDF; it does not change the Expression, only the Manifestation
+### FRBR provenance of re-serializing RDF; it does not change the Expression, only the Manifestation ("comparison file 3" in paper)
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-3-4.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-3-4.rdf.png" width="600px"></a>
 
-### Enhanced RDF has a different Expression than that of the CSV and Raw RDF:
+### Enhanced RDF has a different Expression than that of the CSV and Raw RDF ("comparison file 4" in paper):
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-3-5.rdf.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-explore/version/2011-Sep-19-frbr/doc/compare-events-1-3-5.rdf.png" width="600px"></a>
 
