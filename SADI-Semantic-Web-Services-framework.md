@@ -84,6 +84,100 @@ Add `-H "Accept: text/rdf+n3"` to get Turtle instead of RDF/XML:
 
 There is a [SADI plugin](http://sadi.googlecode.com/svn/trunk/sadi.protege/doc/sadi_plugin.html) for Protege that lets you invoke a SADI service using instances in a currently loaded ontology.
 
+### A practical example
+
+While browsing the SADI service listing, I noticed <http://unbsj.biordf.net/util-sadi-serv/pdf2ascii>.
+
+Sounds useful for a variety of applications. Let's see if we can use SADI to get some ascii from [a PDF](http://www.springerlink.com/content/v562h13xp5n8u880/fulltext.pdf).
+
+```
+$ rapper -q -g -o turtle http://unbsj.biordf.net/util-sadi-serv/pdf2ascii
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix j.0: <http://www.mygrid.org.uk/mygrid-moby-service#> .
+
+<http://unbsj.biordf.net/util-sadi-serv/pdf2ascii>
+    j.0:hasOperation <http://unbsj.biordf.net/util-sadi-serv/pdf2ascii#operation> ;
+    j.0:hasServiceDescriptionText "Extracts ASCII contents from a PDF file" ;
+    j.0:hasServiceNameText "pdf2ascii"^^<http://www.w3.org/2001/XMLSchema#string> ;
+    a <http://www.mygrid.org.uk/mygrid-moby-service#serviceDescription> .
+
+<http://unbsj.biordf.net/util-sadi-serv/pdf2ascii#input>
+    j.0:objectType <http://unbsj.biordf.net/util-sadi-services/util-sadi-services-ontology.owl#pdf2ascii_Input> ;
+    a <http://www.mygrid.org.uk/mygrid-moby-service#parameter> .
+
+<http://unbsj.biordf.net/util-sadi-serv/pdf2ascii#operation>
+    j.0:inputParameter <http://unbsj.biordf.net/util-sadi-serv/pdf2ascii#input> ;
+    j.0:outputParameter <http://unbsj.biordf.net/util-sadi-serv/pdf2ascii#output> ;
+    a <http://www.mygrid.org.uk/mygrid-moby-service#operation> .
+
+<http://unbsj.biordf.net/util-sadi-serv/pdf2ascii#output>
+    j.0:objectType <http://unbsj.biordf.net/util-sadi-services/util-sadi-services-ontology.owl#pdf2ascii_Output> ;
+    a <http://www.mygrid.org.uk/mygrid-moby-service#parameter> .
+```
+
+OK, it wants an instance of <http://unbsj.biordf.net/util-sadi-services/util-sadi-services-ontology.owl#pdf2ascii_Input>.
+
+`rapper -g -o turtle http://unbsj.biordf.net/util-sadi-services/util-sadi-services-ontology.owl#pdf2ascii_Input` shows:
+
+```
+@prefix rss:  <http://purl.org/rss/1.0/> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dc:   <http://purl.org/dc/elements/1.1/> .
+
+:pdf2ascii_Input
+    a owl:Class ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:unionOf (bibo:Document
+            [
+                a owl:Class ;
+                owl:intersectionOf ([
+                        a owl:Restriction ;
+                        owl:onProperty rss:link ;
+                        owl:someValuesFrom xsd:anyURI
+                    ]
+                    [
+                        a owl:Restriction ;
+                        owl:hasValue "application/pdf" ;
+                        owl:onProperty dc:format
+                    ]
+                )
+            ]
+        )
+    ] .
+```
+
+So, gin up the following RDF:
+
+```
+@prefix rss:  <http://purl.org/rss/1.0/> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dc:   <http://purl.org/dc/elements/1.1/> .
+
+<http://www.springerlink.com/content/v562h13xp5n8u880/fulltext.pdf#>
+   a bibo:Document;
+   rss:link <http://www.springerlink.com/content/v562h13xp5n8u880/fulltext.pdf>;
+   dc:format "application/pdf";
+.
+```
+
+Dumb it down to RDF/XML with `rapper -g -o rdfxml mydoc.ttl > mydoc.rdf` and send it off:
+
+```
+curl -d @mydoc.rdf http://unbsj.biordf.net/util-sadi-serv/pdf2ascii
+```
+
+and get the very disappointing response:
+
+```
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" > 
+</rdf:RDF>
+```
+
+
+
+
 ### What next?
 
 See the [page on DataFAQs wiki](https://github.com/timrdf/DataFAQs/wiki/SADI%20Semantic%20Web%20Services%20framework) for how to write your first SADI service in python.
