@@ -175,6 +175,7 @@ and get the very disappointing response:
 </rdf:RDF>
 ```
 
+A bit anti-climatic. And, the service doesn't provide contact information, so we're stuck. Bummer.
 
 
 
