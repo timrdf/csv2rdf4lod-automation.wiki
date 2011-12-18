@@ -86,7 +86,7 @@ There is a [SADI plugin](http://sadi.googlecode.com/svn/trunk/sadi.protege/doc/s
 
 ### A practical example
 
-While browsing the SADI service listing, I noticed <http://unbsj.biordf.net/util-sadi-serv/pdf2ascii>.
+While browsing the [SADI service listing](http://sadiframework.org/registry/services/), I noticed <http://unbsj.biordf.net/util-sadi-serv/pdf2ascii>.
 
 Sounds useful for a variety of applications. Let's see if we can use SADI to get some ascii from [a PDF](http://www.springerlink.com/content/v562h13xp5n8u880/fulltext.pdf).
 
