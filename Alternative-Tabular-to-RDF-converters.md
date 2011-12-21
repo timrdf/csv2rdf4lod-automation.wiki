@@ -56,7 +56,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * Stanford's [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
 * <http://www.mindawap.org/~mhgoeve/convert/>
 * <http://www.mindswap.org/~rreck/excel2rdf.shtml>
-* Auer's [Triplify](http://aksw.org/Projects/Triplify)
+* Auer's [Triplify](http://aksw.org/Projects/Triplify) / http://aksw.org/Projects/ReDDObservatory/OntoWiki_sCSV2RDFPlugin
     * S ̈oren Auer, Sebastian Dietzold, Jens Lehmann, Sebastian Hellmann, and David Aumueller. Triplify: Light-weight linked data publication from relational databases. In Juan Quemada, Gonzalo Le ́on, Yo ̈elle S. Maarek, and Wolfgang Nejdl, editors, Proceedings of the 18th International Conference on World Wide Web, WWW 2009, Madrid, Spain, April 20-24, 2009, pages 621–630. ACM, 2009. ([eprint](http://www2009.eprints.org/63/))
 * <http://aksw.org/Projects/Stats2RDF>
 * Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
