@@ -53,7 +53,7 @@ Not having the following dependencies available will cause varying degrees of fa
     * `install IO::Socket::SSL`
     * `install Text::CSV_XS` and `install Text::CSV`
 * SuRF and rdflib 3.x - used by pcurl.py and friends ([Jim McCusker](https://github.com/jimmccusker)'s contributions).
-    * `easy_install -U surf surf.sesame2 surf.sparql_protocol surf.rdflib`
+    * `easy_install -U surf surf.sesame2 surf.sparql_protocol surf.rdflib python-dateutil`
 * tdbloader / tdbquery
     * [tdb-0.8.2.zip](http://sourceforge.net/projects/jena/files/TDB/TDB-0.8.2/tdb-0.8.2.zip/download)
     * http://tw.rpi.edu/portal/Configuring_Joseki_%2B_Pellet_%2B_TDB
