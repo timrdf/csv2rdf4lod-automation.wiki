@@ -80,4 +80,4 @@ if not there, it looks for:
 `../e1.params.ttl`
 
 
-(for the actual implementation, see `$CSV2RDF4LOD_HOME/bin/convert.sh`)
+(for the actual implementation, see $[[CSV2RDF4LOD_HOME]][/bin/convert.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert.sh))
