@@ -68,12 +68,23 @@ pcurl.py.prov.ttl	pcurl.py		mypcurl.py		mypcurl.py.prov.ttl
 To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstream
 
 ```
+# from pcurl.py.prov.ttl:
 <tag:tw.rpi.edu,2011:filed:SVbQMPyfteayT_XeWKRnygrxhqoAMncsgdRwexQtugw=/sha-256-gvr2NDAF7C0HOGuGFEoYwIbs7mQit_TABy8hQJHIlhU=/pcurl.py>
    a frbr:Item;
    nfo:fileUrl <file:////Users/lebot/pcurl.py>,
                <pcurl.py>;
    dct:modified "2012-01-03T11:05:33"^^xsd:dateTime;
    frbr:exemplarOf <tag:tw.rpi.edu,2011:manifestation:sha-256-81X-JdHSWIdGwDaFk8Mlv8iW_TqlUpG2UCZh1ue04HU=>;
+...
+
+# from mpcurl.py.prov.ttl:
+<tag:tw.rpi.edu,2011:filed:SVbQMPyfteayT_XeWKRnygrxhqoAMncsgdRwexQtugw=/sha-256-gvr2NDAF7C0HOGuGFEoYwIbs7mQit_TABy8hQJHIlhU=/mypcurl.py> 
+    a frbr:Item;
+    dc:modified "2012-01-03T11:05:33"^^xsd:dateTime;
+    frbr:exemplarOf <tag:tw.rpi.edu,2011:Manifestation:sha-256-81X-JdHSWIdGwDaFk8Mlv8iW_TqlUpG2UCZh1ue04HU=>;
+    nfo:fileUrl <file:////Users/lebot/mypcurl.py>,
+                <mypcurl.py>;
+...
 ```
 
 `pcurl.py` and `mypcurl.py` are different frbr:Items with the same frbr:Manifestation and frbr:Expression.
