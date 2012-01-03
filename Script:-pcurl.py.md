@@ -23,25 +23,25 @@ optional arguments:
 
 ### Example
 
-The following command will retrieve this web page and store it to a file in your current directory.
+The following command will retrieve the latest pcurl.py script and store it to a file in your current directory.
 
 ```
-bash-3.2$ pcurl.py https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.py
+bash-3.2$ pcurl.py https://raw.github.com/timrdf/csv2rdf4lod-automation/master/bin/util/pcurl.py
 ```
 
 The script will include a second file describing the provenance of the retrieved file:
 
 ```
 bash-3.2$ ls
-Script:-pcurl.py		Script:-pcurl.py.prov.ttl
+pcurl.py		pcurl.py.prov.ttl
 ```
 
 If something happens to the file you retrieved (e.g., a file rename or move), the $[[CSV2RDF4LOD_HOME]]/[/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) can be used to recognize an association between the downloaded file and the one we see now:
 
 ```
-bash-3.2$ mv Script\:-pcurl.py script-pcurl.html
-bash-3.2$ fstack.py script-pcurl.html
-bash-3.2$ ls script-pcurl.html*
+bash-3.2$ mv pcurl.py mypcurl.py
+bash-3.2$ fstack.py mypcurl.py
+bash-3.2$ ls 
 script-pcurl.html		script-pcurl.html.prov.ttl
 ```
 
