@@ -65,6 +65,17 @@ bash-3.2$ ls
 pcurl.py.prov.ttl	pcurl.py		mypcurl.py		mypcurl.py.prov.ttl
 ```
 
+To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstream
+
+```
+<tag:tw.rpi.edu,2011:filed:SVbQMPyfteayT_XeWKRnygrxhqoAMncsgdRwexQtugw=/sha-256-gvr2NDAF7C0HOGuGFEoYwIbs7mQit_TABy8hQJHIlhU=/pcurl.py>
+   a frbr:Item;
+   nfo:fileUrl <file:////Users/lebot/pcurl.py>,
+               <pcurl.py>;
+   dct:modified "2012-01-03T11:05:33"^^xsd:dateTime;
+   frbr:exemplarOf <tag:tw.rpi.edu,2011:manifestation:sha-256-81X-JdHSWIdGwDaFk8Mlv8iW_TqlUpG2UCZh1ue04HU=>;
+```
+
 `pcurl.py` and `mypcurl.py` are different frbr:Items with the same frbr:Manifestation and frbr:Expression.
 
 ### More than just message digests (md5, sha1, etc)
