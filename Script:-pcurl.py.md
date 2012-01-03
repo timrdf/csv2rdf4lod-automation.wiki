@@ -40,6 +40,7 @@ If something happens to the file you retrieved (e.g., a file rename or move), th
 
 ```
 bash-3.2$ mv Script\:-pcurl.py script-pcurl.html
+bash-3.2$ fstack.py script-pcurl.html
 bash-3.2$ ls script-pcurl.html*
 script-pcurl.html		script-pcurl.html.prov.ttl
 ```
