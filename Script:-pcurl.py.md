@@ -89,7 +89,7 @@ To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstr
 
 ### How to name a file as a frbr:Item
 
-`tag:tw.rpi.edu,2011:filed:SVbQMPyfteayT_XeWKRnygrxhqoAMncsgdRwexQtugw=/sha-256-gvr2NDAF7C0HOGuGFEoYwIbs7mQit_TABy8hQJHIlhU=/pcurl.py`
+`tag:tw.rpi.edu,2011:filed:SVbQMPyfteayT_XeWKRnygrxhqoAMncsgdRwexQtugw=/sha256-gvr2NDAF7C0HOGuGFEoYwIbs7mQit_TABy8hQJHIlhU=/pcurl.py`
 
 ### How to name a file's frbr:Manifestation
 
