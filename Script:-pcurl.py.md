@@ -22,3 +22,12 @@ optional arguments:
  -h, --help     Show this help message and exit,
  -f, --format   File format for FRBR stacks. One of xml, turtle, n3, or nt.
 ```
+
+### Example
+
+The script will save the requested file to the current directory, and a second file encoding its provenance:
+
+```
+bash-3.2$ ls
+Script:-pcurl.py		Script:-pcurl.py.prov.ttl
+```
