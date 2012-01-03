@@ -65,7 +65,7 @@ bash-3.2$ ls
 pcurl.py.prov.ttl	pcurl.py		mypcurl.py		mypcurl.py.prov.ttl
 ```
 
-To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstream, we can compare the frbr:Manifestation referenced by the `frbr:exemplarOf` predicate in the snippet of the FRBR stacks shown below. `pcurl.py` and `mypcurl.py` are different frbr:Items with the same frbr:Manifestation (and frbr:Expression).
+To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstream, we can look at the snippets of the FRBR stacks shown below and compare the frbr:Manifestation referenced by the `frbr:exemplarOf` predicate. `pcurl.py` and `mypcurl.py` are different frbr:Items with the same frbr:Manifestation.
 
 ```
 # from pcurl.py.prov.ttl:
