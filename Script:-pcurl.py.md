@@ -103,6 +103,8 @@ The name for the frbr:Item `tag:tw.rpi.edu,2011:filed:SVbQMPyfteayT_XeWKRnygrxhq
 
 ### How to name a file's frbr:Manifestation
 
+(todo)
+
 `<tag:tw.rpi.edu,2011:Manifestation:sha-256-81X-JdHSWIdGwDaFk8Mlv8iW_TqlUpG2UCZh1ue04HU=>`
 
 ### More than just message digests (md5, sha1, etc): Adding frbr:Expressions
