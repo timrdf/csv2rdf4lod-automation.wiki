@@ -31,6 +31,8 @@ bash-3.2$ ls
 pcurl.py.prov.ttl		pcurl.py
 ```
 
+### More than just message digests (md5, sha1, etc)
+
 If something happens to the file you retrieved (e.g., a file copy or rename), $[[CSV2RDF4LOD_HOME]]/[/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) can be used to recognize an association between the downloaded file and the one we see now:
 
 ```
