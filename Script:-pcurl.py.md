@@ -21,6 +21,29 @@ optional arguments:
  -f, --format   File format for FRBR stacks. One of xml, turtle, n3, or nt.
 ```
 
+```
+bash-3.2$ fstack.py --help
+usage: fstack.py [--help|-h] [--stdout|-c] [--format|-f xml|turtle|n3|nt] [--print-item] [--print-manifesation] [--print-expression] [--print-work] [-] [file ...]
+
+Compute Functional Requirements for Bibliographic Resources (FRBR)
+stacks using cryptograhic digests.
+
+Refer to http://purl.org/twc/pub/mccusker2012parallel
+for more information and examples.
+
+optional arguments:
+ file                  File to compute a FRBR stack for.
+ -                     Read content from stdin and print FRBR stack to stdout.
+ -h, --help            Show this help message and exit,
+ -c, --stdout          Print frbr stacks to stdout.
+ --no-paths            Only output path hashes, not actual paths.
+ -f, --format          File format for FRBR stacks. xml, turtle, n3, or nt.
+--print-item           Print URI of the Item and quit.
+--print-manifestation  Print URI of the Manifestation and quit.
+--print-expression     Print URI of the Expression and quit.
+--print-work           Print URI of the Work and quit.
+```
+
 ### Example
 
 The following command will retrieve the latest pcurl.py script and store it to a file in your current directory. The script will include a second file describing the provenance of the one retrieved.
@@ -31,8 +54,6 @@ bash-3.2$ ls
 pcurl.py.prov.ttl		pcurl.py
 ```
 
-### More than just message digests (md5, sha1, etc)
-
 If something happens to the file you retrieved (e.g., a file copy or rename), $[[CSV2RDF4LOD_HOME]]/[/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) can be used to recognize an association between the downloaded file and the one we see now:
 
 ```
@@ -42,12 +63,24 @@ bash-3.2$ ls
 pcurl.py.prov.ttl	pcurl.py		mypcurl.py		mypcurl.py.prov.ttl
 ```
 
-`pcurl.py` and `mypcurl.py` are different frbr:Items with the same frbr:Manifestation and frbr:Expression. If any character of `mypcurl.py` changes, the derived frbr:Item will have a different frbr:Manifestation and frbr:Expression from that of `pcurl.py` because we cannot automatically identify these more abstract notions for the procedural python instructions.
+`pcurl.py` and `mypcurl.py` are different frbr:Items with the same frbr:Manifestation and frbr:Expression.
 
-However, this shortcoming can be overcome when your files encode RDF instead of procedural code. To demonstrate this, we use $[[CSV2RDF4LOD_HOME]][/bin/util/tic.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/tic.sh) to obtain some (incomplete) RDF description of the python script, such as its author and homepage.
+### More than just message digests (md5, sha1, etc)
+
+If any character of `mypcurl.py` changes, the derived frbr:Item will have a different frbr:Manifestation and frbr:Expression from that of `pcurl.py` because we cannot automatically identify these more abstract notions for the procedural python instructions.
+
+However, this shortcoming can be overcome when your files encode RDF instead of procedural code. To demonstrate this, we use $[[CSV2RDF4LOD_HOME]][/bin/util/tic.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/tic.sh) to obtain some (incomplete) RDF description of the python script, such as its author.
 
 ```
 bash-3.2$ tic.sh mypcurl.py > mypcurl.py.ttl
 bash-3.2$ cat mypcurl.py.ttl | grep "doap:developer"
     doap:developer twi:JamesMcCusker ;
+```
+
+Although changing the serialization of the Turtle describing `mypcurl.py` results in a new frbr:Manifestation, the new frbr:Item associates to the same frbr:Expression as the first.
+
+```
+bash-3.2$ rapper -q -g -o rdfxml-abbrev mypcurl.py.ttl > mypcurl.py.ttl.rdf
+bash-3.2$ fstack.py --no-paths mypcurl.py.ttl
+bash-3.2$ fstack.py --no-paths mypcurl.py.ttl.rdf
 ```
