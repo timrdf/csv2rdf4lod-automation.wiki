@@ -25,7 +25,7 @@ optional arguments:
 
 ### Example
 
-The following command will retrieve this web page to a file in the current directory.
+The following command will retrieve this web page and store it to a file in your current directory.
 
 ```
 bash-3.2$ pcurl.py https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.py
