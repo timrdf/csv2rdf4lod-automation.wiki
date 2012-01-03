@@ -40,3 +40,12 @@ bash-3.2$ ls -tr
 pcurl.py.prov.ttl	pcurl.py		mypcurl.py		mypcurl.py.prov.ttl
 ```
 
+`pcurl.py` and `mypcurl.py` are different frbr:Items with the same frbr:Manifestation and frbr:Expression. If any character of `mypcurl.py` changes, the derived frbr:Item will have a different frbr:Manifestation and frbr:Expression from that of `pcurl.py` because we cannot automatically identify these more abstract notions for the procedural python instructions.
+
+However, this shortcoming can be overcome when your files encode RDF instead of procedural code. To demonstrate this, we use $[[CSV2RDF4LOD_HOME]][/bin/util/tic.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/tic.sh) to obtain some (incomplete) RDF description of the python script, such as its author and homepage.
+
+```
+bash-3.2$ tic.sh mypcurl.py > mypcurl.py.ttl
+bash-3.2$ cat mypcurl.py.ttl | grep "doap:developer"
+    doap:developer twi:JamesMcCusker ;
+```
