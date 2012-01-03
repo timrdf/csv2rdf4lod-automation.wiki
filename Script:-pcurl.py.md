@@ -34,7 +34,7 @@ pcurl.py		pcurl.py.prov.ttl
 If something happens to the file you retrieved (e.g., a file rename or move), $[[CSV2RDF4LOD_HOME]]/[/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) can be used to recognize an association between the downloaded file and the one we see now:
 
 ```
-bash-3.2$ mv pcurl.py mypcurl.py
+bash-3.2$ cp pcurl.py mypcurl.py
 bash-3.2$ fstack.py mypcurl.py
 bash-3.2$ ls 
 script-pcurl.html		script-pcurl.html.prov.ttl
