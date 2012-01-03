@@ -95,7 +95,7 @@ To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstr
 
 `<tag:tw.rpi.edu,2011:Manifestation:sha-256-81X-JdHSWIdGwDaFk8Mlv8iW_TqlUpG2UCZh1ue04HU=>`
 
-### More than just message digests (md5, sha1, etc)
+### More than just message digests (md5, sha1, etc): Adding frbr:Expressions
 
 If any character of `mypcurl.py` changes, the derived frbr:Item will have a different frbr:Manifestation and frbr:Expression from that of `pcurl.py` because we cannot automatically identify these more abstract notions for the procedural python instructions.
 
