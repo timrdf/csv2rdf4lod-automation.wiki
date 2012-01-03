@@ -23,20 +23,15 @@ optional arguments:
 
 ### Example
 
-The following command will retrieve the latest pcurl.py script and store it to a file in your current directory.
+The following command will retrieve the latest pcurl.py script and store it to a file in your current directory. The script will include a second file describing the provenance of the one retrieved.
 
 ```
 bash-3.2$ pcurl.py https://raw.github.com/timrdf/csv2rdf4lod-automation/master/bin/util/pcurl.py
-```
-
-The script will include a second file describing the provenance of the retrieved file:
-
-```
 bash-3.2$ ls
 pcurl.py		pcurl.py.prov.ttl
 ```
 
-If something happens to the file you retrieved (e.g., a file rename or move), the $[[CSV2RDF4LOD_HOME]]/[/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) can be used to recognize an association between the downloaded file and the one we see now:
+If something happens to the file you retrieved (e.g., a file rename or move), $[[CSV2RDF4LOD_HOME]]/[/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) can be used to recognize an association between the downloaded file and the one we see now:
 
 ```
 bash-3.2$ mv pcurl.py mypcurl.py
