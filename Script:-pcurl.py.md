@@ -65,7 +65,7 @@ bash-3.2$ ls
 pcurl.py.prov.ttl	pcurl.py		mypcurl.py		mypcurl.py.prov.ttl
 ```
 
-To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstream, we can compare the frbr:Manifestation referenced by the predicate `frbr:exemplarOf` in the snippet of the FRBR stacks shown below.
+To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstream, we can compare the frbr:Manifestation referenced by the `frbr:exemplarOf` predicate in the snippet of the FRBR stacks shown below. `pcurl.py` and `mypcurl.py` are different frbr:Items with the same frbr:Manifestation (and frbr:Expression).
 
 ```
 # from pcurl.py.prov.ttl:
@@ -86,8 +86,6 @@ To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstr
    frbr:exemplarOf <tag:tw.rpi.edu,2011:Manifestation:sha-256-81X-JdHSWIdGwDaFk8Mlv8iW_TqlUpG2UCZh1ue04HU=>;
 ...
 ```
-
-`pcurl.py` and `mypcurl.py` are different frbr:Items with the same frbr:Manifestation and frbr:Expression.
 
 ### More than just message digests (md5, sha1, etc)
 
