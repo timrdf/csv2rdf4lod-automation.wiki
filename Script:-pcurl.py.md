@@ -37,3 +37,12 @@ The script will include a second file describing the provenance of the retrieved
 bash-3.2$ ls
 Script:-pcurl.py		Script:-pcurl.py.prov.ttl
 ```
+
+If something happens to the file you retrieved (like a file rename or move), the $[[CSV2RDF4LOD_HOME]]/[/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py) can be used to recognize an association between the downloaded file and the one we see now:
+
+```
+bash-3.2$ mv Script\:-pcurl.py script-pcurl.html
+bash-3.2$ ls script-pcurl.html*
+script-pcurl.html		script-pcurl.html.prov.ttl
+```
+
