@@ -91,15 +91,15 @@ To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstr
 
 A file's absolute directory path and modification date are used to name the frbr:Item. If either change, a new name is given. The file's directory path **includes** the machine that is hosting the directory.
  
-`tag:tw.rpi.edu,2011:filed:SVbQMPyfteayT_XeWKRnygrxhqoAMncsgdRwexQtugw=/sha256-gvr2NDAF7C0HOGuGFEoYwIbs7mQit_TABy8hQJHIlhU=/pcurl.py` is constructed by concatenating:
+The name for the frbr:Item `tag:tw.rpi.edu,2011:filed:SVbQMPyfteayT_XeWKRnygrxhqoAMncsgdRwexQtugw=/sha256-gvr2NDAF7C0HOGuGFEoYwIbs7mQit_TABy8hQJHIlhU=/pcurl.py` is constructed by concatenating:
 
 * `tag:tw.rpi.edu,2011:`
 * `filed:`
-* `SVbQMPyfteayT_XeWKRnygrxhqoAMncsgdRwexQtugw=`
+* `SVbQMPyfteayT_XeWKRnygrxhqoAMncsgdRwexQtugw=` (a hash of the machine hosting the directory)
 * `/`
-* `sha256-gvr2NDAF7C0HOGuGFEoYwIbs7mQit_TABy8hQJHIlhU=`
+* `sha256-gvr2NDAF7C0HOGuGFEoYwIbs7mQit_TABy8hQJHIlhU=` (a hash of the directory and the modification date of the file)
 * `/`
-* `pcurl.py`
+* `pcurl.py` (the file name)
 
 ### How to name a file's frbr:Manifestation
 
