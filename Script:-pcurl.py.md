@@ -21,6 +21,8 @@ optional arguments:
  -f, --format   File format for FRBR stacks. One of xml, turtle, n3, or nt.
 ```
 
+`fstack.py` is closely associated to `pcurl.py`. While `pcurl.py` is used to retrieve a URL and including its FRBR stack, `fstack.py` can be used to create a FRBR stack of an existing local file.
+
 ```
 bash-3.2$ fstack.py --help
 usage: fstack.py [--help|-h] [--stdout|-c] [--format|-f xml|turtle|n3|nt] [--print-item] [--print-manifesation] [--print-expression] [--print-work] [-] [file ...]
