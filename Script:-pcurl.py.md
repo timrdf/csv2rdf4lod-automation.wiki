@@ -80,10 +80,10 @@ To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstr
 # from mpcurl.py.prov.ttl:
 <tag:tw.rpi.edu,2011:filed:SVbQMPyfteayT_XeWKRnygrxhqoAMncsgdRwexQtugw=/sha-256-gvr2NDAF7C0HOGuGFEoYwIbs7mQit_TABy8hQJHIlhU=/mypcurl.py> 
    a frbr:Item;
-   dc:modified "2012-01-03T11:05:33"^^xsd:dateTime;
-   frbr:exemplarOf <tag:tw.rpi.edu,2011:Manifestation:sha-256-81X-JdHSWIdGwDaFk8Mlv8iW_TqlUpG2UCZh1ue04HU=>;
    nfo:fileUrl <file:////Users/lebot/mypcurl.py>,
                <mypcurl.py>;
+   dc:modified "2012-01-03T11:05:33"^^xsd:dateTime;
+   frbr:exemplarOf <tag:tw.rpi.edu,2011:Manifestation:sha-256-81X-JdHSWIdGwDaFk8Mlv8iW_TqlUpG2UCZh1ue04HU=>;
 ...
 ```
 
