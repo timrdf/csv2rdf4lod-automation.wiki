@@ -25,6 +25,12 @@ optional arguments:
 
 ### Example
 
+The following command will retrieve this web page to a file in the current directory, and will include a second file describing its provenance.
+
+```
+bash-3.2$ pcurl.py https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.py
+```
+
 The script will save the requested file to the current directory, and a second file encoding its provenance:
 
 ```
