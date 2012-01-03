@@ -73,7 +73,7 @@ To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstr
    a frbr:Item;
    nfo:fileUrl <file:////Users/lebot/pcurl.py>,
                <pcurl.py>;
-   dct:modified "2012-01-03T11:05:33"^^xsd:dateTime;
+   dcterms:modified "2012-01-03T11:05:33"^^xsd:dateTime;
    frbr:exemplarOf <tag:tw.rpi.edu,2011:manifestation:sha-256-81X-JdHSWIdGwDaFk8Mlv8iW_TqlUpG2UCZh1ue04HU=>;
 ...
 
@@ -82,7 +82,7 @@ To see that the different files `pcurl.py` and `mypcurl.py` have the same bitstr
    a frbr:Item;
    nfo:fileUrl <file:////Users/lebot/mypcurl.py>,
                <mypcurl.py>;
-   dc:modified "2012-01-03T11:05:33"^^xsd:dateTime;
+   dcterms:modified "2012-01-03T11:05:33"^^xsd:dateTime;
    frbr:exemplarOf <tag:tw.rpi.edu,2011:Manifestation:sha-256-81X-JdHSWIdGwDaFk8Mlv8iW_TqlUpG2UCZh1ue04HU=>;
 ...
 ```
