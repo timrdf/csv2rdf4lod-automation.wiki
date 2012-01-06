@@ -57,8 +57,8 @@ Very often, datasets that you retrieved from another organization have been upda
     The version identifier will be encoded in the conversion parameter: `conversion:version_identifier`
 
 * It is highly recommended to REUSE the source organization's name for the version.
-* Next, the Last Modified date as reported by the URLs should be used
-* Finally, today's date (i.e., date of retrieval) can be used.
+* If not, consider using the Last Modified date as reported by HTTP HEAD.
+* If not, consider using the current day's date (i.e., date of retrieval). This is a very good default in the absence of other version information.
 * Optionally, a curator's tag could be used (e.g., we used "mashathon" during a mashathon)
 
 When using a date, use the form `2010-Dec-31` in "year-mon-day" form (`date +%Y-%b-%d` or `date +%Y-%b-%d_%H_%M_%S` can be used on unix). This follows the "larger to smaller" convention of the URI decomposition. Also, `Dec` instead of `12` avoids confusion for less technical folks and for those used to international conventions -- **THEY ARE NOT INTENDED FOR PARSING**, ONLY AS HUMAN AIDS. If date modeling is required, do so with appropriate RDF vocabularies and `xsd:date` formats elsewhere. 
