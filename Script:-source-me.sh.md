@@ -1,10 +1,3 @@
-```
-# <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
-#     rdfs:seeAlso 
-#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
-#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
-```
-
 `source-me.sh` has been renamed to `my-csv2rdf4lod-source-me.sh` to help make it clear that it sets up [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) **for your** system. `my-csv2rdf4lod-source-me.sh` should go under version control with the rest of your project, along with the [data root](csv2rdf4lod data root) and skeleton.
 
 ### Simple use
@@ -32,6 +25,17 @@ CSV2RDF4LOD_PUBLISH_COMPRESS  true         # This will be overridden by ../csv2r
 $ cat ../csv2rdf4lod-source-me.sh 
 CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
 CSV2RDF4LOD_PUBLISH_COMPRESS="false"       # This will be used when converting
+```
+
+### Comments in source-me.sh
+
+The following comments are placed in csv2rdf4lod-source-me.sh scripts to provide links to appropriate documentation. RDF can be extracted from these using [[tic turtle in comments]].
+
+```
+# <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
+#     rdfs:seeAlso 
+#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
+#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
 ```
 
 ### Distributed use
