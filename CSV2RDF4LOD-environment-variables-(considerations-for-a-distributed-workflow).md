@@ -34,7 +34,7 @@ We recommend including these comments in your [source-me](https://github.com/tim
 
 ### Using version control
 
-We recommend that you version control all source-mes. See [[Version control strategies: only the essential minimum is needed]].
+We recommend that you version control all source-me scripts, so that the same configurations can be used to reproduce your conversion results. See [[Version control strategies: only the essential minimum is needed]].
 
 ### Example
 
