@@ -1,8 +1,6 @@
-`source-me.sh` has been renamed to `my-csv2rdf4lod-source-me.sh` to help make it clear that it sets up [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) **for your** system. `my-csv2rdf4lod-source-me.sh` should go under version control with the rest of your project, along with the [data root](csv2rdf4lod data root) and skeleton.
-
 ### Simple use
 
-Created once during installation (by [install.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/install.sh)), `my-csv2rdf4lod-source-me.sh` sets the [[CSV2RDF4LOD environment variables]] needed while running conversions. You need to `source` this script within each shell that you open, so it makes sense to add it to your `.profile`, `.bashrc`, or the like. See [[Installing csv2rdf4lod automation]].
+Created once during installation (by [install.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/install.sh)), `my-csv2rdf4lod-source-me.sh` sets the [[CSV2RDF4LOD environment variables]] needed while running conversions. Adding `source /path/to/my-csv2rdf4lod-source-me.sh` to your `.bashrc` will ensure that the the environment variables are always set. See [[Installing csv2rdf4lod automation]].
 
 ### Seeing the current environment variables
 
@@ -10,7 +8,7 @@ The script [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Sc
 
 ### Project-specific environment variables
 
-When invoking the [[conversion trigger]] from the [[conversion cockpit]], the variables in `csv2rdf4lod-source-me.sh` will be set for to apply to this specific project.
+When invoking the [[conversion trigger]] from the [[conversion cockpit]], the variables in `csv2rdf4lod-source-me.sh` will be set to apply to this specific project.
 
 ```
 $ cr-pwd.sh 
@@ -27,6 +25,12 @@ CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER="true"
 CSV2RDF4LOD_PUBLISH_COMPRESS="false"       # This will be used when converting
 ```
 
+`my-csv2rdf4lod-source-me.sh` should go under version control with the rest of your project, along with the [data root](csv2rdf4lod data root) and skeleton.
+
+### Historical naming
+
+`source-me.sh` was renamed to `my-csv2rdf4lod-source-me.sh` to help make it clear that it sets up [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) **for your** system.
+
 ### Comments in source-me.sh
 
 The following comments are placed in csv2rdf4lod-source-me.sh scripts to provide links to appropriate documentation. RDF can be extracted from these using [[tic turtle in comments]].
@@ -39,4 +43,5 @@ The following comments are placed in csv2rdf4lod-source-me.sh scripts to provide
 ```
 
 ### Distributed use
+
 For more advanced uses of the csv2rdf4lod-source-me.sh script in environments with many users, systems, and projects, see [CSV2RDF4LOD environment variables (considerations for a distributed workflow)](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29).
