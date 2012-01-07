@@ -53,7 +53,7 @@ The source-me scripts above can be checked out using the command:
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source --depth=files
 ```
 
-The following [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh)s are on [TWC's SVN](https://scm.escience.rpi.edu/svn/private/projects/logd/config/), which is private because it contains ports, usernames, and passwords for the endpoint administration.
+The following [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh) scripts are on [TWC's SVN](https://scm.escience.rpi.edu/svn/private/projects/logd/config/), which is private because it contains ports, usernames, and passwords for the endpoint administration.
 
 ```
 csv2rdf4lod-source-me-when-publishing-via-virtuoso.sh (an activity)
@@ -89,7 +89,7 @@ Since the conversion trigger is version-specific, you can apply it to all future
 
 ### Tracking down where a CSV2RDF4LOD environment variable is being set
 
-$[[CSV2RDF4LOD_HOME]]/[bin/util/cr-where-was-envvar-set.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-where-was-envvar-set.sh) will dig through all of the [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh)s to show you where a particular environment variable is set:
+$[[CSV2RDF4LOD_HOME]]/[bin/util/cr-where-was-envvar-set.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-where-was-envvar-set.sh) will dig through all of the [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh) scripts to show you where a particular environment variable is set:
 
 ```
 $ cr-where-was-envvar-set.sh --help
@@ -105,7 +105,7 @@ see https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environmen
     https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh
 ```
 
-To see what [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh)s are used to setup your environment:
+To see what [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh) scripts are used to setup your environment:
 
 ```
 $ cr-where-was-envvar-set.sh -rc ~/.bashrc --list
