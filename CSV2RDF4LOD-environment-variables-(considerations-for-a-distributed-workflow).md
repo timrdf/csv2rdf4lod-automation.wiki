@@ -47,7 +47,7 @@ The following [source-me](https://github.com/timrdf/csv2rdf4lod-automation/wiki/
 * [csv2rdf4lod-source-me-as-lebot.sh](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/csv2rdf4lod-source-me-as-lebot.sh)                     (a person)
 * [csv2rdf4lod-source-me-when-publishing.sh](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/csv2rdf4lod-source-me-when-publishing.sh)                     (an activity)
 
-The source-mes above can be checked out using the command:
+The source-me scripts above can be checked out using the command:
 
 ```
 svn checkout https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source --depth=files
