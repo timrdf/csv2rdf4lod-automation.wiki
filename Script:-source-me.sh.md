@@ -32,10 +32,10 @@ CSV2RDF4LOD_PUBLISH_COMPRESS="false"       # This will be used when converting
 The following comments are placed in csv2rdf4lod-source-me.sh scripts to provide links to appropriate documentation. RDF can be extracted from these using [[tic turtle in comments]].
 
 ```
-# <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
-#     rdfs:seeAlso 
-#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
-#     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
+#3> <#> a <http://purl.org/twc/vocab/conversion/CSV2RDF4LOD_environment_variables> ;
+#3>     rdfs:seeAlso 
+#3>     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29>,
+#3>     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh> .
 ```
 
 ### Distributed use
