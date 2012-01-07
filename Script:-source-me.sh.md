@@ -1,6 +1,6 @@
 ### Simple use
 
-Created once during installation (by [install.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/install.sh)), `my-csv2rdf4lod-source-me.sh` sets the [[CSV2RDF4LOD environment variables]] needed while running conversions. Adding `source /path/to/my-csv2rdf4lod-source-me.sh` to your `.bashrc` will ensure that the the environment variables are always set. See [[Installing csv2rdf4lod automation]].
+Created once during installation (by [install.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/install.sh)), `my-csv2rdf4lod-source-me.sh` sets the [[CSV2RDF4LOD environment variables]] used to control how csv2rdf4lod-automation invokes conversions. Adding `source /path/to/my-csv2rdf4lod-source-me.sh` to your `.bashrc` will ensure that the environment variables are always available. See [[Installing csv2rdf4lod automation]].
 
 ### Seeing the current environment variables
 
