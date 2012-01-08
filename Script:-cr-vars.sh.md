@@ -70,7 +70,7 @@ $ cr-vars.sh --check
 If things are bad:
 
 ```
-$ /opt/csv2rdf4lod-automation/bin/cr-vars.sh --check
+$ cr-vars.sh --check
 
 [WARNING]: rapper not found on path. Publishing and many other things will fail.
            see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation---complete
