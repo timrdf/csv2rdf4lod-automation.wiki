@@ -8,7 +8,7 @@ The script [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Sc
 
 ### Minimal environment variables setup
 
-If for some reason you want to set up the environment variables yourself (instead of using the `my-csv2rdf4lod-source-me.sh` that is created during installation), include the following in your `~/.basrhc`.
+If for some reason you want to set up the environment variables yourself (instead of using the `my-csv2rdf4lod-source-me.sh` created during installation), include the following in your `~/.basrhc`.
 
 ```
 export CSV2RDF4LOD_HOME=/opt/csv2rdf4lod-automation
