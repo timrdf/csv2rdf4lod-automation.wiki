@@ -6,6 +6,18 @@ Created once [during installation](Installing csv2rdf4lod automation), `my-csv2r
 
 The script [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script: cr vars.sh) will list the values for each environment variable and provide an indication about how it will be treated (e.g., `not required`, or `will default to: false`).
 
+### Minimal environment variables setup
+
+If for some reason you want to set up the environment variables yourself (instead of using the `my-csv2rdf4lod-source-me.sh` that is created during installation), include the following in your `~/.basrhc`.
+
+```
+export CSV2RDF4LOD_HOME=/opt/csv2rdf4lod-automation
+export PATH=$PATH`$CSV2RDF4LOD_HOME/bin/util/cr-situate-paths.sh`
+export CLASSPATH=$CLASSPATH`$CSV2RDF4LOD_HOME/bin/util/cr-situate-classpaths.sh`
+export CSV2RDF4LOD_BASE_URI="http://logd.tw.rpi.edu"
+export CSV2RDF4LOD_CONVERT_PERSON_URI="http://your.name/myuri#"
+```
+
 ### Project-specific environment variables
 
 When invoking the [[conversion trigger]] from the [[conversion cockpit]], the variables in `csv2rdf4lod-source-me.sh` will be set to apply to this specific project.
