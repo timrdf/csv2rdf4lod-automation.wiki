@@ -54,6 +54,32 @@
     see documentation for variables in:
     /work/data-gov/v2010/csv2rdf4lod-automation/bin/setup.sh
 
-See:
+### Dependency check
+
+If things are good:
+
+```
+$ cr-vars.sh --check
+
+[INFO]: rapper found
+
+[INFO]: tdbloader and tdbquery found
+
+```
+
+If things are bad:
+
+```
+$ /opt/csv2rdf4lod-automation/bin/cr-vars.sh --check
+
+[WARNING]: rapper not found on path. Publishing and many other things will fail.
+           see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation---complete
+
+[WARNING]: tdbloader not found on path. Unit testing with cr-test-conversion.sh will fail.
+           see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-test-conversion.sh
+           see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation---complete
+```
+
+### See
 
 * [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
