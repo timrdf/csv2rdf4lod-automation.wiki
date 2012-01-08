@@ -28,7 +28,6 @@ We can set up future versions by creating a script `retrieve.sh` with contents:
 ```
 #!/bin/bash
 #
-#3> @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 #3> <>
 #3> rdfs:comment 
 #3> "Script to retrieve and convert a new version of the dataset.";
