@@ -31,6 +31,7 @@ We can set up future versions by creating a script `retrieve.sh` with contents:
 #3> <>
 #3> rdfs:comment 
 #3> "Script to retrieve and convert a new version of the dataset.";
+#3>
 #3> rdfs:seeAlso 
 #3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>,
 #3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments>;
