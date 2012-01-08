@@ -12,7 +12,7 @@ If for some reason you want to set up the environment variables yourself (instea
 
 ```
 export CSV2RDF4LOD_HOME=/opt/csv2rdf4lod-automation
-export PATH=$PATH`$CSV2RDF4LOD_HOME/bin/util/cr-situate-paths.sh`
+export      PATH=$PATH`$CSV2RDF4LOD_HOME/bin/util/cr-situate-paths.sh`
 export CLASSPATH=$CLASSPATH`$CSV2RDF4LOD_HOME/bin/util/cr-situate-classpaths.sh`
 export CSV2RDF4LOD_BASE_URI="http://logd.tw.rpi.edu"
 export CSV2RDF4LOD_CONVERT_PERSON_URI="http://your.name/myuri#"
