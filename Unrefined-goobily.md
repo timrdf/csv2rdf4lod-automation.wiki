@@ -93,3 +93,5 @@ installed Git from dmg
 added git path to .bashrc
 TODO: change default to gz and FIX LOGD's.
 tweaked some envvars.
+
+http://csvkit.readthedocs.org/en/latest/tutorial/getting_started.html#getting-the-data
