@@ -20,7 +20,7 @@ When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the l
 
 Before your Virtuoso guru goes out for coffee, make sure you find out the following as well:
 
-* The port - often `1111`
+* The port - often `1111` (found in virtuoso.ini's `ServerPort` variable)
 * The username - often `dba`
 * The password - often `dba`
 
