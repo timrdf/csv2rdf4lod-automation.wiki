@@ -57,7 +57,7 @@ export CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD="dba"
 export CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT="http://sparql.tw.rpi.edu/virtuoso/sparql"
 ```
 
-* `CSV2RDF4LOD_CONVERT_DATA_ROOT` should point to the [[csv2rdf4lod automation data root]] (the directory that holds your data and conforms to the [[Directory Conventions]]). Setting this is not required but is used to avoid an unnecessary file copy (since Virtuoso daemon is given permissions to this directory with `DirsAllowed` in the `.ini`). Seeing a message saying `COPYING` from [any of the publish scripts](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish) indicates that `CSV2RDF4LOD_CONVERT_DATA_ROOT` can be used to avoid copying and load the file from where it resides. (two steps: set the variable and add the value of the variable to the `.ini`).
+* `CSV2RDF4LOD_CONVERT_DATA_ROOT` should point to the [[csv2rdf4lod automation data root]] (the directory that holds your data and conforms to the [[Directory Conventions]]). Setting this is not required but it is used to avoid an unnecessary file copy when loading data (since Virtuoso daemon is given permissions to this directory with `DirsAllowed` in the `.ini`). Seeing a message saying `COPYING` from [any of the publish scripts](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish) indicates that `CSV2RDF4LOD_CONVERT_DATA_ROOT` should be changed to avoid copying load the file from where it resides. (two steps: set the variable and add the value of the variable to the `.ini`).
 
 Give Virtuoso permission to read your converted data by editing `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini`:
 
@@ -76,7 +76,7 @@ root# virtuoso status
 Virtuoso server is running.
 ```
 
-`virtuoso` is at `$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/virtuoso](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/virtuoso)
+`virtuoso` is a shell script wrapper at `$CSV2RDF4LOD_HOME`[/bin/util/virtuoso/virtuoso](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/virtuoso)
 
 `tail -f /opt/virtuoso/var/lib/virtuoso/db/virtuoso.log`
 
