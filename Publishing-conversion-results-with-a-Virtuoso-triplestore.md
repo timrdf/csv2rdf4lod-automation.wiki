@@ -34,6 +34,8 @@ Before your Virtuoso guru goes out for coffee, make sure you find out the follow
 Run [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) to see the initial values, so we know what we are working from.
 
 ```
+CSV2RDF4LOD_CONVERT_DATA_ROOT                       /Users/you/projects/data/source
+...
 CSV2RDF4LOD_PUBLISH_VIRTUOSO                       false
 CSV2RDF4LOD_PUBLISH_VIRTUOSO_HOME                  (will default to: /opt/virtuoso)
 CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH             (will default to: /opt/virtuoso/bin/isql)
