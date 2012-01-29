@@ -9,7 +9,7 @@ We assume that the Virtuoso triple store is already installed. If not, see <http
 
 When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the locations of the following:
 
-* `/opt/virtuoso/` - the directory created when installing Virtuoso.
+* `/opt/virtuoso/` - the directory created when installing Virtuoso. It contains `bin/ lib/ share/ var/`.
 * `/opt/virtuoso/bin/isql-v` - the command line client to the Virtuoso database.
 * `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the [configuration file](http://docs.openlinksw.com/virtuoso/databaseadmsrv.html) for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
     * `ServerPort = 1111`
