@@ -44,7 +44,7 @@ CSV2RDF4LOD_PUBLISH_VIRTUOSO_SCRIPT_PATH           (DEPRECATED. will default to:
 CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT       (will fail to describe provenance in pvload.sh)
 ```
 
-Set the following environment variables in csv2rdf4lod-automation's `source-me.sh` (created when [installing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation) and make sure `root` sources this when starting a new shell):
+Set the following environment variables in csv2rdf4lod-automation's [source-me.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh) (created when [installing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation) and make sure `root` sources this when starting a new shell):
 
 ```
 export CSV2RDF4LOD_CONVERT_DATA_ROOT="/projects/twc-lobd/data/source"
