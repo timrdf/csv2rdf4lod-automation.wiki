@@ -165,15 +165,15 @@ Test results [vocabularies](RDF vocabularies used):
 
 [cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-test-conversion.sh) `--help`:
 ```
-usage: cr-test-conversion.sh
- --rq                   : Create initial rq/test/ask/{present,absent}/*.rq directory structure.
- --setup                : Run tests, populate the tdb/ beforehand.
- --setup {--verbose, -v}: Run tests, populate the tdb/ beforehand, and show query contents.
-                        : Run tests. Needs rq/test or ../../rq/test and publish/tdb/.
- {--verbose, -v}        : Run tests. Needs same as above. Shows the query contents while testing.
- --catalog -w           : Find all rq/test and create rq/test/list.ttl rdf:typing them to earl:TestCase.
- --catalog              : Show dryrun of finding all rq/test; print hypothetical contents of rq/test/list.ttl.
- --show-catalog         : Show all rq/test/list.ttl
+ usage: cr-test-conversion.sh
+  --rq                   : Create initial rq/test/ask/{present,absent}/*.rq directory structure.
+  --setup                : Run tests, populate the tdb/ beforehand.
+  --setup {--verbose, -v}: Run tests, populate the tdb/ beforehand, and show query contents.
+                         : Run tests. Needs rq/test or ../../rq/test and publish/tdb/.
+  {--verbose, -v}        : Run tests. Needs same as above. Shows the query contents while testing.
+  --catalog -w           : Find all rq/test and create rq/test/list.ttl rdf:typing them to earl:TestCase.
+  --catalog              : Show dryrun of finding all rq/test; print hypothetical contents of rq/test/list.ttl.
+  --show-catalog         : Show all rq/test/list.ttl
 ```
 
 ### Setup
