@@ -22,6 +22,7 @@
 * http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.1
 * http://www.w3.org/2008/01/rdf-media-types
 * http://www.w3.org/Provider/Style/URI.html
+* http://www.cs.tut.fi/~jkorpela/tilde.html
 
 ### 303 Redirects and HTML link
 
