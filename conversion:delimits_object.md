@@ -1,33 +1,8 @@
 See [[conversion:Enhancement]].
 
-If a cell value contains multiple values, they can be separated into distinct triples:
+If a cell value contains multiple values, they can be separated into distinct triples.
 
 ### Example 1
-    :dataset a void:Dataset;
-    conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
-    conversion:source_identifier  "epa-gov-mcmahon-ethan";
-    conversion:dataset_identifier "environmental-reports";
-    conversion:dataset_version    "2011-Jan-12";
-    conversion:conversion_process [
-       a conversion:RawConversionProcess;
-       conversion:enhancement_identifier "1";
-       #conversion:subject_discriminator  "enviro-reports-and-indicators";
-       conversion:interpret [
-          conversion:symbol "";
-          conversion:interpretation conversion:null;
-       ];
-       conversion:enhance [
-          ov:csvRow 2;
-          a conversion:HeaderRow;
-       ];
-       conversion:enhance [
-          ov:csvCol         19;
-          ov:csvHeader     "Environmental Indicator Scale";
-          conversion:label "Environmental Indicator Scale";
-          conversion:comment "";
-          conversion:delimits_object ",\\s*";
-          conversion:range  rdfs:Literal;
-       ];
 
 data:
 
@@ -55,6 +30,35 @@ environmental-reports-enviro-reports-and-indicators:report_206
    a environmental-reports_vocab:Report , foaf:Document ;
    e1:environmental_indicator_scale "Municipality" , "County" , "State" , "Regional" , "Watershed";
 ```
+
+
+    :dataset a void:Dataset;
+    conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+    conversion:source_identifier  "epa-gov-mcmahon-ethan";
+    conversion:dataset_identifier "environmental-reports";
+    conversion:dataset_version    "2011-Jan-12";
+    conversion:conversion_process [
+       a conversion:RawConversionProcess;
+       conversion:enhancement_identifier "1";
+       #conversion:subject_discriminator  "enviro-reports-and-indicators";
+       conversion:interpret [
+          conversion:symbol "";
+          conversion:interpretation conversion:null;
+       ];
+       conversion:enhance [
+          ov:csvRow 2;
+          a conversion:HeaderRow;
+       ];
+       conversion:enhance [
+          ov:csvCol         19;
+          ov:csvHeader     "Environmental Indicator Scale";
+          conversion:label "Environmental Indicator Scale";
+          conversion:comment "";
+          conversion:delimits_object ",\\s*";
+          conversion:range  rdfs:Literal;
+       ];
+
+
 
 ### Example 2 - promoting delimited values to Resources
 
