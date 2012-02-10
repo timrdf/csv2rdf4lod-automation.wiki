@@ -76,7 +76,7 @@ Input data:
 
 _One column of my dataset has cells which may contain multiple stock symbols such as "CAT,DD,DE,NKE", and during the conversion I'd like to promote each of these ticker symbol (separated by commas) as resources. Does the converter have such function?_
 
-The only change needed from the example above is to change the [conversion:range](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Arange):
+In Example 1, we split up the string into strings. We can also split up the string into URIs. While keeping the `conversion:delimits_object ",\s*";` in Example 1, we can also change the [conversion:range](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Arange) to make URIs:
 
 ```
            conversion:range  rdfs:Literal;
