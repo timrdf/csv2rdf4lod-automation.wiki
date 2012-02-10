@@ -35,7 +35,9 @@ environmental-reports-enviro-reports-and-indicators:report_206
    e1:environmental_indicator_scale "Municipality" , "County" , "State" , "Regional" , "Watershed";
 ```
 
+using enhancement parameters:
 
+```
     :dataset a void:Dataset;
     conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
     conversion:source_identifier  "epa-gov-mcmahon-ethan";
@@ -61,7 +63,7 @@ environmental-reports-enviro-reports-and-indicators:report_206
           conversion:delimits_object ",\\s*";
           conversion:range  rdfs:Literal;
        ];
-
+```
 
 
 ### Example 2 - promoting delimited values to Resources
