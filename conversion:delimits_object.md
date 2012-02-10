@@ -4,6 +4,8 @@ If a cell value contains multiple values, they can be separated into distinct tr
 
 ### Example 1
 
+It would be much nicer if "Municipality, County, State, Regional, Watershed" was split up into triples for each item of this list.
+
 data:
 
 <http://logd.tw.rpi.edu/source/epa-gov-mcmahon-ethan/dataset/environmental-reports/enviro-reports-and-indicators/version/2011-Jan-12/> (not resolvable b/c this dataset is not published).
