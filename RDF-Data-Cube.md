@@ -1,4 +1,20 @@
-ttp://groups.google.com/group/publishing-statistical-data?hl=en_US Curran inquiry 14 dec 2011
+### Feb 2012
+
+The W3C Government Linked Data Working Group has started work towards making Data Cube a W3C Recommendation. See here:
+http://www.w3.org/2011/gld/wiki/Data_Cube_Vocabulary
+
+There's an Editor's Draft of the spec (content-wise so far identical to the old spec on Google Code):
+http://dvcs.w3.org/hg/gld/raw-file/default/data-cube/index.html
+
+There's also a very rough first cut on a Use Cases and Requirements document:
+http://www.w3.org/2011/gld/wiki/Data_Cube_Vocabulary/Use_Cases
+
+Besides Dave and Richard, FZI's Benedikt Kämpgen is working actively on this.
+
+### Other
+
+
+http://groups.google.com/group/publishing-statistical-data?hl=en_US Curran inquiry 14 dec 2011
 
 
 http://publishing-statistical-data.googlecode.com/svn/trunk/specs/src/main/html/cube.html
