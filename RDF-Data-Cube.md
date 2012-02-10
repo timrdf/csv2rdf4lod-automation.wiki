@@ -9,7 +9,7 @@ http://dvcs.w3.org/hg/gld/raw-file/default/data-cube/index.html
 There's also a very rough first cut on a Use Cases and Requirements document:
 http://www.w3.org/2011/gld/wiki/Data_Cube_Vocabulary/Use_Cases
 
-Besides Dave and Richard, FZI's Benedikt Kämpgen is working actively on this.
+Dave and Richard, FZI's Benedikt Kämpgen and are working actively on this.
 
 ### Other
 
