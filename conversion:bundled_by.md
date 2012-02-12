@@ -10,6 +10,7 @@ Values can be bundled by an implicit resource (as in [[Dataset 10025]]) or an in
 
 e.g., [[Dataset 1147]]
 
+```
     @prefix : <http://logd.tw.rpi.edu/source/data-gov/dataset/1147/params/enhancement/1/> .
  
     :dataset a void:Dataset;
@@ -46,9 +47,11 @@ e.g., [[Dataset 1147]]
        raw:state_code_origin "01";
        raw:state_abbrv       "AL";
     .
- 
+ ```
+
 __becomes__
  
+```
     ds1147:thing_6
        e1:state_code_origin <http://logd.tw.rpi.edu/source/data-gov/dataset/1147/version/2009-Oct-08/state/01>;
     #  e1:state_abbrv does NOT describe ds1146:thing_6 
@@ -58,7 +61,7 @@ __becomes__
        e1:state_abbrv "AL";
        rdfs:label     "01";
     .
-
+```
 
 (TODO: one-level vs hierarchical)
 
@@ -100,6 +103,16 @@ BEST PRACTICE:
    conversion:property_name con:address;
    conversion:type_name     con:Address;
 .
+```
+
+### Naming the implicit bundle
+
+The URI created for a bundle can be changed.
+
+(ask Tim about ImplicitBundledNameTemplateQuerylet)
+
+```
+conversion:name_template
 ```
 
 ### What datasets use the Explicit Bundle enhancement?
