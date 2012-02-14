@@ -25,6 +25,7 @@
 * http://www.w3.org/2008/01/rdf-media-types
 * http://www.w3.org/Provider/Style/URI.html
 * http://www.cs.tut.fi/~jkorpela/tilde.html
+* http://www.w3.org/2011/gld/wiki/Linked_Data_Cookbook#Ingredients_for_High_Quality_Linked_Data
 
 ### 303 Redirects and HTML link
 
