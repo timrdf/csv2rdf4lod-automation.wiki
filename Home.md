@@ -1,4 +1,4 @@
-<center>Released under [Apache License 2](License)</center>
+<center>csv2rdf4lod-automation is licensed under [Licensed under the Apache License, Version 2.0](License)</center>
 
 In its __simplest form__, csv2rdf4lod is a quick and easy way to produce an RDF encoding of data available in Comma-Separated-Values (CSV). 
 
