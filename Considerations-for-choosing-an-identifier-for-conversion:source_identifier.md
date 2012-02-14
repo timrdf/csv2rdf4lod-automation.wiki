@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 [[Conversion process phase: name]] provides suggestions and best practices for how to choose identifiers for a datasets's source, identifier, and version.
 
 This page is a stub for less straightforward situations where the "source" is not clear.

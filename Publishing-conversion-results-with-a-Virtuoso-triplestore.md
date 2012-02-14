@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 This page describes how to configure and use [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) to publish its RDF conversion results into a Virtuoso triple store. 
 
 We assume that the Virtuoso triple store is already installed. If not, see <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso>.

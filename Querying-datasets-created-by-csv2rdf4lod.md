@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 csv2rdf4lod includes an extensive amount of metadata when it converts tabular data to RDF, allowing us to query and navigate among datasets in more ways than just having the data. This page collects and organizes queries that have been useful for exploring datasets aggregated by an aggregator using csv2rdf4lod. See [[list of SPARQL endpoints containing datasets produced by csv2rdf4lod]] for some places that you can execute these queries.
 
 ### Other pages showing queries

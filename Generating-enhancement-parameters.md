@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 See [[Conversion process phase: pull conversion trigger]], which is where enhancement parameters are generated for you.
 
 ### Introduction 

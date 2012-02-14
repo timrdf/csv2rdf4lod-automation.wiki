@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 <http://inkdroid.org/journal/2011/04/25/dois-as-linked-data/>
 
 FYI, the whole "DOIs as linked data" discussion was in kicked off (in

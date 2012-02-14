@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 See [[conversion:interpret]]; see also [[Codebook enhancements]].
 
 Distinct-values-2-symbol-interps.pl queries a SPARQL endpoint for all distinct values of a predicate within a certain named graph and creates a fragment of the enhancement parameters needed to use [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki)'s [[Codebook enhancements]].

@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 This example is **incomplete** but will use two hypothetical schools that record information about their students.
 
 We'll start with nothing and invent data that exercises a capability that an enhancement already performs. Each enhancement was created to handle real life problems, no real life dataset has exercised all enhancements.

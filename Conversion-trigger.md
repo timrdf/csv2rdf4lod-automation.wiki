@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 __Conversion trigger__ is a metaphor for the shell script _created_ **once** and _executed_ one **or more** times to invoke the conversion process. The conversion trigger sits within a [[conversion cockpit]], a directory dedicated to converting data files retrieved from a particular source organization. Once created, the trigger is used to create verbatim conversions and enhancement 1 conversions automatically. Creating additional enhancement conversions can be done with the parameter `-e`, e.g. `./convert-mydataset.sh -e 2`.
 
 ### Notes

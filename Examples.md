@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 * [[Example: 5 star data timbl.png]]
     * A relatively straight forward example that transcribes an image into a Google spreadsheet and enhances its CSV export.
 * [[Example: Farmers Markets in the United States]]

@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 ### Background
 
 (for distinction among Abstract Dataset, Versioned Dataset, and Layer Dataset, see Springer LOGD book chapter ([in press](Publications))).

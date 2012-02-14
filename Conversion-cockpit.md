@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 __Conversion cockpit__ is a metaphor that refers to the directories from which you should perform conversions.
 
 ### What does a _conversion cockpit_ look like?

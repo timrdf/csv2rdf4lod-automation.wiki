@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 This is the landing page for [Tim Lebo](http://tw.rpi.edu/instances/TimLebo)'s 2011 talk at RPI's [Issues in Cognitive Science](http://www.cogsci.rpi.edu/pl/issues-cognitive-science) series.
 
 * Title: A Methodological Approach to Incorporating Data-On-The-Web: Sociological and Psychological Considerations

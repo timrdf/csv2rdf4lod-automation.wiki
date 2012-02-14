@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 Codebook enhancements are specified by [[conversion:interpret]], see that for an introduction, discussion, and examples.
 
 See also [[conversion:Enhancement]] and [[Enhancement parameters]].

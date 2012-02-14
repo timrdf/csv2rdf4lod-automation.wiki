@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 ### conversion cockpit's doc/logs/*.txt
 
 A log file is created every time the [[conversion trigger]] is pulled. It is placed in the [[conversion cockpit]]'s `doc/log/` directory.

@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 See [[conversion:Enhancement]].
 
 Arbitrary _attribute-value_ descriptions can be added to 1) the subjects created from a particular row __and__ 2) the objects created from a particular cell.

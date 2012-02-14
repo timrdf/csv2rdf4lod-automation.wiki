@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 ### Usage
 
 Source location: $[CSV2RDF4LOD_HOME/bin/util/google2code.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/google2source.sh)

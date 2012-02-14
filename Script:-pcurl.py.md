@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 $[[CSV2RDF4LOD_HOME]][/bin/util/pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py) is [Jim McCusker](http://tw.rpi.edu/instances/JamesMcCusker)'s reimplemention of [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.py) to include [[FRBR]] stacks and [HTTP-in-RDF](http://www.w3.org/TR/HTTP-in-RDF10/). He has included it as part of [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki). Applications of this utility are described in the following publications:
 
 * [frbr:mccusker2012parallel](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:mccusker2012parallel)

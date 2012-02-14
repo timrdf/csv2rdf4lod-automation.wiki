@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 If you are consuming RDF produced by [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), you can and should have the option to reproduce that exact RDF **on your own**, for our own purposes, without relying upon those that provided you the data. 
 
 By using declarative, RDF-encoded [conversion parameters](conversion:Enhancement), we can share a concise description about how to interpret tabular data provided by another source (*without* using custom software). By following the [[Directory Conventions]] that organize others' data by the source, dataset, and version, anyone can share the skeleton of their collection using version control systems such as svn, git, or mercurial.

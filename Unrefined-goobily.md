@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+ 
 From http://logd.tw.rpi.edu/technology/csv2rdf4lod:
 
 csv2rdf4lod is any tool that transforms CSV and other tabular data to Linked Data-friendly RDF according to the conversion parameters specified by URI design for RDF conversion of CSV-based data.

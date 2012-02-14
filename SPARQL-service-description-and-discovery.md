@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 Thanks go [Graham](<http://www.w3.org/mid/4EC77C67.7070202@ninebynine.org>) for these links.
 
 I did a little digging, and came up with the following (in no particular order).

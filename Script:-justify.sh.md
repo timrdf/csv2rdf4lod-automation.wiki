@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 ### Example
 
 <http://logd.tw.rpi.edu/source/data-gov/dataset/1008> provides a zip file with a pdf and csv in it.

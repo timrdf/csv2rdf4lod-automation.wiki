@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 As different people have used [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki), two complementary approaches to naming and populating named graphs have surfaced:
 
 * Source-based named graphs

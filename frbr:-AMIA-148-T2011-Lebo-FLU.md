@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 This page describes the poster by [Tim Lebo](http://tw.rpi.edu/instances/TimLebo) presented at [2011 AMIA Summit on Translational Bioinformatics](http://jointsummits2011.amia.org/). 
 
 A [PDF copy](http://tw.rpi.edu/wiki.tw/images/a/a2/AMIA-148-T2011-lebo-flu-ISO-A1.pdf) of the poster is available and the [one-page abstract](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/AMIA-148-T2011_Lebo_FLU.pdf) describing the same work is available, too. [[Example: linking animal surveillance from fludb.org]] provides some additional technical notes on the work.

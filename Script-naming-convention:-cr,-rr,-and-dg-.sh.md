@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 The csv2rdf4lod-automation scripts share common prefixes to facilitate finding the command you need using the command line's auto-complete:
 
 `cr-*.sh` - provides functionality when converting CSV to RDF.

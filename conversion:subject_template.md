@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 See [[conversion:Enhancement]].
 
 (NOTE: subject_template will be the new predicate but is not recognized yet; use domain_template for now)

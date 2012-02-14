@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 [[Publications]] and Presentations for [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
 
 * **September 2011** - [video](http://www.ustream.tv/recorded/17563968) of [TWed](http://tw.rpi.edu/web/TWed) talk ([supplemental page](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:lebo2011twed)).

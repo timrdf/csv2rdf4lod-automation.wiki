@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 (Note, this starts to overlap with the [vsr](https://github.com/timrdf/vsr) project; see <https://github.com/timrdf/vsr/wiki/RDFa>.)
 
 ````

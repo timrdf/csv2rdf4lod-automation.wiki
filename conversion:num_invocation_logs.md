@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 see [[Logging]]
 
 When running the [[conversion trigger]], the screen output is mirrored to a file in `doc/logs/`. If we count the number of logs in `docs/logs/`, we have a measure for how much effort people have spent enhancing the retrieved data. For example,

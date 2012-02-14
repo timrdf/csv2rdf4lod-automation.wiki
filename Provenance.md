@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 * [[Design Objective: Capturing and Exposing Provenance]] provides an overview of the entire curation workflow.
 * [[Script: pcurl.sh]] is the essential first step for capturing provenance in a dataset aggregation, conversion, curation, and re-publishing infrastructure.
 * [[Generating enhancement parameters]] discusses capturing information about the person curating the data, which can be used to calculate impact on subsequent uses.

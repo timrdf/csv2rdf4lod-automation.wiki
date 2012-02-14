@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 See [[frbr:mccusker2012parallel]] to see how we combined FRBR and cryptographic digests to address some [[provenance]] challenges in data integration tools (we digest RDF Abstract Graphs differently than their Manifestations).
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/frbr-narration.png" width="80%"/>

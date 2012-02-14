@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 See [[conversion:Enhancement]]. See also [[conversion:datetime_pattern]].
 
 conversion:date_pattern specifies how to parse a cell's literal value into a date. The pattern is specified by Java's [date patterns](http://download.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html). This only has effect when [[conversion:range]] is xsd:date.

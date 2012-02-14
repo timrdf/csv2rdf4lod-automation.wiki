@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 See [[conversion:Enhancement]].
 
 conversion:range_template behaves just like [[conversion:domain_template]], but affects the URI naming of the **object** created from a cell value, instead of naming the *subject* of the triple.

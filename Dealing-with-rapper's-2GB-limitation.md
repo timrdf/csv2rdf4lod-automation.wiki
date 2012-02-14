@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 Problem: csv2rdf4lod outputs Turtle and rapper cannot parse turtle files >2GB.
 
 ### Recognizing that the file is too big.

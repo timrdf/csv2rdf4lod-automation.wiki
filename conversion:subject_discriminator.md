@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 ### URI construction for datasets with multiple (tabular) components.
 
 Why was the table (indentified by `conversion:subject_discriminator`) tucked between `dataset/` and `version/`? 

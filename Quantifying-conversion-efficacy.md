@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 |e_p| - |v_p| / |v_p| vs. |e_l| - |v_l|
 
 enhance, verbatim, param, layer

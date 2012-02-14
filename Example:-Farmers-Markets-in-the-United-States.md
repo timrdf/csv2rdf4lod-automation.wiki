@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 See [[Examples]].
 
 <center><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/tweets-farmers-markets-4383.png" alt="tweets @difrad @alvarograves"/><br></br><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/tweets-farmers-markets-4383a.png" alt="tweet @alvarograves"</img></center>

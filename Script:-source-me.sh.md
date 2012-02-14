@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 ### Simple use
 
 Created once [during installation](Installing csv2rdf4lod automation), `my-csv2rdf4lod-source-me.sh` sets the [[CSV2RDF4LOD environment variables]] used to control how csv2rdf4lod-automation invokes conversions. As described in the installation documentation, most default settings are adequate and very few need to be changed. Adding `source /path/to/my-csv2rdf4lod-source-me.sh` to your `.bashrc` will ensure that the environment variables are always available. You can edit `my-csv2rdf4lod-source-me.sh` to suit your regular needs, or you can manually change the environment variables within an individual shell using Unix's `export` command.

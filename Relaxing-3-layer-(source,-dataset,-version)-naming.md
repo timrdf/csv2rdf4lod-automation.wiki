@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 Note: these are early notes.
 
 When a source organization adopts your enhancement params, they will likely want to clean out your source identifier for them so their dataset URIs are more concise.

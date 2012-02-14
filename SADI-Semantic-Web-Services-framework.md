@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 **Semantic Automated Discovery and Integration** ([SADI](http://sadiframework.org)) is the coolest way to do web services. It requires so little, and naturally reuses the semantic web to communicate what each service *does* by using OWL semantics for its inputs and outputs. If OWL is too heavyweight, then you can also just use RDFS. Their source code is on [google code](http://code.google.com/p/sadi/source/browse/#svn%2Ftrunk), they have [sadi-discuss](http://groups.google.com/group/sadi-discuss) and [sadi-dev](http://groups.google.com/group/sadi-dev) email lists, and they offer some [training sessions](http://sadiframework.org/training/), which have some very straightforward and concise introduction materials.
 
 ### SADI's hello world from curl

@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 ### 2011 Sept 9 - added another java library dependency
 
 Jim McCusker helped add a RDF Abstract Graph digest, which is part of our abstractive provenance work. The digest sits in a separate jar. The digest is always called and will break with a `ClassNotFoundException` if it is not on the CLASSPATH.

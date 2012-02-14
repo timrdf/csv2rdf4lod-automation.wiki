@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) scripts refer to this page when they were invoked without the `CSV2RDF4LOD_` variables set.
 
 The error looks like:

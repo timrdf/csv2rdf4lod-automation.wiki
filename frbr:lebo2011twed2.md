@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 This page has materials for my second [TWed talk](http://tw.rpi.edu/web/TWed), which continues the introduction to [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) during [last month's TWed talk](https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:lebo2011twed).
 
 For this talk ([slides](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/presentations/2011-11-02-twed/2011.11.02_lebo-csv2rdf4lod-twed.ppt.pdf?raw=true)), I promised to cover the converter's "advanced features". Before we do (some of) that, let's review the features we covered last time:

@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 [up](CSV2RDF4LOD environment variables)
 
 `CSV2RDF4LOD_HOME` is a shell environment variable that points to the directory containing all of the shell scripts and dependencies (e.g., jars) required to invoke [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki).

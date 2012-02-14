@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 _The RDF (esp. the provenance) looked surprisingly good._ -SM
 
 ### SPARQL endpoints containing csv2rdf4lod data

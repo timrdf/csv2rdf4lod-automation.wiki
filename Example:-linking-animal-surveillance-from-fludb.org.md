@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 See [[Examples]].
 
 The website [fludb.org](http://fludb.org) offers data about animal surveillance via a [search user interface](http://www.fludb.org/brc/influenza_surveillanceRecord_search.do?method=ShowCleanSearch&decorator=influenza). "Animal surveillance" involves some person going out, finding a bird, and swabbing it at "both ends" to take a biological sample (i.e., some "goop") for further analysis.
