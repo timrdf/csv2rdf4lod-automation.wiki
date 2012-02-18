@@ -15,6 +15,7 @@ Dave and Richard, FZI's Benedikt Kämpgen and are working actively on this.
 
 ### Other
 
+https://github.com/timrdf/csv2rdf4lod-automation/wiki/Example:-vivohack11 - we used data cube to expose coauthor SNA.
 
 http://groups.google.com/group/publishing-statistical-data?hl=en_US Curran inquiry 14 dec 2011
 
