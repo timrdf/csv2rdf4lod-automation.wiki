@@ -2,6 +2,21 @@
 
 ### Feb 2012
 
+We have been working on an OLAP query engine (olap4ld) over RDF data
+conforming to the RDF Data Cube vocabulary.
+
+At [1](http://xbrl.us/research/appdev/pages/275.aspx#) you find a link to the open-source code, and a demo + screencast of olap4ld in use.
+
+There is still lots of work needed for the tool to be easily applied by
+other parties, I hope to find the time soon to make those changes to the
+code.
+
+Best,
+
+Benedikt
+
+### Feb 2012
+
 The W3C Government Linked Data Working Group has started work towards making Data Cube a W3C Recommendation. See here:
 http://www.w3.org/2011/gld/wiki/Data_Cube_Vocabulary
 
