@@ -2,15 +2,46 @@ I had the opportunity to try out Ploceus 0.1 by Zhicheng "Leo" Liu at Georgia Te
 
 In his words,
 
- Ploceus supports flexible modeling of tabular data as graphs or 
- networks as well as visual analysis of the modeled networks.
+```
+Ploceus supports flexible modeling of tabular data as graphs or 
+networks as well as visual analysis of the modeled networks.
+```
 
 The PDF tutorial is very well organized and makes it easy to orient when getting started.
 
 Some silent hiccups when getting started:
  
- /Users/me/Desktop/ploceus/version/201: command not found/../etc/ploceus.conf: line 4: 
- /Users/me/Desktop/ploceus/version/201: command not found/../etc/ploceus.conf: line 10: 
- /Users/me/Desktop/ploceus/version/201: command not found/../etc/ploceus.conf: line 13:
+```
+/Users/me/Desktop/ploceus/version/201: command not found/../etc/ploceus.conf: line 4: 
+/Users/me/Desktop/ploceus/version/201: command not found/../etc/ploceus.conf: line 10: 
+/Users/me/Desktop/ploceus/version/201: command not found/../etc/ploceus.conf: line 13:
+```
 
 Straightforward to start on the Mac (double-click). An icon would help indicate that ploceus/bin/ploceus should be double clicked (also, this is slightly different than what is stated in the tutorial: `ploceus.app`). Very straightforward to increase memory allocation, according to the tutorial.
+
+Red labels in Figure 1 is very useful. Would be more useful if the labels were cited in the narrative as they are described (e.g. "The data table column view **(a)**").
+
+I'm wondering what mapping language is being used underneath (and what the resulting "network schema" involves).
+
+I'm concerned about the disconnect between the data table and the data schema. Is this intuitive for someone unfamiliar with the data? I would think that these two views could be unified in some natural way.
+
+Section 4.0 is a very informative introduction.
+
+I'm a bit confused about what a "tab" shows. Is it a new data transformation (table->graoh) or a new view on a same data transformation (or both, and how could you tell...)?
+
+I'll try using the spreadsheet of US Farmers Markets [from data.gov](http://explore.data.gov/Agriculture/Farmers-Markets-Geographic-Data/wfna-38ey).
+
+Seems a bit odd that "4.1	Managing Networks" is discussed before we even load data. I guess I think of my source data as "non network", and I load that in and THEN make a network. Do I need to "make a network" in the application and THEN load up some tables?
+
+By the time I get to Figure 2, I see that some of the UI icons are semiotic in nature. For example, the green plus or red x are composed with the yellow graph. Red x and "table" icon is delete a table. What is script G and P? Hover overs indicate "aggregate" and "project", so the app _is_ helping me decode the icons (yeah!). So is "yellow" data and "blue" view? The aggregate icon's lime background is a grouping, so that makes sense. The red portions of "project" are distinguishing themselves from orange portions. Makes sense. Thanks!
+
+In the tutorial, before taking us into _using_ any of the buttons, perhaps a table of the (isolated) icons and showing their hover text would help give an overview before we take some detail. Adding a column in this table showing how to get the equivalent action from the menu would also be very helpful. Using slash notation to indicate menu hierarchy is a bit confusing. For example, `Edit/New Network` seems to indicate that one is either Editing OR "New"ing a network. I'd recommend using a notation such as `Edit : New Network` which is much more common in tutorials. Also, putting it into a different font would help, instead of wrapping it in quotes.
+
+Why are we creating a network when there is already a network created when we load the application? It's sort of distracting and crufty to have the original one hanging around.
+
+5.1 "To import these sample data sets, simply click on the “Data/Build Sample Data” menu item" - it would be helpful to summarize what "build" means in this situation, as this is not a conventional term. What is involved?
+
+Selecting a sheet when loading a spreadsheet is very responsive. Nice!
+
+The up and down arrows to change the header row seem backwards. Also, might be nice to just "double click" on a header row.
+
