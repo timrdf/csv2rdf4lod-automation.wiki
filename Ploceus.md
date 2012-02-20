@@ -1,4 +1,4 @@
-I had the opportunity to try out Ploceus 0.1 by Zhicheng "Leo" Liu at Georgia Tech.
+I had the opportunity to try out Ploceus 0.1 by Zhicheng "Leo" Liu at Georgia Tech. This page contains notes that I've taken while working through the tutorial PDF.
 
 In his words,
 
