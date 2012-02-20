@@ -17,7 +17,7 @@ Some silent hiccups when getting started:
 /Users/me/Desktop/ploceus/version/201: command not found/../etc/ploceus.conf: line 13:
 ```
 
-Straightforward to start on the Mac (double-click). An icon would help indicate that ploceus/bin/ploceus should be double clicked (also, this is slightly different than what is stated in the tutorial: `ploceus.app`). Very straightforward to increase memory allocation, according to the tutorial.
+Straightforward to start on the Mac (double-click). An icon would help indicate that `ploceus/bin/ploceus` should be double clicked (also, this is slightly different than what is stated in the tutorial: `ploceus.app`). Very straightforward to increase memory allocation, according to the tutorial.
 
 Red labels in Figure 1 is very useful. Would be more useful if the labels were cited in the narrative as they are described (e.g. "The data table column view **(a)**").
 
