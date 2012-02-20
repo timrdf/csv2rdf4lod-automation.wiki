@@ -48,4 +48,12 @@ The up and down arrows to change the header row seem backwards. Also, might be n
 Figure 7 could benefit from before and after subfigures. One for the start of the drag and one for where it is dropped. Perhaps a diagram illustrating that. "Load Table" glyph does not appear on my Mac when I grab the table name from the Data Sets pane.
 
 
+6.1 "In the Ploceus interface, you create nodes by dragging selected table columns in the data management view" Nothing the the UI says "data management view" - "Data Sets" or "Data Tables"? I'd recommend referencing the panes more  formally. For example, instead of "network schema view", use `Network Schema View` in a different font so that it is easier to recognize the views in the narrative.
+
+Reordering columns in the "Data Tables" view does not change the order in the "Data Sets" view.
+
+I closed all of my "Network tabs", and when dragging "LastName" and "FirstName" to the Network Schema pane, nothing happened. Please indicate that no Network exists and ask me to make one (or just create one for me).
+
+Once dragging the "LastName" and "FirstName"  columns to Network Schema view, I wanted to remove them but couldn't right click or undo.
+
 
