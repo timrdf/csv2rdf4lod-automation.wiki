@@ -45,3 +45,7 @@ Selecting a sheet when loading a spreadsheet is very responsive. Nice!
 
 The up and down arrows to change the header row seem backwards. Also, might be nice to just "double click" on a header row.
 
+Figure 7 could benefit from before and after subfigures. One for the start of the drag and one for where it is dropped. Perhaps a diagram illustrating that. "Load Table" glyph does not appear on my Mac when I grab the table name from the Data Sets pane.
+
+
+
