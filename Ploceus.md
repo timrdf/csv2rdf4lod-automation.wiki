@@ -19,7 +19,7 @@ Some silent hiccups when getting started:
 
 Straightforward to start on the Mac (double-click). An icon would help indicate that `ploceus/bin/ploceus` should be double clicked (also, this is slightly different than what is stated in the tutorial: `ploceus.app`). Very straightforward to increase memory allocation, according to the tutorial.
 
-Red labels in Figure 1 is very useful. Would be more useful if the labels were cited in the narrative as they are described (e.g. "The data table column view **(a)**").
+Red labels in Figure 1 are very useful. Would be more useful if the labels were cited in the narrative as they are described (e.g. "The data table column view **(a)**").
 
 I'm wondering what mapping language is being used underneath (and what the resulting "network schema" involves).
 
