@@ -108,6 +108,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * <http://code.google.com/p/court/wiki/COIN>
 * <http://tools.ietf.org/html/draft-gregorio-uritemplate-04>
 * <http://www.vivoweb.org/blog/2011/02/vivo-release-12-announcement>
+* http://www.applications.sciverse.com/action/appDetail/292651
 
 ### Simple Sloppy Semantic Database
 
