@@ -214,3 +214,8 @@ and captures the POST fields and values at pmlj:hasVariableMapping:
    pmlj:hasVariableMapping [ pmlj:mapFrom "hits"; pmlj:mapTo "1"; ];
 .
 ```
+
+### What is next
+
+* [bin/util/punzip.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/punzip.sh) will extract files from a compressed file and include provenance for each file extracted.
+* [[Conversion process phase: csv ify]] describes how to use justify.sh to add provenance assertions for manual edits of a file.
