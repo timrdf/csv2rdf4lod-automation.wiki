@@ -2,6 +2,8 @@
 
 ### Resources
 
+* http://www.w3.org/DesignIssues/LinkedData.html
+* http://linkeddata.org/guides-and-tutorials
 * [http://www.w3.org/TR/cooluris/](http://www.w3.org/TR/cooluris/)
 * [http://www.w3.org/2001/tag/doc/httpRange-14/2007-05-31/HttpRange-14](http://www.w3.org/2001/tag/doc/httpRange-14/2007-05-31/HttpRange-14)
 * [http://www4.wiwiss.fu-berlin.de/bizer/pub/LinkedDataTutorial/20070727/](http://www4.wiwiss.fu-berlin.de/bizer/pub/LinkedDataTutorial/20070727/)
@@ -26,6 +28,7 @@
 * http://www.w3.org/Provider/Style/URI.html
 * http://www.cs.tut.fi/~jkorpela/tilde.html
 * http://www.w3.org/2011/gld/wiki/Linked_Data_Cookbook#Ingredients_for_High_Quality_Linked_Data
+* http://validator.linkeddata.org/vapour
 
 ### 303 Redirects and HTML link
 
