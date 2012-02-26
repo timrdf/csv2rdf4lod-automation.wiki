@@ -132,10 +132,12 @@ cp $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh retrieve.sh
 
 ```
 #!/bin/bash
+# 2manual.sh
 #
-# Script to prepare data retrieved in source/ for conversion (results in manual/).
-# Script also constructs the conversion trigger.
-# Invoked by global retrieve.sh with the conversion cockpit as the current working directory.
+# This script copies files in source/ and stores their modified versions in manual/.
+# This script also constructs the conversion trigger (e.g., with cr-create-conversion-trigger.sh -w manual/*.csv)
+# When this file is in a cr:directory-of-versions, it is invoked by retrieve.sh.
+#   The conversion cockpit as the current working directory when this script is invoked.
 #
 # See https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset
 #     https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-trigger
