@@ -1,6 +1,6 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-The COIN vocabulary describes how to describe what properties of a resource constitute parts (segments) of a hierarchically built URI. (Who for all other purposes are supposed to be treated as opaque.) Data described using COIN can be used to control how to to mint and/or check URI:s of resources ([ref](http://code.google.com/p/court/wiki/RDF_Practices#URI_minting:_COIN)).
+The COIN vocabulary describes how to describe what properties of a resource constitute parts (segments) of a hierarchically built URI. (Who for all other purposes are supposed to be treated as opaque.) Data described using COIN can be used to control how to mint and/or check URI:s of resources ([ref](http://code.google.com/p/court/wiki/RDF_Practices#URI_minting:_COIN)).
 
 
 
