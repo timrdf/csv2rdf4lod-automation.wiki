@@ -31,6 +31,7 @@
 * http://validator.linkeddata.org/vapour
 * RFC uri templates http://www.w3.org/mid/4F2D2E6D.7030106@zoo.ox.ac.uk
 * "Together with REEEP (Renewable Energy and Energy Efficiency Partnership) the Semantic Web Company (SWC) has composed a fundamental publication on the topic of Linked Open Data. Linked Open Data: The Essentials - is a a quick start guide for decision makers who need to quickly get up to speed with the Linked Open Data (LOD) concept and who want to make their organisation a part of this movement." http://www.semantic-web.at/news/swc-publishes-linked-open-data-essentials-book http://www.semantic-web.at/LOD-TheEssentials.pdf http://www.reeep.org/LOD-the-Essentials.pdf
+* http://www.w3.org/TR/Content-in-RDF10/
 
 ### 303 Redirects and HTML link
 
