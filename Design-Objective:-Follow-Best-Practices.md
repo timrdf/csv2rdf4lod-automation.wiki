@@ -29,6 +29,7 @@
 * http://www.cs.tut.fi/~jkorpela/tilde.html
 * http://www.w3.org/2011/gld/wiki/Linked_Data_Cookbook#Ingredients_for_High_Quality_Linked_Data
 * http://validator.linkeddata.org/vapour
+* RFC uri templates http://www.w3.org/mid/4F2D2E6D.7030106@zoo.ox.ac.uk
 
 ### 303 Redirects and HTML link
 
