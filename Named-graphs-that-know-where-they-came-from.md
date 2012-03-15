@@ -188,6 +188,9 @@ usage: mirror-endpoint.sh <endpoint> <named_graph> [named_graph] ...
 $ mirror-endpoint.sh http://dbpedia.org/sparql http://www.w3.org/2002/07/owl#
 ```
 
+### Keeping the pvload provenance around
+
+`export CSV2RDF4LOD_CONVERT_DEBUG_LEVEL=finest` and run it. It'll leave some temp files around your current working directory.
 
 
 ### Old design: justifying the Named Graph (and not the now-correct pmlp:Information)
