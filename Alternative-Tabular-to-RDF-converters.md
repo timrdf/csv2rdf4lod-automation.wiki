@@ -80,6 +80,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * ALOE - Assisted Linked Data Consumption framework http://aksw.org/projects/aloe
 * Information Workbench6 [5] developed by fluid Operations Haase, P., Schmidt, M., Schwarte, A.: The Information Workbench as a Self-Service Platform for Linked Data Applications. 2nd International Workshop on Consuming Linked Data (COLD 2011), Bonn, Oktober 2011. http://www.fluidops.com/information-workbench/
 * http://arxiv.org/abs/1202.3667
+* http://www.sysmo-db.org/rightfield
 
 
 ### DataLift
