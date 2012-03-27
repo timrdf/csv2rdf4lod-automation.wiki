@@ -95,6 +95,7 @@ For graph named `<name>` (cf. SELECT * WHERE { GRAPH <name> {} } ) available for
 .
 :graph
    a sd:Graph, void:Dataset;
-   void:triples 10; # Or however many are in the abstract graph.
+   void:triples 10;               # Or however many are in the abstract graph.
+   void:dataDump <file>;          # Some RDF file that has 10 triples in it.
 .
 ```
