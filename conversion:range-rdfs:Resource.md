@@ -1,6 +1,8 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-See [[conversion:Enhancement]].
+### What is first
+
+* All [[conversion:Enhancement]]s
 
 ### Promoting a cell value to a URI
 
@@ -59,4 +61,3 @@ e1:jurisdiction_name <http://logd.tw.rpi.edu/us/zip/10001> ;
 
 
 
-See [[conversion:range]].
