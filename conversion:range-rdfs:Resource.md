@@ -28,7 +28,7 @@ e1:jurisdiction_name
          ov:csvCol          1;
          ov:csvHeader       "JURISDICTION NAME";
          conversion:range   rdfs:Resource;
-         conversion:range_name "Zip Code";
+         conversion:range_name "Zip Code";   ## Add a name for the type of resource that gets created.
       ];
 ```
 
