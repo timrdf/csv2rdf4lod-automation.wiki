@@ -2,6 +2,8 @@
 
 See [[conversion:Enhancement]].
 
+### Promoting a cell value to a URI
+
 Changing the `conversion:range` from `rdfs:Literal` to `rdfs:Resource` will promote the cell value to a URI (using a default namespace within the dataset). For example,
 
 ```
@@ -17,6 +19,24 @@ from [this dataset](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/dat
 ```
 e1:jurisdiction_name 
    <http://logd.tw.rpi.edu//source/nycopendata-socrata-com/dataset/zip-code-breakdowns/value-of/jurisdiction_name/10001>
+```
+
+### Adding a type to a promoted URI
+
+```
+      conversion:enhance [
+         ov:csvCol          1;
+         ov:csvHeader       "JURISDICTION NAME";
+         conversion:range   rdfs:Resource;
+         conversion:range_name "Zip Code";
+      ];
+```
+
+results in:
+
+```
+e1:jurisdiction_name
+    <http://logd.tw.rpi.edu/source/nycopendata-socrata-com/dataset/zip-code-breakdowns/typed/zip_code/10001>
 ```
 
 [[conversion:range_name]] will type the URI to a local class.
