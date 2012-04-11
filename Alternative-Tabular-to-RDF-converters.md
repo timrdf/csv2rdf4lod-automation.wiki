@@ -19,7 +19,7 @@ Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://
 * Programmatic control of values
 * DERI offers module that exports to RDF: <http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/>
 * <https://groups.google.com/forum/#!topic/google-refine/5O-jSE0NBTU/discussion>
-* http://dataist.wordpress.com/2012/04/10/tutorial-using-google-refine-to-clean-mortgage-data/
+* <http://dataist.wordpress.com/2012/04/10/tutorial-using-google-refine-to-clean-mortgage-data/>
 
 ### T2LD
 
