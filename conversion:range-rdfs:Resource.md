@@ -23,6 +23,8 @@ e1:jurisdiction_name
 
 ### Adding a type to a promoted URI
 
+[[conversion:range_name]] will type the URI to a local class.
+
 ```
       conversion:enhance [
          ov:csvCol          1;
@@ -39,6 +41,22 @@ e1:jurisdiction_name
     <http://logd.tw.rpi.edu/source/nycopendata-socrata-com/dataset/zip-code-breakdowns/typed/zip_code/10001>
 ```
 
-[[conversion:range_name]] will type the URI to a local class.
+### Using your own URI by filling a template
+
+```
+      conversion:enhance [
+         ov:csvCol          1;
+         ov:csvHeader       "JURISDICTION NAME";
+         conversion:range   rdfs:Resource;
+         conversion:range_name "Zip Code";   
+         conversion:range_template "[/]us/zip/[.]";  ## Use the cell value to construct an entirely different URI.
+      ];
+```
+
+```
+e1:jurisdiction_name <http://logd.tw.rpi.edu/us/zip/10001> ;
+```
+
+
 
 See [[conversion:range]].
