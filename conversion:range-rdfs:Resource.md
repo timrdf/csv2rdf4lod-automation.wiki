@@ -2,7 +2,7 @@
 
 See [[conversion:Enhancement]].
 
-Changing the `conversion:range` from `rdfs:Literal` to `rdfs:Resource` will promote the cell value to a URI (using a default namespace within the dataset).
+Changing the `conversion:range` from `rdfs:Literal` to `rdfs:Resource` will promote the cell value to a URI (using a default namespace within the dataset). For example,
 
 ```
       conversion:enhance [
@@ -12,7 +12,7 @@ Changing the `conversion:range` from `rdfs:Literal` to `rdfs:Resource` will prom
       ];
 ```
 
-will result in:
+from [this dataset](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/nycopendata-socrata-com/zip-code-breakdowns/version/) will result in:
 
 ```
 e1:jurisdiction_name 
