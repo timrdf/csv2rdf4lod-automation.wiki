@@ -31,6 +31,21 @@ The script $[[CSV2RDF4LOD_HOME]][/bin/util/cr-test-conversion.sh](https://github
 
 The testing infrastructure is currently using Jena's TDB because it lets us set up a triple store in a local directory of our choosing. See [TWC's page](http://tw.rpi.edu/web/inside/endpoints/installing-tdb-and-joseki) for help installing Jena TDB. If you can successfully `tdbloader` and `tdbquery`, then you're good to go. (If you have a burning desire to test using other triple stores, go vote for [#150](https://github.com/timrdf/csv2rdf4lod-automation/issues/150))
 
+### Setting up a unit test
+
+Get into a cr:dataset directory (running `cr-pwd-type.sh ` says cr:dataset) and run:
+
+```
+/srv/logd/data/source/nycopendata-socrata-com/zip-code-breakdowns# cr-test-conversion.sh --rq
+```
+
+Get into a conversion cockpit and run:
+
+```
+/srv/logd/data/source/nycopendata-socrata-com/zip-code-breakdowns/version/2012-Apr-11# cr-test-conversion.sh
+```
+
+
 ### Using version-controlled csv2rdf4lod skeletons to report bugs
 
 [version control strategies](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed) discusses how csv2rdf4lod-automation can be used within a version control system. When using one, it becomes incredibly easy to report a bug, all one needs to do is commit the `.rq` and point others to the URL of the test on the SVN web server. For example, someone could say:
