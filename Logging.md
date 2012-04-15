@@ -116,7 +116,7 @@ These are in tmp b/c Virtuoso needs permission to write.
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) stores logs to `$CSV2RDF4LOD_HOME/tmp/vload/input-files/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vload/input-files/latest.log`.
 
-[[$CSV2RDF4LOD_HOME]][/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete/latest.log`.
+$[[CSV2RDF4LOD_HOME]][/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete/latest.log`.
 
 ### populate-endpoint.sh
 
