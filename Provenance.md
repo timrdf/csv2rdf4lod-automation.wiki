@@ -260,4 +260,5 @@ http://www.nass.usda.gov/Data_and_Statistics/Citation_Request/index.asp
 http://www4.wiwiss.fu-berlin.de/bizer/ldif/ and http://www.assembla.com/code/ldif/git/nodes/ldif/ldif-core/src/main/resources/owl/provenance.owl
 
 
-olaf and Jun's extension to PROV-O http://www.w3.org/mid/CAExK0De7Dyhd4Feus5wwrn3NngLiPNbiumTwY+NekdeZPBZ6PA@mail.gmail.com
+olaf and Jun's extension to PROV-O http://www.w3.org/mid/CAExK0De7Dyhd4Feus5wwrn3NngLiPNbiumTwY+NekdeZPBZ6PA@mail.gmail.com paper: http://events.linkeddata.org/ldow2012/papers/ldow2012-paper-03.pdf
+
