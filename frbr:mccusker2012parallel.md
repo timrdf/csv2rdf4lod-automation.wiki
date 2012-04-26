@@ -179,3 +179,6 @@ hash:Manifestation/SHA256-d7a4442f613aa3a4a8e4a1527a917c4cfa23501ee87e0514a0f103
 hash:Expression/SHA256-d7a4442f613aa3a4a8e4a1527a917c4cfa23501ee87e0514a0f10300736b0f57
 uuid:55103bd3-8dac-4ae7-90c6-b44744a0119f
 ```
+
+
+Graham Klyne: [This](http://www.w3.org/mid/4F991B0B.9080407@zoo.ox.ac.uk) reminds me that there's a proposal for a ni: URI scheme that identifies by way of cryptographic hash, which might be useful for some aspects of provenance ... http://www.ietf.org/proceedings/81/slides/decade-3.pdf, http://tools.ietf.org/html/draft-farrell-decade-ni-04
