@@ -1,5 +1,8 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
+Update: now published: <http://tw.rpi.edu/web/doc/parallelIdentitiesOGD> -> <http://www.computer.org/portal/web/csdl/doi/10.1109/MIS.2012.5>
+
+
 This page is about our ([Jim](http://tw.rpi.edu/instances/JamesMcCusker) and [Tim](http://tw.rpi.edu/instances/TimLebo)) submission to [IEEE Intelligent Systems Special Issue on Linked Open Government Data](http://www.computer.org/portal/web/computingnow/iscfp2), which applies the [Functional Requirements for Bibliographic Records](FRBR) and cryptographic digests to address some [[provenance]] challenges when integrating data in distributed, uncoordinated environments with tools like [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki). (This page has a [purl](http://purl.org/twc/pub/mccusker2012parallel) that was mentioned in [the paper](https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/publications/mccusker2012parallel.pdf)).
 
 ### Use case
