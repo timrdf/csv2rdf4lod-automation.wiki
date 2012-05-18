@@ -1,5 +1,23 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
+### May 2012
+
+Sarven Capadisli:
+
+I've worked on World Bank Linked Data [1] which uses the Data Cube vocabulary. The dataset is composed of World Development Indicators, World Bank Finances, World Bank Climate Change, World Bank Projects and Operations.
+
+Also started on some preliminary visualizations at [2].
+
+Data dumps are at [3]. See VoID file [4] if you need to automate or get more information about the datasets.
+
+If you can share what you are up to publicly or off the list, I'd love to take a look.
+
+[1] http://worldbank.270a.info/
+[2] http://worldbank.270a.info/view
+[3] http://worldbank.270a.info/data/
+[4] http://worldbank.270a.info/.well-known/void
+
+
 ### Feb 2012
 
 We have been working on an OLAP query engine (olap4ld) over RDF data
