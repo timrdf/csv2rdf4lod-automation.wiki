@@ -34,6 +34,7 @@
 * http://www.w3.org/TR/Content-in-RDF10/
 * http://pydanny.blogspot.com/2011/08/github-is-my-resume.html
 * Harry Halpin, Valentina Presutti. "An Ontology of Resources: Solving the Identity Crisis" In ESWC 2009.
+* http://richard.cyganiak.de/blog/2008/03/what-is-your-rdf-browsers-accept-header/ [this](http://richard.cyganiak.de/2008/03/rdfbugs/accept.php) returns an RDF description of the Accept header that the tool submits.
 
 ### 303 Redirects and HTML link
 
