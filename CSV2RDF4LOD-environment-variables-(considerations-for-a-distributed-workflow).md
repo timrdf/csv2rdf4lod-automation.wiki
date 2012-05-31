@@ -160,3 +160,4 @@ yes
 ### See also 
 
 * [my-csv2rdf4lod-source-me.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh), the simple place to set environment variables.
+* [[Reusing enhancement parameters for multiple versions or datasets]]
