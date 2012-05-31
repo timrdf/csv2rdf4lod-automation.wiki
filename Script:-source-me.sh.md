@@ -59,3 +59,7 @@ The following comments are placed in csv2rdf4lod-source-me.sh scripts to provide
 ### Distributed use
 
 For more advanced uses of the csv2rdf4lod-source-me.sh script in environments with many users, systems, and projects, see [CSV2RDF4LOD environment variables (considerations for a distributed workflow)](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29).
+
+### See also 
+
+* [[Reusing enhancement parameters for multiple versions or datasets]]
