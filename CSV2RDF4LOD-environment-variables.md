@@ -95,6 +95,7 @@ Some variables are discussed beyond the authoritative comments in $[[CSV2RDF4LOD
 
 * [[Script: source me.sh]] - the canonical script to set all CSV2RDF4LOD environment variables.
 * [Further considerations for distributed environments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29) - for more advance uses of the environment variables when working with multiple systems, projects, and people. Discusses [cr-where-was-envvar-set.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-where-was-envvar-set.sh) to find out which source-me set a given variable.
+* [[Reusing enhancement parameters for multiple versions or datasets]]
 
 ### Misc.
 <http://code.google.com/p/data-gov-wiki/issues/detail?id=47>
