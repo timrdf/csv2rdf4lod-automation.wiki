@@ -23,6 +23,8 @@ The important bits:
 
 csv2rdf4lod-automation assumes that the converter's output is *Turtle*.
 
+Return value 3 if you have a parse error on the conversion parameters.
+
 Make the following exist:
 
 ```
