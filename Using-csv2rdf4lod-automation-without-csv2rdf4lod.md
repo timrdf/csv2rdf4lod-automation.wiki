@@ -43,4 +43,4 @@ export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.eScience.WaterQualityPortal.oboe.O
 ./convert*.sh
 ```
 
-you can put the `export` (and any other path settings) into `source/SSS/DDD/version/csv2rdf4lod-source-me.sh`
+You can put the `export` (and any other path settings) into `source/SSS/DDD/version/csv2rdf4lod-source-me.sh` (as described at [[Reusing enhancement parameters for multiple versions or datasets]]).
