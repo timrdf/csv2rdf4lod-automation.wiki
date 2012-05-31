@@ -11,7 +11,8 @@ The signature is a bit unwieldy (sorry!):
 ```
 $csv2rdf $data $prov $sampleN -ep $destDir/$datafile.raw.params.ttl $overrideBaseURI $dumpExtensions \
    -w $destDir/$datafile.raw.sample.ttl -id $converterJarMD5 2>&1 | tee -a $CSV2RDF4LOD_LOG
-```   
+```
+
 
 The important bits:
 
