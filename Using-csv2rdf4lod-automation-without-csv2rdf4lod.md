@@ -18,3 +18,23 @@ The important bits:
 * Printing to stderr will be captured to a log.
 * `$data` is the input tablular file.
 * The thing after the `-w` is the output file; if you don't find one, then dump your output to stdout.
+* `-ep` is the parameters to your converter. Change how it behaves based on the contents of this file.
+
+```
+mkdir source/SSS/DDD/lib/my.jar
+```
+
+Make the following exist:
+
+```
+edu.rpi.tw.eScience.WaterQualityPortal.oboe.OBOEAgent source/my.csv -w automatic/my.csv.e1.ttl
+```
+
+and have that (and all of its dependencies) on your CLASSPATH envvar.
+
+then
+
+```
+cd source/SSS/DDD/version/VVV/
+./convert*.sh
+```
