@@ -27,6 +27,8 @@ Return value 3 if you have a parse error on the conversion parameters.
 
 Your converter gets invoked for 1) data conversion, 2) provenance of that data conversion, 3) sample data conversion, 4) provenance of the sample data conversion. To avoid 3 and 4, turn off `CSV2RDF4LOD_CONVERT_SAMPLE_SUBSET_ONLY=false` and `CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY=false`. Otherwise, you'd need to do more converter implementation...
 
+Also, turn `CSV2RDF4LOD_CONVERT_PROVENANCE_FRBR=false` if you want to recognize the `-prov` flag as the "do just provenance invocation signature".
+
 Make the following exist:
 
 ```
