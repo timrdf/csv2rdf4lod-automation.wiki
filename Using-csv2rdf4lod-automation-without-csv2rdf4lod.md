@@ -21,6 +21,8 @@ The important bits:
 * The thing after the `-w` is the output file; if you don't find one, then dump your output to stdout.
 * `-ep` is the parameters to your converter. Change how it behaves based on the contents of this file.
 
+csv2rdf4lod-automation assumes that the converter's output is *Turtle*.
+
 Make the following exist:
 
 ```
