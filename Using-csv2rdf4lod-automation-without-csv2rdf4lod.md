@@ -39,7 +39,7 @@ then
 
 ```
 cd source/SSS/DDD/version/VVV/
-export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.eScience.WaterQualityPortal.oboe.OBOEAgent source/my.csv -w automatic/my.csv.e1.ttl"
+export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.eScience.WaterQualityPortal.oboe.OBOEAgent"
 ./convert*.sh
 ```
 
