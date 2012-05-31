@@ -20,14 +20,16 @@ The important bits:
 * The thing after the `-w` is the output file; if you don't find one, then dump your output to stdout.
 * `-ep` is the parameters to your converter. Change how it behaves based on the contents of this file.
 
+Make the following exist:
+
 ```
 mkdir source/SSS/DDD/lib/my.jar
 ```
 
-Make the following exist:
+be able to run the following from your [[conversion cockpit]]:
 
 ```
-edu.rpi.tw.eScience.WaterQualityPortal.oboe.OBOEAgent source/my.csv -w automatic/my.csv.e1.ttl
+java edu.rpi.tw.eScience.WaterQualityPortal.oboe.OBOEAgent source/my.csv -w automatic/my.csv.e1.ttl
 ```
 
 and have that (and all of its dependencies) on your CLASSPATH envvar.
@@ -36,5 +38,8 @@ then
 
 ```
 cd source/SSS/DDD/version/VVV/
+export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.eScience.WaterQualityPortal.oboe.OBOEAgent source/my.csv -w automatic/my.csv.e1.ttl"
 ./convert*.sh
 ```
+
+you can put the `export` (and any other path settings) into `source/SSS/DDD/version/csv2rdf4lod-source-me.sh`
