@@ -267,3 +267,5 @@ http://www.w3.org/mid/4F9A6C41.3080502@zoo.ox.ac.uk SCoRO, the Scholarly Contrib
 
 Simon: ontology just published by the Press Association for representing news. It bears similarities
 with PROV, which I guess isn't surprising as it's also about "what has happened". http://data.press.net/ontology/
+
+[1] "lift" used here in the sense described by: R. V. Guha, Contexts: A Formalization and Some Applications, Ph.D. Thesis, Stanford University, 1995, linked from http://www-formal.stanford.edu/guha/.
