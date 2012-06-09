@@ -6,7 +6,7 @@ vload is part of the csv2rdf4lod-automation repository, so you get it with a [gi
 usage: vload [--target] {rdf, ttl, nt, nq} <data_file> <graph_uri> [-v | --verbose]
 ```
 
-Note that this script works independently of the rest of the csv2rdf4lod conversion process, so it can be used for any RDF file and any Virtuoso server without any of csv2rdf4lod-automation. However, if you **are** using csv2rdf4lod-automation, you **never** need to run vload on your own -- scripts in your [[conversion cockpit]]s's `publish/` directory are created for you to use, which give vload the right parameters and load the converted data into named graphs that are consistently organized. If you are using csv2rdf4lod-automation and are trying to load converted data into a Virtuoso server, see [[Conversion process phase: publish]] instead of trying to call vload yourself.
+Note that this script works independently of the rest of the csv2rdf4lod conversion process, so it can be used for any RDF file and any Virtuoso server. However, if you **are** using csv2rdf4lod-automation, you **never** need to run vload on your own -- scripts in your [[conversion cockpit]]s's `publish/` directory are created for you to use, which give vload the right parameters and load the converted data into named graphs that are consistently organized. If you are using csv2rdf4lod-automation and are trying to load converted data into a Virtuoso server, see [[Conversion process phase: publish]] instead of trying to call vload yourself.
 
 ### Knowing where the load will go
 
