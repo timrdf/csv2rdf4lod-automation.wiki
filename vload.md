@@ -31,13 +31,13 @@ The rest of the parameters should be self-explanatory:
 
 vload changes its behavior when the following variables are changed, and does its best when these are not set:
 
-* CSV2RDF4LOD_PUBLISH_VIRTUOSO_HOME is "/opt/virtuoso" by default. This is used to get to "bin/isql" if the following is not set.
-* CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH defaults to $virtuoso_home/bin/isql.
-* CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT defaults to 1111
-* CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD defaults to dba
-* CSV2RDF4LOD_HOME/tmp/vload/input-files is the directory for logs.
-* CSV2RDF4LOD_CONVERT_DATA_ROOT is used to avoid needless file copies if Virtuoso already has permissions for the directory that the loading RDF file is in.
-* CSV2RDF4LOD_CONCURRENCY is fed to Virtuoso when loading.
+* `CSV2RDF4LOD_PUBLISH_VIRTUOSO_HOME` is "/opt/virtuoso" by default. This is used to get to "bin/isql" if the following is not set.
+* `CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH` defaults to $virtuoso_home/bin/isql.
+* `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT` defaults to 1111
+* `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD` defaults to dba
+* `CSV2RDF4LOD_HOME`/tmp/vload/input-files is the directory for logs.
+* `CSV2RDF4LOD_CONVERT_DATA_ROOT` is used to avoid needless file copies if Virtuoso already has permissions for the directory that the loading RDF file is in.
+* `CSV2RDF4LOD_CONCURRENCY` is fed to Virtuoso when loading.
 
 ### What is next?
 
