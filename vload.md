@@ -6,7 +6,9 @@ vload is part of the csv2rdf4lod-automation repository, so you get it with a `gi
 usage: vload [--target] {rdf, ttl, nt, nq} <data_file> <graph_uri> [-v | --verbose]
 ```
 
-running the `--target` flag will show you the underlying isql command that it uses, along with the port and username it will use to connect to the virtuoso server. It also shows where it will store a log. The essential parts of how vload works are controlled by setting [[CSV2RDF4LOD environment variables]].
+### Knowing where the load will go
+
+Running the `--target` flag will show you the underlying isql command that it uses, along with the port and username it will use to connect to the virtuoso server. It also shows where it will store a log. The essential parts of how vload works are controlled by setting [[CSV2RDF4LOD environment variables]].
 
 ```
 vload --target
