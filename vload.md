@@ -10,7 +10,7 @@ Note that this script works independently of the rest of the csv2rdf4lod convers
 
 ### Knowing where the load will go
 
-Running the `--target` flag will show you the underlying isql command that it uses, along with the port and username it will use to connect to the virtuoso server. It also shows where it will store a log. The essential parts of how vload works are controlled by setting [[CSV2RDF4LOD environment variables]].
+Running the `--target` flag will show you the underlying (Virtuoso) isql (or, isql-v) command that vload uses, along with the port and username it will use to connect to the virtuoso server. It also shows where it will store a log. The essential parts of how vload works are controlled by setting [[CSV2RDF4LOD environment variables]].
 
 ```
 vload --target
