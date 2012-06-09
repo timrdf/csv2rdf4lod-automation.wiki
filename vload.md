@@ -21,7 +21,11 @@ dba
 /opt/csv2rdf4lod-automation/tmp/vload/input-files/load_2012-06-09T05_19_25-04-00_13450.log
 ```
 
-The rest of the parameters should be self-explanatory. `rdf, ttl, nt, nq` is the format of the `<data_file>` RDF file, `<graph_uri>` is the graph name that the triples will be loaded into, and the `-v` or `--verbose` flag will show a bit more output (including a path to the log file, and the contents of the log).
+The rest of the parameters should be self-explanatory:
+
+* `rdf, ttl, nt, nq` is the format of the `<data_file>` RDF file, 
+* `<graph_uri>` is the graph name that the triples will be loaded into, and the 
+* `-v` or `--verbose` flag will show a bit more output (including a path to the log file, and the contents of the log).
 
 ### CSV2RDF4LOD environment variables used
 
