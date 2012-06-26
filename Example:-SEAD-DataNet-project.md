@@ -6,7 +6,7 @@ When emailed four files, we want to nail down the source, dataset, and version n
     * based on "File Origin - This file was created at Oak Ridge National Laboratory by the AmeriFlux and FLUXNET data management groups."
     * based on "Questions about these standardized files should be addressed to Tom Boden (bodenta@ornl.gov)."
 
-* GHCN1.csv - `ncdc-noaa-gov` / `ghcn` / `2012-Jun-26`
+* GHCN1.csv - `ncdc-noaa-gov` / `global-historical-climant-network-ghcn` / `2012-Jun-26`
     * based on google data value "GHCN - Global Historical Climate Network" to http://www.ncdc.noaa.gov/oa/climate/ghcn-daily/
 
 * USGS_ODM.CSV
