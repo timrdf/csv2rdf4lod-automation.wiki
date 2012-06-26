@@ -9,7 +9,8 @@ When emailed four files, we want to nail down the source, dataset, and version n
 * GHCN1.csv - `ncdc-noaa-gov` / `global-historical-climant-network-ghcn` / `2012-Jun-22`
     * based on google data value "GHCN - Global Historical Climate Network" to http://www.ncdc.noaa.gov/oa/climate/ghcn-daily/
 
-* USGS_ODM.CSV
+* USGS_ODM.CSV - `usgs-gov` / `odm` / `2012-Jun-22`
+    * based on file name and google search.
 
 * USGS_raw.xlsx
 
