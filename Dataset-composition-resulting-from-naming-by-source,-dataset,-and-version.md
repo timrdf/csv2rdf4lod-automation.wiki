@@ -1,5 +1,9 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
+### What is first
+
+* The identifiers for source, dataset, and version is done in [[Conversion process phase: name]] 
+
 ### See also
 
 * [[Querying datasets created by csv2rdf4lod]]
