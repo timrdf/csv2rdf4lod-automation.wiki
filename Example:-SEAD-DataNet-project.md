@@ -1,4 +1,4 @@
-When emailed four files, we want to nail down the source, dataset, and version numbers according to [[Conversion process phase: name]]. We'll using the date that we received the data files by email for the version identifier.
+When emailed four files, we want to nail down the source, dataset, and version numbers according to [[Conversion process phase: name]]. We'll use the date that we received the data files by email for the version identifier.
 
 * complex_amoriflux.csv - `ornl-gov` / `ameriflux` / `2012-Jun-22`
     * based on "ARM USDA UNL OSU Woodward Switchgrass 1 California USA"
