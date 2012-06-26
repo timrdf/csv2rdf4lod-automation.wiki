@@ -1,6 +1,10 @@
 When emailed four files, we want to nail down the source, dataset, and version numbers according to [[Conversion process phase: name]].
 
-* complex_amoriflux.csv
+* complex_amoriflux.csv - 
+** based on "ARM USDA UNL OSU Woodward Switchgrass 1 California USA"
+** based on "Data Policy -- The AmeriFlux data provided on this site "
+** based on "File Origin - This file was created at Oak Ridge National Laboratory by the AmeriFlux and FLUXNET data management groups."
+** based on "Questions about these standardized files should be addressed to Tom Boden (bodenta@ornl.gov)."
 * GHCN1.csv
 * USGS_ODM.CSV
 * USGS_raw.xlsx
