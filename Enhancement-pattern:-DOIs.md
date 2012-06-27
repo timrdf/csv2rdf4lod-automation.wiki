@@ -18,3 +18,5 @@ Geoff is ORCID's interim technical director (http://www.orcid.org/board-of-direc
 The LD service is quite new and documentation is probably scant at this point. Geoff et al are quiet keen to get feedback from the SemWeb community on the use of vocabularies and other aspects of the service. 
 
 `curl --location --header "Accept: text/turtle" http://dx.doi.org/10.2204/iodp.sd.2.01.2006`
+
+`doi:10.1000/182` into `http://dx.doi.org/10.1000/182` (per [firefox issue](https://bugzilla.mozilla.org/show_bug.cgi?id=226648)
