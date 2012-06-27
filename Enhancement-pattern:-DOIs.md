@@ -19,4 +19,7 @@ The LD service is quite new and documentation is probably scant at this point. G
 
 `curl --location --header "Accept: text/turtle" http://dx.doi.org/10.2204/iodp.sd.2.01.2006`
 
-`doi:10.1000/182` into `http://dx.doi.org/10.1000/182` (per [firefox issue](https://bugzilla.mozilla.org/show_bug.cgi?id=226648)
+`doi:10.1000/182` into `http://dx.doi.org/10.1000/182` (per [firefox issue](https://bugzilla.mozilla.org/show_bug.cgi?id=226648))
+
+Real example: DOI "10.1109/TVCG.2011.255" on ieeexplore.ieee.org, stitch together:
+`curl --location --header "Accept: text/turtle" http://dx.doi.org/10.1109/TVCG.2011.255`
