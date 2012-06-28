@@ -20,7 +20,7 @@ from [this dataset](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/dat
 
 ```
 e1:jurisdiction_name 
-   <http://logd.tw.rpi.edu//source/nycopendata-socrata-com/dataset/zip-code-breakdowns/value-of/jurisdiction_name/10001>
+   <http://logd.tw.rpi.edu/source/nycopendata-socrata-com/dataset/zip-code-breakdowns/value-of/jurisdiction_name/10001>
 ```
 
 ### Adding a type to a promoted URI
@@ -40,7 +40,10 @@ results in:
 
 ```
 e1:jurisdiction_name
-    <http://logd.tw.rpi.edu/source/nycopendata-socrata-com/dataset/zip-code-breakdowns/typed/zip_code/10001>
+    <http://logd.tw.rpi.edu/source/nycopendata-socrata-com/dataset/zip-code-breakdowns/typed/zip_code/10001>;
+.
+
+<http://logd.tw.rpi.edu/source/nycopendata-socrata-com/dataset/zip-code-breakdowns/typed/zip_code/10001> a :Zip_Code .
 ```
 
 ### Using your own URI by filling a template
