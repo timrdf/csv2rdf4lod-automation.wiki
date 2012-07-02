@@ -128,3 +128,31 @@ bash-3.2$ rapper -q -g -o rdfxml-abbrev mypcurl.py.ttl > mypcurl.py.ttl.rdf
 bash-3.2$ fstack.py --no-paths mypcurl.py.ttl
 bash-3.2$ fstack.py --no-paths mypcurl.py.ttl.rdf
 ```
+
+### Discovering aligned FRBR stacks
+
+Some endeavors in the FRBR stack are named in the tag scheme. This was done to use a reserved namespace that people could compute hashes into to allow for "serendipitous" URI collision. Since it wasn't dereferenceable, there was no chance for it to be "take over" by someone who would put misleading information into it.
+
+Using tag scheme is a pure approach, but hinders discoverablity.
+
+We may also want HTTP so the RDF around the "pure, serendipitous" tag URIs can be discoverable.
+It's cute that the URIs of your file and my file align conceptually (and even physically on each of our computers).
+Now, let's get to _actually_ finding the connection so we can learn something!
+
+Perhaps we mix both in?
+
+We automatically generate the tag URI AND an HTTP URI within our own namespace, then relate the two?
+
+generated  on Jim's machine:
+
+```
+tag:THE_HASH prov:alternateOf http://jimbo.org/id/frir/THE_HASH .
+```
+
+generated on Nick's machine:
+
+```
+tag:THE_HASH prov:alternateOf http://nick-o-roonie.org/id/frir/THE_HASH .
+```
+
+owl:hasKey the hashes (and use tag: for them) and have the entities land where they will?
