@@ -36,7 +36,7 @@ Not having the following dependencies available will cause varying degrees of fa
 * curl - used to fetch URLs. (Used in at least [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-pcurl.sh) and `dg-create-dataset-dir.sh`)
     * `sudo apt-get install curl`
     * If curl can't handle https, try installing libssl-dev and re-building curl; building curl with ssl support needs header files such as `ldap_ssl.h` which requires the installation of the developer version of libssl. (Thanks to Linyun Fu for this note)
-* [serdi](http://drobilla.net/software/serd/) has replaced some of csv2rdf4lod-automation's uses of rapper, since rapper cannot handle large turtle files.
+* [serdi](http://drobilla.net/software/serd/) has replaced some of csv2rdf4lod-automation's use of rapper, since rapper cannot handle large turtle files and serdi is a jet engine of reserialization.
     * Don't believe their claim that **This software requires only Python to build.** (it requires gcc)
 * [rapper](http://download.librdf.org/source/) - a must-have for any semantic web practitioner; changes among different RDF serializations.
     * See [install page](http://librdf.org/raptor/INSTALL.html), but go to <http://download.librdf.org/source/> and grab the [latest tarball](http://download.librdf.org/source/raptor2-2.0.6.tar.gz).
