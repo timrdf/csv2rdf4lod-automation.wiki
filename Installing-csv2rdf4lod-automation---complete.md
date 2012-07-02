@@ -37,7 +37,7 @@ Not having the following dependencies available will cause varying degrees of fa
     * `sudo apt-get install curl`
     * If curl can't handle https, try installing libssl-dev and re-building curl; building curl with ssl support needs header files such as `ldap_ssl.h` which requires the installation of the developer version of libssl. (Thanks to Linyun Fu for this note)
 * [serdi](http://drobilla.net/software/serd/) has replaced some uses of rapper, since rapper cannot handle large turtle files.
-** Don't believe their claim that ``This software requires only Python to build.``
+    * Don't believe their claim that ''This software requires only Python to build.''
 * [rapper](http://download.librdf.org/source/) - a must-have for any semantic web practitioner; changes among different RDF serializations.
     * See [install page](http://librdf.org/raptor/INSTALL.html), but go to <http://download.librdf.org/source/> and grab the [latest tarball](http://download.librdf.org/source/raptor2-2.0.6.tar.gz).
     * Untar it, cd into it, and run `./configure; make; sudo make install`
