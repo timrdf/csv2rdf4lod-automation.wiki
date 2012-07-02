@@ -39,6 +39,7 @@ Not having the following dependencies available will cause varying degrees of fa
 * [serdi](http://drobilla.net/software/serd/) has replaced some of csv2rdf4lod-automation's use of rapper, since rapper cannot handle large turtle files and serdi is a jet engine of reserialization.
     * Don't believe their claim that "*This software requires only Python to build.*" (it requires gcc)
     * Follow the standard dance per INSTALL: `./waf configure`, then `./waf`, then `sudo ./waf install`
+    * it'll show up at `/usr/local/bin/serdi`
 * [rapper](http://download.librdf.org/source/) - a must-have for any semantic web practitioner; changes among different RDF serializations.
     * See [install page](http://librdf.org/raptor/INSTALL.html), but go to <http://download.librdf.org/source/> and grab the [latest tarball](http://download.librdf.org/source/raptor2-2.0.6.tar.gz).
     * Untar it, cd into it, and run `./configure; make; sudo make install`
