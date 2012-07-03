@@ -25,4 +25,6 @@ Header is on row 2:
         ];
 ```
 
+If there is no header, set `ov:csvRow` to 0.
+
 The row specified by __conversion:HeaderRow__ becomes the `#H` when [[using template variables to construct new values]]. If none are specified, then then `#H` is 1.
