@@ -24,3 +24,7 @@ can be on same or separate enhancements now. see <https://github.com/timrdf/csv2
         filter(isIRI(?super))
       }
     }
+
+### What is next
+
+* [[conversion:equivalent_property]] to use ONLY the more useful property, and omit the property created for only this dataset.
