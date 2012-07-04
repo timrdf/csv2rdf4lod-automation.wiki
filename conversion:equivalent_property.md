@@ -2,6 +2,10 @@
 
 See [[conversion:Enhancement]].
 
+### What is first
+
+* [[conversion:subproperty_of]] to include the local property AND the more useful one.
+
 ### Example 
 
 [google spreadsheet of prov-xg's vocabulary mappings](https://spreadsheets.google.com/ccc?key=0ArTeDpS4-nUDdFBrQ3ZJMXROUHh4SmxRUVE5V0QwbVE&hl=en#gid=0) -> [csv export](http://spreadsheets.google.com/tq?tqx=out:csv&tq=select%20*&key=0ArTeDpS4-nUDdFBrQ3ZJMXROUHh4SmxRUVE5V0QwbVE) -> 
