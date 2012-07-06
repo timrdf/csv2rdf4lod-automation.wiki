@@ -1,3 +1,5 @@
+Structural [[conversion:Enhancement]]s:
+
 * __conversion:charset__ - to specify the character encoding of the input file.
 * [[conversion:HeaderRow]] - to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
 * [[conversion:DataStartRow]] - to specify the first (inclusive) row that contains data.
