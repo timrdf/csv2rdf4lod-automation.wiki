@@ -1,3 +1,5 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 Structural [[conversion:Enhancement]]s:
 
 * __conversion:charset__ - to specify the character encoding of the input file.
