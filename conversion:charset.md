@@ -36,7 +36,7 @@ csv2rdf4lod assumes the input character encoding is `UTF-8`. If this is not the 
       dcterms:creator <http://purl.org/twc/id/machine/lebot/MacBookPro6_2#lebot>;
       dcterms:created "2012-07-06T09:31:27-04:00"^^xsd:dateTime;
 
-      conversion:charset "UTF-8";  # <--- Add this triple, specifying 
+      conversion:charset "US-ASCII";  # <--- Add this triple to specify the character encoding of the input CSV (default is UTF-8
 
       conversion:delimits_cell ",";
 
