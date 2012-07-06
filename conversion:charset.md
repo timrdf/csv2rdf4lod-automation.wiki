@@ -1,5 +1,5 @@
-* [[conversion:charset]] - to specify the character encoding of the input file.
-* __conversion:HeaderRow__ - to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
+* __conversion:charset__ - to specify the character encoding of the input file.
+* [[conversion:HeaderRow]] - to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
 * [[conversion:DataStartRow]] - to specify the first (inclusive) row that contains data.
     * [[conversion:delimits_cell]] - to specify the character that terminates a cell.
     * [[conversion:Only_if_column]] - to omit processing a row if a certain column's value is missing.
