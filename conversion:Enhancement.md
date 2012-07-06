@@ -73,6 +73,7 @@ Enhancements that affect the **descriptions of the object** of the triple produc
 ### Enhancements by function
 
 * Structural [[conversion:Enhancement]]s:
+    * [[conversion:charset]] - to specify the character encoding of the input file.
     * [[conversion:HeaderRow]] - to specify the row that contains header data (or [dimensional values](Converting with cell based subjects)).
     * [[conversion:DataStartRow]] - to specify the first (inclusive) row that contains data.
         * __conversion:delimits_cell__ - to specify the character that terminates a cell.
