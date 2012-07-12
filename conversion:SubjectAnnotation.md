@@ -7,6 +7,31 @@ a conversion:SubjectAnnotation;
 conversion:predicate "p"; 
 conversion:object "o"
 ```
+```
+
+<http://logd.tw.rpi.edu/source/twc-rpi-edu/dataset/iogds-upstream/version/2012-Jan-07/conversion/enhancement/1>
+   a conversion:LayerDataset, void:Dataset;
+
+   conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+   conversion:source_identifier  "twc-rpi-edu";
+   conversion:dataset_identifier "iogds-upstream";
+   conversion:version_identifier "2012-Jan-10";
+
+   conversion:conversion_process [
+      a conversion:EnhancementConversionProcess;
+      conversion:enhancement_identifier "1";
+
+      dcterms:creator <http://purl.org/twc/id/machine/lebot/MacBookPro6_2#lebot>;
+      dcterms:created "2012-01-07T23:08:13-05:00"^^xsd:dateTime;
+
+      conversion:delimits_cell ",";
+
+      conversion:enhance [
+         a conversion:SubjectAnnotation;
+         conversion:predicate  dcterms:description;
+         conversion:object     "This is an awesome description!";
+      ];
+```
 
 ### Historical note
 
