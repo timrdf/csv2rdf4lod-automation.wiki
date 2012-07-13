@@ -146,6 +146,16 @@ Multiple objects is fine, too:
    e1:state_excise_tax_per_pack "0.17" ;
 ```
 
+### Example 7
+
+```
+      conversion:enhance [
+         a conversion:SubjectAnnotation;
+         conversion:predicate  "[#5]";
+         conversion:object     "xsd:decimal([#6])";
+      ];
+```
+
 ### Historical note
 
 Used to be (but was deprecated and replaced; no longer works):
