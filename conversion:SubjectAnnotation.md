@@ -101,6 +101,20 @@ If the object looks like a URI, it'll become one:
    dcterms:description dbpedia:Alabama ;
 ```
 
+### Example 4
+
+TODO: 
+
+```
+      conversion:enhance [
+         a conversion:SubjectAnnotation;
+         conversion:predicate  "description";
+         conversion:object     "http://dbpedia.org/resource/[#1]";
+      ];
+```
+
+
+
 ### Historical note
 
 Used to be (but was deprecated and replaced; no longer works):
