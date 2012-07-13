@@ -82,6 +82,24 @@ that will include a cell value in the annotation:
    dcterms:description "I love the great state of Alabama!" ;
 ```
 
+### Example 3
+
+If the object looks like a URI, it'll become one:
+
+```
+      conversion:enhance [
+         a conversion:SubjectAnnotation;
+         conversion:predicate  dcterms:description;
+         conversion:object     "http://dbpedia.org/resource/[#1]";
+      ];
+```
+
+```
+@prefix dbpedia: <http://dbpedia.org/resource/> .
+
+:thing_2 
+   dcterms:description dbpedia:Alabama ;
+```
 
 ### Historical note
 
