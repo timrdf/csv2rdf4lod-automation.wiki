@@ -47,6 +47,16 @@ Enhancement parameters:
    e1:succeeds   "1990" ;
    e1:end_year   "1991" ;
    ov:csvRow "2"^^xsd:integer .
+
+...
+
+:thing_3
+   dcterms:description "This is an awesome description!" ;
+
+...
+
+:thing_4
+   dcterms:description "This is an awesome description!" ;
 ```
 
 ```
