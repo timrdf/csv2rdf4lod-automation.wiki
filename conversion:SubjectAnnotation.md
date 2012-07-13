@@ -158,7 +158,7 @@ Multiple objects is fine, too:
 
 ```
 :thing_3
-   e1:total_cigarette_tax_per_pack "0.345"^^xsd:decimal ;
+   e1:total_cigarette_tax_per_pack "0.17"^^xsd:decimal ;
 ```
 
 ### Historical note
