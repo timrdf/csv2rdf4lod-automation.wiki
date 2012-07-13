@@ -113,7 +113,23 @@ TODO:
       ];
 ```
 
+### Example 5
 
+Multiple objects is fine, too:
+
+```
+      conversion:enhance [
+         a conversion:SubjectAnnotation;
+         conversion:predicate  dcterms:description;
+         conversion:object     "http://dbpedia.org/resource/[#1]", 
+                               "[#4] was a great year.";
+      ];
+```
+
+```
+:thing_2
+   dcterms:description "1991 was a great year." , dbpedia:Alabama ;
+```
 
 ### Historical note
 
