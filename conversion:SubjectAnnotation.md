@@ -131,6 +131,21 @@ Multiple objects is fine, too:
    dcterms:description "1991 was a great year." , dbpedia:Alabama ;
 ```
 
+### Example 6
+
+```
+      conversion:enhance [
+         a conversion:SubjectAnnotation;
+         conversion:predicate  "[#5]";
+         conversion:object     "[#6]";
+      ];
+```
+
+```
+:thing_2
+   e1:state_excise_tax_per_pack "0.17" ;
+```
+
 ### Historical note
 
 Used to be (but was deprecated and replaced; no longer works):
