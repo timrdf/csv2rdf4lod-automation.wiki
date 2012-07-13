@@ -2,6 +2,8 @@
 
 see [[conversion:predicate]].
 
+### Example 1
+
 Input:
 
 ```
@@ -61,10 +63,23 @@ The output will have a dcterms:description on each subject:
    dcterms:description "This is an awesome description!" ;
 ```
 
+### Example 2
+
+The object string can include a [template](Using template variables to construct new values):
+
 ```
-a conversion:SubjectAnnotation;
-conversion:predicate "p"; 
-conversion:object "o"
+      conversion:enhance [
+         a conversion:SubjectAnnotation;
+         conversion:predicate  dcterms:description;
+         conversion:object     "I love the great state of [#1]!";
+      ];
+```
+
+that will include a cell value in the annotation:
+
+```
+:thing_2
+   dcterms:description "I love the great state of Alabama!" ;
 ```
 
 
