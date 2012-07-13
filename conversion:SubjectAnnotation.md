@@ -30,6 +30,8 @@ Enhancement parameters:
       ];
 ```
 
+The output will have a dcterms:description on each subject:
+
 ```
 :thing_2 
    dcterms:isReferencedBy <http://logd.tw.rpi.edu/source/lebot/dataset/templated-subject-annotations/version/2012-Jul-12> ;
