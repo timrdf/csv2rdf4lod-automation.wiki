@@ -156,6 +156,11 @@ Multiple objects is fine, too:
       ];
 ```
 
+```
+:thing_3
+   e1:total_cigarette_tax_per_pack "0.345"^^xsd:decimal ;
+```
+
 ### Historical note
 
 Used to be (but was deprecated and replaced; no longer works):
