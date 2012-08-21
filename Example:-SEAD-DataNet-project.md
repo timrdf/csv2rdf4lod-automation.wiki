@@ -1,3 +1,13 @@
+2012-Aug-15:
+
+Jim emailed three Excel files:
+
+* nced_droid_nozip_stats_v2.xlsx has data on first sheet (ignore the rest)
+* nced_repo_datasets_v3.xlsx has data on first sheet (ignore the rest)
+    * second sheet a list of draft terms we’ve been thinking of using
+* NCED Projects and Associated People..xlsx
+    * map from people names to URIs – was going to have to be a sparql query but the folks at Indiana created the spreadsheet.
+
 2012-Aug-01:
 
 Met with Jim, received printouts of two spreadsheets:
