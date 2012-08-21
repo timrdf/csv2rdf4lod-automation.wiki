@@ -1,6 +1,8 @@
 2012-Aug-21:
 
-Jim emailed notification that `nced_repo_datasets_v4.xlsx` is available at http://sead.ncsa.illinois.edu. Downgraded priority for [DROID dataset](http://sead.ncsa.illinois.edu/#dataset?id=tag:medici@uiuc.edu,2009:data_2-PMJ7szhg58dz9djCCOcg), focus is now exclusively on "nced_repo".
+* Jim emailed notification that `nced_repo_datasets_v4.xlsx` is available at http://sead.ncsa.illinois.edu. 
+* Downgraded priority for [DROID dataset](http://sead.ncsa.illinois.edu/#dataset?id=tag:medici@uiuc.edu,2009:data_2-PMJ7szhg58dz9djCCOcg), focus is now exclusively on "nced_repo".
+* @waiting Jim to hear from NCSA to let us know when the IDs for the 20 data sets are assigned and are available.
 
 2012-Aug-15:
 
