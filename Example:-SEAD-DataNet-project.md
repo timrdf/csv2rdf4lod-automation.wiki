@@ -1,3 +1,14 @@
+2012-Aug-01:
+
+Met with Jim, received printouts of two spreadsheets. 
+
+Agreed to get access to http://sead.ncsa.illinois.edu to access:
+
+* NCED DataSet Metadata spreadsheet and the 
+* IRBO DROID directory/file analysis spreadsheet
+
+2012-Jun-22:
+
 When emailed four files, we want to nail down the source, dataset, and version numbers according to [[Conversion process phase: name]]. We'll use the date that we received the data files by email for the version identifier.
 
 * complex_amoriflux.csv - `ornl-gov` / `ameriflux` / `2012-Jun-22`
