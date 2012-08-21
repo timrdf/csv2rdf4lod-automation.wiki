@@ -1,3 +1,7 @@
+2012-Aug-21:
+
+Jim emailed notification that `nced_repo_datasets_v4.xlsx` is available at http://sead.ncsa.illinois.edu. Downgraded priority for DROID dataset, focus is now exclusively on "nced_repo".
+
 2012-Aug-15:
 
 Jim emailed three Excel files:
