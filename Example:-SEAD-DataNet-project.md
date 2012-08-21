@@ -1,6 +1,9 @@
 2012-Aug-01:
 
-Met with Jim, received printouts of two spreadsheets. 
+Met with Jim, received printouts of two spreadsheets:
+
+* NCED example instance data (dataset descriptions: { name: "3D Maps", contact_name : "Karen Campbell" ...})
+* Draft mappings (e.g. "all_authors" : dcterms:creator )
 
 Agreed to get access to http://sead.ncsa.illinois.edu to access:
 
