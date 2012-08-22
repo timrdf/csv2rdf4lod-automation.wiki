@@ -2,6 +2,8 @@
 
 See [[conversion:Enhancement]]. See also [[conversion:date_pattern]].
 
+Patterns are now processed with [Joda time](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html).
+
 Patterns are processed by Java's [SimpleDateFormat](http://download.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html).
 
 ```
