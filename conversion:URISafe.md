@@ -1,0 +1,1 @@
+when conversion:range is rdfs:Resource and the values contains "blah/hi/yo", adding rdf:type conversion:URISafe will preserve the slashes.
