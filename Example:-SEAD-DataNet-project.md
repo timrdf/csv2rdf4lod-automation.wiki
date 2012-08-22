@@ -5,6 +5,56 @@
 * @waiting Jim to hear from NCSA to let us know when the IDs for the 20 data sets are assigned and are available.
 * created first cut of enhancement parameters in projects/sead/data/source/nced/metadata/version/2012-Aug-21-v4
 * @waiting to find out how to post to mendici
+* Played with the DROID output and got a first cut enhancement:
+
+```
+@prefix nfo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#> .
+
+droid-output:node_633883
+   rdfs:label "node_633883" ;
+   dcterms:identifier "node_633883" ;
+   coin:slug "node_633883" ;
+   dcterms:isReferencedBy <http://localhost/source/nced/dataset/droid-output/version/2012-Aug-15-v2> ;
+   void:inDataset <http://localhost/source/nced/dataset/droid-output/version/2012-Aug-15-v2> ;
+   a droid-output_vocab:Node ;
+   dcterms:identifier "633883" ;
+   e1:parent_id droid-output:node_633850 ;
+   e1:uri "file:/home/scratch/nced_repo/XES_Archive/Consortium%20Meetings/consortium%202005/original%20materials/fidele/figs1-2.ppt" ;
+   e1:file_path "/home/scratch/nced_repo/XES_Archive/Consortium Meetings/consortium 2005/original materials/fidele/figs1-2.ppt" ;
+   nfo:fileName "figs1-2.ppt" ;
+   e1:method "Extension" ;
+   e1:status "Done" ;
+   nfo:fileSize "22528"^^xsd:integer ;
+   a nfo:Document ;
+   e1:ext "ppt" ;
+   dcterms:modified "2005-10-24T18:00:00-04:00"^^xsd:dateTime ;
+   e1:extension_mismatch "false"^^xsd:boolean ;
+   e1:format_count "4"^^xsd:integer ;
+   dcterms:format <http://localhost/source/nced/dataset/droid-output/fmt/179> , 
+                  <http://localhost/source/nced/dataset/droid-output/fmt/180> , 
+                  <http://localhost/source/nced/dataset/droid-output/fmt/181> ;
+   ov:csvRow "128452"^^xsd:integer .
+
+
+<http://localhost/source/nced/dataset/droid-output/fmt/179> 
+   dcterms:identifier "fmt/179" ;
+   a droid-output_vocab:Format ;
+   rdfs:label "fmt/179" ;
+   dcterms:title "Microsoft PowerPoint for Macintosh" ;
+   e1:version "4" .
+
+<http://localhost/source/nced/dataset/droid-output/fmt/180> 
+   dcterms:identifier "fmt/180" ;
+   a droid-output_vocab:Format ;
+   rdfs:label "fmt/180" ;
+   dcterms:title "Microsoft PowerPoint for Macintosh" ;
+   e1:version "98" .
+
+<http://localhost/source/nced/dataset/droid-output/fmt/181>
+   dcterms:identifier "fmt/181" ;
+   a droid-output_vocab:Format ;
+   rdfs:label "fmt/181" .
+```
 
 2012-Aug-15:
 
