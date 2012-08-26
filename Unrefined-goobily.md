@@ -97,3 +97,9 @@ TODO: change default to gz and FIX LOGD's.
 tweaked some envvars.
 
 http://csvkit.readthedocs.org/en/latest/tutorial/getting_started.html#getting-the-data
+
+### xargs
+
+```
+find . -type f -name "[^.]*" | xargs -P 4 -I {} rapper -g -c {} 2>&1 | grep returned > rapper.out
+```
