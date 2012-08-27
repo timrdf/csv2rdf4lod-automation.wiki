@@ -4,7 +4,7 @@ http://www.nced.umn.edu/
 
 I can distribute as:
 
-* a named graph in http://logd.tw.rpi.edu/sparql
+* named graphs in http://logd.tw.rpi.edu/sparql
     * an update would be a new graph name
     * you can have it in 20 minutes.
 
