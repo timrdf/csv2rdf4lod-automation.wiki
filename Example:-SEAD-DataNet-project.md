@@ -4,6 +4,13 @@
 * Luigi: There is a uriqa based tupelo endpoint available, but it might be a lot more
 difficult to use (unless you use the java tupelo client but at that point you
 might as well write directly to mysql).
+* Jim suggests two-FRBR layers with triple:
+
+```
+tag:medici@uiuc.edu,2009:data_jqjmawlRELNygOBq7gYE6A (the collection ID)
+     [FRBR:isembodiment/isrealization/isexemplar of]  (whatever level is best)
+          tag:sead.ncsa.uiuc.edu,2008:/nced/AggregateDataSet/{dataset_name) (the logical NCED aggregate dataset)
+```
 
 2012-Aug-21:
 
