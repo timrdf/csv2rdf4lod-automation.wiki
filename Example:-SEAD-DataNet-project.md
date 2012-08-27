@@ -1,3 +1,10 @@
+2012-Aug-22:
+
+* Luigi: Regarding adding the triples, the easiest thing might be to use tupelo to add the triples that Tim is creating. The ingestion code is easy to understand and should have everything needed to write to the repository: https://opensource.ncsa.illinois.edu/svn/mmdb/trunk/medici-ingest/
+* Luigi: There is a uriqa based tupelo endpoint available, but it might be a lot more
+difficult to use (unless you use the java tupelo client but at that point you
+might as well write directly to mysql).
+
 2012-Aug-21:
 
 * Jim emailed notification that `nced_repo_datasets_v4.xlsx` is available at http://sead.ncsa.illinois.edu. 
