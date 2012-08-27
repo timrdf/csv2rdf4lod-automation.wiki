@@ -7,7 +7,7 @@ I can distribute as:
 * a named graph in http://logd.tw.rpi.edu/sparql
     * an update would be a new graph name
     * you can have it in 20 minutes.
-* a dump file hosted at http://logd.tw.rpi.edu/source/...nced/a.ttl.gz
+* a dump file hosted at http://logd.tw.rpi.edu/source/nced-umn-edu/file/metadata/version/2012-Aug-21-v4/conversion/nced-umn-edu-metadata-2012-Aug-21-v4.ttl
     * an update would be a new dump file URL
     * you can have it in 20 minutes.
     * you can load into medici/tupelo.
