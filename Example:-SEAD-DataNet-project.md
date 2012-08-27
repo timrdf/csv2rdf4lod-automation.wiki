@@ -5,8 +5,13 @@ http://www.nced.umn.edu/
 I can distribute as:
 
 * a named graph in http://logd.tw.rpi.edu/sparql
+    * an update would be a new graph name
 * a dump file hosted at http://logd.tw.rpi.edu/source/...nced/a.ttl.gz
+    * an update would be a new dump file URL
 * a file manually posted to mendici.
+    * an update would be a new "dataset" with a new UUID (and a dcterms:replaces annotation)
+* a SVN/git/mercurial url of the enhancement parameters
+    * an update would be a "svn update"
 * I'd rather not email this stuff.
 
 2012-Aug-22:
