@@ -86,6 +86,10 @@ droid-output:node_178012 rdfs:label "node_178012" ;
    e1:file_path "/home/scratch/nced_repo/angelo_reserve/ACRR Basic GIS coverages" ;
 ```
 
+* TODO: domain_template in metadata (metadata:dataset_5 -> metadata:angelo-basic-gis-coverages)
+* TODO: domain_template in droid (droid-output:node_178012 -> droid-output:nced_repo/angelo_reserve/ACRR Basic GIS coverages)
+* TODO: domain_tempalte and range_template in nced-dataset-filepaths (both above)
+
 [nced-dataset-filepaths](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdDNjRDNPT1NzTEVSZUx2NmdfUkM4dUE#gid=0) google spreadsheet with associate the dataset to the file path.
 
 2012-Aug-22:
