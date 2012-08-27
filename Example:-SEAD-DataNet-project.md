@@ -7,6 +7,24 @@ I can distribute as:
 * a named graph in http://logd.tw.rpi.edu/sparql
     * an update would be a new graph name
     * you can have it in 20 minutes.
+
+[results](http://logd.tw.rpi.edu/sparql.php?query-option=text&query=prefix+dcat%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23%3E%0D%0Aprefix+dce%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Felements%2F1.1%2F%3E%0D%0A%0D%0Aselect+%3Fdataset+%3Ftitle%0D%0Awhere+{%0D%0A++graph+%3Chttp%3A%2F%2Flogd.tw.rpi.edu%2Fsource%2Fnced-umn-edu%2Fdataset%2Fmetadata%2Fversion%2F2012-Aug-21-v4%3E+{%0D%0A++++%3Fdataset+%0D%0A+++++++a+dcat%3ADataset%3B+%0D%0A+++++++dce%3Atitle+%3Ftitle%0D%0A++++.%0D%0A++}%0D%0A}%0D%0A&service-uri=&output=html&refresh-cache=on&reset-cache=on&callback=&tqx=&tp=):
+
+```
+prefix dcat: <http://www.w3.org/ns/dcat#>
+prefix dce: <http://purl.org/dc/elements/1.1/>
+
+select ?dataset ?title
+where {
+  graph <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/metadata/version/2012-Aug-21-v4> {
+    ?dataset 
+       a dcat:Dataset; 
+       dce:title ?title
+    .
+  }
+}
+```
+
 * a [dump file](http://logd.tw.rpi.edu/source/nced-umn-edu/file/metadata/version/2012-Aug-21-v4/conversion/nced-umn-edu-metadata-2012-Aug-21-v4.ttl) hosted on LOGD
     * an update would be a new dump file URL
     * you can have it in 20 minutes.
