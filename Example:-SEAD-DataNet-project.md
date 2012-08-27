@@ -6,10 +6,13 @@ I can distribute as:
 
 * a named graph in http://logd.tw.rpi.edu/sparql
     * an update would be a new graph name
+    * you can have it in 20 minutes.
 * a dump file hosted at http://logd.tw.rpi.edu/source/...nced/a.ttl.gz
     * an update would be a new dump file URL
+    * you can have it in 20 minutes.
 * a file manually posted to medici.
     * an update would be a new "dataset" with a new UUID (and a dcterms:replaces annotation)
+    * you can have it 30 seconds after I give me upload privs.
 * a SVN/git/mercurial url of the enhancement parameters
     * an update would be a "svn update"
     * would require a converter installed on your side.
