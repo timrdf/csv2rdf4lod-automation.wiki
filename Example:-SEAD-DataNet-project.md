@@ -31,7 +31,7 @@ where {
     * an update would be a new "dataset" with a new UUID (and a dcterms:replaces annotation)
     * you can have it 30 seconds after I give me upload privs.
     * you can load into medici/tupelo.
-* a SVN/git/mercurial url of the enhancement parameters
+* a [SVN url](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/nced-umn-edu/) of the enhancement parameters
     * an update would be a "svn update"
     * would require a converter installed on your side.
     * you can load into medici/tupelo.
