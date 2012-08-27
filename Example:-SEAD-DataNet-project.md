@@ -39,6 +39,8 @@ droid-output:node_178012 rdfs:label "node_178012" ;
    e1:file_path "/home/scratch/nced_repo/angelo_reserve/ACRR Basic GIS coverages" ;
 ```
 
+[nced-dataset-filepaths](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdDNjRDNPT1NzTEVSZUx2NmdfUkM4dUE#gid=0) google spreadsheet with associate the dataset to the file path.
+
 2012-Aug-22:
 
 * Luigi: Regarding adding the triples, the easiest thing might be to use tupelo to add the triples that Tim is creating. The ingestion code is easy to understand and should have everything needed to write to the repository: https://opensource.ncsa.illinois.edu/svn/mmdb/trunk/medici-ingest/
