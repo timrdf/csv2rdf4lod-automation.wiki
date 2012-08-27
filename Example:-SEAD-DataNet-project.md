@@ -1,5 +1,14 @@
 http://www.nced.umn.edu/
 
+2012-Aug-27:
+
+I can distribute as:
+
+* a named graph in http://logd.tw.rpi.edu/sparql
+* a dump file hosted at http://logd.tw.rpi.edu/source/...nced/a.ttl.gz
+* a file manually posted to mendici.
+* I'd rather not email this stuff.
+
 2012-Aug-22:
 
 * Luigi: Regarding adding the triples, the easiest thing might be to use tupelo to add the triples that Tim is creating. The ingestion code is easy to understand and should have everything needed to write to the repository: https://opensource.ncsa.illinois.edu/svn/mmdb/trunk/medici-ingest/
