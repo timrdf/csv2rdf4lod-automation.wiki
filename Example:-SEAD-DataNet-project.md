@@ -21,6 +21,24 @@ I can distribute as:
     * you can load into medici/tupelo.
 * I'd rather not email this stuff.
 
+```
+metadata:dataset_5 rdfs:label "dataset_5" ;
+   rdfs:label "Angelo Basic GIS Coverages" ;
+```
+
+TODO needs to tie to:
+
+```
+droid-output:node_178012 rdfs:label "node_178012" ;
+   dcterms:identifier "node_178012" ;
+   coin:slug "node_178012" ;
+   a droid-output_vocab:Node ;
+   dcterms:identifier "178012" ;
+   e1:parent_id droid-output:node_177805 ;
+   e1:uri "file:/home/scratch/nced_repo/angelo_reserve/ACRR%20Basic%20GIS%20coverages/" ;
+   e1:file_path "/home/scratch/nced_repo/angelo_reserve/ACRR Basic GIS coverages" ;
+```
+
 2012-Aug-22:
 
 * Luigi: Regarding adding the triples, the easiest thing might be to use tupelo to add the triples that Tim is creating. The ingestion code is easy to understand and should have everything needed to write to the repository: https://opensource.ncsa.illinois.edu/svn/mmdb/trunk/medici-ingest/
