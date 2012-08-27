@@ -10,12 +10,15 @@ I can distribute as:
 * a dump file hosted at http://logd.tw.rpi.edu/source/...nced/a.ttl.gz
     * an update would be a new dump file URL
     * you can have it in 20 minutes.
+    * you can load into medici/tupelo.
 * a file manually posted to medici.
     * an update would be a new "dataset" with a new UUID (and a dcterms:replaces annotation)
     * you can have it 30 seconds after I give me upload privs.
+    * you can load into medici/tupelo.
 * a SVN/git/mercurial url of the enhancement parameters
     * an update would be a "svn update"
     * would require a converter installed on your side.
+    * you can load into medici/tupelo.
 * I'd rather not email this stuff.
 
 2012-Aug-22:
