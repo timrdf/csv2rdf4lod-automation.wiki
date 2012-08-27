@@ -24,12 +24,18 @@ where {
 ```
 
 ```
-prefix dce: <http://purl.org/dc/elements/1.1/>
+prefix nfo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#>
+prefix e1: <http://logd.tw.rpi.edu/source/nced/dataset/droid-output/vocab/enhancement/1/> 
 
-select ?dataset ?title
+select ?directory ?parent_path
 where {
   graph <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/droid-output/version/2012-Aug-15-v2> {
-     # TODO (URIs need to align)
+     ?parent e1:file_path ?parent_path .
+
+     ?directory
+        a nfo:Folder;
+        e1:file_path "/home/scratch/nced_repo/long_term_dynamics";
+        e1:parent_id ?parent 
   }
 }
 ```
