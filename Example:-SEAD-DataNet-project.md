@@ -23,7 +23,7 @@ where {
 }
 ```
 
-* a [dump file](http://logd.tw.rpi.edu/source/nced-umn-edu/file/metadata/version/2012-Aug-21-v4/conversion/nced-umn-edu-metadata-2012-Aug-21-v4.ttl) hosted on LOGD
+* dump files ([metadata](http://logd.tw.rpi.edu/source/nced-umn-edu/file/metadata/version/2012-Aug-21-v4/conversion/nced-umn-edu-metadata-2012-Aug-21-v4.ttl), droid-output, nced-dataset-filepaths) hosted on LOGD
     * an update would be a new dump file URL
     * you can have it in 20 minutes.
     * you can load into medici/tupelo.
