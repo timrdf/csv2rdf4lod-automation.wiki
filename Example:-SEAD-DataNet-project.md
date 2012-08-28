@@ -14,7 +14,7 @@ I can distribute as:
 prefix dcat: <http://www.w3.org/ns/dcat#>
 prefix dce: <http://purl.org/dc/elements/1.1/>
 
-select ?dataset ?title
+select ?title ?dataset
 where {
   graph <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/metadata/version/2012-Aug-21-v4> {
     ?dataset 
@@ -22,7 +22,7 @@ where {
        dce:title ?title
     .
   }
-}
+} order by ?title
 ```
 
 ```
