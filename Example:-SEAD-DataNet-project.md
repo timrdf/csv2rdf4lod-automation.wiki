@@ -1,5 +1,6 @@
 2012-Aug-28:
 
+* Luigi emailed some comments on the URI design and loading the triples into Tupelo
 * New URIs for datasets look like <http://logd.tw.rpi.edu/source/nced/dataset/metadata/version/2012-Aug-21-v4/3d_maps>
 
 Putting it all together (against http://logd.tw.rpi.edu/sparql):
