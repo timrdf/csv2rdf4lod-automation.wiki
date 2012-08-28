@@ -2,6 +2,30 @@
 
 * New URIs for datasets look like <http://logd.tw.rpi.edu/source/nced/dataset/metadata/version/2012-Aug-21-v4/3d_maps>
 
+Putting it all together:
+```
+prefix dce: <http://purl.org/dc/elements/1.1/>
+prefix nfo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#>
+prefix droid: <http://logd.tw.rpi.edu/source/nced/dataset/droid-output/vocab/enhancement/1/> 
+prefix roots: <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/nced-dataset-filepaths/vocab/enhancement/1/>
+
+select ?dataset ?title ?directory ?directory_parent
+where {
+  graph <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/metadata/version/2012-Aug-21-v4> {
+     ?dataset dce:title ?title .
+  }
+  graph <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/nced-dataset-filepaths/version/2012-Aug-27> {
+     ?dataset roots:has_file_root ?directory .
+  }
+  graph <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/droid-output/version/2012-Aug-15-v2> {
+     ?directory 
+        a nfo:Folder;
+        droid:parent_id ?parent_parent
+     .
+  }
+}
+```
+
 2012-Aug-27:
 
 I can distribute as:
