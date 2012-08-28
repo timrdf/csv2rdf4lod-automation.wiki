@@ -10,21 +10,19 @@ prefix nfo:   <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#>
 prefix droid: <http://logd.tw.rpi.edu/source/nced/dataset/droid-output/vocab/enhancement/1/> 
 prefix roots: <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/nced-dataset-filepaths/vocab/enhancement/1/>
 
-select ?dataset ?title ?directory ?directory_parent
+select ?dataset ?title ?root ?child
 where {
   graph <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/metadata/version/2012-Aug-21-v4> {
      ?dataset dce:title ?title .
   }
   graph <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/nced-dataset-filepaths/version/2012-Aug-27> {
-     ?dataset roots:has_file_root ?directory .
+     ?dataset roots:has_file_root ?root .
   }
   graph <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/droid-output/version/2012-Aug-15-v2> {
-     ?directory 
-        a nfo:Folder;
-        droid:parent_id ?directory_parent
-     .
+                            ?root a nfo:Folder .
+     ?child droid:parent_id ?root .
   }
-}
+} order by ?title
 ```
 
 2012-Aug-27:
