@@ -1,4 +1,6 @@
-http://www.nced.umn.edu/
+2012-Aug-28:
+
+* New URIs for datasets look like <http://logd.tw.rpi.edu/source/nced/dataset/metadata/version/2012-Aug-21-v4/3d_maps>
 
 2012-Aug-27:
 
@@ -91,6 +93,8 @@ droid-output:node_178012 rdfs:label "node_178012" ;
 * TODO: domain_tempalte and range_template in nced-dataset-filepaths (both above)
 
 [nced-dataset-filepaths](https://docs.google.com/spreadsheet/ccc?key=0ArTeDpS4-nUDdDNjRDNPT1NzTEVSZUx2NmdfUkM4dUE#gid=0) google spreadsheet with associate the dataset to the file path.
+
+http://www.nced.umn.edu/
 
 2012-Aug-22:
 
