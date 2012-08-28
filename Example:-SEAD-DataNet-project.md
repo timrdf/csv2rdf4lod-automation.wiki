@@ -21,7 +21,7 @@ where {
   graph <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/droid-output/version/2012-Aug-15-v2> {
      ?directory 
         a nfo:Folder;
-        droid:parent_id ?parent_parent
+        droid:parent_id ?directory_parent
      .
   }
 }
