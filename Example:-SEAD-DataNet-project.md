@@ -4,8 +4,8 @@
 
 Putting it all together:
 ```
-prefix dce: <http://purl.org/dc/elements/1.1/>
-prefix nfo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#>
+prefix dce:   <http://purl.org/dc/elements/1.1/>
+prefix nfo:   <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#>
 prefix droid: <http://logd.tw.rpi.edu/source/nced/dataset/droid-output/vocab/enhancement/1/> 
 prefix roots: <http://logd.tw.rpi.edu/source/nced-umn-edu/dataset/nced-dataset-filepaths/vocab/enhancement/1/>
 
