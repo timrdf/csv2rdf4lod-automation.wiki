@@ -2,7 +2,8 @@
 
 * New URIs for datasets look like <http://logd.tw.rpi.edu/source/nced/dataset/metadata/version/2012-Aug-21-v4/3d_maps>
 
-Putting it all together:
+Putting it all together (against http://logd.tw.rpi.edu/sparql):
+
 ```
 prefix dce:   <http://purl.org/dc/elements/1.1/>
 prefix nfo:   <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#>
