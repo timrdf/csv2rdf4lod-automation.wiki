@@ -50,7 +50,7 @@ Not having the following dependencies available will cause varying degrees of fa
 * RDF::Trine - used by lod-materialize when publishing lod materializations; see [[How csv2rdf4lod uses RDF::Trine]].
 * URI::Escape - used by [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh), [pvload.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pvload.sh) and [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh).
     * `perl -MCPAN -e shell`
-    * `install YAML`
+    * `perl -MCPAN -e install YAML`
     * `install URI::Escape`
     * `install Data::Dumper`
     * `install HTTP:Config`
