@@ -37,6 +37,7 @@ Not having the following dependencies available will cause varying degrees of fa
     * `sudo apt-get install curl`
     * If curl can't handle https, try installing libssl-dev and re-building curl; building curl with ssl support needs header files such as `ldap_ssl.h` which requires the installation of the developer version of libssl. (Thanks to Linyun Fu for this note)
 * [serdi](http://drobilla.net/software/serd/) has replaced some of csv2rdf4lod-automation's use of rapper, since rapper cannot handle large turtle files and serdi is a jet engine of reserialization.
+    * Grab the [tarball](http://download.drobilla.net/serd-0.18.0.tar.bz2)
     * Don't believe their claim that "*This software requires only Python to build.*" (it requires gcc)
     * Follow the standard dance per INSTALL: `./waf configure`, then `./waf`, then `sudo ./waf install`
     * It'll show up at `/usr/local/bin/serdi`
