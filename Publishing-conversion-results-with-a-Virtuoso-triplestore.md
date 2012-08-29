@@ -11,12 +11,12 @@ We assume that the Virtuoso triple store is already installed. If not, see <http
 
 When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the locations of the following:
 
-* `/opt/virtuoso/` - the directory created when installing Virtuoso. It contains `bin/ lib/ share/ var/`.
-* `/opt/virtuoso/bin/isql-v` - the command line client to the Virtuoso database.
-* `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the [configuration file](http://docs.openlinksw.com/virtuoso/databaseadmsrv.html) for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
+* 1) `/opt/virtuoso/` - the directory created when installing Virtuoso. It contains `bin/ lib/ share/ var/`.
+* 2) `/opt/virtuoso/bin/isql-v` - the command line client to the Virtuoso database.
+* 3) `/opt/virtuoso/var/lib/virtuoso/db/virtuoso.ini` - the [configuration file](http://docs.openlinksw.com/virtuoso/databaseadmsrv.html) for the OpenLink Virtuoso VDBMS Server. The two settings of interest are:
     * `ServerPort = 1111`
     * `DirsAllowed = `
-* `http://sparql.tw.rpi.edu/virtuoso/sparql` - the web-accessible SPARQL endpoint for the Virtuoso triplestore. When you (or [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki)) load something with `/opt/virtuoso/bin/isql-v`, the data is queryable from this URL.
+* 4) `http://sparql.tw.rpi.edu/virtuoso/sparql` - the web-accessible SPARQL endpoint for the Virtuoso triplestore. When you (or [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki)) load something with `/opt/virtuoso/bin/isql-v`, the data is queryable from this URL.
 
 ### Miscellaneous bits you need to know about a Virtuoso installation.
 
