@@ -47,11 +47,15 @@ Not recognized; see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Direct
 cr:data-root cr:source cr:directory-of-datasets cr:dataset cr:directory-of-versions cr:conversion-cockpit
 ```
 
+See [[Conversion process phase: retrieve]] for a tutorial to create the directory structure from the ground up, to retrieve a dataset in preparation to convert it to RDF.
+
+### Writing code to work within the directory conventions
+
+This section contains technical notes for how to write automation scripts to work within the directory structure.
+
 Running $[[CSV2RDF4LOD_HOME]][/bin/util/is-pwd-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/is-pwd-a.sh) will return *yes* if the current directory is of the given type or *no* if it is not. It also lists the possible types with `--types`.
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/pwd-not-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pwd-not-a.sh) returns ... and lists the types with `--types`.
-
-### Writing code to work within the directory conventions
 
 #### Adding custom retrieval code to the directory structure
 
