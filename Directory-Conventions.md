@@ -84,7 +84,7 @@ Some automation scripts only make sense to run within certain types of directori
 The csv2rdf4lod directory types are (from root to deepest):
 
 * **cr:dev** 
-* **cr:data-root** (e.g. /whatever/you/want/`source/`)
+* **cr:data-root** (e.g. `source/`)
 * **cr:source** (e.g. `source/hub-healthdata-gov`)
 * **cr:directory-of-datasets**
 * **cr:dataset**
