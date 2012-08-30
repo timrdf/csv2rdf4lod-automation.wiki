@@ -91,6 +91,10 @@ Some variables are discussed beyond the authoritative comments in $[[CSV2RDF4LOD
 * [[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]]
 * [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]]
 
+### Environment variables related to publishing
+
+* CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WWW_ROOT needs to be set to publish the dump files in each [[conversion cockpit]]'s `publish/` directory into your server's htdocs directory (e.g. `/var/www/`).
+
 ### See also
 
 From conversion cockpit, conversion trigger will source the following if they exist:
