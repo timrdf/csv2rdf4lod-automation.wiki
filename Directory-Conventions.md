@@ -164,8 +164,9 @@ Parts of the pattern:
 
 #### Recursive processing
 
-Recursive automation scripts are directory-type sensitive, but also call themselves when at a particular directory type. (starred* scripts are exemplars for the pattern).
+Recursive automation scripts are directory-type sensitive, but also call themselves when at a particular directory type. (starred `*` scripts are exemplars for the pattern; more pluses `+` means developed more recently).
 
+* bin/cr-retrieve.sh *+
 * bin/cr-publish-cockpit.sh *
 * bin/util/cr-trim-reproducible-output.sh *
 * bin/util/cr-trim-logs.sh *
