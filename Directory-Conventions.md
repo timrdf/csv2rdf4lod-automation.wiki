@@ -19,9 +19,11 @@ Note that the shell scripts provided in csv2rdf4lod-automation are not required 
 See [[Conversion process phase: retrieve]].
 
 
-### A little help
+### Let's get to it!
 
-Run `$CSV2RDF4LOD_HOME`[/bin/cr-pwd-type.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pwd-type.sh) and it will tell you what type of directory you are in.
+To illustrate the directory convention for gathering, manipulating, and publishing third parties' data, we'll exercise the `cr-pwd-type.sh` script from the deepest directory back to the conversion root.
+
+Running `$CSV2RDF4LOD_HOME`[/bin/cr-pwd-type.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pwd-type.sh) will tell you what type of csv2rdf4lod directory you are in. First, the [[conversion cockpit]] is the place where a specific dataset is collected, manipulated, converted, and published. The higher directories are simply organizing conversion cockpits.
 
 ```
 /opt/logd/data/source/worldbank-org/world-development-indicators/version/2011-Jul-29$ cr-pwd-type.sh ; cd ..
