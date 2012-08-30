@@ -85,7 +85,7 @@ The csv2rdf4lod directory types are (from root to deepest):
 
 * **cr:dev** 
 * **cr:data-root** (e.g. /whatever/you/want/`source/`)
-* **cr:source** (e.g. /whatever/you/want/`/source/hub-healthdata-gov`)
+* **cr:source** (e.g. /whatever/you/want/`source/hub-healthdata-gov`)
 * **cr:directory-of-datasets**
 * **cr:dataset**
 * **cr:directory-of-versions**
