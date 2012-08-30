@@ -169,7 +169,7 @@ Recursive automation scripts are directory-type sensitive, but also call themsel
 * bin/util/cr-trim-reproducible-output.sh
 * bin/util/cr-trim-logs.sh
 * bin/util/cr-list-versions.sh
-* cr-pull-conversion-triggers.sh
+* bin/cr-pull-conversion-triggers.sh
 * bin/cr-publish-cockpit.sh
 * bin/util/cr-test-conversion.sh
 
