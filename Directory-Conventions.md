@@ -135,12 +135,31 @@ Note that the shell scripts provided in csv2rdf4lod-automation are not required 
 
 #### Directory-type sensitive processing
 
+* bin/cr-create-versioned-dataset-dir.sh
+* bin/cr-dataset-uri.sh
+* bin/cr-publish-cockpit.sh
+* bin/cr-publish-params-to-endpoint.sh
+* bin/cr-publish-sameas-to-endpoint.sh
+* bin/cr-publish-void-to-endpoint.sh
+* bin/cr-pull-conversion-triggers.sh
+* bin/todo/gemini.tw/load-endpoint-metadataset.sh
+* bin/util/cr-headers.sh
+* bin/util/cr-list-enhancement-identifiers.sh
+* bin/util/cr-list-sources-datasets.sh
+* bin/util/cr-list-versions.sh
+* bin/util/cr-load-endpoint-metadata.sh
+* bin/util/cr-load-endpoint-metadataset.sh
+* bin/util/cr-make-today-version.sh
+* bin/util/cr-test-conversion.sh
+* bin/util/cr-trim-logs.sh
+* bin/util/cr-trim-reproducible-output.sh
+* bin/util/google2source.sh
+
+Parts of the pattern:
+
 * pwd-not-a.sh
 * is-pwd-a.sh
-* cr-headers.sh
 * cr-pwd.sh
-* cr-publish-void-to-endpoint.sh
-* cr-dataset-uri.sh
 
 (Note: anything with `ANCHOR` in it needs to be updated to the new boilerplate)
 
