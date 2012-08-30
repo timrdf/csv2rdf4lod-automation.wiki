@@ -135,25 +135,24 @@ Note that the shell scripts provided in csv2rdf4lod-automation are not required 
 
 #### Directory-type sensitive processing
 
-* bin/cr-create-versioned-dataset-dir.sh
-* bin/cr-dataset-uri.sh
-* bin/cr-publish-cockpit.sh
-* bin/cr-publish-params-to-endpoint.sh
-* bin/cr-publish-sameas-to-endpoint.sh
-* bin/cr-publish-void-to-endpoint.sh
-* bin/cr-pull-conversion-triggers.sh
-* bin/todo/gemini.tw/load-endpoint-metadataset.sh
-* bin/util/cr-headers.sh
-* bin/util/cr-list-enhancement-identifiers.sh
-* bin/util/cr-list-sources-datasets.sh
-* bin/util/cr-list-versions.sh
-* bin/util/cr-load-endpoint-metadata.sh
-* bin/util/cr-load-endpoint-metadataset.sh
-* bin/util/cr-make-today-version.sh
-* bin/util/cr-test-conversion.sh
-* bin/util/cr-trim-logs.sh
-* bin/util/cr-trim-reproducible-output.sh
-* bin/util/google2source.sh
+* [bin/cr-create-versioned-dataset-dir.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-create-versioned-dataset-dir.sh)
+* [bin/cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-dataset-uri.sh)
+* [bin/cr-publish-cockpit.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-publish-cockpit.sh])
+* [bin/cr-publish-params-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-publish-params-to-endpoint.sh])
+* [bin/cr-publish-sameas-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-publish-sameas-to-endpoint.sh)
+* [bin/cr-publish-void-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-publish-void-to-endpoint.sh)
+* [bin/cr-pull-conversion-triggers.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-pull-conversion-triggers.sh)
+* [bin/util/cr-headers.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-headers.sh)
+* [bin/util/cr-list-enhancement-identifiers.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-list-enhancement-identifiers.sh)
+* [bin/util/cr-list-sources-datasets.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-list-sources-datasets.sh)
+* [bin/util/cr-list-versions.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-list-versions.sh)
+* [bin/util/cr-load-endpoint-metadata.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-load-endpoint-metadata.sh)
+* [bin/util/cr-load-endpoint-metadataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-load-endpoint-metadataset.sh)
+* [bin/util/cr-make-today-version.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-make-today-version.sh)
+* [bin/util/cr-test-conversion.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-test-conversion.sh)
+* [bin/util/cr-trim-logs.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-trim-logs.sh)
+* [bin/util/cr-trim-reproducible-output.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-trim-reproducible-output.sh)
+* [bin/util/google2source.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/google2source.sh)
 
 Parts of the pattern:
 
