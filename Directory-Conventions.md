@@ -90,7 +90,7 @@ Each directory level below the conversion root has a csv2rdf4lod directory type 
 * **cr:directory-of-versions**
 * **cr:conversion-cockpit** (e.g. `source/hub-healthdata-gov/hospital-compare/version/2012-Jul-17`)
 
-$[[CSV2RDF4LOD_HOME]]/[bin/cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) shows a simple pattern to check that the script is running in the expected directories. This abstracts away the actual location, consolidating the logic into a single location. Calling $[[CSV2RDF4LOD_HOME]]/[bin/pwd-not-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pwd-not-a.sh) will print consistent error messages for the given expected directory types.
+$[[CSV2RDF4LOD_HOME]]/[bin/cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) shows a simple boilerplate that can be used to check that the script is running in the expected directories. This abstracts away the actual location, consolidating the logic into a single location. Calling $[[CSV2RDF4LOD_HOME]]/[bin/pwd-not-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pwd-not-a.sh) will print consistent error messages for the given expected directory types.
 
 ```
 CSV2RDF4LOD_HOME=${CSV2RDF4LOD_HOME:?"not set; source csv2rdf4lod/source-me.sh or see https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-not-set"}
