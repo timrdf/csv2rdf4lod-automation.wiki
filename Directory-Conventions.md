@@ -14,10 +14,11 @@ Directory creation is discussed in [[Conversion process phase: retrieve]].
 
 ### What we'll cover
 
+The directory structure that should be used to organize 1) data retrieved from third parties, 2) any modifications that an aggregator may perform, and 3) the RDF conversion outputs. 
 
+Following these conventions allows others to orient with what another data aggregator has previously done, and facilitates collaboration among developers that are curating the same data sources. The helper scripts in csv2rdf4lod-automation also assume this directory structure when they perform their activities.
 
-See [[Conversion process phase: retrieve]].
-
+See [[Conversion process phase: retrieve]] for a walk through on creating a directory structure to retrieve a third party's dataset.
 
 ### Let's get to it!
 
@@ -52,7 +53,9 @@ Running $[[CSV2RDF4LOD_HOME]][/bin/util/is-pwd-a.sh](https://github.com/timrdf/c
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/pwd-not-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pwd-not-a.sh) returns ... and lists the types with `--types`.
 
-### Adding custom retrieval code to the directory structure
+### Writing code to work within the directory conventions
+
+#### Adding custom retrieval code to the directory structure
 
 Unfortunately, many data providers do not make it straightforward to obtain their data, rendering a direct URL request inadequate.
 
@@ -72,7 +75,7 @@ what-you-want/source/SSS/DDD/bin/
 
 Then, when using `DDD/version/2source.sh` (see [[Automated creation of a new Versioned Dataset]]) to automatically obtain the source organization's data, it invokes stuff in `DDD/bin` or `DDD/src` to invoke the super special scrapers that needed to be cobbled together.
 
-### Simple checking
+#### Simple checking
 
 $[[CSV2RDF4LOD_HOME]]/[bin/cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) shows a simple pattern to check that the script is running in the expected directories. This abstracts away the actual location, consolidating the logic into a single location. Calling $[[CSV2RDF4LOD_HOME]]/[bin/pwd-not-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pwd-not-a.sh) will print consistent error messages for the given expected directory types.
 
