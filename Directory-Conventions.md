@@ -10,15 +10,13 @@ Since the datasets that we gather are organized in the filesystem according to *
 
 The logical, physical, and operational organization of the aggregated data are consistently oriented around the three essential aspects: **source**, **dataset**, and **version** identifiers of the dataset being collected, retrieved, converted, and published.
 
-Directory creation is discussed in [[Conversion process phase: retrieve]].
+See [[Conversion process phase: retrieve]] for a walk through on creating a directory structure to retrieve a third party's dataset.
 
 ### What we'll cover
 
 The directory structure that should be used to organize 1) data retrieved from third parties, 2) any modifications that an aggregator may perform, and 3) the RDF conversion outputs. 
 
 Following these conventions allows others to orient with what another data aggregator has previously done, and facilitates collaboration among developers that are curating the same data sources. The helper scripts in csv2rdf4lod-automation also assume this directory structure when they perform their activities.
-
-See [[Conversion process phase: retrieve]] for a walk through on creating a directory structure to retrieve a third party's dataset.
 
 ### Let's get to it!
 
