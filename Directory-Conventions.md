@@ -1,10 +1,18 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-See [[Conversion process phase: retrieve]].
+### What is first
 
-The shell scripts in [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) require a directory structure corresponding to the **source**, **dataset**, and **version** identifiers of the dataset being created, so that the original data sources and the conversion results are consistently organized. 
+As described in [[Conversion process phase: name]], csv2rdf4lod organizes third party data according to who provided it (**source**), what they were talking about (**dataset**), and when they said it (**version**). Short identifiers for each of these three aspects are combined to create the URI for the gathered dataset. This organizational scheme allows a data aggregator and curator to bring order to the ad hoc ways that data providers may offer their data.
+
+To be consistent, we organize the physical filesystem directory according to the same logical organization: by **source**, **dataset**, and **version**. The filesystem is constructed during the [[Conversion process phase: retrieve]].
+
+Since the datasets that we gather are organized in the filesystem according to **source**, **dataset**, and **version**, the shell scripts in [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) expect this same structure. 
+
+The logical, physical, and operational organization of the aggregated data are consistently oriented around the three essential aspects: **source**, **dataset**, and **version** identifiers of the dataset being collected, retrieved, converted, and published.
 
 Directory creation is discussed in [[Conversion process phase: retrieve]].
+
+### What we'll cover
 
 Note that the shell scripts provided in csv2rdf4lod-automation are not required to use [csv2rdf4lod.jar](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dup/csv2rdf4lod.jar). So if you don't like these directory conventions and want to start from scratch to [name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name), [retrieve](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-retrieve), [tweak](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-tweak-enhancement-parameters), [convert](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-pull-conversion-trigger), and [publish](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish) everything that revolves around invoking the jar, feel free!
 
