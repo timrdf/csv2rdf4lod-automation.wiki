@@ -74,7 +74,7 @@ we see a directory for each version of abstract dataset <http://health.tw.rpi.ed
 2011-Apr-16/
 ```
 
-We can set up future versions by creating a script `retrieve.sh` with contents:
+We can set up future versions by creating a script `retrieve.sh` with contents (now [version controlled](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh.template):
 
 ```
 #!/bin/bash
