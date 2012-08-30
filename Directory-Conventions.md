@@ -90,6 +90,8 @@ Each directory level below the conversion root has a csv2rdf4lod directory type 
 * **cr:directory-of-versions**
 * **cr:conversion-cockpit** (e.g. `source/hub-healthdata-gov/hospital-compare/version/2012-Jul-17`)
 
+(cr:bone and cr:dev are also valid tests)
+
 $[[CSV2RDF4LOD_HOME]]/[bin/cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) shows a simple boilerplate that can be used to check that the script is running in the expected directories. This abstracts away the actual location, consolidating the logic into a single location. Calling $[[CSV2RDF4LOD_HOME]]/[bin/pwd-not-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pwd-not-a.sh) will print consistent error messages for the given expected directory types.
 
 ```
@@ -131,5 +133,25 @@ versionID=`is-pwd-a.sh cr:bone --id-of version`
 
 Note that the shell scripts provided in csv2rdf4lod-automation are not required to use [csv2rdf4lod.jar](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dup/csv2rdf4lod.jar). So if you don't like these directory conventions and want to start from scratch to [name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name), [retrieve](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-retrieve), [tweak](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-tweak-enhancement-parameters), [convert](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-pull-conversion-trigger), and [publish](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish) everything that revolves around invoking the jar, feel free!
 
+#### Directory-type sensitive processing
+
+* pwd-not-a.sh
+* is-pwd-a.sh
+* cr-headers.sh
+* cr-pwd.sh
+* cr-publish-void-to-endpoint.sh
+* cr-dataset-uri.sh
+
+(Note: anything with `ANCHOR` in it needs to be updated to the new boilerplate)
+
+#### Recursive processing
+
+Recursive automation scripts are directory-type sensitive, but also call themselves when at a particular directory type.
+
+* cr-trim-reproducible-output.sh
+* cr-trim-logs.sh
+* cr-list-versions.sh
+* cr-pull-conversion-triggers.sh
+* cr-publish-cockpit.sh
 
 ### What is next
