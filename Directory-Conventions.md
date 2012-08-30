@@ -81,15 +81,15 @@ Then, when using `DDD/version/2source.sh` (see [[Automated creation of a new Ver
 
 Some automation scripts only make sense to run within certain types of directories. For other scripts, it may make sense to do different things according to the directory type from which it is invoked.
 
-The csv2rdf4lod directory types are (from root to deepest):
+Each directory level below the conversion root has a csv2rdf4lod directory type (from root to deepest):
 
-* **cr:dev** 
 * **cr:data-root** (e.g. `source/`)
 * **cr:source** (e.g. `source/hub-healthdata-gov`)
 * **cr:directory-of-datasets**
 * **cr:dataset**
 * **cr:directory-of-versions**
 * **cr:conversion-cockpit** (e.g. `source/hub-healthdata-gov/hospital-compare/version/2012-Jul-17`)
+* **cr:dev** (if this directory is not the one publishing to /var/www and the SPARQL endpoint)
 
 $[[CSV2RDF4LOD_HOME]]/[bin/cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) shows a simple pattern to check that the script is running in the expected directories. This abstracts away the actual location, consolidating the logic into a single location. Calling $[[CSV2RDF4LOD_HOME]]/[bin/pwd-not-a.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pwd-not-a.sh) will print consistent error messages for the given expected directory types.
 
