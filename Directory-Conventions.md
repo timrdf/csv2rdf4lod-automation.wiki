@@ -14,9 +14,9 @@ See [[Conversion process phase: retrieve]] for a walk through on creating a dire
 
 ### What we'll cover
 
-The directory structure that should be used to organize 1) data retrieved from third parties, 2) any modifications that an aggregator may perform, and 3) the RDF conversion outputs. 
+The filesystem directory structure that csv2rdf4lod uses to organize 1) data retrieved from third parties, 2) any modifications that an aggregator may perform, and 3) the RDF conversion outputs. 
 
-Following these conventions allows others to orient with what another data aggregator has previously done, and facilitates collaboration among developers that are curating the same data sources. The helper scripts in csv2rdf4lod-automation also assume this directory structure when they perform their activities.
+Following these conventions allows others to orient with what another developer has previously done, and facilitates collaboration among developers that are curating the same data sources. The helper scripts in csv2rdf4lod-automation also assume this directory structure when they perform their activities.
 
 ### Let's get to it!
 
