@@ -39,7 +39,8 @@ When the converter transforms each tabular file into RDF, it includes metadata a
    a void:Dataset, conversion:VersionedDataset;
    void:dataDump 
    <http://purl.org/twc/health/source/hub-healthdata-gov/file/hospital-compare/version/2012-Jul-17/conversion/hub-healthdata-gov-hospital-compare-2012-Jul-17.ttl>;
-   void:subset <http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul
+   void:subset 
+   <http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul
 -17/conversion/enhancement/1>;
 .
 
