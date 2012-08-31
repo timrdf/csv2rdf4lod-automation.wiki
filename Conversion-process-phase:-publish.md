@@ -14,7 +14,7 @@
     * [[Conversion process phase: tweak enhancement parameters]]
     * Conversion process phase: pull conversion trigger
 
-Pulling the [[conversion trigger]] will convert the tabular data in `source/` (or `manual/`) and place the RDF results in the `automatic/` directory. `automatic/` contains output files whose names correspond to the input filenames, so that you can easily find the output file derived from a given input file. For example, `source/HQI_HOSP.csv` will be converted at `automatic/HQI_HOSP.csv.e1.ttl`.
+Pulling the [[conversion trigger]] will convert the tabular data in `source/` (or `manual/`) and place the RDF results in the `automatic/` directory. The `automatic/` directory contains output files whose names correspond to the input filenames, so that you can easily find the output file derived from a given input file. For example, `source/HQI_HOSP.csv` will be converted at `automatic/HQI_HOSP.csv.e1.ttl`.
 
 ### What we will cover
 
