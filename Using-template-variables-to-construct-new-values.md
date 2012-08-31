@@ -33,7 +33,7 @@ Operators:
 * `^`                - upper case a value; e.g. `[^.^]` and `[^#1^]`
 * `_`                - lower case a value; e.g. `[_._]` and `[_#1_]`
 * `[^.-]`               - capitalize first letter of value; leave rest the same.
-* `[^._]"             - e.g. "HARTFORD HOSPITAL" into "Hartford Hospital"`
+* `[^._]`             - e.g. "HARTFORD HOSPITAL" into "Hartford Hospital"`
 * `><`               - apply `replaceAll("[^a-zA-Z_0-9\\-]","_")` and `while(gsub(/__/,"_"))` (Note: this is [done by default](On Identity) when constructing URIs and will be implemented if we need to relax that assumption). This [was added](https://github.com/timrdf/csv2rdf4lod-automation/commit/4ed814213255536825e93f05b800694d334a8055) for literals to help [conversion:object_search](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:object_search), but only trims spaces.
 * `xsd:decimal([#4])`
 
