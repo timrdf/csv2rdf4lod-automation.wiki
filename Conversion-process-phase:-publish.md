@@ -32,13 +32,19 @@ When publishing, *all* files are aggregated into a single VoID dataset. This is 
 
 ### The converter provides metadata for free
 
-When the converter transformed each tabular file into RDF, it include some VoID descriptions of the dataset it produced. Combining all of the VoID from each conversion provides a larger picture for different parts of the RDF graph that is created.
+When the converter transforms each tabular file into RDF, it includes metadata about the RDF dataset that it produces. Many existing vocabularies are reused to assert this metadata, including FOAF, DCTerms, VoID, PML, and VANN. Combining all of the metadata from each conversion provides a bigger picture for how the different parts of the RDF graph that are organized. The principal organization is done with VoID, which creates a hierarchy of void:Datasets according to the [source - dataset - version](Directory Conventions) scheme.
 
 ```
 <http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17> 
    a void:Dataset, conversion:VersionedDataset;
    void:dataDump 
    <http://purl.org/twc/health/source/hub-healthdata-gov/file/hospital-compare/version/2012-Jul-17/conversion/hub-healthdata-gov-hospital-compare-2012-Jul-17.ttl>
+
+<http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17/conversion/enhancement/1> 
+   a void:Dataset, conversion:Dataset , conversion:LayerDataset;
+   void:dataDump 
+   <http://purl.org/twc/health/source/hub-healthdata-gov/file/hospital-compare/version/2012-Jul-17/conversion/hub-healthdata-gov-hospital-compare-2012-Jul-17.e1.ttl> .
+
 ```
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/source-manual-automatic-publish.png" alt="workflow of downloading a file into source/, manual modifications into manual/, automatic conversions into automatic/, aggregate results into publish/ and publishing to /var/www/ and a SPARQL endpoint" width="80%"/>
