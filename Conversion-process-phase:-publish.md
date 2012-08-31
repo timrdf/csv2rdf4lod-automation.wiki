@@ -2,7 +2,7 @@
 
 [up](Conversion process phases)
 
-### What's first?
+### What is first?
 
 * [[Installing csv2rdf4lod automation]]
 * [[Conversion process phase: name]]
@@ -14,7 +14,12 @@
     * [[Conversion process phase: tweak enhancement parameters]]
     * Conversion process phase: pull conversion trigger
 
-### Background
+### What we will cover
+
+
+### Let's get to it!
+
+#### Background
 
 When using the [[conversion trigger]] to convert tabular data from the `source/` or `manual/` directories, the RDF conversion output is stored in the `automatic/` directory. The output files in `automatic/` are named to correspond to the names of the input files. This is done so you can easily find the output file that corresponds to a given input file.
 
@@ -22,7 +27,7 @@ When publishing, *all* files are aggregated into a single VoID dataset. This is 
 
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/source-manual-automatic-publish.png" alt="workflow of downloading a file into source/, manual modifications into manual/, automatic conversions into automatic/, aggregate results into publish/ and publishing to /var/www/ and a SPARQL endpoint" width="80%"/>
 
-### How do I publish my converted data?
+#### How do I publish my converted data?
 
 If `CSV2RDF4LOD_PUBLISH` is "`true`", the [[conversion trigger]] will aggregate the output from `automatic/*` into `publish/*` and publish the aggregates in a variety of forms (dump files, endpoint, etc) according to the current values of the [CSV2RDF4LOD_ environment variables](Controlling automation using CSV2RDF4LOD_ environment variables).
 
@@ -47,7 +52,7 @@ These haven't been used in a while (we use a Virtuoso endpoint):
 * `publish/bin/4store-SOURCEID-DATASETID-VERSIONID.sh`
 * `publish/bin/lod-materialize-apache-SOURCEID-DATASETID-VERSIONID.sh`
 
-### What gets aggregated into `publish/`?
+#### What gets aggregated into `publish/`?
 
 If `CSV2RDF4LOD_PUBLISH` is "`true`", the [[conversion trigger]] will aggregate the output from `automatic/*` into `publish/*`, which results in files named in the form:
 
@@ -96,14 +101,14 @@ publish/SOURCEID-DATASETID-VERSIONID.pml.ttl
     * This is all provenance-related metadata, including PML, OPM, Provenir, etc.
     * Would be more appropriately named `publish/SOURCEID-DATASETID-VERSIONID.provenance.ttl`
 
-### Publishing what is in `publish/`
+#### Publishing what is in `publish/`
 
 The `publish/` directory in the [[conversion cockpit]] contains files *ready to be released* into the wild. Some options for what to do with it:
 
 * Generic: [[Publishing conversion results with a Virtuoso triplestore]]
 * Use Case: [[Publishing LOGD's International Open Government Data Search data]]
 
-### Avoiding this dataset from being listed
+#### Avoiding this dataset from being listed
 
 We've run into a few situations where some third parties are OK with us having the data and hosting it, but not having it listed in our data catalog (*security through obscurity*).
 
