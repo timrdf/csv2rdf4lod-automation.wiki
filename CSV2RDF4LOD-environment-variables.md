@@ -90,6 +90,7 @@ Some variables are discussed beyond the authoritative comments in $[[CSV2RDF4LOD
 * [[CSV2RDF4LOD_PUBLISH]]
 * [[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]]
 * [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]]
+* `CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS` at [[Conversion process phase: publish]]
 
 ### Environment variables related to publishing
 
