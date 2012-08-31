@@ -30,7 +30,7 @@ The `publish/` directory reorganizes the RDF data from `automatic/` according to
 
 When publishing, *all* files are aggregated into a single VoID dataset. This is because the *original* file names are less important after they have been transformed to RDF (because the *original* file groupings are reflected in the VoID dataset descriptions created during conversion; we aren't losing structure when we aggregate.) . The aggregation file in `publish/` is created from the conversion files in `automatic/` and named using its source, dataset, and version identifiers. The files in `publish/` are **ready for publication**, but **are not necessarily** published yet.
 
-### What metadata the converter provided
+### The converter provides metadata for free
 
 When the converter transformed each tabular file into RDF, it include some VoID descriptions of the dataset it produced. Combining all of the VoID from each conversion provides a larger picture for different parts of the RDF graph that is created.
 
