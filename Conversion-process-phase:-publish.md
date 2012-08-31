@@ -149,6 +149,15 @@ To let the *metadata flow*, just move it back:
 
     mv publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl.DO_NOT_LIST publish/nitrd-gov-fedRDIT-2011-Jan-27.void.ttl
 
+### CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS
+
+When `CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS` is `cr:auto` csv2rdf4lod-automation determines the correct value to pass to the converter.
+
+Java converter accepts the following arguments:
+
+* `-outputExtension` / `-oe`
+* `-VoIDDumpExtensions` / `-vde`
+
 ### What's next?
 
 Use it!
