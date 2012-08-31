@@ -14,14 +14,15 @@
     * [[Conversion process phase: tweak enhancement parameters]]
     * Conversion process phase: pull conversion trigger
 
+Pulling the [[conversion trigger]] will convert the tabular data in `source/` or `manual/` and place the RDF results in the `automatic/` directory. The output files in `automatic/` are named to correspond to the names of the input files, so you can easily find the output file that corresponds to a given input file (e.g., `source/HQI_HOSP.csv` will be converted at `automatic/HQI_HOSP.csv.e1.ttl`).
+
 ### What we will cover
 
+After converting, the `automatic/` directory contains all of the RDF results. This page discusses what csv2rdf4lod-automation can do to help publish the conversion results.
 
 ### Let's get to it!
 
 #### Background
-
-Pulling the [[conversion trigger]] will convert the tabular data in `source/` or `manual/` and place the RDF results in the `automatic/` directory. The output files in `automatic/` are named to correspond to the names of the input files. This is done so you can easily find the output file that corresponds to a given input file.
 
 When publishing, *all* files are aggregated into a single VoID dataset. This is because the *original* file names are less important after they have been transformed to RDF (because the *original* file groupings are reflected in the VoID dataset descriptions created during conversion; we aren't losing structure when we aggregate.) . The aggregation file in `source/` is created from the conversion files in `automatic/` and named using its source, dataset, and version identifiers. The files in `publish/` are **ready for publication**, but **are not** published yet.
 
