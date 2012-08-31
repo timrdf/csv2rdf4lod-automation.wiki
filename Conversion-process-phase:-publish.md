@@ -22,7 +22,7 @@ The `automatic/` directory contains all of the converted RDF results. This page 
 
 ### Let's get to it!
 
-#### Grouping the conversions for each tabular input file
+#### Grouping the conversions of each tabular input file
 
 While it makes sense to choose output filenames so that they correspond to their input filenames (e.g. `HQI_FTNT.csv`, `HQI_HOSP.csv`, and `HQI_HOSP_AHRQ.csv`), it does not make sense to preserve this kind of organization when we present our final converted datasets. If we did our job right during enhancement, the data from each input file is appropriately connected to the data in the other input files, and this integrated view is the organization that we should present to anyone exploring our collection of results.
 
