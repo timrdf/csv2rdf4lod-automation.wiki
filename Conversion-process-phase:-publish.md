@@ -18,7 +18,7 @@ Pulling the [[conversion trigger]] will convert the tabular data in `source/` (o
 
 ### What we will cover
 
-The `automatic/` directory contains all of the converted RDF results. This page discusses what csv2rdf4lod-automation can do to help publish the conversion results in a consistent, self-described form. Publishing with csv2rdf4lod-automation ensures that the converted results are placed in the same locations that are mentioned within the dataset, which was asserted when the dataset was converted.
+The `automatic/` directory contains all of the converted RDF results. This page discusses what csv2rdf4lod-automation can do to help publish the conversion results in a consistent, self-described form. Publishing with csv2rdf4lod-automation ensures that the converted results are placed in the same locations (i.e., dump files and named graphs in a SPARQL endpoint) that are mentioned within the dataset, which was asserted when the dataset was converted.
 
 ### Let's get to it!
 
