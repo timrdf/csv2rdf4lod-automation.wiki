@@ -18,7 +18,7 @@ Pulling the [[conversion trigger]] will convert the tabular data in `source/` or
 
 ### What we will cover
 
-After converting, the `automatic/` directory contains all of the RDF results. This page discusses what csv2rdf4lod-automation can do to help publish the conversion results.
+After converting, the `automatic/` directory contains all of the RDF results. This page discusses what csv2rdf4lod-automation can do to help publish the conversion results in a consistent, self-described form.
 
 ### Let's get to it!
 
