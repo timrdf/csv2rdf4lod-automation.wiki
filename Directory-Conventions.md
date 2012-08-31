@@ -170,9 +170,11 @@ Recursive automation scripts are directory-type sensitive, but also call themsel
 * bin/cr-publish-cockpit.sh *
 * bin/util/cr-trim-reproducible-output.sh *
 * bin/util/cr-trim-logs.sh *
+* bin/util/cr-make-today-version.sh ++
 * bin/util/cr-list-versions.sh
 * bin/cr-pull-conversion-triggers.sh
 * bin/util/cr-test-conversion.sh
+
 
 Any script with `$0 $*` is likely to be recursive.
 
