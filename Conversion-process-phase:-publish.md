@@ -30,6 +30,17 @@ The `publish/` directory reorganizes the RDF data from `automatic/` according to
 
 When publishing, *all* files are aggregated into a single VoID dataset. This is because the *original* file names are less important after they have been transformed to RDF (because the *original* file groupings are reflected in the VoID dataset descriptions created during conversion; we aren't losing structure when we aggregate.) . The aggregation file in `publish/` is created from the conversion files in `automatic/` and named using its source, dataset, and version identifiers. The files in `publish/` are **ready for publication**, but **are not necessarily** published yet.
 
+### What metadata the converter provided
+
+When the converter transformed each tabular file into RDF, it include some VoID descriptions of the dataset it produced. Combining all of the VoID from each conversion provides a larger picture for different parts of the RDF graph that is created.
+
+```
+<http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17> 
+   a void:Dataset, conversion:VersionedDataset;
+   void:dataDump 
+   <http://purl.org/twc/health/source/hub-healthdata-gov/file/hospital-compare/version/2012-Jul-17/conversion/hub-healthdata-gov-hospital-compare-2012-Jul-17.ttl>
+```
+
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/source-manual-automatic-publish.png" alt="workflow of downloading a file into source/, manual modifications into manual/, automatic conversions into automatic/, aggregate results into publish/ and publishing to /var/www/ and a SPARQL endpoint" width="80%"/>
 
 #### How do I publish my converted data?
