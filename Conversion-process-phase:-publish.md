@@ -156,6 +156,7 @@ When `CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS` is `cr:auto`, csv2rdf4lod-automa
 The csv2rdf4lod Java converter accepts the following arguments that are related to file extensions:
 
 * `-VoIDDumpExtensions` / `-vde` gets values from [dump-file-extensions.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dump-file-extensions.sh)
+    * The void:dataDump to void files do not respond to this parameter. More to look at here...
 * `-outputExtension` / `-oe` does not appear to be given to the converter - was for the extension of the data dump?
 
 ### What's next?
