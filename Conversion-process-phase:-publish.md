@@ -153,7 +153,7 @@ To let the *metadata flow*, just move it back:
 
 When `CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS` is `cr:auto`, csv2rdf4lod-automation determines the correct value to pass to the converter using [dump-file-extensions.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dump-file-extensions.sh) to embody the logic (which is based on `CSV2RDF4LOD_PUBLISH_COMPRESS`, `CSV2RDF4LOD_PUBLISH_RDFXML`, and `CSV2RDF4LOD_PUBLISH_NT`).
 
-Java converter accepts the following arguments that are related to file extensions:
+The csv2rdf4lod Java converter accepts the following arguments that are related to file extensions:
 
 * `-VoIDDumpExtensions` / `-vde` gets values from [dump-file-extensions.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dump-file-extensions.sh)
 * `-outputExtension` / `-oe` does not appear to be given to the converter - was for the extension of the data dump?
