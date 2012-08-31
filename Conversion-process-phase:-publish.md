@@ -26,7 +26,7 @@ The `automatic/` directory contains all of the converted RDF results. This page 
 
 While it makes sense to choose output filenames so that they correspond to their input filenames (e.g. `HQI_FTNT.csv`, `HQI_HOSP.csv`, and `HQI_HOSP_AHRQ.csv`), it does not make sense to preserve this kind of organization when we present our final converted datasets. If we did our job correctly during enhancement, the data from each input file is appropriately connected to the data from the other input files, and this integrated view is the organization that we should present to anyone exploring our collection of results. (For what it's worth, the RDF graphs derived from each input file can be traced back to the data file from which it came by looking at the RDF structure itself.)
 
-The `publish/` directory reorganizes the RDF data from `automatic/` according to the more consistent "source - dataset -version" scheme.
+The `publish/` directory reorganizes the RDF data from `automatic/` according to the more consistent [source - dataset - version](Directory Conventions) scheme that is central to csv2rdf4lod's design.
 
 When publishing, *all* files are aggregated into a single VoID dataset. This is because the *original* file names are less important after they have been transformed to RDF (because the *original* file groupings are reflected in the VoID dataset descriptions created during conversion; we aren't losing structure when we aggregate.) . The aggregation file in `source/` is created from the conversion files in `automatic/` and named using its source, dataset, and version identifiers. The files in `publish/` are **ready for publication**, but **are not** published yet.
 
