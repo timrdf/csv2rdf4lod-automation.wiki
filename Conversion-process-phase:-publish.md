@@ -151,7 +151,7 @@ To let the *metadata flow*, just move it back:
 
 ### CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS
 
-When `CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS` is `cr:auto` csv2rdf4lod-automation determines the correct value to pass to the converter ([dump-file-extensions.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dump-file-extensions.sh) embodies the logic).
+When `CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS` is `cr:auto` csv2rdf4lod-automation determines the correct value to pass to the converter ([dump-file-extensions.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dump-file-extensions.sh) embodies the logic based on `CSV2RDF4LOD_PUBLISH_COMPRESS`, `CSV2RDF4LOD_PUBLISH_RDFXML`, and `CSV2RDF4LOD_PUBLISH_NT`).
 
 Java converter accepts the following arguments:
 
