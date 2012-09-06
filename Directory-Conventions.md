@@ -166,11 +166,12 @@ Parts of the pattern:
 
 Recursive automation scripts are directory-type sensitive, but also call themselves when at a particular directory type. (starred `*` scripts are exemplars for the pattern; more pluses `+` means developed more recently).
 
-* bin/cr-retrieve.sh *+
+* bin/cr-retrieve.sh *++
 * bin/cr-publish-cockpit.sh *
 * bin/util/cr-trim-reproducible-output.sh *
 * bin/util/cr-trim-logs.sh *
-* bin/util/cr-make-today-version.sh ++
+* bin/util/cr-make-today-version.sh +++
+* bin/cr-list-conversion-triggers.sh *+ (uses find instead of enumerating depths) 
 * bin/util/cr-list-versions.sh
 * bin/cr-pull-conversion-triggers.sh
 * bin/util/cr-test-conversion.sh
