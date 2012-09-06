@@ -21,7 +21,7 @@ Jim,12
 ```
       conversion:enhance [
          ov:csvCol         1;
-         ov:csvHeader                   "Name;
+         ov:csvHeader                   "Name";
          conversion:equivalent_property  foaf:name;
          conversion:range                rdfs:Literal;
       ];
