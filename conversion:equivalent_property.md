@@ -2,11 +2,9 @@
 
 See [[conversion:Enhancement]].
 
-### What is first
 
-* [[conversion:subproperty_of]] to include the local property AND the more useful one.
 
-###
+### Example
 
 ```
 Name,Owes
@@ -60,6 +58,7 @@ __results__
    ov:csvRow             "2"^^xsd:integer .
 ```
 
-### See also
+### What is next
 
+* [[conversion:subproperty_of]] to include the local property AND the more useful one.
 * [[Converting with cell based subjects]] to override `rdf:value` to a specified predicate.
