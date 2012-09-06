@@ -2,6 +2,12 @@
 
 See [[conversion:Enhancement]].
 
+### What it does
+
+if you don't use equiv_prop, then the converter generates a property named after the column header (or conversion:label).
+
+if you DO use equiv_prop, the it uses the given property instead.
+
 
 
 ### Example
