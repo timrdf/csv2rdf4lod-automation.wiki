@@ -1,5 +1,11 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
+### What is first
+
+### What we will cover
+
+### Let's get to it!
+
 [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) is a set of shell scripts that support the retrieval, organization, conversion, and publishing of tabular data. csv2rdf4lod-automation invokes csv2rdf4lod, a Java jar implementing the [conversion vocabulary](http://purl.org/twc/vocab/conversion/), which specifies declarative [enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) that can be applied to tabular literals to create well-structured, highly-connected RDF representations.
 
 When using csv2rdf4lod-automation in a unix shell, the scripts refer to a variety of `CSV2RDF4LOD_` environment variables to determine what processing they should or should not do, or how they should be doing it.
@@ -111,3 +117,5 @@ From conversion cockpit, conversion trigger will source the following if they ex
 
 ### Misc.
 <http://code.google.com/p/data-gov-wiki/issues/detail?id=47>
+
+### What is next?
