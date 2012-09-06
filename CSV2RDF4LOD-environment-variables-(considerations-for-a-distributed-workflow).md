@@ -157,7 +157,8 @@ yes
 
 <https://github.com/timrdf/csv2rdf4lod-automation/commit/03e0d19ba72650bd36b2b780767868b49ac8bb5f>
 
-### See also 
+### What is next
 
 * [my-csv2rdf4lod-source-me.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh), the simple place to set environment variables.
 * [[Reusing enhancement parameters for multiple versions or datasets]]
+* https://github.com/jimmccusker/twc-healthdata/wiki/The-Benefits-of-Mass-Raw-Conversions provides an example of this applied to the healthdata.tw.rpi.edu project.
