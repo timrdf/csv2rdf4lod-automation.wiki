@@ -13,24 +13,37 @@ if you DO use equiv_prop, the it uses the given property instead.
 ### Example
 
 ```
-Name,Owes
-Tim,10
-Jim,12
+First,Last,Location
+Tim,Lebo,NY
+Jim,McCusker,CT
 ```
 
 ```
       conversion:enhance [
          ov:csvCol         1;
-         ov:csvHeader                   "Name";
-         conversion:equivalent_property  foaf:name;
+         ov:csvHeader                   "First";
+         conversion:equivalent_property  foaf:givenName;
          conversion:range                rdfs:Literal;
+      ];
+      conversion:enhance [
+         ov:csvCol         2;
+         ov:csvHeader                   "Last";
+         conversion:equivalent_property  foaf:familyName;
+         conversion:range                rdfs:Literal;
+      ];
+      conversion:enhance [
+         ov:csvCol         3;
+         ov:csvHeader                   "Location";
+         conversion:equivalent_property  foaf:based_near;
+         conversion:range                rdfs:Resource;
       ];
 ```
 
 results in:
 
 ```
-thing_2 foaf:name "Tim" .
+:thing_2 foaf:firstName "Tim"; foaf:familyName "Lebo" ;     foaf:based_near :NY .
+:thing_3 foaf:firstName "Jim"; foaf:familyName "McCusker" ; foaf:based_near :CT .
 ```
 
 
