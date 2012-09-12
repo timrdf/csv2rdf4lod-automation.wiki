@@ -1,10 +1,11 @@
+<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
+
 ### What is first
 
 ### What we will cover
 
 ### Let's get to it!
 
-<center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
 ```
 $ java edu.rpi.tw.data.csv.util.BinaryTable
