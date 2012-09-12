@@ -7,7 +7,7 @@ Email from Jim re: tagging the top level collections with “nced_dataset”
 Email from Jim re: VIVO person mapping with xlsx attachment and link to [tag:medici@uiuc.edu,2009:data_Ar1RvuuqefqIVlS7um1XOA](http://sead.ncsa.illinois.edu/#dataset?id=tag:medici@uiuc.edu,2009:data_Ar1RvuuqefqIVlS7um1XOA)
 
 * Tim showed Robin and Ram how to set up version [2012-Sep-06](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/nced-umn-edu/people/version/2012-Sep-06/)
-* added link to [people](http://logd.tw.rpi.edu/source/nced-umn-edu/file/people/version/2012-Sep-06/conversion/nced-umn-edu-people-2012-Sep-06.ttl) dataset dump file in the notes below on 
+* added link to [people](http://logd.tw.rpi.edu/source/nced-umn-edu/file/people/version/2012-Sep-06/conversion/nced-umn-edu-people-2012-Sep-06.ttl) dataset dump file in the notes below in the section for "2012-Aug-27". These four dump files **continue to be the latest** RDF conversions of the SEAD data.
 
 2012-Aug-28:
 
