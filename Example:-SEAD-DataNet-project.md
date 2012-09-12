@@ -6,7 +6,7 @@ Email from Jim re: tagging the top level collections with “nced_dataset”
 
 Email from Jim re: VIVO person mapping with xlsx attachment and link to [tag:medici@uiuc.edu,2009:data_Ar1RvuuqefqIVlS7um1XOA](http://sead.ncsa.illinois.edu/#dataset?id=tag:medici@uiuc.edu,2009:data_Ar1RvuuqefqIVlS7um1XOA)
 
-    * Tim showed Robin and Ram how to set up version [2012-Sep-06](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/nced-umn-edu/people/version/2012-Sep-06/)
+* Tim showed Robin and Ram how to set up version [2012-Sep-06](https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/source/nced-umn-edu/people/version/2012-Sep-06/)
 
 2012-Aug-28:
 
