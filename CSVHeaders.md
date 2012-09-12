@@ -1,3 +1,9 @@
+### What is first
+
+### What we will cover
+
+
+### Let's get to it!
 
 ```
 java edu.rpi.tw.data.csv.impl.CSVHeaders 2012-Aug-21-v4/manual/nced_repo_datasets_v4.csv > v4
@@ -17,3 +23,6 @@ all_authors								all_authors
 location_names								location_names
 angelo_reserve							    |	Project Dir
 ```
+
+
+### What is next
