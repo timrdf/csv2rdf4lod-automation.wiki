@@ -67,6 +67,8 @@ After setting `CSV2RDF4LOD_BASE_URI` in `my-csv2rdf4lod-source-me.sh`, you don't
 
 **Make sure you `source csv2rdf4lod-automation/my-csv2rdf4lod-source-me.sh` in any shell invocation that you try to use csv2rdf4lod-automation -- the environment variables need to be set up.**
 
+`cr-vars.sh` will show the environment variables that csv2rdf4lod-automation uses, along with their current values. If this script is on your path and runs, then your shell should be configured to run csv2rdf4lod-automation tools correctly. Inspect the variable settings to ensure that the tools will behave according to your preferences and their [documentation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables).
+
 For some added features, you can walk through [[Installing csv2rdf4lod automation - complete]], but it is not required to get started converting.
 
 ### Want credit?
