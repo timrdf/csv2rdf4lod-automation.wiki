@@ -69,6 +69,29 @@ After setting `CSV2RDF4LOD_BASE_URI` in `my-csv2rdf4lod-source-me.sh`, you don't
 
 `cr-vars.sh` ([code](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-vars.sh)) will show the environment variables that csv2rdf4lod-automation uses, along with their current values. If this script is on your path and runs, then your shell should be configured to run csv2rdf4lod-automation tools correctly. Inspect the variable settings to ensure that the tools will behave according to your preferences and their [documentation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables).
 
+```
+bash-3.2$ cr-vars.sh
+  
+CSV2RDF4LOD_HOME                                         /opt/csv2rdf4lod
+CSV2RDF4LOD_BASE_URI                                     http://logd.tw.rpi.edu
+...
+  
+CSV2RDF4LOD_CONVERT_MACHINE_URI                          http://purl.org/twc/id/machine/lebot/MacBookPro6_2
+CSV2RDF4LOD_CONVERT_PERSON_URI                           http://tw.rpi.edu/instances/TimLebo
+  
+...
+  
+CSV2RDF4LOD_PUBLISH                                      false
+CSV2RDF4LOD_PUBLISH_DELAY_UNTIL_ENHANCED                 true
+...
+  
+see documentation for variables in:
+https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh
+https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables
+  
+http://purl.org/twc/id/software/csv2rdf4lod
+```
+
 For some added features, you can walk through [[Installing csv2rdf4lod automation - complete]], but it is not required to get started converting.
 
 ### Want credit?
