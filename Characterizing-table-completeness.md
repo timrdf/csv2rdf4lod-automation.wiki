@@ -31,9 +31,9 @@ bash-3.2$ java edu.rpi.tw.data.csv.util.BinaryTable source/US.txt --header-line 
 |||_|____||_
 ```
 
-### See also
+### What is next
 
-* [[Generating enhancement parameters]]
+* [[Generating enhancement parameters]] and [[FAQ]] for how to use edu.rpi.tw.data.csv.impl.CSVHeaders
 * [[Script: cr test conversion.sh]] uses this to gray out columns that are missing values, which helps design the enhancement parameters for [geonames](http://download.geonames.org/export/zip/).
 * [[Example: White Hosue Visitor Access Records]]
 * [[Generating enhancement parameters]]
