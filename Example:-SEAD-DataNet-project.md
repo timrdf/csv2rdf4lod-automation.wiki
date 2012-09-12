@@ -1,3 +1,7 @@
+2012-09-12:
+
+Ram set up a [google doc](https://docs.google.com/document/d/1kZCnpUhfF7JbM21g4hEUk9G2MsRUcWv2YarC8iii5UQ/edit) to maintain a list of outstanding "RDF issues" that Tim and Robin will review and respond to.
+
 2012-09-11:
 
 Email from Jim re: tagging the top level collections with “nced_dataset”
