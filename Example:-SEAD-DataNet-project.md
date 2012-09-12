@@ -1,3 +1,8 @@
+SEAD People: The latest RDF results will always be listed here:
+
+* dump files ([metadata](http://logd.tw.rpi.edu/source/nced-umn-edu/file/metadata/version/2012-Aug-21-v4/conversion/nced-umn-edu-metadata-2012-Aug-21-v4.ttl), [droid-output](http://logd.tw.rpi.edu/source/nced-umn-edu/file/droid-output/version/2012-Aug-15-v2/conversion/nced-umn-edu-droid-output-2012-Aug-15-v2.ttl), [nced-dataset-filepaths](http://logd.tw.rpi.edu/source/nced-umn-edu/file/nced-dataset-filepaths/version/2012-Aug-27/conversion/nced-umn-edu-nced-dataset-filepaths-2012-Aug-27.ttl), [people]
+
+
 2012-09-12:
 
 Ram set up a [google doc](https://docs.google.com/document/d/1kZCnpUhfF7JbM21g4hEUk9G2MsRUcWv2YarC8iii5UQ/edit) to maintain a list of outstanding "RDF issues" that Tim and Robin will review and respond to.
