@@ -6,6 +6,8 @@
 ### Let's get to it!
 
 ```
+export CLASSPATH=$CLASSPATH`$CSV2RDF4LOD_HOME/bin/util/cr-situate-classpaths.sh`
+
 java edu.rpi.tw.data.csv.impl.CSVHeaders 2012-Aug-21-v4/manual/nced_repo_datasets_v4.csv > v4
 
 java edu.rpi.tw.data.csv.impl.CSVHeaders 2012-Sep-05-v5/manual/nced-metadata-2012-Sep-05-v5.csv > v5
