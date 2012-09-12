@@ -157,6 +157,15 @@ yes
 
 <https://github.com/timrdf/csv2rdf4lod-automation/commit/03e0d19ba72650bd36b2b780767868b49ac8bb5f>
 
+### Situating 
+
+[cr-situate-classpaths.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-situate-classpaths.sh)
+
+```
+export CLASSPATH=$CLASSPATH`$CSV2RDF4LOD_HOME/bin/util/cr-situate-classpaths.sh
+```
+
+
 ### What is next
 
 * [my-csv2rdf4lod-source-me.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh), the simple place to set environment variables.
