@@ -1,3 +1,7 @@
+2012-09-11:
+
+Email from Jim re: tagging the top level collections with “nced_dataset”
+
 2012-09-07:
 
 Email from Jim re: VIVO person mapping
