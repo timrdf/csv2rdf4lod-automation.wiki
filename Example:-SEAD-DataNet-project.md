@@ -1,3 +1,7 @@
+2012-09-07:
+
+Email from Jim re: VIVO person mapping
+
 2012-Aug-28:
 
 * Luigi emailed some comments on the URI design and loading the triples into Tupelo
