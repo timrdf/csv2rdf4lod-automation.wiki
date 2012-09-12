@@ -34,7 +34,7 @@ Not having the following dependencies available will cause varying degrees of fa
 
 * SVN
     * Mac: "[Command Line Tools](http://benohead.com/mac-os-x-svn-subversion-missing-in-mountain-lion-10-8/)"
-    * Ubuntu: `apt-get svn...`
+    * Ubuntu: `apt-get svn`
 * git
     * Mac: [.dmg](http://git-scm.com/download/mac)
     * Ubuntu: `sudo apt-get install git-core`
