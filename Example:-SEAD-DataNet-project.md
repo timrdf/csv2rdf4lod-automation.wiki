@@ -84,7 +84,7 @@ where {
 
 
 
-* dump files ([metadata](http://logd.tw.rpi.edu/source/nced-umn-edu/file/metadata/version/2012-Aug-21-v4/conversion/nced-umn-edu-metadata-2012-Aug-21-v4.ttl), [droid-output](http://logd.tw.rpi.edu/source/nced-umn-edu/file/droid-output/version/2012-Aug-15-v2/conversion/nced-umn-edu-droid-output-2012-Aug-15-v2.ttl), [nced-dataset-filepaths](http://logd.tw.rpi.edu/source/nced-umn-edu/file/nced-dataset-filepaths/version/2012-Aug-27/conversion/nced-umn-edu-nced-dataset-filepaths-2012-Aug-27.ttl), [people](logd.tw.rpi.edu/source/nced-umn-edu/file/people/version/2012-Sep-06/conversion/nced-umn-edu-people-2012-Sep-06.ttl)) hosted on LOGD
+* dump files ([metadata](http://logd.tw.rpi.edu/source/nced-umn-edu/file/metadata/version/2012-Aug-21-v4/conversion/nced-umn-edu-metadata-2012-Aug-21-v4.ttl), [droid-output](http://logd.tw.rpi.edu/source/nced-umn-edu/file/droid-output/version/2012-Aug-15-v2/conversion/nced-umn-edu-droid-output-2012-Aug-15-v2.ttl), [nced-dataset-filepaths](http://logd.tw.rpi.edu/source/nced-umn-edu/file/nced-dataset-filepaths/version/2012-Aug-27/conversion/nced-umn-edu-nced-dataset-filepaths-2012-Aug-27.ttl), [people](http://logd.tw.rpi.edu/source/nced-umn-edu/file/people/version/2012-Sep-06/conversion/nced-umn-edu-people-2012-Sep-06.ttl)) hosted on LOGD
     * an update would be a new dump file URL
     * you can have it in 20 minutes.
     * you can load into medici/tupelo.
