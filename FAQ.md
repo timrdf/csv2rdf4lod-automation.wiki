@@ -59,8 +59,11 @@ See the descriptions at [[conversion:Enhancement]] and [[conversion:predicate]].
 
 ### __Q__: *What version of csv2rdf4lod.jar do I have?*
 
-    bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
-    CSVtoRDF: version 2011-Jan-23
+```
+bash-3.2$ export CLASSPATH=$CLASSPATH`$CSV2RDF4LOD_HOME/bin/util/cr-situate-classpaths.sh`
+bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
+CSVtoRDF: version 2012-Sep-06
+```
 
 ### __Q__: *What version of the converter am I using?*
 
@@ -134,4 +137,3 @@ FAQs elsewhere that should be consolidated to this page:
 * <http://logd.tw.rpi.edu/lab/faq/what_conventions_should_we_use_when_choosing_conversionsource_identifier_conversiondataset_identifier_and_conversionversion_identifier>
 * <http://logd.tw.rpi.edu/lab/faq/how_do_we_identify_versions_abstract_dataset>
 * <http://logd.tw.rpi.edu/lab/faq/why_csv2rdf4lods_cr-create-convert-shsh_not_creating_script_instead_just_printing_it_out>
-
