@@ -65,13 +65,6 @@ bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
 CSVtoRDF: version 2012-Sep-06
 ```
 
-### __Q__: *What version of the converter am I using?*
-
-```
-bash-3.2$ java edu.rpi.tw.data.csv.CSVtoRDF --version
-CSVtoRDF: version 2011-Apr-02
-```
-
 ### __Q:__ *The date failed*
 
     DATE FAILED: "1989-10-02" !~ 0 templates @ :thing_2 :completion_date
