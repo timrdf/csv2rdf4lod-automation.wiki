@@ -50,6 +50,42 @@ If we look at the initial enhancement parameters created the first time we pulle
       ];
 ```
 
+### Putting it all together
+
+
+The `conversion:domain_name` enhancement is often used together with the following enhancements. We apply all of them to make a much more useful RDF structure from the table:
+
+```
+eg:Anne_Armstrong
+   rdfs:label "Anne Armstrong" ; dcterms:identifier "Anne Armstrong" ; coin:slug "Anne_Armstrong" ;
+   a foaf:Person , domain-range-name_vocab:Person ;
+   foaf:firstName "Anne" ;
+   foaf:family_name "Armstrong" ;
+   foaf:based_near typed_state:PA ;
+   ov:csvRow "2"^^xsd:integer .
+   
+eg:Ben_Bailey 
+   rdfs:label "Ben Bailey" ; dcterms:identifier "Ben Bailey" ; coin:slug "Ben_Bailey" ;
+   a foaf:Person , eg_vocab:Person ;
+   foaf:firstName "Ben" ;
+   foaf:family_name "Bailey" ;
+   foaf:based_near typed_state:NY ;
+   ov:csvRow "3"^^xsd:integer .
+
+eg:thing_2 con:preferredURI eg:Anne_Armstrong .
+eg:thing_3 con:preferredURI eg:Ben_Bailey .
+
+typed_state:PA 
+   dcterms:identifier "PA" ;
+   a eg_vocab:State , wgs:SpatialThing ;
+   rdfs:label "PA" .
+
+typed_state:NY 
+   dcterms:identifier "NY" ;
+   a eg_vocab:State , wgs:SpatialThing ;
+   rdfs:label "NY" .
+```
+
 
 ### Older discussions
 
