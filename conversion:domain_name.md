@@ -1,8 +1,63 @@
+### What is first
+
+* [[conversion:Enhancement]] provides an overview of all enhancements.
+
+### What we will cover
+
+This page discusses how the `conversion:domain_name` property is used in csv2rdf4lod enhancements to type the row of the table being converted (and thus the subject of the triples created).
+
+### Let's get to it
+
+The following table talks about people and states, and it is good practice to type each instance. In the naive RDF conversion below the table, it is rather difficult to automatically recognize that people and states are being mentioned. The `conversion:domain_name` and the analogous `conversion:range_name` can help make this clearer.
+
+```
+First,Last,State
+Anne,Armstrong,PA
+Ben,Bailey,NY
+```
+
+```
+domain-range-name:thing_2
+   raw:first "Anne" ;
+   raw:last "Armstrong" ;
+   raw:state "PA" ;
+   ov:csvRow "2"^^xsd:integer .
+```
+
+If we look at the initial enhancement parameters created the first time we pulled the [[conversion trigger]], we see that each property is only being interpreted as a string literal.
+
+```
+      conversion:enhance [
+         ov:csvCol          1;
+         ov:csvHeader       "First";
+         #conversion:label   "First";
+         conversion:comment "";
+         conversion:range   todo:Literal;
+      ];
+      conversion:enhance [
+         ov:csvCol          2;
+         ov:csvHeader       "Last";
+         #conversion:label   "Last";
+         conversion:comment "";
+         conversion:range   todo:Literal;
+      ];
+      conversion:enhance [
+         ov:csvCol          3;
+         ov:csvHeader       "State";
+         #conversion:label   "State";
+         conversion:comment "";
+         conversion:range   todo:Literal;
+      ];
+```
+
+
+### Older discussions
+
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
 (apologies for the bad escaping - a bug in github?)
 
-See [[conversion:Enhancement]].
+
 
 _&amp;amp;amp;amp;quot;What does each row represent?&amp;amp;amp;amp;quot;_ is one of the first questions about an unfamiliar table of data. The `conversion:domain_name` enhancement answers this common question. For example, in our [quick and easy conversion](A quick and easy conversion), each row is an **oil well**; In the [White House visitor records](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Example:-White-House-Visitor-Access-Records), each row is a person&amp;amp;#39;s visit to the White House.
 
@@ -18,6 +73,27 @@ Because many data curators commonly need to specify the `conversion:domain_name`
       #   conversion:subclass_of &amp;amp;amp;amp;amp;amp;lt;http://purl.org/...&amp;amp;amp;amp;amp;amp;gt;;
       #];
 ```
+      conversion:enhance [
+         ov:csvCol          1;
+         ov:csvHeader       "First";
+         #conversion:label   "First";
+         conversion:comment "";
+         conversion:range   todo:Literal;
+      ];
+      conversion:enhance [
+         ov:csvCol          2;
+         ov:csvHeader       "Last";
+         #conversion:label   "Last";
+         conversion:comment "";
+         conversion:range   todo:Literal;
+      ];
+      conversion:enhance [
+         ov:csvCol          3;
+         ov:csvHeader       "State";
+         #conversion:label   "State";
+         conversion:comment "";
+         conversion:range   todo:Literal;
+      ];
 
 ### Example - Oil Wells
 
