@@ -57,8 +57,6 @@ By adding the `conversion:domain_name` enhancement with the label "Person" to th
          ov:csvCol          1;               
          ov:csvHeader       "First";         
          conversion:domain_name "Person"; # <-- Add a type to the row.
-         #conversion:label   "First";
-         conversion:comment "";
          conversion:range   todo:Literal;    
       ]; 
 ```
