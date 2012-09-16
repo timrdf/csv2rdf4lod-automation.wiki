@@ -24,7 +24,7 @@ eg:thing_2
    ov:csvRow "2"^^xsd:integer .
 ```
 
-The `conversion:domain_name` can help make this clearer (and `conversion:range_name` behaves similarly for the resource objects created from cells in a table). If we look at the initial enhancement parameters [created the first time](Generating enhancement parameters) we pulled the [[conversion trigger]], we see that the converter is being told to interpret each property as a string literal.
+The `conversion:domain_name` can help make this clearer (and `conversion:range_name` behaves similarly for the resource objects created from cells in a table). If we look at the initial enhancement parameters [created the first time](Generating enhancement parameters) we pulled the [[conversion trigger]], we see that the converter is being told to interpret each property as a string literal. We can do better than that.
 
 ```
       conversion:enhance [
