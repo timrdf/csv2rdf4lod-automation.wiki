@@ -55,12 +55,19 @@ If we look at the initial enhancement parameters created the first time we pulle
 
 The `conversion:domain_name` enhancement is often used together with the following enhancements. We apply all of them to make a much more useful RDF structure from the table:
 
+* The subject URIs were renamed to more informative (e.g. :Anne_Armstrong" instead of :thing_2)
+* Human-readable strings are provided for the URI (e.g. "Anne Armstrong")
+* The Person URIs are typed to the very comment foaf:Person class.
+* The first and last names reuse the FOAF vocabulary.
+* The relation between the person and the state
+
 ```
 eg:Anne_Armstrong
    rdfs:label "Anne Armstrong" ; dcterms:identifier "Anne Armstrong" ; coin:slug "Anne_Armstrong" ;
-   a foaf:Person , domain-range-name_vocab:Person ;
+   a foaf:Person , eg_vocab:Person ;
    foaf:firstName "Anne" ;
    foaf:family_name "Armstrong" ;
+   e2:lives_in     typed_state:PA ;
    foaf:based_near typed_state:PA ;
    ov:csvRow "2"^^xsd:integer .
    
@@ -69,6 +76,7 @@ eg:Ben_Bailey
    a foaf:Person , eg_vocab:Person ;
    foaf:firstName "Ben" ;
    foaf:family_name "Bailey" ;
+   e2:lives_in     typed_state:NY ;
    foaf:based_near typed_state:NY ;
    ov:csvRow "3"^^xsd:integer .
 
