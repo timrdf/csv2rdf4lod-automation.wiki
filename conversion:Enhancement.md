@@ -25,7 +25,7 @@ Enhancements that affect the **subject** of the triple produced:
 * `a conversion:`{[ExampleResource](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:ExampleResource), [SubjectAnnotation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:SubjectAnnotation)} - flags a row as containing an exemplary resource that should become a void:exampleResource, TODO describe subject annotation.
 * [[conversion:bundled_by]] - changes the "location" from which to draw the subject of the triples instantiated by the current column.
 * [[conversion:domain_template]] - changes the URI used to name the subject (see [[DEPRECATING: conversion:domain_template]]).
-* [[conversion:domain_name]] - names the rdfs:label of the rdf:type of the subject; the class URI is constructed from this label.
+* [[conversion:domain_name]] - to specify a class name to type resources created for the rows of the table. A local class URI is constructed from this label.
 * [[conversion:predicate]] - (when `ov:csvCol 0`) provides an arbitrary _predicate_ for an additional description of the resource **subject** created.
 * [[conversion:object]] - (when `ov:csvCol 0`) provides an arbitrary _object_ for an additional description of the resource **subject** created.
 * [[conversion:object_search]] - annotates the subject by searching the object literal.
@@ -59,7 +59,7 @@ Enhancements that affect the **descriptions of the object** of the triple produc
 
 * [[conversion:range]] - {rdfs:Literal, rdfs:Resource, xsd:integer, xsd:decimal}
 * [[conversion:multiplier]] - for any numeric [[conversion:range]]
-* [[conversion:range_name]] - names the rdfs:label of the rdf:type of the object; the class URI is constructed from this label.
+* [[conversion:range_name]] - to specify a class name to type resources promoted from cell values. A local class URI is constructed from this label.
 * [[conversion:links_via]] - cites lod-link files that can be used to assert owl:sameAs from the subject or object.
 * [[conversion:subject_of]] - identifies the predicate in the lod-link file that should behave as a owl:InverseFunctionalProperty.
 * [[conversion:predicate]] - (when `ov:csvCol` > `0`) provides an arbitrary _predicate_ for an additional description of the resource **object** created.
