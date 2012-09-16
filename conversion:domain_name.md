@@ -17,7 +17,7 @@ Ben,Bailey,NY
 ```
 
 ```
-e.g.:thing_2
+eg:thing_2
    raw:first "Anne" ;
    raw:last "Armstrong" ;
    raw:state "PA" ;
