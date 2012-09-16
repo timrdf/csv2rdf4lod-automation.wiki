@@ -24,7 +24,7 @@ eg:thing_2
    ov:csvRow "2"^^xsd:integer .
 ```
 
-If we look at the initial enhancement parameters created the first time we pulled the [[conversion trigger]], we see that each property is only being interpreted as a string literal.
+If we look at the initial enhancement parameters created the first time we pulled the [[conversion trigger]], we see that the converter is being told to interpret each property as a string literal.
 
 ```
       conversion:enhance [
