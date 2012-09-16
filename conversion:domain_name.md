@@ -127,6 +127,11 @@ typed_state:NY
    rdfs:label "NY" .
 ```
 
+### What is next
+
+* `conversion:range_name` behaves just like `conversion:domain_name`, but applies to the resources created from tabular cells (instead of the table rows like with `conversion:domain_name`).
+* [[conversion:domain_template]] to rename the subject of the triples created during conversion (instead of naming its type, with `conversion:domain_name`).
+* [[conversion:class_name]]/[[conversion:subclass_of]] to subtype the class created by `conversion:domain_name` into more popular classes that already exist.
 
 ### Older discussions
 
