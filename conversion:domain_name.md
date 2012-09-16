@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-This page discusses how the `conversion:domain_name` property is used in csv2rdf4lod enhancements to type the row of the table being converted (and thus the subject of the triples created).
+This page discusses how to add a type to the row of a table during conversion (and thus the subject of the triples created) using the `conversion:domain_name` enhancement.
 
 ### Let's get to it
 
