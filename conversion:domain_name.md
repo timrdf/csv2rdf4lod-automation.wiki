@@ -64,13 +64,13 @@ By adding the `conversion:domain_name` enhancement with the label "Person" to th
 ```
 
 ```
-eg_vocab:Person        # A new class is created for "Person"
+eg_vocab:Person        # <-- A new class is created for "Person"
    a rdfs:Class , 
      owl:Class ;
    rdfs:label "Person" .
 
-eg:person_2            # The row subject is renamed (from "thing_2") to suggest its type.
-   a eg_vocab:Person ; # A new class is created for "Person" and the row is typed.
+eg:person_2            # <-- The row subject is renamed (from "thing_2") to suggest its type.
+   a eg_vocab:Person ; # <-- A new class is created for "Person" and the row is typed.
    e1:first "Anne" ;
    e1:last "Armstrong" ;
    e1:state "PA" ;
