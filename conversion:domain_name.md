@@ -17,7 +17,7 @@ Ben,Bailey,NY
 ```
 
 ```
-domain-range-name:thing_2
+e.g.:thing_2
    raw:first "Anne" ;
    raw:last "Armstrong" ;
    raw:state "PA" ;
