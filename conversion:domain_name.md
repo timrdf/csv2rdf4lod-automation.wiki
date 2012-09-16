@@ -50,7 +50,7 @@ The `conversion:domain_name` can help make this clearer (and `conversion:range_n
       ];
 ```
 
-If we add the `conversion:domain_name` enhancement to the first column with the label `"Person"`, the row instances will be typed to a class for `Person`.
+By adding the `conversion:domain_name` enhancement with the label "Person" to the first column, the instances created for each table row during conversion are typed to a class for `Person`.
 
 ```
       conversion:enhance [                   
