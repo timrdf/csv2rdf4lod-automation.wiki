@@ -8,7 +8,7 @@ This page discusses how to add a type to the row of a table during conversion (a
 
 ### Let's get to it
 
-The following table talks about people and states, and it is good practice to type each instance. In the naive RDF conversion below the table, it is rather difficult to automatically recognize that people and states are being mentioned.
+The following table talks about people and states, and it is good practice to explicitly type each kind of instance. In the naive RDF conversion below the table, it is rather difficult to automatically recognize that people and states are being mentioned.
 
 ```
 First,Last,State
