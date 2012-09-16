@@ -88,9 +88,11 @@ The `conversion:domain_name` enhancement is often used together with the followi
 
 * The subject URIs were renamed to more informative (e.g. :Anne_Armstrong" instead of :thing_2)
 * Human-readable strings are provided for the URI (e.g. "Anne Armstrong")
-* The Person URIs are typed to the very comment foaf:Person class.
+* The instance of people are typed to the very common foaf:Person class.
 * The first and last names reuse the FOAF vocabulary.
-* The relation between the person and the state
+* The relation between the person and the state is expressed with a more specific form of foaf:based_near (eg:lives_in) in addition to the more general relation foaf:based_near.
+* The original URIs created for the people (e.g. `eg:thing_2` and `eg:person_2`) reference the more preferred URI (e.g. `eg:Anne_Armstrong`). This allows anyone that used the original URIs to find their way to its better form.
+* The vocabulary created to model these instances are defined (as `owl:Class` and `rdfs:Class`) so that they can be further described by others.
 
 ```
 eg:Anne_Armstrong
