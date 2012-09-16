@@ -8,7 +8,7 @@ This page discusses how to add a type to the row of a table during conversion (a
 
 ### Let's get to it
 
-The following table talks about people and states, and it is good practice to type each instance. In the naive RDF conversion below the table, it is rather difficult to automatically recognize that people and states are being mentioned. The `conversion:domain_name` and the analogous `conversion:range_name` can help make this clearer.
+The following table talks about people and states, and it is good practice to type each instance. In the naive RDF conversion below the table, it is rather difficult to automatically recognize that people and states are being mentioned.
 
 ```
 First,Last,State
@@ -24,7 +24,7 @@ eg:thing_2
    ov:csvRow "2"^^xsd:integer .
 ```
 
-If we look at the initial enhancement parameters created the first time we pulled the [[conversion trigger]], we see that the converter is being told to interpret each property as a string literal.
+The `conversion:domain_name` and the analogous `conversion:range_name` can help make this clearer. If we look at the initial enhancement parameters created the first time we pulled the [[conversion trigger]], we see that the converter is being told to interpret each property as a string literal.
 
 ```
       conversion:enhance [
@@ -50,8 +50,41 @@ If we look at the initial enhancement parameters created the first time we pulle
       ];
 ```
 
-### Putting it all together
+If we add the `conversion:domain_name` enhancement to the first column with the label `"Person"`, the row instances will be typed to a class for `Person`.
 
+```
+      conversion:enhance [                   
+         ov:csvCol          1;               
+         ov:csvHeader       "First";         
+         conversion:domain_name "Person"; # <-- Add a type to the row.
+         #conversion:label   "First";
+         conversion:comment "";
+         conversion:range   todo:Literal;    
+      ]; 
+```
+
+```
+eg_vocab:Person        # A new class is created for "Person"
+   a rdfs:Class , 
+     owl:Class ;
+   rdfs:label "Person" .
+
+eg:person_2            # The row subject is renamed (from "thing_2") to suggest its type.
+   a eg_vocab:Person ; # A new class is created for "Person" and the row is typed.
+   e1:first "Anne" ;
+   e1:last "Armstrong" ;
+   e1:state "PA" ;
+   ov:csvRow "2"^^xsd:integer .
+
+eg:person_3 
+   a eg_vocab:Person ;
+   e1:first "Ben" ;
+   e1:last "Bailey" ;
+   e1:state "NY" ;
+   ov:csvRow "3"^^xsd:integer .
+```
+
+### Putting it all together
 
 The `conversion:domain_name` enhancement is often used together with the following enhancements. We apply all of them to make a much more useful RDF structure from the table:
 
