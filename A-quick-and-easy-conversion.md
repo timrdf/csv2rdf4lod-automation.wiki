@@ -7,7 +7,7 @@
 
 ### An example
 
-Let's say we are interested in some oil well data shown at [ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a [URL for the CSV](https://api.scraperwiki.com/api/1.0/datastore/sqlite?format=csv&name=uk-offshore-oil-wells&query=select+*+from+`swdata`&apikey=). As data curators, we'll need to choose identifiers for our `source`, `dataset`, and `version`, so we choose `scraperwiki-com`, `uk-offshore-oil-wells`, and `2011-Jan-24`, respectively. Knowing these values, we can make the directory:
+Let's say we are interested in some oil well data shown at [ScraperWiki](http://scraperwiki.com/scrapers/uk-offshore-oil-wells/), which offers a [URL for the CSV](https://api.scraperwiki.com/api/1.0/datastore/sqlite?format=csv&name=uk-offshore-oil-wells&query=select+*+from+`swdata`&apikey=). As data curators, we'll need to [choose identifiers](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name) for our `source`, `dataset`, and `version`, so we choose `scraperwiki-com`, `uk-offshore-oil-wells`, and `2011-Jan-24`, respectively. Knowing these values, we can [make the directory](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase%3A-retrieve):
 
     bash-3.2$ mkdir ~/Desktop/source  # Creates the directory for all data that you collect and convert.
     bash-3.2$ cd ~/Desktop/source
