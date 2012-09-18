@@ -99,7 +99,48 @@ The data is loaded into a named graph named after the dataset:
       }
     } order by ?p
 
-### Aggregation 3/5: owl:sameAs links
+### Aggregation 3/5: Conversion Parameters
+
+loaded into $[[CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-params-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-params-to-endpoint.sh).
+
+Datasets that promote their properties to [geonames](http://www.geonames.org/ontology/documentation.html):parentFeature:
+    prefix geonames:   <http://www.geonames.org/ontology#>
+    prefix conversion: <http://purl.org/twc/vocab/conversion/>
+    
+    select ?dataset count(*) as ?count
+    where {
+      graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+        ?dataset conversion:conversion_process [
+          conversion:enhancement_identifier ?e;
+          conversion:enhance [ 
+            conversion:subproperty_of geonames:parentFeature
+          ]
+        ] 
+      }
+    }
+    group by ?dataset ?e
+    order by ?count
+
+Superproperties referenced:
+    prefix geonames:   <http://www.geonames.org/ontology#>
+    prefix conversion: <http://purl.org/twc/vocab/conversion/>
+    
+    select distinct ?superproperty
+    where {
+      graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
+        ?dataset conversion:conversion_process [
+          conversion:enhancement_identifier ?e;
+          conversion:enhance [ 
+            conversion:subproperty_of ?superproperty
+          ]
+        ] 
+      }
+    }
+    order by ?superproperty
+
+TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
+
+### Aggregation 4/5: owl:sameAs links
 
 loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-sameas-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-sameas-to-endpoint.sh).
 
@@ -150,48 +191,7 @@ where {
 } order by ?dataset
 ```
 
-### Aggregation 4/5: Conversion Parameters
-
-loaded into $[[CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-params-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-params-to-endpoint.sh).
-
-Datasets that promote their properties to [geonames](http://www.geonames.org/ontology/documentation.html):parentFeature:
-    prefix geonames:   <http://www.geonames.org/ontology#>
-    prefix conversion: <http://purl.org/twc/vocab/conversion/>
-    
-    select ?dataset count(*) as ?count
-    where {
-      graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
-        ?dataset conversion:conversion_process [
-          conversion:enhancement_identifier ?e;
-          conversion:enhance [ 
-            conversion:subproperty_of geonames:parentFeature
-          ]
-        ] 
-      }
-    }
-    group by ?dataset ?e
-    order by ?count
-
-Superproperties referenced:
-    prefix geonames:   <http://www.geonames.org/ontology#>
-    prefix conversion: <http://purl.org/twc/vocab/conversion/>
-    
-    select distinct ?superproperty
-    where {
-      graph <http://purl.org/twc/vocab/conversion/ConversionProcess> {
-        ?dataset conversion:conversion_process [
-          conversion:enhancement_identifier ?e;
-          conversion:enhance [ 
-            conversion:subproperty_of ?superproperty
-          ]
-        ] 
-      }
-    }
-    order by ?superproperty
-
-TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
-
-### Aggregation 5/5 MetaDatasets
+### Aggregation 5/5: MetaDatasets
 
 Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded (by `$CSV2RDF4LOD/`[bin/util/cr-virtuoso-load-metadataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadataset.sh)) into a special named graph so they can be accessed to augment dataset descriptions. 
 
