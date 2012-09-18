@@ -24,7 +24,7 @@ All aggregations described on this page follow the convention that their results
 
 * `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-XXX-to-endpoint/version/TODAY/source`
 
-where XXX is expanded for the script name and TODAY is the current date in the form YYYY-Mon-DD. A sibling `publish/` directory is created to hold the aggregation of the files collected in `source/`, and scripts in `publish/bin/` are created and used to load the aggregation into the triple store. This pattern follows that of the conventions for the [[conversion cockpit]].
+where `XXX` is expanded for the script name and `TODAY` is the current date in the form `YYYY-Mon-DD`. A sibling `publish/` directory is created to hold the aggregation of the files collected in `source/`, and scripts in `publish/bin/` are created and used to load the aggregation into the triple store. This pattern follows that of the conventions for the [[conversion cockpit]].
 
 ### Aggregation 1/4: DCAT 
 
