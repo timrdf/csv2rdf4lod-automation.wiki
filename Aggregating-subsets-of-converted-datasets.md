@@ -31,7 +31,7 @@ All aggregations described on this page follow the convention that their results
 
 ### Aggregation 1/5: DCAT 
 
-[bin/cr-publish-dcat-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-dcat-to-endpoint.sh):
+[bin/cr-publish-dcat-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-dcat-to-endpoint.sh) creates a new version of the abstract dataset `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-dcat-to-endpoint` (where the [variables](CSV2RDF4LOD environment variables) in capitals are expanded).
 
 ```
 % cr-pwd-type.sh 
