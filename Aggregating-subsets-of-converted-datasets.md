@@ -10,26 +10,19 @@ This page describes how to select different subsets of the all RDF produced duri
 
 ### Let's get to it!
 
-Five types of aggregations are placed in different named graphs for easy access.
+Four types of aggregations are placed in different named graphs for easy access.
 All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql>. See also [[Querying datasets created by csv2rdf4lod]].
 
 * DCAT metadata - descriptions for how to access the data files.
-* Datasets' Conversion Metadata - Metadata output by the converter during conversion to RDF.
+* Datasets' Conversion Metadata - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
 * owl:sameAs links - All owl:sameAs triples
-* Conversion Parameters - Conversion parameters used during conversion to RDF.
 * MetaDatasets - Datasets that describe datasets
-
-Each type of aggregation is described below and is performed by `$CSV2RDF4LOD_HOME/`[bin/util/cr-virtuoso-load-metadata.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadata.sh), whose behavior is controlled by changing certain [[CSV2RDF4LOD environment variables]]:
-
-* `CSV2RDF4LOD_CONVERT_DATA_ROOT` - the [data root](csv2rdf4lod data root) from which to aggregate and publish. See [this](Publishing conversion results with a Virtuoso triplestore), too.
-* `CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WWW_ROOT` - the /var/www directory that publishes files to the web.
-* [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]] - the endpoint that `${CSV2RDF4LOD_HOME}/`[bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) populates.
 
 ### Design Pattern: Aggregations are versioned datasets
 
 All aggregations described on this page follow the convention that their results produce a new version of a new dataset.
 
-### Aggregation 1/5: DCAT 
+### Aggregation 1/4: DCAT 
 
 [cr-publish-dcat-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-dcat-to-endpoint.sh) creates a new [version](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version) of the [abstract dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version):
 * `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-dcat-to-endpoint` 
@@ -70,7 +63,7 @@ drwxr-xr-x  5 lebot  staff     170 Sep 17 23:54 bin
 -rw-r--r--  1 lebot  staff      97 Sep 17 23:54 tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.sd_name
 ```
 
-### Aggregation 2/5: Dataset Conversion Metadata (PROV-O, DCTerms, VoID)
+### Aggregation 2/4: Dataset Conversion Metadata (PROV-O, DCTerms, VoID)
 
 [cr-publish-void-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-void-to-endpoint.sh) creates a new [version](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version) of the [abstract dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version):
 * `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-void-to-endpoint` 
@@ -99,9 +92,8 @@ The data is loaded into a named graph named after the dataset:
       }
     } order by ?p
 
-### Aggregation 3/5: Conversion Parameters
 
-loaded into $[[CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-params-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-params-to-endpoint.sh).
+Note that [cr-publish-params-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-params-to-endpoint.sh) used to load into $[[CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH]] until the "Create a new version of the abstract dataset" convention.
 
 Datasets that promote their properties to [geonames](http://www.geonames.org/ontology/documentation.html):parentFeature:
     prefix geonames:   <http://www.geonames.org/ontology#>
@@ -140,7 +132,7 @@ Superproperties referenced:
 
 TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
 
-### Aggregation 4/5: owl:sameAs links
+### Aggregation 3/4: owl:sameAs links
 
 loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-sameas-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-sameas-to-endpoint.sh).
 
@@ -191,7 +183,7 @@ where {
 } order by ?dataset
 ```
 
-### Aggregation 5/5: MetaDatasets
+### Aggregation 4/4: MetaDatasets
 
 Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded (by `$CSV2RDF4LOD/`[bin/util/cr-virtuoso-load-metadataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadataset.sh)) into a special named graph so they can be accessed to augment dataset descriptions. 
 
@@ -306,6 +298,14 @@ The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three s
 - <a href="http://logd.tw.rpi.edu/vocab/Dataset">http://logd.tw.rpi.edu/vocab/Dataset</a> contains information about the LOGD datasets that was asserted during conversion to RDF. This includes the <a href="http://vocab.deri.ie/void">VoID</a> subset hierarchy and dataDumps, <a href="http://sw.joanneum.at/scovo/schema.html">SCOVO</a> triple counts, references to (and definitions of) the predicates and classes used, and some <a href="http://inference-web.org/wiki/Publications">PML</a> justifications tracing the provenance of the tabular conversions to RDF. 
 - <a href="http://purl.org/twc/vocab/conversion/MetaDataset">http://purl.org/twc/vocab/conversion/MetaDataset</a> contains information about datasets obtained from other sources. For example, it includes data.gov's Dataset 92 because it describes the rest of data.gov's offerings. A second dataset is TWC's own data catalog that describes similar aspects for datasets from other sources.
 - <a href="http://purl.org/twc/vocab/conversion/SameAsDataset">http://purl.org/twc/vocab/conversion/SameAsDataset</a> contains owl:sameAs links among entities within the LOGD datasets as well as into <a href="http://dbpedia.org/About">DBPedia</a>, <a href="http://www.geonames.org/ontology/">Geonames</a>, and <a href="http://www.govtrack.us/">GovTrack</a>. All of the links are co-located in a single graph to help explore the interconnectivity of the LOGD datasets.
+
+### Old
+
+Each type of aggregation is described below and is performed by `$CSV2RDF4LOD_HOME/`[bin/util/cr-virtuoso-load-metadata.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadata.sh), whose behavior is controlled by changing certain [[CSV2RDF4LOD environment variables]]:
+
+* `CSV2RDF4LOD_CONVERT_DATA_ROOT` - the [data root](csv2rdf4lod data root) from which to aggregate and publish. See [this](Publishing conversion results with a Virtuoso triplestore), too.
+* `CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WWW_ROOT` - the /var/www directory that publishes files to the web.
+* [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]] - the endpoint that `${CSV2RDF4LOD_HOME}/`[bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) populates.
 
 ### See also
 
