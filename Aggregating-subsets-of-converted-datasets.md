@@ -25,7 +25,7 @@ Each type of aggregation is described below and is performed by `$CSV2RDF4LOD_HO
 * `CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WWW_ROOT` - the /var/www directory that publishes files to the web.
 * [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]] - the endpoint that `${CSV2RDF4LOD_HOME}/`[bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) populates.
 
-### DCAT 
+### Aggregation 1/5: DCAT 
 
 [bin/cr-publish-dcat-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-dcat-to-endpoint.sh):
 
@@ -60,7 +60,7 @@ drwxr-xr-x  5 lebot  staff     170 Sep 17 23:54 bin
 -rw-r--r--  1 lebot  staff      97 Sep 17 23:54 tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.sd_name
 ```
 
-### Datasets' Conversion Metadata
+### Aggregation 2/5: Datasets' Conversion Metadata
 
 All [[conversion cockpit]]'s `source/*.void.ttl` are loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]] (e.g. <http://logd.tw.rpi.edu/vocab/Dataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-void-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-void-to-endpoint.sh).
 
@@ -84,7 +84,7 @@ The data is loaded into a named graph named after the dataset:
       }
     } order by ?p
 
-### owl:sameAs links
+### Aggregation 3/5: owl:sameAs links
 
 loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-sameas-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-sameas-to-endpoint.sh).
 
@@ -135,7 +135,7 @@ where {
 } order by ?dataset
 ```
 
-### Conversion Parameters
+### Aggregation 4/5: Conversion Parameters
 
 loaded into $[[CSV2RDF4LOD_PUBLISH_CONVERSION_PARAMS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/ConversionProcess>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-params-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-params-to-endpoint.sh).
 
