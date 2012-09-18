@@ -34,7 +34,7 @@ All aggregations described on this page follow the convention that their results
 [cr-publish-dcat-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-dcat-to-endpoint.sh) creates a new [version](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version) of the [abstract dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version):
 * `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-dcat-to-endpoint` 
 
-where the [variables](CSV2RDF4LOD environment variables) in capitals are expanded. The script must be run from a `cr:data-root` directory according to the [[directory conventions]] (e.g. `/srv/twc-healthdata/data/source`). It aggregates all files `*dcat.ttl` in the [cr:dataset](directory conventions) and [cr:directory-of-versions](directory conventions) directories.
+(where the [variables](CSV2RDF4LOD environment variables) in capitals are expanded). The script must be run from a `cr:data-root` directory according to the [[directory conventions]] (e.g. `/srv/twc-healthdata/data/source`). It aggregates all files `*dcat.ttl` in the [cr:dataset](directory conventions) and [cr:directory-of-versions](directory conventions) directories.
 
 ```
 % pwd
