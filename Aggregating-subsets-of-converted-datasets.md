@@ -1,8 +1,15 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
+### What is first
+
+### What we will cover
+
+### Let's get to it!
+
 Four types of aggregations are placed in different named graphs for easy access.
 All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql>. See also [[Querying datasets created by csv2rdf4lod]].
 
+* DCAT metadata - descriptions for how to access the data files.
 * Datasets' Conversion Metadata - Metadata output by the converter during conversion to RDF.
 * owl:sameAs links - All owl:sameAs triples
 * Conversion Parameters - Conversion parameters used during conversion to RDF.
@@ -13,6 +20,41 @@ Each type of aggregation is described below and is performed by `$CSV2RDF4LOD_HO
 * `CSV2RDF4LOD_CONVERT_DATA_ROOT` - the [data root](csv2rdf4lod data root) from which to aggregate and publish. See [this](Publishing conversion results with a Virtuoso triplestore), too.
 * `CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WWW_ROOT` - the /var/www directory that publishes files to the web.
 * [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]] - the endpoint that `${CSV2RDF4LOD_HOME}/`[bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) populates.
+
+### DCAT 
+
+[bin/cr-publish-dcat-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-dcat-to-endpoint.sh):
+
+```
+% cr-pwd-type.sh 
+cr:data-root
+
+% cr-vars.sh | grep OUR_SOURCE_ID
+CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID                        tw-rpi-edu
+
+% cr-publish-dcat-to-endpoint.sh -n
+8 . hub-healthdata-gov/third-national-survey-older/dcat.ttl
+8 . hub-healthdata-gov/skilled-nursing-facility-medicare/dcat.ttl
+8 . hub-healthdata-gov/skilled-nursing-facility-medicare-cost/dcat.ttl
+8 . hub-healthdata-gov/skilled-nursing-facility-medicare-cost-report/dcat.ttl
+8 . hub-healthdata-gov/skilled-nursing-facility-medicare-cost-report-data/dcat.ttl
+8 . hub-healthdata-gov/skilled-nursing-facility-medicare-cost-report-data-fy2011/dcat.ttl
+...
+publish/tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.nt
+publish/tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.sd_name
+publish/tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.void.ttl
+
+% cd tw-rpi-edu/cr-publish-dcat-to-endpoint/version/2012-Sep-17
+% ls source/*dcat.ttl | wc -l
+     136
+
+% ls -lt publish/
+total 432
+drwxr-xr-x  5 lebot  staff     170 Sep 17 23:54 bin
+-rw-r--r--  1 lebot  staff    1325 Sep 17 23:54 tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.void.ttl
+-rw-r--r--  1 lebot  staff  209888 Sep 17 23:54 tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.nt
+-rw-r--r--  1 lebot  staff      97 Sep 17 23:54 tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.sd_name
+```
 
 ### Datasets' Conversion Metadata
 
