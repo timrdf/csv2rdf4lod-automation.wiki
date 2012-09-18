@@ -10,7 +10,7 @@ This page describes how to select different subsets of the all RDF produced duri
 
 ### Let's get to it!
 
-Four types of aggregations are placed in different named graphs for easy access.
+Five types of aggregations are placed in different named graphs for easy access.
 All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql>. See also [[Querying datasets created by csv2rdf4lod]].
 
 * DCAT metadata - descriptions for how to access the data files.
