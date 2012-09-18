@@ -24,7 +24,7 @@ All aggregations described on this page follow the convention that their results
 
 * `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-XXX-to-endpoint/version/TODAY/source`
 
-and a sibling `publish/` directory is created for the aggregation. Scripts in `publish/bin/` are also created and used to load the aggregation into the triple store.
+where XXX is expanded for the script name and TODAY is the current date in the form YYYY-Mon-DD. A sibling `publish/` directory is created for the aggregation. Scripts in `publish/bin/` are also created and used to load the aggregation into the triple store.
 
 ### Aggregation 1/4: DCAT 
 
