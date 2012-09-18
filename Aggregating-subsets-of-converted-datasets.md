@@ -25,6 +25,10 @@ Each type of aggregation is described below and is performed by `$CSV2RDF4LOD_HO
 * `CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WWW_ROOT` - the /var/www directory that publishes files to the web.
 * [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]] - the endpoint that `${CSV2RDF4LOD_HOME}/`[bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) populates.
 
+### Aggregations are versioned datasets
+
+All aggregations described on this page follow the convention that their results produce a new version of a new dataset.
+
 ### Aggregation 1/5: DCAT 
 
 [bin/cr-publish-dcat-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-dcat-to-endpoint.sh):
