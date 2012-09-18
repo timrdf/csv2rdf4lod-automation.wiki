@@ -6,7 +6,7 @@
 
 ### What we will cover
 
-This page describes how to select different subsets of the all RDF produced during conversion, so that smaller portions are widely available without the overhead of loading all data triples.
+This page describes how to select different subsets of the all RDF produced during conversion, so that smaller portions are widely available without imposing the overhead of loading all data triples for datasets.
 
 ### Let's get to it!
 
