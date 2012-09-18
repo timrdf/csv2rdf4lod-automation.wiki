@@ -20,7 +20,11 @@ All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql
 
 ### Design Pattern: Aggregations are versioned datasets
 
-All aggregations described on this page follow the convention that their results produce a new version of a new dataset.
+All aggregations described on this page follow the convention that their results produce a new version of a new dataset. All members of the aggregation are collected into a new directory:
+
+* `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-XXX-to-endpoint/version/TODAY/source`
+
+and a sibling `publish/` directory is created for the aggregation. Scripts in `publish/bin/` are also created and used to load the aggregation into the triple store.
 
 ### Aggregation 1/4: DCAT 
 
