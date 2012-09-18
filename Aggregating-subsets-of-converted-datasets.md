@@ -72,7 +72,12 @@ drwxr-xr-x  5 lebot  staff     170 Sep 17 23:54 bin
 
 ### Aggregation 2/5: Datasets' Conversion Metadata
 
-All [[conversion cockpit]]'s `source/*.void.ttl` are loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]] (e.g. <http://logd.tw.rpi.edu/vocab/Dataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-void-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-void-to-endpoint.sh).
+[cr-publish-void-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-void-to-endpoint.sh) creates a new [version](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version) of the [abstract dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version):
+* `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-void-to-endpoint` 
+
+(where the [variables](CSV2RDF4LOD environment variables) in capitals are expanded). The script must be run from a [cr:data-root](directory conventions), e.g. `/srv/twc-healthdata/data/source`. It aggregates all [[conversion cockpit]]s' `source/*.void.ttl` files, which contain provenance of the [retrieval](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-retrieve), [tweaking](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-csv-ify), [conversion](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-pull-conversion-trigger), and [aggregation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish) process as well as VoID and DC Terms metadata that is produced by the converter.
+
+All [[conversion cockpit]]'s `source/*.void.ttl` are loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]] (e.g. <http://logd.tw.rpi.edu/vocab/Dataset>) by `$CSV2RDF4LOD_HOME/`.
 
 ```
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
