@@ -77,7 +77,7 @@ drwxr-xr-x  5 lebot  staff     170 Sep 17 23:54 bin
 
 (where the [variables](CSV2RDF4LOD environment variables) in capitals are expanded). The script must be run from a [cr:data-root](directory conventions), e.g. `/srv/twc-healthdata/data/source`. It aggregates all [[conversion cockpit]]s' `source/*.void.ttl` files, which contain provenance of the [retrieval](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-retrieve), [tweaking](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-csv-ify), [conversion](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-pull-conversion-trigger), and [aggregation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish) process as well as VoID and DC Terms metadata that is produced by the converter.
 
-All [[conversion cockpit]]'s `source/*.void.ttl` are loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]] (e.g. <http://logd.tw.rpi.edu/vocab/Dataset>) by `$CSV2RDF4LOD_HOME/`.
+Note that $[[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]] used to determine the graph before the "Create a new version of the dataset convention was established, but this environment variable is now deprecated.
 
 ```
 PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
