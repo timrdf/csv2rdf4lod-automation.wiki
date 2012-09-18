@@ -161,6 +161,8 @@ The csv2rdf4lod Java converter accepts the following arguments that are related 
 
 ### What's next?
 
+* [[Aggregating subsets of converted datasets]] to publish the metadata before all of the data.
+
 Use it!
 
 * Follow linked data
