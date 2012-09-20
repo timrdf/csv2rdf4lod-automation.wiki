@@ -171,7 +171,7 @@ Recursive automation scripts are directory-type sensitive, but also call themsel
 * bin/util/cr-trim-reproducible-output.sh *
 * bin/util/cr-trim-logs.sh *
 * [bin/util/cr-make-today-version.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-make-today-version.sh) +++
-* bin/cr-list-conversion-triggers.sh *+ (uses find instead of enumerating depths) 
+* [bin/cr-list-conversion-triggers.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-list-conversion-triggers.sh) *+ (uses find instead of enumerating depths) 
 * bin/util/cr-list-versions.sh
 * bin/cr-pull-conversion-triggers.sh
 * bin/util/cr-test-conversion.sh
