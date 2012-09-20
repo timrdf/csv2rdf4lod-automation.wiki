@@ -42,10 +42,13 @@ Regex Contextual:
 * `[\\1]`            - first capture group of the [[conversion:regex]] on an [[conversion:object_search]].
     * (Note: it is actually `[\1]`, but slashes need to be escaped in Turtle.)
 
-Contextual (not implemented yet):
+Partially implemented:
 
 * `[H]`    - the original header
 * `[L]`    - the conversion:label of this property
+
+Contextual (not implemented yet):
+
 * `[D]`    - domain of this property
 * `[R]`    - range of this property
 
