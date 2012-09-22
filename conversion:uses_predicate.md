@@ -35,7 +35,7 @@ Annotating many void:Datasets with `conversion:uses_predicate` allows us to quic
 select distinct ?p
 where {
   graph <http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17> {
-     [] ?p []
+     [] ?p [] # This can be slow and is avoided with conversion:uses_predicate.
   }
 }
 ```
