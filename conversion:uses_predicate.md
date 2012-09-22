@@ -1,7 +1,7 @@
 ### What is first
 
 * Most of the terms in the [conversion:](http://purl.org/twc/vocab/conversion/) vocabulary are [[conversion:Enhancement]]s, but some terms are annotations that are created during the conversion. `conversion:uses_predicate` is one of those annotations.
-* `conversion:uses_predicate` complements the [VoID Vocabulary](http://www.w3.org/TR/void/)
+* `conversion:uses_predicate` complements the [VoID Vocabulary](http://www.w3.org/TR/void/).
 
 ### What we will cover
 
