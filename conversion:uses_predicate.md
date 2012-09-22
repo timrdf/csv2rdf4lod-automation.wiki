@@ -1,10 +1,12 @@
 ### What is first
 
+* Most of the terms in the [conversion:](http://purl.org/twc/vocab/conversion/) vocabulary are [[conversion:Enhancements]]s, but some terms are annotations that are created during the conversion. `conversion:uses_predicate` is one of them.
+
 ### What we will cover
 
-### Let's get to it!
+This page will cover what the `conversion:uses_predicate` property describes, and a bit of background on how it is computed.
 
-This is not an enhancement. It is metadata about the dataset.
+### Let's get to it!
 
 #### Example
 
