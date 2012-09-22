@@ -22,7 +22,7 @@ If two datasets use the same vocabulary, then there is a good chance that it wil
    prov:atLocation dbpedia:Houston_County .
 ```
 
-then the following triple is informs us that the dataset uses the predicate:
+then the following four triples informs which predicates the dataset uses:
 
 ```
 <http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17>
