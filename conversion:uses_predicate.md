@@ -51,9 +51,11 @@ for dataset in datasets:
       dataset.void_vocabulary.append(ns(used))
 ```
 
-#### Example
 
-https://github.com/timrdf/csv2rdf4lod-automation/issues/300
+
+#### Verifying csv2rdf4lod's implementation of conversion:uses_predicate
+
+One advantage of using csv2rdf4lod is that it asserts `conversion:uses_predicate` in the metadata that it produces when converting tabular data. This section contains notes created while reviewing how csv2rdf4lod produces the `conversion:uses_predicate` annotations, so that we can verify that it is complete. Ensuring completeness is issue [300](https://github.com/timrdf/csv2rdf4lod-automation/issues/300).
 
 Looking at dataset [hub-healthdata-gov/hospital-compare](https://github.com/jimmccusker/twc-healthdata/tree/master/data/source/hub-healthdata-gov/hospital-compare)
 
