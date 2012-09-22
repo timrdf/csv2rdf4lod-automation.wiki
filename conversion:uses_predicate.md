@@ -28,6 +28,19 @@ then the following triple is informs us that the dataset uses the predicate:
    conversion:uses_predicate prov:specializationOf, vcard:organization-name, vard:adr, prov:atLocation .
 ```
 
+Annotating many void:Datasets with `conversion:uses_predicate` allows us to quickly find datasets that share the same vocabulary. Using it lets us avoid generic queries that can take a long time for large datasets, such as:
+
+```
+select distinct ?p
+where {
+  graph <http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17> {
+     [] ?p []
+  }
+}
+```
+
+Finally, `conversion:uses_predicate` provides an extra level of granularity of the [void:vocabulary](http://www.w3.org/TR/void/#vocabularies) annotation, which only references the vocabulary (e.g. vcard, prov), and not the actual terms that are used within the vocabulary (e.g. vcard:adr, prov:specialiationOf).
+
 #### Example
 
 https://github.com/timrdf/csv2rdf4lod-automation/issues/300
