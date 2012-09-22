@@ -14,7 +14,7 @@ If two datasets use the same vocabulary, then there is a good chance that it wil
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
 @prefix prov:  <http://www.w3.org/ns/prov#> .
 
-<http://localhost/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17/provider/010001> 
+<http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17/provider/010001> 
    prov:specializationOf  <http://logd.tw.rpi.edu/id/medicare-gov/provider/010001> ;
    vcard:organization-name "Southeast Alabama Medical Center" ;
    vcard:adr <http://localhost/source/hub-healthdata-gov/provider/010001/address> ;
