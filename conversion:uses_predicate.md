@@ -47,7 +47,7 @@ def ns:
    ```Remove the local name of the term```
 
 for dataset in datasets:
-   for used in used_predicates:
+   for used in dataset.conversion_uses_predicate:
       dataset.void_vocabulary.append(ns(used))
 ```
 
