@@ -1,6 +1,6 @@
 ### What is first
 
-* Most of the terms in the [conversion:](http://purl.org/twc/vocab/conversion/) vocabulary are [[conversion:Enhancements]]s, but some terms are annotations that are created during the conversion. `conversion:uses_predicate` is one of them.
+* Most of the terms in the [conversion:](http://purl.org/twc/vocab/conversion/) vocabulary are [[conversion:Enhancement]]s, but some terms are annotations that are created during the conversion. `conversion:uses_predicate` is one of them.
 
 ### What we will cover
 
