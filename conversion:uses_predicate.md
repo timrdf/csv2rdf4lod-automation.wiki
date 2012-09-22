@@ -42,6 +42,15 @@ where {
 
 Finally, `conversion:uses_predicate` provides an extra level of granularity of the [void:vocabulary](http://www.w3.org/TR/void/#vocabularies) annotation, which only references the vocabulary (e.g. vcard, prov) and not the actual terms that are used within the vocabulary (e.g. vcard:adr, prov:specialiationOf). In fact, one could derive the generic `void:vocabulary` assertions by processing the detailed `conversion:uses_predicate` annotations.
 
+```
+def ns:
+   ```Remove the local name of the term```
+
+for dataset in datasets:
+   for used in used_predicates:
+      dataset.void_vocabulary.append(ns(used))
+```
+
 #### Example
 
 https://github.com/timrdf/csv2rdf4lod-automation/issues/300
