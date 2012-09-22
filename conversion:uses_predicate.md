@@ -8,7 +8,7 @@ This page will cover what the `conversion:uses_predicate` property describes, an
 
 ### Let's get to it!
 
-If two datasets use the same vocabulary, then there is a good chance that it will be worthwhile to combine them to get more interesting results. The `conversion:uses_predicate` property annotates void:Datasets with the RDF predicates that appear in its triples. For example, if the dataset http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17 contains the triples:
+If two datasets use the same vocabulary, then there is a good chance that it will be worthwhile to combine them to get more interesting results. The `conversion:uses_predicate` property annotates void:Datasets with the RDF predicates that appear in the dataset's triples. For example, if the dataset http://purl.org/twc/health/source/hub-healthdata-gov/dataset/hospital-compare/version/2012-Jul-17 contains the triples:
 
 ```
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
