@@ -99,15 +99,4 @@ rapper -g -o ntriples publish/hub-healthdata-gov-hospital-compare-2012-Jul-17.vo
 diff -y -W 250 manual/uses-class.csv manual/e1-classes.csv
 ```
 
-
-
-
-```
-Places where predicates are asserted:
-* CSVtoRDF.visit - this is the central place that the predicate is known.
-    * `primary.add(subjectR, DCTerms.isReferencedBy, this.versionedDatasetR);`
-    * `primary.add(subjectR, VoID.inDataset,         this.versionedDatasetR);`
-    * `primary.add(subjectR, RDF.TYPE, subjectRowTypeR);`
-* Enhancement parameters - anything not in conversion:?
-
 ### What is next
