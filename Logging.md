@@ -21,10 +21,17 @@ source/hub-healthdata-gov/hospital-compare/version/2012-Jul-17
 bash-3.2$ cr-pwd-type.sh 
 cr:conversion-cockpit
 
-bash-3.2$ grep Exception `cr-latest-logs.sh`
+bash-3.2$ grep -B1 Exception `cr-latest-logs.sh`
+doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_44.txt-manual/HQI_STATE_HCAHPS_MSR.csv.global.e1.params.ttl
 doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_44.txt:org.openrdf.rio.RDFParseException: Namespace prefix 'agg' used but not defined [line 150]
+--
+doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_44.txt-manual/HQI_STATE_HCAHPS_MSR.csv.global.e1.params.ttl
 doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_44.txt:org.openrdf.rio.RDFParseException: Namespace prefix 'agg' used but not defined [line 150]
+--
+doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_49.txt-manual/HQI_US_NATIONAL_HCAHPS_MSR.csv.global.e1.params.ttl
 doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_49.txt:org.openrdf.rio.RDFParseException: Namespace prefix 'agg' used but not defined [line 135]
+--
+doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_49.txt-manual/HQI_US_NATIONAL_HCAHPS_MSR.csv.global.e1.params.ttl
 doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_49.txt:org.openrdf.rio.RDFParseException: Namespace prefix 'agg' used but not defined [line 135]
 ```
 
