@@ -10,6 +10,24 @@ A log file is created every time the [[conversion trigger]] is pulled. It is pla
 
 The number of logs in this directory is asserted as [[conversion:num_invocation_logs]] in the aggregated data dump Turtle file `publish/<dataset-id>-<version-id>.ttl`
 
+### Accessing all logs of latest conversion
+
+`cr-latest-logs.sh` can be run from the [[conversion cockpit]] to list all files produced after the last time the conversion trigger was pulled. This can be used to quickly look for certain types of errors. For example, the following commands looks for java Exceptions. The first two commands are shown to indicate where in the conversion root `cr-latest-logs.sh` is run.
+
+```
+bash-3.2$ cr-pwd.sh 
+source/hub-healthdata-gov/hospital-compare/version/2012-Jul-17
+
+bash-3.2$ cr-pwd-type.sh 
+cr:conversion-cockpit
+
+bash-3.2$ grep Exception `cr-latest-logs.sh`
+doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_44.txt:org.openrdf.rio.RDFParseException: Namespace prefix 'agg' used but not defined [line 150]
+doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_44.txt:org.openrdf.rio.RDFParseException: Namespace prefix 'agg' used but not defined [line 150]
+doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_49.txt:org.openrdf.rio.RDFParseException: Namespace prefix 'agg' used but not defined [line 135]
+doc/logs/csv2rdf4lod_log_e1_2012-09-25T19_35_49.txt:org.openrdf.rio.RDFParseException: Namespace prefix 'agg' used but not defined [line 135]
+```
+
 ### Trimming doc/logs/*.txt
 
 Although having the number of logs around is useful, they can get big. We can trim them down so they take up less space, but are still around to indicate the amount of effort put into enhancing it.
