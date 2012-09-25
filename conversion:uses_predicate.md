@@ -91,6 +91,16 @@ rapper -g -o ntriples automatic/HQI_HOSP_AHRQ.csv.e1.void.ttl | awk '$2 == "<htt
 diff -y -W 250 manual/uses-class.csv manual/e1-classes.csv
 ```
 
+Verifying classes for all:
+
+```
+rapper -g -o ntriples publish/hub-healthdata-gov-hospital-compare-2012-Jul-17.e1.ttl | awk '$2 == "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>"{print $3}' | sort -u > manual/e1-classes.csv
+rapper -g -o ntriples publish/hub-healthdata-gov-hospital-compare-2012-Jul-17.void.ttl| awk '$2 == "<http://purl.org/twc/vocab/conversion/uses_class>"{print $3}' | sort -u > manual/uses-class.csv
+diff -y -W 250 manual/uses-class.csv manual/e1-classes.csv
+```
+
+
+
 
 ```
 Places where predicates are asserted:
