@@ -59,7 +59,7 @@ One advantage of using csv2rdf4lod is that it asserts `conversion:uses_predicate
 
 Looking at dataset [hub-healthdata-gov/hospital-compare](https://github.com/jimmccusker/twc-healthdata/tree/master/data/source/hub-healthdata-gov/hospital-compare)
 
-For one:
+Verifying predicates for one:
 
 ```
 rapper -g -o ntriples automatic/HQI_HOSP_AHRQ.csv.e1.ttl | awk '{print $2}' | sort -u > manual/e1-predicates.csv
@@ -67,7 +67,7 @@ rapper -g -o ntriples automatic/HQI_HOSP_AHRQ.csv.e1.void.ttl | awk '$2 == "<htt
 diff -y -W 250 manual/uses-predicate.csv manual/e1-predicates.csv
 ```
 
-For metadata of one:
+Verifying predicates in metadata for one:
 
 ```
 rapper -g -o ntriples automatic/HQI_HOSP_AHRQ.csv.e1.void.ttl | awk '{print $2}' | sort -u > manual/e1-meta-predicates.csv
@@ -75,7 +75,7 @@ rapper -g -o ntriples automatic/HQI_HOSP_AHRQ.csv.e1.void.ttl | awk '$2 == "<htt
 diff -y -W 250 manual/uses-meta-predicate.csv manual/e1-predicates.csv
 ```
 
-For all:
+Verifying predicates for all:
 
 ```
 rapper -g -o ntriples publish/hub-healthdata-gov-hospital-compare-2012-Jul-17.e1.ttl | awk '{print $2}' | sort -u > manual/e1-predicates.csv
