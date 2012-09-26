@@ -153,7 +153,6 @@ Note that the shell scripts provided in csv2rdf4lod-automation are not required 
 * [bin/util/cr-trim-logs.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-trim-logs.sh)
 * [bin/util/cr-trim-reproducible-output.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-trim-reproducible-output.sh)
 * [bin/util/google2source.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/google2source.sh)
-* [bin/util/cr-conversion-root.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-conversion-root.sh)
 
 Parts of the pattern:
 
@@ -165,18 +164,18 @@ Parts of the pattern:
 
 #### Recursive processing
 
-Recursive automation scripts are directory-type sensitive, but also call themselves when at a particular directory type. (starred `*` scripts are exemplars for the pattern; more pluses `+` means developed more recently).
+Recursive automation scripts are directory-type sensitive, but also call themselves when at a particular directory type. (starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently).
 
-* [bin/cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) *++
+* [bin/cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) *+++
 * bin/cr-publish-cockpit.sh *
 * bin/util/cr-trim-reproducible-output.sh *
 * bin/util/cr-trim-logs.sh *
-* [bin/util/cr-make-today-version.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-make-today-version.sh) +++
-* [bin/cr-list-conversion-triggers.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-list-conversion-triggers.sh) *+ (uses find instead of enumerating depths) 
+* [bin/util/cr-make-today-version.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-make-today-version.sh) ++++
+* [bin/cr-list-conversion-triggers.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-list-conversion-triggers.sh) *++ (uses find instead of enumerating depths) 
 * bin/util/cr-list-versions.sh
 * bin/cr-pull-conversion-triggers.sh
 * bin/util/cr-test-conversion.sh
-
+* [bin/util/cr-conversion-root.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-conversion-root.sh) + (walks **down** the directories, not up)
 
 Any script with `$0 $*` is likely to be recursive.
 
