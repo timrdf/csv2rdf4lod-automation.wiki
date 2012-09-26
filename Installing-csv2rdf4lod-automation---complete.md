@@ -48,7 +48,7 @@ Not having the following dependencies available will cause varying degrees of fa
     * Follow the standard dance per INSTALL: `./waf configure`, then `sudo ./waf`, then `sudo ./waf install`
     * It'll show up at `/usr/local/bin/serdi`
 * [rapper](http://download.librdf.org/source/) - a must-have for any semantic web practitioner; changes among different RDF serializations.
-    * See [install page](http://librdf.org/raptor/INSTALL.html), but go to <http://download.librdf.org/source/> and grab the [latest tarball](http://download.librdf.org/source/raptor2-2.0.6.tar.gz).
+    * See [install page](http://librdf.org/raptor/INSTALL.html), but go to <http://download.librdf.org/source/> and grab the [latest tarball](http://download.librdf.org/source/raptor2-2.0.8.tar.gz).
     * Untar it, cd into it, and run `./configure; make; sudo make install`
     * Get `utils/rapper` on your path.
     * or try `sudo apt-get install raptor-utils`
