@@ -153,6 +153,7 @@ Note that the shell scripts provided in csv2rdf4lod-automation are not required 
 * [bin/util/cr-trim-logs.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-trim-logs.sh)
 * [bin/util/cr-trim-reproducible-output.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-trim-reproducible-output.sh)
 * [bin/util/google2source.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/google2source.sh)
+* [bin/util/cr-conversion-root.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-conversion-root.sh)
 
 Parts of the pattern:
 
