@@ -4,6 +4,14 @@ SEAD People: The latest RDF results will always be listed here (and the list of 
 
 ### Timeline 
 
+2012-09-16:
+
+Jim responded to Tim's comments on  [google doc](https://docs.google.com/document/d/1kZCnpUhfF7JbM21g4hEUk9G2MsRUcWv2YarC8iii5UQ/edit).
+
+2012-09-14:
+
+Tim responded to Jim's comments on  [google doc](https://docs.google.com/document/d/1kZCnpUhfF7JbM21g4hEUk9G2MsRUcWv2YarC8iii5UQ/edit).
+
 2012-09-12:
 
 Ram set up a [google doc](https://docs.google.com/document/d/1kZCnpUhfF7JbM21g4hEUk9G2MsRUcWv2YarC8iii5UQ/edit) to maintain a list of outstanding "RDF issues" that Tim and Robin will review and respond to.
