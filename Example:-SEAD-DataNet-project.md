@@ -8,6 +8,8 @@ SEAD People: The latest RDF results will always be listed here (and the list of 
 
 Jim, Ram, Robin, and Tim met at Winslow.
 
+* http://healthdata.tw.rpi.edu/source/hub-healthdata-gov/dataset/2008-basic-stand-alone-carrier.html
+
 2012-09-16:
 
 Jim responded to Tim's comments on  [google doc](https://docs.google.com/document/d/1kZCnpUhfF7JbM21g4hEUk9G2MsRUcWv2YarC8iii5UQ/edit).
