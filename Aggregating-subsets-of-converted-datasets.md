@@ -10,13 +10,14 @@ This page describes how to select different subsets of the all RDF produced duri
 
 ### Let's get to it!
 
-Four types of aggregations are placed in different named graphs for easy access.
+Five types of aggregations are placed in different named graphs for easy access.
 All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql>. See also [[Querying datasets created by csv2rdf4lod]].
 
 * DCAT metadata - descriptions for how to access the data files.
 * Datasets' Conversion Metadata - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
 * owl:sameAs links - All owl:sameAs triples
 * MetaDatasets - Datasets that describe datasets
+* Turtle-in-comments - metadata embedded in comments of other files.
 
 ### Design Pattern: Aggregations are versioned datasets
 
@@ -187,7 +188,7 @@ where {
 } order by ?dataset
 ```
 
-### Aggregation 4/4: MetaDatasets
+### Aggregation 4/5: MetaDatasets
 
 Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded (by `$CSV2RDF4LOD/`[bin/util/cr-virtuoso-load-metadataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadataset.sh)) into a special named graph so they can be accessed to augment dataset descriptions. 
 
@@ -293,6 +294,62 @@ WHERE {
     }
   }
 }ORDER BY ?sourceID
+```
+
+### 5/5 Turtle-in-comments
+
+```
+> cr-pwd-type.sh 
+cr:data-root
+
+> cr-publish-tic-to-endpoint.sh cr:auto
+healthdata-tw-rpi-edu/catalog/version/2012-Sep-19/publish/bin/virtuoso-delete-healthdata-tw-rpi-edu-catalog-2012-Sep-19.sh
+healthdata-tw-rpi-edu/catalog/version/2012-Sep-19/publish/bin/virtuoso-load-healthdata-tw-rpi-edu-catalog-2012-Sep-19.sh
+healthdata-tw-rpi-edu/catalog/version/retrieve.sh
+hub-healthdata-gov/2008-basic-stand-alone-carrier/dcat.ttl
+hub-healthdata-gov/2008-basic-stand-alone-durable/dcat.ttl
+hub-healthdata-gov/2008-basic-stand-alone-home/dcat.ttl
+hub-healthdata-gov/2008-basic-stand-alone-hospice/dcat.ttl
+hub-healthdata-gov/2008-basic-stand-alone-inpatient/dcat.ttl
+hub-healthdata-gov/2008-basic-stand-alone-outpatient/dcat.ttl
+hub-healthdata-gov/2008-basic-stand-alone-prescription/dcat.ttl
+hub-healthdata-gov/2008-basic-stand-alone-skilled/dcat.ttl
+...
+
+> find tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27
+
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/10.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/100.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/101.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/102.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/103.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/104.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/105.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/106.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/107.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/108.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/109.ttl
+...
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/10.ttl.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/100.ttl.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/101.ttl.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/102.ttl.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/103.ttl.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/104.ttl.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/105.ttl.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/106.ttl.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/107.ttl.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/108.ttl.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/automatic/109.ttl.ttl
+...
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/publish/bin/ln-to-www-root-tw-rpi-edu-cr-publish-tic-to-endpoint-2012-Sep-27.sh
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/publish/bin/virtuoso-delete-tw-rpi-edu-cr-publish-tic-to-endpoint-2012-Sep-27.sh
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/publish/bin/virtuoso-load-tw-rpi-edu-cr-publish-tic-to-endpoint-2012-Sep-27.sh
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/publish/tw-rpi-edu-cr-publish-tic-to-endpoint-2012-Sep-27.nt
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/publish/tw-rpi-edu-cr-publish-tic-to-endpoint-2012-Sep-27.sd_name
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/publish/tw-rpi-edu-cr-publish-tic-to-endpoint-2012-Sep-27.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/publish/tw-rpi-edu-cr-publish-tic-to-endpoint-2012-Sep-27.void.ttl
+tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/publish/tw-rpi-edu-cr-publish-tic-to-endpoint-latest.ttl
 ```
 
 ### Example: LOGD's instance of csv2rdf4lod
