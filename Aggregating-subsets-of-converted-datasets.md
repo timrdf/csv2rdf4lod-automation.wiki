@@ -317,7 +317,6 @@ hub-healthdata-gov/2008-basic-stand-alone-skilled/dcat.ttl
 ...
 
 > find tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27
-
 tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/10.ttl
 tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/100.ttl
 tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/source/101.ttl
