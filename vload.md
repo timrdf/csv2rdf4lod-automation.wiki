@@ -1,3 +1,13 @@
+### What is first 
+
+* http://www.openlinksw.com/dataspace/dav/wiki/Main/VirtBulkRDFLoader - Virtuoso's tool
+
+### What we will cover
+
+This page describe the scripts that help load RDF data into Virtuoso.
+
+### Let's get to it!
+
 [vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) is a shell script that makes it a bit easier to load local RDF files into a Virtuoso triple store. It was originally created by Zhenning Shangguan for RPI's data.gov effort, but I've adopted it and added some whistles.
 
 vload is part of the csv2rdf4lod-automation repository, so you get it with a [git clone](Installing csv2rdf4lod automation). After it is on your path, running it without arguments will show its usage:
