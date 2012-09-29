@@ -11,35 +11,6 @@ This page describes how to set up datasets so that others can recreate them from
 
 ### Let's get to it!
 
-The first section is newer and will be replacing the later sections.
-
-### Acting on stand-along metadata
-
-If we have a data download URL and determined the source identifier and the dataset identifier with which we want to organize its RDF conversion, we can use describe it in DCAT and let `cr-retrieve.sh` act upon the access metadata to set up the directory structure and convert.
-
-```
-@prefix rdfs:       <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix conversion: <http://purl.org/twc/vocab/conversion/> .
-@prefix dcat:       <http://www.w3.org/ns/dcat#> .
-@prefix void:       <http://rdfs.org/ns/void#> .
-@prefix prov:       <http://www.w3.org/ns/prov#> .
-@prefix datafaqs:   <http://purl.org/twc/vocab/datafaqs#> .
-@prefix :           <http://purl.org/twc/health/id/> .
-
-<http://purl.org/twc/health/source/cms-gov/dataset/hha-documentation>
-   a void:Dataset, dcat:Dataset;
-   conversion:source_identifier  "cms-gov";
-   conversion:dataset_identifier "hha-documentation";
-   prov:wasDerivedFrom :as_a_csv_2012-09-29cms-gov-hha-documentation;
-.
-
-:as_a_csv_2012-09-29cms-gov-hha-documentation
-   a dcat:Distribution;
-   dcat:downloadURL <http://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/CostReports/DOCS/HHA-DOCUMENTATION.zip>;
-.
-
-#3> <> prov:wasAssociatedWith <http://tw.rpi.edu/instances/TimLebo> .
-```
 
 ### Creating a new Versioned Dataset from a Google spreadsheet
 
@@ -92,7 +63,36 @@ If global enhancement parameters are established and the raw layer is useless to
 
 If Google returns an empty row before the header, use [[conversion:HeaderRow]].
 
-### Creating a new Versioned Dataset from any URL
+### Creating a new Versioned Dataset from any URL (Acting on stand-along metadata)
+
+If we have a data download URL and determined the source identifier and the dataset identifier with which we want to organize its RDF conversion, we can use describe it in DCAT and let `cr-retrieve.sh` act upon the access metadata to set up the directory structure and convert.
+
+```
+@prefix rdfs:       <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix conversion: <http://purl.org/twc/vocab/conversion/> .
+@prefix dcat:       <http://www.w3.org/ns/dcat#> .
+@prefix void:       <http://rdfs.org/ns/void#> .
+@prefix prov:       <http://www.w3.org/ns/prov#> .
+@prefix datafaqs:   <http://purl.org/twc/vocab/datafaqs#> .
+@prefix :           <http://purl.org/twc/health/id/> .
+
+<http://purl.org/twc/health/source/cms-gov/dataset/hha-documentation>
+   a void:Dataset, dcat:Dataset;
+   conversion:source_identifier  "cms-gov";
+   conversion:dataset_identifier "hha-documentation";
+   prov:wasDerivedFrom :as_a_csv_2012-09-29cms-gov-hha-documentation;
+.
+
+:as_a_csv_2012-09-29cms-gov-hha-documentation
+   a dcat:Distribution;
+   dcat:downloadURL <http://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/CostReports/DOCS/HHA-DOCUMENTATION.zip>;
+.
+
+#3> <> prov:wasAssociatedWith <http://tw.rpi.edu/instances/TimLebo> .
+```
+
+
+### Creating a new Versioned Dataset from any URL (older, and deprecated)
 
 In the [twc-lobd](http://code.google.com/p/twc-lobd/) svn, going to a dataset's `version/` directory:
 
