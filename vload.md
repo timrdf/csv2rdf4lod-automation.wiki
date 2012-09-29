@@ -49,6 +49,10 @@ vload changes its behavior when the following variables are changed, and does it
 * `CSV2RDF4LOD_CONVERT_DATA_ROOT` is used to avoid needless file copies if Virtuoso already has permissions for the directory that the loading RDF file is in.
 * `CSV2RDF4LOD_CONCURRENCY` is fed to Virtuoso when loading.
 
+### pvload.sh
+
+[pvload.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pvload.sh) wraps [vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) to include provenance of the RDF download and named graph load.
+
 ### What is next?
 
 * [pvload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pvload.sh) loads an RDF file from the web into a named graph in Virtuoso, while recording the provenance of the file retrieval (pcurl) and the load into the graph itself.
