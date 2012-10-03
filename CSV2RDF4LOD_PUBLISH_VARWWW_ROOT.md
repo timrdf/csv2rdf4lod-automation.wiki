@@ -2,13 +2,17 @@
 
 * [[CSV2RDF4LOD environment variables]]
 
+### What we will cover
+
+The htdocs directory has restricted unix permissions, and it is bad practice to use `root` to write to that directory. 
+
 ### Let's get to it!
 
 `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT` is used to specify the path to the htdocs directory -- linking files within this directory will make them available on the web for download. The VoID metadata (created by the converter) references data dump URLs that need to exist within `$CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`. The automation correctly places these files if `CSV2RDF4LOD_PUBLISH_VARWWW_DUMP_FILES` is true.
 
 ### Getting the unix permissions correct
 
-The htdocs directory has restricted unix permissions, and it is bad practice to use `root` to write to that directory. This section describes how to set up a user for the project so that it can write to `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`. First, create the user `healthdata`, adding it to the group `tw` and also the groups `healthdata` and `wheel`:
+This section describes how to set up a user for the project so that it can write to `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`. First, create the user `healthdata`, adding it to the group `tw` and also the groups `healthdata` and `wheel`:
 
 ```
 /usr/sbin/useradd healthdata
