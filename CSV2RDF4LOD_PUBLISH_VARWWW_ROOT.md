@@ -14,7 +14,7 @@ The htdocs directory is usually has restricted unix permissions, and using `root
 adduser healthdata
 ```
 
-Next, lock the account by editing `/etc/passwd` and `/etc/shadow` to have `*` in the password field. This ensures that that the only way into the user is by using `sudo su - healthdata`.
+Next, lock the account by editing `/etc/passwd` and `/etc/shadow` to have `*` in the password field. This ensures that the account cannot be accessed by `ssh` or `su`; the only way into the user is by using `sudo su - healthdata`.
 
 ```
 chown -R healthdata /var/www
