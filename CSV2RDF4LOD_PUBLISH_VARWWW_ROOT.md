@@ -15,6 +15,7 @@ The htdocs directory has restricted unix permissions, and it is bad practice to 
 First, create the user `healthdata`, adding it to the group `tw` and also the groups `healthdata` and `wheel`:
 
 ```
+sudo su
 /usr/sbin/useradd healthdata
 /usr/sbin/usermod -gtw -Ghealthdata,wheel healthdata
 ```
