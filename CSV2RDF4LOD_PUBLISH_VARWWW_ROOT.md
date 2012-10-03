@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-The htdocs directory has restricted unix permissions, and it is bad practice to use `root` to write to that directory. 
+The htdocs directory has restricted unix permissions, and it is bad practice to use `root` to write to that directory. This section describes how to set up a user for the project so that it can write to `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`.
 
 ### Let's get to it!
 
@@ -12,7 +12,7 @@ The htdocs directory has restricted unix permissions, and it is bad practice to 
 
 ### Getting the unix permissions correct
 
-This section describes how to set up a user for the project so that it can write to `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`. First, create the user `healthdata`, adding it to the group `tw` and also the groups `healthdata` and `wheel`:
+First, create the user `healthdata`, adding it to the group `tw` and also the groups `healthdata` and `wheel`:
 
 ```
 /usr/sbin/useradd healthdata
