@@ -8,7 +8,7 @@
 
 ### Getting the unix permissions correct
 
-The htdocs directory is usually has restricted unix permissions, and using `root` should be avoided to write to that directory. This section describes how to set up a user for the project so that it can write to `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`.
+The htdocs directory has restricted unix permissions, and it is bad practice to use `root` to write to that directory. This section describes how to set up a user for the project so that it can write to `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`.
 
 ```
 adduser healthdata
