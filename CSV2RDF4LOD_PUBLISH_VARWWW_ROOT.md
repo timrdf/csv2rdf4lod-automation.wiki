@@ -20,14 +20,11 @@ sudo su
 /usr/sbin/usermod -gtw -Ghealthdata,wheel healthdata
 ```
 
-Next, lock the account by editing `/etc/shadow` to have `*` in the password field. This ensures that the account cannot be accessed by `ssh` or `su`; the only way into the user is by using `sudo su - healthdata`:
+Then, change the ownership of `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT` and `CSV2RDF4LOD_CONVERT_DATA_ROOT`:
 
 ```
-/etc/shadow, healthdata:!:15616:0:99999:7::: -> TODO
+sudo chown -R healthdata:tw /var/www
+sudo chown -R healthdata:tw /srv/twc-healthdata/data/source
 ```
 
-Then, change the ownership of `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`:
-
-```
-chown -R healthdata /var/www
-```
+The account should not be accessible via `ssh` or `su`; the only way into the user is by using `sudo su - healthdata`.
