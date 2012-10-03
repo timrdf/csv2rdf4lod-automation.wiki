@@ -21,6 +21,8 @@ First, create the user `healthdata`, adding it to the group `tw` and also the gr
 
 Next, lock the account by editing `/etc/passwd` and `/etc/shadow` to have `*` in the password field. This ensures that the account cannot be accessed by `ssh` or `su`; the only way into the user is by using `sudo su - healthdata`.
 
+Then, change the ownership of `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`:
+
 ```
 chown -R healthdata /var/www
 ```
