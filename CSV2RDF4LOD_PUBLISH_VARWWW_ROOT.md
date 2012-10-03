@@ -12,7 +12,7 @@ The htdocs directory has restricted unix permissions, and it is bad practice to 
 
 ### Getting the unix permissions correct
 
-First, create the user `healthdata`, adding it to the group `tw` and also the groups `healthdata` and `wheel`:
+First, create the user `healthdata`, adding it to the group `tw` and also the groups `healthdata` and `wheel` (`admin` could replace the use of `wheel`):
 
 ```
 sudo su
