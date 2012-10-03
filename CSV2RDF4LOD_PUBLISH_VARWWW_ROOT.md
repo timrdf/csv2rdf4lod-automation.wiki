@@ -4,7 +4,7 @@
 
 ### Let's get to it!
 
-`CSV2RDF4LOD_PUBLISH_VARWWW_ROOT` is used to specify the path to the htdocs directory; linking files within this directory will make them available on the web for download. The VoID metadata (created by the converter) references data dump files that need to exist within `$CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`. The automation correctly places these files if `CSV2RDF4LOD_PUBLISH_VARWWW_DUMP_FILES` is true.
+`CSV2RDF4LOD_PUBLISH_VARWWW_ROOT` is used to specify the path to the htdocs directory; linking files within this directory will make them available on the web for download. The VoID metadata (created by the converter) references data dump URLs that need to exist within `$CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`. The automation correctly places these files if `CSV2RDF4LOD_PUBLISH_VARWWW_DUMP_FILES` is true.
 
 ### Getting the unix permissions correct
 
