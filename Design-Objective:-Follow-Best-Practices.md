@@ -37,6 +37,7 @@
 * http://richard.cyganiak.de/blog/2008/03/what-is-your-rdf-browsers-accept-header/ [this](http://richard.cyganiak.de/2008/03/rdfbugs/accept.php) returns an RDF description of the Accept header that the tool submits.
 * http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
 * http://patterns.dataincubator.org/book/index.html
+* http://www.cambridgesemantics.com/semantic-university/learn-semantic-web-design-patterns
 
 ### 303 Redirects and HTML link
 
