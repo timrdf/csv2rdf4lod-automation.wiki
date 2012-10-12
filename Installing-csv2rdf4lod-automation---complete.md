@@ -35,7 +35,7 @@ Not having the following dependencies available will cause varying degrees of fa
 * SVN
     * Mac: "[Command Line Tools](http://benohead.com/mac-os-x-svn-subversion-missing-in-mountain-lion-10-8/)"
     * Ubuntu: `sudo apt-get install subversion`
-* git
+* git <a id="git"></a>
     * Mac: [.dmg](http://git-scm.com/download/mac)
     * Ubuntu: `sudo apt-get install git-core`
 * Java 6 JVM - needed to invoke the converter (so, relatively essential).
