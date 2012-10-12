@@ -8,9 +8,12 @@ The htdocs directory has restricted unix permissions, and it is bad practice to 
 
 ### Let's get to it!
 
-`CSV2RDF4LOD_PUBLISH_VARWWW_ROOT` is used to specify the path to the htdocs directory -- linking files within this directory will make them available on the web for download. The VoID metadata (created by the converter) references data dump URLs that need to exist within `$CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`. The automation correctly places these files if `CSV2RDF4LOD_PUBLISH_VARWWW_DUMP_FILES` is true. This page uses an example to set up the user to serve from http://healthdata.tw.rpi.edu, `healthdata`.
+`CSV2RDF4LOD_PUBLISH_VARWWW_ROOT` is used to specify the path to the htdocs directory -- linking files within this directory will make them available on the web for download. The VoID metadata (created by the converter) references data dump URLs that need to exist within `$CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`. The automation correctly places these files if `CSV2RDF4LOD_PUBLISH_VARWWW_DUMP_FILES` is true.
 
 ### Getting the unix permissions correct
+
+(We use an example to set up the user to serve from http://healthdata.tw.rpi.edu, `healthdata`.)
+
 
 First, create the user `healthdata`, adding it to the group `tw` and also the groups `healthdata` and `wheel` (`admin` could replace the use of `wheel`):
 
