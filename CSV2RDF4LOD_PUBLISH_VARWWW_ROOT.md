@@ -30,4 +30,4 @@ sudo chown -R healthdata:tw /var/www
 sudo chown -R healthdata:tw /srv/twc-healthdata/data/source
 ```
 
-The account should not be accessible via `ssh` or `su`; the only way into the user is by using `sudo su - healthdata`.
+The account should not be accessible via `ssh` or `su`; the only way into the user is by using `sudo su - healthdata`. The user's shell can be set by editing `/etc/passwd`.
