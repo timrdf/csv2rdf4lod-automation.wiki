@@ -84,6 +84,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * http://arxiv.org/abs/1202.3667
 * http://www.sysmo-db.org/rightfield
 * Stanford’s DataWrangler app – a tool for visually creating a script to reformat/clean data
+* http://idi.fundacionctic.org/tabels/
 
 
 ### DataLift
