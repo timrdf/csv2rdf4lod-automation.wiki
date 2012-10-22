@@ -42,27 +42,33 @@ Note, this structure is also used in [[#Codebook Resource Promotion parameter]],
 
 e.g., [[Dataset 1530]]
 
-    :dataset a void:Dataset;
-       conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
-       conversion:source_identifier  "data-gov";
-       conversion:dataset_identifier "1530";
-       conversion:dataset_version    "2009-May-18";
-       conversion:conversion_process [
-          conversion:interpret [
-             conversion:symbol "-", "- ";
-             conversion:interpretation conversion:null;
-          ];
-       ];
-    .
+```
+:dataset a void:Dataset;
+   conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
+   conversion:source_identifier  "data-gov";
+   conversion:dataset_identifier "1530";
+   conversion:dataset_version    "2009-May-18";
+   conversion:conversion_process [
+      conversion:interpret [
+         conversion:symbol "-", "- ";
+         conversion:interpretation conversion:null;
+      ];
+   ];
+.
+```
 
+```
     @prefix raw: <http://logd.tw.rpi.edu/source/data-gov/dataset/1530/vocab/raw/> .
  
     ds1530:thing_1    raw:organization "-" .
     ds1530:thing_2538 raw:closed_date  "- " .
-  
+```
+
 __becomes__
  
+```
     ''no triple asserted''
+```
 
 Other datasets that benefit from this enhancement include [[Health Information National Trends Survey 2005]] ("#NULL!"), [[Dataset 10030]] (" - "), [[Dataset 1330]] ("?? Total").
 
@@ -72,6 +78,7 @@ An interesting extension to this enhancement would be to add a pattern for what 
 
 The above example showed how to interpret a symbol as null for all columns. This behavior can be set for a specific column by moving the interpretation to a single enhancement.
 
+```
  :dataset a void:Dataset;
     conversion:base_uri           "http://logd.tw.rpi.edu"^^xsd:anyURI;
     conversion:source_identifier  "data-gov";
@@ -87,6 +94,7 @@ The above example showed how to interpret a symbol as null for all columns. This
        ];
     ];
  .
+```
 
 Other datasets that benefit from this enhancement includes [[Dataset 1491]].
 
@@ -96,6 +104,7 @@ A not-so elegant use of this enhancement is to tweak a handful of values into ot
 
 For example, NITRD added some footnotes when mentioning some agencies. We can tidy them up. This obviously only makes sense for a small number of values, and begs for a more generic value-tweaking mechanism (we just haven't seen enough need for it, yet).
 
+```
       conversion:enhance [
          ov:csvCol         1;
          conversion:interpret [
@@ -106,16 +115,19 @@ For example, NITRD added some footnotes when mentioning some agencies. We can ti
             conversion:symbol "DOE 2";
             conversion:interpretation "DOE";
          ];
+```
 
 ### Why does the output RDF have conversion:symbol and conversion:interpretation?
 
 Although this output might look like a bug with [[conversion:symbol]] and [[conversion:interpretation]], it is actually intended:
 
+```
     typed_agency:NIH 
         dcterms:identifier "NIH 2" ;
         a federal_research_and_development_budget_for_networking_and_information_technology_vocab:Agency ;
         conversion:symbol "NIH 2" ;
         conversion:interpretation "NIH" ;
+```
 
 * Subsequent enhancement parameters can point to this dataset and get the symbol/interpretation pairings.
 * Subsequent enhancement parameters can also point to this dataset to get dcterms:identifiers during ObjectSameAsLinking.
