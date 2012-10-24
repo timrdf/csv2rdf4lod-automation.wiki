@@ -35,28 +35,28 @@ e.g., [[Dataset 1350]]
           ov:csvHeader     "Licensee";
           conversion:label "Licensee";
           conversion:range  rdfs:Resource;
-          conversion:range_name "<font color="#FF0000">Licensee</font>";
+          conversion:range_name "Licensee";
        ];
        conversion:enhance [
-          conversion:<font color="#FF0000">class_name "Licensee"</font>;
-          conversion:<font color="#FF0000">subclass_of foaf:Organization</font>;
+          conversion:class_name "Licensee";
+          conversion:subclass_of foaf:Organization;
        ];
        conversion:enhance [
           ov:csvCol         2;
           ov:csvHeader     "Location";
           conversion:label "Location";
           conversion:range  rdfs:Resource;
-          conversion:range_name "<font color="#FF0000">Location</font>";
+          conversion:range_name "Location";
        ];
        conversion:enhance [
-          conversion:<font color="#FF0000">class_name "Location"</font>;
-          conversion:<font color="#FF0000">subclass_of wgs:SpatialThing</font>;
+          conversion:class_name "Location";
+          conversion:subclass_of wgs:SpatialThing;
        ];
 
     @prefix raw:               <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/vocab/raw/> .
     @prefix ds1350-appe-app-e: <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/appe-app-e/version/2009-May-18/> .
  
-    <font color="0000FF">ds1350-appe-app-e:thing_1<font>
+    ds1350-appe-app-e:thing_1
       raw:licensee "Aerotest" ;
       raw:location "San Ramon, CA" .
  
@@ -67,16 +67,16 @@ __becomes__
     @prefix value_of_licensee: <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/appe-app-e/value-of/licensee/> .
     @prefix value_of_location: <http://logd.tw.rpi.edu/source/data-gov/dataset/1350/appe-app-e/value-of/location/> .
  
-    <font color="0000FF">ds1350-appe-app-e:thing_1<font>
+    ds1350-appe-app-e:thing_1
       e1:licensee typed_licensee:Aerotest ;
       e1:location typed_location:San_Ramon_CA .
  
     typed_licensee:Aerotest 
-      a ds1350_vocab:<font color="#FF0000">Licensee</font>, <font color="#FF0000">foaf:Organization</font> ;
+      a ds1350_vocab:Licensee, foaf:Organization ;
       rdfs:label "Aerotest" .
  
     typed_location:San_Ramon_CA 
-      a ds1350_vocab:<font color="#FF0000">Location</font>, <font color="#FF0000">wgs:SpatialThing</font> ;
+      a ds1350_vocab:Location, wgs:SpatialThing ;
       rdfs:label "San Ramon, CA" .
 
 The <code>conversion:domain_name</code> and <code>conversion:range_name</code> properties provide the local label names to create two classes: 
