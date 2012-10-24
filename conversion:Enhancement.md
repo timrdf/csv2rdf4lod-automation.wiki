@@ -46,9 +46,9 @@ Enhancements that affect the **object** of the triple produced:
 
 * [[conversion:eg]] - gives an example value from a cell in the column. Present only for human reference.
 * `a conversion:`{[Repeat_previous_if_empty_column](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Repeat_previous_if_empty_column), [LargeValue](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:LargeValue)} - 
-* [[conversion:repeat_previous ]] - 
+* [[conversion:repeat_previous]] - 
 * [[conversion:interpret]] - 
-* `conversion:`{[date_pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:date_pattern), [datetime_pattern](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:datetime_pattern)}
+* [[conversion:pattern]] - specify how to parse an input cell value into a date or dateTime.
 * [[conversion:delimits_object]] - specifies a delimiter regex to parse the input value into multiple objects.
 * [[conversion:object]] - provides the template for the up-value in [cell based conversion](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Converting-with-cell-based-subjects)s.
 * [[conversion:range_template]] - changes the name of the object.
