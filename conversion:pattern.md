@@ -12,10 +12,14 @@ conversion:pattern is used to specify how to parse the cell value.
 
 It's most common use is for dates and times. When targeting dates and times, use the pattern syntax of [Joda time](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html).
 
+Input table:
+
 ```
 description,datetime,date
 ate breakfast,2011-05-16T05:43:18Z,13-FEB-09
 ```
+
+Enhancement parameters:
 
 ```
       conversion:enhance [
