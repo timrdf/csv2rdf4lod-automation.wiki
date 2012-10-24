@@ -258,3 +258,7 @@ WHERE {
   }
 }
 ```
+
+### What is next 
+
+* [[conversion:subclass_of]] will subtype the domain class to an external class.
