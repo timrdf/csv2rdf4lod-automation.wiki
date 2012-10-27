@@ -85,6 +85,7 @@ Invoking [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scri
 
 Some variables are discussed beyond the authoritative comments in $[[CSV2RDF4LOD_HOME]][/bin/setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh):
 
+* [[CSV2RDF4LOD_BASE_URI]]
 * [[CSV2RDF4LOD_BASE_URI_OVERRIDE]]
 * [[CSV2RDF4LOD_CONVERT_DEBUG_LEVEL]]
 * [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]]
@@ -97,6 +98,7 @@ Some variables are discussed beyond the authoritative comments in $[[CSV2RDF4LOD
 * [[CSV2RDF4LOD_PUBLISH_SUBSET_VOID_NAMED_GRAPH]]
 * [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]]
 * `CSV2RDF4LOD_CONVERT_DUMP_FILE_EXTENSIONS` at [[Conversion process phase: publish]]
+* [[CSV2RDF4LOD_CONVERT_DATA_ROOT]]
 
 ### Environment variables related to publishing
 
