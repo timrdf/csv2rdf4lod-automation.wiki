@@ -11,8 +11,10 @@
 Edit your my-csv2rdf4lod-source-me.sh to set the value, for example, any of the following have been used for various projects:
 
 ```
-export CSV2RDF4LOD_BASE_URI="http://logd.tw.rpi.edu"
+export CSV2RDF4LOD_BASE_URI='http://logd.tw.rpi.edu'
+# or
 export CSV2RDF4LOD_BASE_URI='http://aquarius.tw.rpi.edu/projects/provenanceweb'
+# or ...
 ```
 
 ### What is next
