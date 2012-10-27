@@ -1,8 +1,10 @@
 ### What is first
 
+* [[CSV2RDF4LOD environment variables]]
 
 ### What we will cover
 
+When, how, and why to set `CSV2RDF4LOD_BASE_URI`.
 
 ### Let's get to it!
 
