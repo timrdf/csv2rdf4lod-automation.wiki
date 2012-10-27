@@ -4,4 +4,6 @@
 
 Discussed [in setup.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh#L146)
 
+This variable is used when [[Publishing conversion results with a Virtuoso triplestore]], to avoid a redundant file copy.
+
 ### What is next?
