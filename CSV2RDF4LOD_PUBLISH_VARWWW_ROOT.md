@@ -1,6 +1,7 @@
 ### What is first
 
 * [[CSV2RDF4LOD environment variables]]
+* The documentation [directly within the source](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh#L555)
 
 ### What we will cover
 
@@ -31,3 +32,7 @@ sudo chown -R healthdata:tw /srv/twc-healthdata/data/source
 ```
 
 The account should not be accessible via `ssh` or `su`; the only way into the user is by using `sudo su - healthdata`. The user's shell can be set by editing `/etc/passwd`.
+
+### What is next
+
+* [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) avoids sudo using `stat --format=%U <file>`
