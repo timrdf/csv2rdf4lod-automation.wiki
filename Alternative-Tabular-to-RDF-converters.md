@@ -21,6 +21,7 @@ Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://
 * <https://groups.google.com/forum/#!topic/google-refine/5O-jSE0NBTU/discussion>
 * <http://dataist.wordpress.com/2012/04/10/tutorial-using-google-refine-to-clean-mortgage-data/>
 * http://ckan.org/2011/07/05/google-refine-extension-for-ckan/
+* [screencast](http://googlerefine.blogspot.com/2012/11/from-excel-file-to-rdf-with-links-to.html)
 
 ### T2LD
 
