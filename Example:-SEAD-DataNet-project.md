@@ -7,6 +7,7 @@ SEAD People: The latest RDF results will always be listed here (and the list of 
 2012-10-07:
 
 * Tim reviewed Robin's new metadata v7 and converted/published it on gemini.tw.rpi.edu
+* Tim responded to Robin's questions in the [google doc](https://docs.google.com/document/d/1kZCnpUhfF7JbM21g4hEUk9G2MsRUcWv2YarC8iii5UQ/edit) (listed at the top of this page)
 
 2012-09-26:
 
