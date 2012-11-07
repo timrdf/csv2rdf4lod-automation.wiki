@@ -8,6 +8,13 @@ SEAD People: The latest RDF results will always be listed here (and the list of 
 
 * Tim reviewed Robin's new metadata v7 and converted/published it on gemini.tw.rpi.edu
 
+Robin's questions:
+
+* 1. The "conversion: links_via" function gave different results in "contact name" and "all authors" which in "all authors" it's followed by a VIVO URI, I don't know whether we did something else here to show that URI other than the conversion:links_via. Please point it out if I missed any step.  
+* 2. we are using prove:specializationOf for TagIDs in the last column on the spreadsheet which I'm not sure of its function. It's the same TagID of the collection as the identifier and label at the beginning.
+* 3. The result of the "contact name" and "all authors" have prefix like "The Value of .." before the name. 
+
+
 2012-09-26:
 
 Jim, Ram, Robin, and Tim met at Winslow.
