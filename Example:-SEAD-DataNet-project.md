@@ -8,6 +8,8 @@ SEAD People: The latest RDF results will always be listed here (and the list of 
 
 * Tim reviewed Robin's new metadata v7 and converted/published it on gemini.tw.rpi.edu
 * Tim responded to Robin's questions in the [google doc](https://docs.google.com/document/d/1kZCnpUhfF7JbM21g4hEUk9G2MsRUcWv2YarC8iii5UQ/edit) (listed at the top of this page)
+* http://sead.ncsa.illinois.edu/#listDatasets was the original site that Tim registered for.
+* http://nced.ncsa.illinois.edu/acr/#home is a newer (dev?) site that Tim JUST registered for.
 
 2012-09-26:
 
