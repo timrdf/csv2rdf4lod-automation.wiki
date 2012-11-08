@@ -40,5 +40,5 @@ Java HotSpot(TM) 64-Bit Server VM (build 20.8-b03-424, mixed mode)
 Set CLASSPATH to only what Jena needs:
 
 ```
-export JENAROOT=/Users/lebot/afrl/utilities/jena/apache-jena-2.7.3; export CLASSPATH=; for jar in $JENAROOT/lib/*.jar; do CLASSPATH=$jar:$CLASSPATH; done; export CLASSPATH=$CLASSPATH.
+export JENAROOT=/Users/lebot/utilities/jena/apache-jena-2.7.3; export CLASSPATH=; for jar in $JENAROOT/lib/*.jar; do CLASSPATH=$jar:$CLASSPATH; done; export CLASSPATH=$CLASSPATH.
 ```
