@@ -88,6 +88,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * Stanford’s DataWrangler app – a tool for visually creating a script to reformat/clean data
 * [Tabels]( http://idi.fundacionctic.org/tabels/) is a tool to bridge the gap between tabular formats and linked data. Tabels is able to process spreadsheets, csv files, but also other tabular formats such as statistical specific ones, analysis tool formats and so on. Moreover, Tabels is more than a transformation tool. It is geared up with data-sensitive front-end widgets to facilitate end-users the exploitation of data. Regarding multidimensional information, Tabels programs are able to produce DataCube-compliant datasets, which can be dynamically explored using the chart view. A HTML5-based visualization component that automatically generates an interactive interface to explore the data. An example of how to transform an Eurostat PX file to Data Cube with a generic Tabels program is found at http://idi.fundacionctic.org/tabels/project/eurostat/.
 * https://github.com/njh/easyrdf
+* http://www.data2semantics.org/2012/11/09/update-tablinker-untablinker/
 
 ### DataLift
 
