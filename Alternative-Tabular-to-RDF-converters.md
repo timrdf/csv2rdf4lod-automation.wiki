@@ -51,6 +51,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * <http://www.mkbergman.com/sweet-tools/>
 * http://www4.wiwiss.fu-berlin.de/latc/toollibrary/
 * https://github.com/theodi/open-data-tech-review/wiki
+* http://linkeduniversities.org/lu/index.php/tools/
 
 ### RDBToOnto
 
