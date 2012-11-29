@@ -1,8 +1,12 @@
 SEAD People: The latest RDF results will always be listed here (and the list of known issues are [here](https://docs.google.com/document/d/1kZCnpUhfF7JbM21g4hEUk9G2MsRUcWv2YarC8iii5UQ/edit)):
 
-* dump files ([metadata](http://logd.tw.rpi.edu/source/nced-umn-edu/file/metadata/version/2012-Oct-1-v7/conversion/nced-umn-edu-metadata-2012-Oct-1-v7.ttl),       [droid-output](http://logd.tw.rpi.edu/source/nced-umn-edu/file/droid-output/version/2012-Aug-15-v2/conversion/nced-umn-edu-droid-output-2012-Aug-15-v2.ttl),          [nced-dataset-filepaths](http://logd.tw.rpi.edu/source/nced-umn-edu/file/nced-dataset-filepaths/version/2012-Sep-14/conversion/nced-umn-edu-nced-dataset-filepaths-2012-Sep-14.ttl),          [people](http://logd.tw.rpi.edu/source/nced-umn-edu/file/people/version/2012-Sep-06/conversion/nced-umn-edu-people-2012-Sep-06.ttl))
+* dump files ([metadata](http://logd.tw.rpi.edu/source/nced-umn-edu/file/metadata/version/2012-Oct-1-v7/conversion/nced-umn-edu-metadata-2012-Nov-28-v8.ttl),       [droid-output](http://logd.tw.rpi.edu/source/nced-umn-edu/file/droid-output/version/2012-Aug-15-v2/conversion/nced-umn-edu-droid-output-2012-Aug-15-v2.ttl),          [nced-dataset-filepaths](http://logd.tw.rpi.edu/source/nced-umn-edu/file/nced-dataset-filepaths/version/2012-Sep-14/conversion/nced-umn-edu-nced-dataset-filepaths-2012-Sep-14.ttl),          [people](http://logd.tw.rpi.edu/source/nced-umn-edu/file/people/version/2012-Sep-06/conversion/nced-umn-edu-people-2012-Sep-06.ttl))
 
 ### Timeline 
+
+2012-11-28:
+
+* Tim modified enhancement parameters to handle the "Name:URI" string that medici needs; published dump file on logd.
 
 2012-10-07:
 
