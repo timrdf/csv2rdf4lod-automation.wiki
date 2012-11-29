@@ -37,5 +37,9 @@ with
 adding `conversion:object_label_property tag:name;` to the above will result in:
 
 ```
-hi
+<tag:cet.ncsa.uiuc.edu,2008:/tag#Desktop_Watersheds>
+   a tag:Tag ;
+   dcterms:identifier "Desktop Watersheds" ;
+   rdfs:label "Desktop Watersheds" ;
+   tag:name "Desktop Watersheds" . # <-- new label property.
 ```
