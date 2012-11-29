@@ -64,6 +64,7 @@ Enhancements that affect the **descriptions of the object** of the triple produc
 * [[conversion:subject_of]] - identifies the predicate in the lod-link file that should behave as a owl:InverseFunctionalProperty.
 * [[conversion:predicate]] - (when `ov:csvCol` > `0`) provides an arbitrary _predicate_ for an additional description of the resource **object** created.
 * [[conversion:object]] - (when `ov:csvCol` > `0`) provides an arbitrary _object_ for an additional description of the resource **object** created.
+* [[conversion:object_label_property]] - specifies additional properties to assert for the label of a promoted resource object (in addition to the rdfs:label and dcterms:identifier).
 
 ---
 
