@@ -14,6 +14,7 @@ becomes
 @prefix tag: <http://www.holygoat.co.uk/owl/redwood/0.1/tags/> .
 
 <tag:cet.ncsa.uiuc.edu,2008:/tag#Desktop_Watersheds>
+   a tag:Tag;
    dcterms:identifier "Desktop Watersheds" ;
    rdfs:label "Desktop Watersheds" .
 ```
