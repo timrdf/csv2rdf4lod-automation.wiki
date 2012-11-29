@@ -6,7 +6,7 @@ SEAD People: The latest RDF results will always be listed here (and the list of 
 
 2012-11-28:
 
-* Tim modified enhancement parameters to handle the "Name:URI" string that medici needs; published dump file on logd.
+* Tim modified enhancement parameters to handle the "Name:URI" string that medici needs; published dump file on logd ("metadata" dump file like at top of this page).
 
 2012-10-07:
 
