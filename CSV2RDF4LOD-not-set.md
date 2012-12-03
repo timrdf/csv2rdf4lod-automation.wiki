@@ -1,6 +1,6 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-If you invoked [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) scripts withou the `CSV2RDF4LOD_` variables set, then their errors refer to this page.
+If you invoked [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) scripts without the `CSV2RDF4LOD_` variables set, then their errors refer to this page.
 
 The error looks like:
 
