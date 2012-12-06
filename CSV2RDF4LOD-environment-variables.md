@@ -15,8 +15,6 @@ This page describes why the CSV2RDF4LOD environment variables exist. It describe
 
 When using csv2rdf4lod-automation in a unix shell, the scripts refer to a variety of `CSV2RDF4LOD_` environment variables to determine what processing they should or should not do, or how they should be doing it. So, if the environment variables are not set, then the convert will not work at all or will not work the way you'd like it to.
 
-[Further considerations for distributed environments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29) need to be made if you are adopting csv2rdf4lod-automation as part of a team project spread across machines via version control.
-
 ### Documentation for each environment variable
 
 The most authoritative documentation for each of these environment variables is in the commenting of 
@@ -126,3 +124,5 @@ From conversion cockpit, conversion trigger will source the following if they ex
 <http://code.google.com/p/data-gov-wiki/issues/detail?id=47>
 
 ### What is next?
+
+[Further considerations for distributed environments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29) need to be made if you are adopting csv2rdf4lod-automation as part of a team project spread across machines via version control.
