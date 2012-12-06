@@ -2,13 +2,18 @@
 
 ### What is first
 
+* [[Home]] for an overview
+* [[Installing csv2rdf4lod automation]]
+
 ### What we will cover
+
+This page describes why the CSV2RDF4LOD environment variables exist. It describes how to set them and how to recreate their settings. It also describes specific variables in more detail
 
 ### Let's get to it!
 
 [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) is a set of shell scripts that support the retrieval, organization, conversion, and publishing of tabular data. csv2rdf4lod-automation invokes csv2rdf4lod, a Java jar implementing the [conversion vocabulary](http://purl.org/twc/vocab/conversion/), which specifies declarative [enhancements](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Enhancement) that can be applied to tabular literals to create well-structured, highly-connected RDF representations.
 
-When using csv2rdf4lod-automation in a unix shell, the scripts refer to a variety of `CSV2RDF4LOD_` environment variables to determine what processing they should or should not do, or how they should be doing it.
+When using csv2rdf4lod-automation in a unix shell, the scripts refer to a variety of `CSV2RDF4LOD_` environment variables to determine what processing they should or should not do, or how they should be doing it. So, if the environment variables are not set, then the convert will not work at all or will not work the way you'd like it to.
 
 [Further considerations for distributed environments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29) need to be made if you are adopting csv2rdf4lod-automation as part of a team project spread across machines via version control.
 
