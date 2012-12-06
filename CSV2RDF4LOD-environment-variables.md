@@ -125,4 +125,5 @@ From conversion cockpit, conversion trigger will source the following if they ex
 
 ### What is next?
 
-[Further considerations for distributed environments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29) need to be made if you are adopting csv2rdf4lod-automation as part of a team project spread across machines via version control.
+* [[Script: source me.sh]] - The one file that is used to set all of the CSV2RDF4LOD environment variables. `source` this file in each unix shell in which you'd like to use the converter (or, `source` this file in your `.bashrc`).
+* [Further considerations for distributed environments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29) need to be made if you are adopting csv2rdf4lod-automation as part of a team project spread across machines via version control.
