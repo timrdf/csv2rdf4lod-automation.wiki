@@ -1,1 +1,1 @@
-see CSV2RDF4LOD_CONVERT_SAMPLE_SUBSET_ONLY
+see [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] to see all of the [[CSV2RDF4LOD environment variables]] that can be used to shorten the conversion time.
