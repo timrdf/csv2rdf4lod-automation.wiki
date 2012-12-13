@@ -91,6 +91,17 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * https://github.com/njh/easyrdf
 * http://www.data2semantics.org/2012/11/09/update-tablinker-untablinker/
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
+* http://any23.apache.org/
+* revelytix makes a tool called Spyder, which is not open-source, but is free - http://www.revelytix.com/content/spyder.  It will let you use R2RML over a CVS file directly to convert to RDF (or query with SPARQL without converting).
+* Tabels, by CTIC: http://idi.fundacionctic.org/tabels
+* OpenRefine (formerly Google Refine): http://github.com/OpenRefine/OpenRefine/wiki
+* [NOR2O](http://oeg-dev.dia.fi.upm.es/nor2o/)
+* Data Shapes and data transformations http://www.slideshare.net/boricles/data-shapes-and-data-transformations  http://arxiv.org/abs/1211.1565
+* http://linkdata.org/
+* Karma: http://www.isi.edu/integration/karma/
+* VIVO Harvester: http://vivo-project.github.com/
+* https://github.com/AKSW/Sparqlify
+
 
 ### DataLift
 
