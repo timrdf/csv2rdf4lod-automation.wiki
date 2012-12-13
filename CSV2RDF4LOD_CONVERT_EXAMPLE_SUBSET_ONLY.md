@@ -4,13 +4,13 @@
 
 This page describes a few shell environment variables that can be set to reduce conversion time when developing enhancement parameters. When finished, they should be reinstated to publish complete conversion results.
 
-* `CSV2RDF4LOD_CONVERT_NUMBER_SAMPLE_ROWS` specifies the number of rows to process for the sample conversion.
+* `CSV2RDF4LOD_CONVERT_SAMPLE_NUMBER_OF_ROWS` specifies the number of rows to process for the sample conversion.
 * `CSV2RDF4LOD_CONVERT_SAMPLE_SUBSET_ONLY` can specify that only sample conversions (the first N rows) should be performed.
 * `CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY` can specify that only the hand-selected rows (annotated with conversion:exampleResource) should be processed during conversion.
 * `CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER` can omit converting the raw layer and create the enhancement layers only.
 * `CSV2RDF4LOD_PUBLISH` can prevent the aggregation and publishing that doesn't need to be while developing enhancements.
 
-### Background (`CSV2RDF4LOD_CONVERT_NUMBER_SAMPLE_ROWS`)
+### Background (`CSV2RDF4LOD_CONVERT_SAMPLE_NUMBER_OF_ROWS`)
 
 Sample subsets are created every time a conversion is performed. These samples are helpful when exploring or prototyping large datasets.
 
@@ -28,7 +28,7 @@ The files above get aggregated into files appropriate for publishing:
 * `publish/dpdoughtroy-com-menu-2011-Apr-22.e1.sample.ttl`
 * `publish/dpdoughtroy-com-menu-2011-Apr-22.e1.ttl`
 
-The size of the sample is controlled by specifying the number of data rows to process with the `CSV2RDF4LOD_CONVERT_NUMBER_SAMPLE_ROWS` shell environment variable, whose value can be seen with [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh):
+The size of the sample is controlled by specifying the number of data rows to process with the `CSV2RDF4LOD_CONVERT_SAMPLE_NUMBER_OF_ROWS` shell environment variable, whose value can be seen with [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh):
 
 ```
 bash-3.2$ cr-vars.sh 
@@ -36,7 +36,7 @@ bash-3.2$ cr-vars.sh
 CSV2RDF4LOD_HOME                                         /Users/timrdf/csv2rdf4lod
 ...
 ...
-CSV2RDF4LOD_CONVERT_NUMBER_SAMPLE_ROWS                   2
+CSV2RDF4LOD_CONVERT_SAMPLE_NUMBER_OF_ROWS                   2
 ```
 
 ### Converting only the sample subset (i.e., Preventing conversion of the full dataset) with `CSV2RDF4LOD_CONVERT_SAMPLE_SUBSET_ONLY`
