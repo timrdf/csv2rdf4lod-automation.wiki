@@ -28,6 +28,7 @@ Many of the shell environment variables shown by [cr-vars.sh](https://github.com
 
 * [[CSV2RDF4LOD_CONVERT_MACHINE_URI]] - names the machine the conversion is performed on.
 * [[CSV2RDF4LOD_CONVERT_PERSON_URI]] - names the person associated to the machine's user account.
+* [[CSV2RDF4LOD_CONVERT_SAMPLE_SUBSET_ONLY]] - set to true to only convert CSV2RDF4LOD_CONVERT_NUMBER_EXAMPLE_ROWS rows of input before curtailing conversion. This is useful when you have a large dataset and just want to see part of the output during development.
 * [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]] - omits the full conversion (for debugging/enhancement development).
 * [[CSV2RDF4LOD_CONVERT_DEBUG_LEVEL]] - logger level (for debugging).
 * [[CSV2RDF4LOD_PUBLISH]] - whether or not to aggregate the `automatic/*` conversion files into `publish/`.
