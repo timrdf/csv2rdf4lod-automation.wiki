@@ -6,7 +6,7 @@ This page describes a few shell environment variables that can be set to reduce 
 
 * `CSV2RDF4LOD_CONVERT_SAMPLE_NUMBER_OF_ROWS` specifies the number of rows to process for the sample conversion.
 * `CSV2RDF4LOD_CONVERT_SAMPLE_SUBSET_ONLY` can specify that only sample conversions (the first N rows) should be performed.
-* `CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY` can specify that only the hand-selected rows (annotated with conversion:exampleResource) should be processed during conversion.
+* `CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY` can specify that only the hand-selected rows (annotated with conversion:exampleResource) should be processed during conversion (see [[Samples versus Examples]]).
 * `CSV2RDF4LOD_CONVERT_OMIT_RAW_LAYER` can omit converting the raw layer and create the enhancement layers only.
 * `CSV2RDF4LOD_PUBLISH` can prevent the aggregation and publishing that doesn't need to be while developing enhancements.
 
