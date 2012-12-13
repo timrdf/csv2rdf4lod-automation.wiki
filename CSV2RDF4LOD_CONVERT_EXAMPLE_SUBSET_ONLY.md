@@ -138,6 +138,6 @@ bash-3.2$ export CSV2RDF4LOD_PUBLISH=false
 ### See also
 
 * [[Conversion process phase: retrieve]] for examples and discussion of the kinds of files that are created in `automatic/`.
-* [[Examples versus Samples]] for the difference that emerged between these two terms; the former from VoID and the latter discussed on this page.
+* [[Samples versus Examples]] for the difference that emerged between these two terms; the former from VoID and the latter discussed on this page.
 * [[Generating a sample conversion using only a subset of data]]
 * [[Automated creation of a new Versioned Dataset]]
