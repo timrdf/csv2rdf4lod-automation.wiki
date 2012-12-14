@@ -10,6 +10,8 @@ CLASSPATH:
 * https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-situate-classpaths.sh
 * https://github.com/timrdf/plunk/blob/master/bin/pl-situate-classpath.sh
 
+Example usage:
+
 ```
 bash-3.2$ /Users/me/projects/plunk/bin/pl-situate-classpath.sh  --help
 pl-situate-classpath.sh [--help] [-v] [--export]
