@@ -111,7 +111,7 @@ BEST PRACTICE:
 
 The default URIs for implicit bundles can be quite unweildly ([e.g.](http://localhost/source/usgs-gov/dataset/nutrition-database/nut-data.txt/version/release-25/http_semanticdiet_com_ontologies_2_0_nutrition_ttl_hasNutritionalContent/nutrientMeasurement_2)), especially when the property is a full URI and not a local value.
 
-To clean this up, the URI created for a bundle can be changed by specifying at [template](Using template variables to construct new values) with **conversion:name_template**.
+To clean this up, the URI created for a bundle can be changed by specifying a [template](Using template variables to construct new values) with **conversion:name_template**.
 
 ```
 :nutr_measurement_bundle
