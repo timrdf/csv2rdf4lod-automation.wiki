@@ -109,12 +109,17 @@ BEST PRACTICE:
 
 ### Naming the implicit bundle
 
-The URI created for a bundle can be changed.
+The default URIs for implicit bundles can be quite unweildly ([e.g.](http://localhost/source/usgs-gov/dataset/nutrition-database/nut-data.txt/version/release-25/http_semanticdiet_com_ontologies_2_0_nutrition_ttl_hasNutritionalContent/nutrientMeasurement_2)), especially when the property is a full URI and not a local value.
 
-(ask Tim about ImplicitBundledNameTemplateQuerylet)
+To clean this up, the URI created for a bundle can be changed by specifying at [template](Using template variables to construct new values) with **conversion:name_template**.
 
 ```
-conversion:name_template
+:nutr_measurement_bundle
+   a conversion:ImplicitBundle;
+   conversion:property_name nutr:hasNutritionalContent;
+   conversion:type_name     nutr:NutrientMeasurement;
+   conversion:name_template "[/sdv][r]";
+.
 ```
 
 ### What datasets use the Explicit Bundle enhancement?
