@@ -38,6 +38,7 @@
 * http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html
 * http://patterns.dataincubator.org/book/index.html
 * http://www.cambridgesemantics.com/semantic-university/learn-semantic-web-design-patterns
+* http://kerfors.blogspot.se/p/uri-design.html?m=1
 
 ### 303 Redirects and HTML link
 
