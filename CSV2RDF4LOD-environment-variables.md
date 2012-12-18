@@ -90,6 +90,7 @@ Some variables are discussed beyond the authoritative comments in $[[CSV2RDF4LOD
 
 * [[CSV2RDF4LOD_BASE_URI]]
 * [[CSV2RDF4LOD_BASE_URI_OVERRIDE]]
+* CSV2RDF4LOD_RETRIEVE_DROID_SOURCES specifies whether or not to DROID the files in a conversion cockpit's source/ directory. (see [this](https://github.com/jimmccusker/twc-healthdata/wiki/Recognizing-Dataset-File-Formats-Using-DROID))
 * [[CSV2RDF4LOD_CONVERT_DEBUG_LEVEL]]
 * [[CSV2RDF4LOD_CONVERT_EXAMPLE_SUBSET_ONLY]]
 * [[CSV2RDF4LOD_CONVERT_MACHINE_URI]]
