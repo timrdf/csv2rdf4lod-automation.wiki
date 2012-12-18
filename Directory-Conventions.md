@@ -176,7 +176,7 @@ Recursive automation scripts are directory-type sensitive, but also call themsel
 * bin/util/cr-list-versions.sh +
 * bin/cr-pull-conversion-triggers.sh +
 * bin/util/cr-test-conversion.sh +
-* [bin/util/cr-conversion-root.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-conversion-root.sh) *++ (walks **down** the directories, not up)
+* [bin/util/cr-conversion-root.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-conversion-root.sh) *++ (walks __down__ the directories, not up)
 
 Any script with `$0 $*` is likely to be recursive.
 
