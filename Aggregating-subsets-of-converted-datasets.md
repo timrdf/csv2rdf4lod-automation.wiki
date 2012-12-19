@@ -298,6 +298,8 @@ WHERE {
 
 ### 5/5 Turtle-in-comments
 
+[cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh)
+
 ```
 > cr-pwd-type.sh 
 cr:data-root
