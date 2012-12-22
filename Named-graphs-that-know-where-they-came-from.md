@@ -224,6 +224,8 @@ We now have a directory for each endpoint that contains all of the dump files wi
 http://xmlns.com/foaf/0.1
 ```
 
+[df-load-triple-store.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-load-triple-store.sh) follows the ".sd_name" convention, and will walk a local directory structure to load the RDF files into the corresponding graph names. `df-load-triple-store.sh` will load into any (or, all) of the TDB, Virtuoso, and Sesame triple stores, according to the [DATAFAQS environment variables](https://github.com/timrdf/DataFAQs/wiki/DATAFAQS-environment-variables) `DATAFAQS_PUBLISH_TDB`, `DATAFAQS_PUBLISH_VIRTUOSO`, and `DATAFAQS_PUBLISH_SESAME` equalling `true`, respectively.
+
 
 ### Keeping the pvload provenance around
 
