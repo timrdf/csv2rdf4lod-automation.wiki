@@ -188,6 +188,16 @@ usage: mirror-endpoint.sh <endpoint> <named_graph> [named_graph] ...
 $ mirror-endpoint.sh http://dbpedia.org/sparql http://www.w3.org/2002/07/owl#
 ```
 
+That gives us two ways to load another endpoint's named graph into our local endpoint:
+* pvload a url-encoded SPARQL CONSTRUCT URL into a named graph
+* cache-queries.sh the url-encoded SPARQL CONSTRUCT URL to local file, then load both into a named graph.
+
+### Mirroring another csv2rdf4lod-automation endpoint's named graph
+
+These two mirroring options above work for _any_ moderately sized graph, but we can leverage the provenance that csv2rdf4lod-automation includes in all of its own endpoint loads, which cites the dump files that it loaded. So, we'll make a third mirror script [df-mirror-endpoint.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh) that caches the dump files of other csv2rdf4lod-automation endpoints.
+
+
+
 ### Keeping the pvload provenance around
 
 `export CSV2RDF4LOD_CONVERT_DEBUG_LEVEL=finest` and run it. It'll leave some temp files around your current working directory.
