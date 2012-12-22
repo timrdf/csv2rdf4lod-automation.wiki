@@ -227,6 +227,25 @@ http://xmlns.com/foaf/0.1
 [df-load-triple-store.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-load-triple-store.sh) follows the ".sd_name" convention, and will walk a local directory structure to load the RDF files into the corresponding graph names. `df-load-triple-store.sh` will load into any (or, all) of the TDB, Virtuoso, and Sesame triple stores, according to the [DATAFAQS environment variables](https://github.com/timrdf/DataFAQs/wiki/DATAFAQS-environment-variables) `DATAFAQS_PUBLISH_TDB`, `DATAFAQS_PUBLISH_VIRTUOSO`, and `DATAFAQS_PUBLISH_SESAME` equalling `true`, respectively.
 
 
+The following will find all ".sd_name" files, and load the corresponding RDF file into the graph named within the .sd_name file.
+
+```
+> cd healthdata.tw.rpi.edu/sparql/__PIVOT__
+
+> df-vars.sh
+DATAFAQS_PUBLISH_SESAME                               true
+DATAFAQS_PUBLISH_SESAME_HOME                          /Users/me/utilities/sesame/openrdf-sesame-2.6.10
+DATAFAQS_PUBLISH_SESAME_SERVER                        http://localhost:8080/openrdf-sesame
+DATAFAQS_PUBLISH_SESAME_REPOSITORY_ID                 spo-balance
+
+> df-load-triple-store.sh --target
+[INFO] Will load named graphs into repository spo-balance on http://localhost:8080/openrdf-sesame via /Users/me/utilities/sesame/openrdf-sesame-2.6.10/bin/console.sh
+
+> df-load-triple-store.sh --recursive-by-sd-name
+```
+
+
+
 ### Keeping the pvload provenance around
 
 `export CSV2RDF4LOD_CONVERT_DEBUG_LEVEL=finest` and run it. It'll leave some temp files around your current working directory.
