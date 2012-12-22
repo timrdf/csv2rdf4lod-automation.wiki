@@ -194,7 +194,7 @@ That gives us two ways to load another endpoint's named graph into our local end
 
 ### Mirroring another csv2rdf4lod-automation endpoint's named graph
 
-These two mirroring options above work for _any_ moderately sized graph, but we can leverage the provenance that csv2rdf4lod-automation includes in all of its own endpoint loads, which cites the dump files that it loaded. So, we'll make a third mirror script [df-mirror-endpoint.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh) that caches the dump files of other csv2rdf4lod-automation endpoints.
+These two previous mirroring options work for _any_ moderately sized graph in any SPARQL 1.0 endpoint, but we can leverage the provenance that csv2rdf4lod-automation includes in all of its own endpoint loads to mirror it *by dump file*. This allows us to avoid inefficient `CONSTRUCT * WHERE { ?s ?p ?o }` queries. So, we'll make a third mirror script [df-mirror-endpoint.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh) that caches the dump files of other csv2rdf4lod-automation endpoints.
 
 
 
