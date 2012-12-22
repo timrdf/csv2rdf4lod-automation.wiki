@@ -194,7 +194,19 @@ That gives us two ways to load another endpoint's named graph into our local end
 
 ### Mirroring another csv2rdf4lod-automation endpoint's named graph
 
-These two previous mirroring options work for _any_ moderately sized graph in any SPARQL 1.0 endpoint, but we can leverage the provenance that csv2rdf4lod-automation includes in all of its own endpoint loads to mirror it *by dump file*. This allows us to avoid inefficient `CONSTRUCT * WHERE { ?s ?p ?o }` queries. So, we'll make a third mirror script [df-mirror-endpoint.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh) that caches the dump files of other csv2rdf4lod-automation endpoints.
+The two previous mirroring options work for _any_ moderately sized graph in any SPARQL 1.0 endpoint, but we can leverage the provenance that csv2rdf4lod-automation includes in all of its own endpoint loads to mirror it *by dump file*. This allows us to avoid inefficient `CONSTRUCT * WHERE { ?s ?p ?o }` queries. So, we'll make a third mirror script [df-mirror-endpoint.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh) that caches the dump files of other csv2rdf4lod-automation endpoints. We'll borrow the "directory-as-url" convention established in DataFAQs to store all dump files that a remote csv2rdf4lod-automation endpoint has loaded. This allows us to get a broad collection of disparate RDF datasets. For example, the following endpoints have data loaded by csv2rdf4lod-automation:
+
+* http://logd.tw.rpi.edu/sparql
+* http://healthdata.tw.rpi.edu/sparql
+* http://aquarius.tw.rpi.edu/projects/provenanceweb/sparql
+
+What if we wanted to get all of the data that they've produced, just be downloading their RDF dump files?
+
+```
+cd ~/projects/csv2rdf4lod/data/csv2rd4lod-nodes
+```
+
+
 
 
 
