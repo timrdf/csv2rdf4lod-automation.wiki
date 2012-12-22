@@ -203,11 +203,26 @@ The two previous mirroring options work for _any_ moderately sized graph in any 
 What if we wanted to get all of the data that they've produced, just be downloading their RDF dump files?
 
 ```
-cd ~/projects/csv2rdf4lod/data/csv2rd4lod-nodes
+> cd ~/projects/csv2rdf4lod/data/csv2rd4lod-nodes
+
+> df-mirror-endpoint.sh http://healthdata.tw.rpi.edu/sparql http://aquarius.tw.rpi.edu/projects/provenanceweb/sparql
+...
+
+> du -sh *
+8.1M	aquarius.tw.rpi.edu
+504M	healthdata.tw.rpi.edu
 ```
 
+We now have a directory for each endpoint that contains all of the dump files with which they were loaded. `df-mirror-endpoint.sh` uses the "sd_name" convention to indicate the graph name that the corresponding file should be loaded in our triple store. For example, `healthdata.tw.rpi.edu/sparql/__PIVOT__/xmlns.com/foaf/0.1/input_112b6d7443852b15aa3153fa41d7ebf3.rdf` should be loaded into `http://xmlns.com/foaf/0.1`.
 
+```
+> find . -name "*.sd_name"
+...
+./healthdata.tw.rpi.edu/sparql/__PIVOT__/xmlns.com/foaf/0.1/input_112b6d7443852b15aa3153fa41d7ebf3.rdf.sd_name
 
+> cat ./healthdata.tw.rpi.edu/sparql/__PIVOT__/xmlns.com/foaf/0.1/input_112b6d7443852b15aa3153fa41d7ebf3.rdf.sd_name 
+http://xmlns.com/foaf/0.1
+```
 
 
 ### Keeping the pvload provenance around
