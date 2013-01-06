@@ -363,17 +363,17 @@ The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three s
 
 ### Development notes
 
-Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently.
+Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently. (When a new entry appears, add a `+` to every other one).
 
-* bin/cr-publish-cockpit.sh
-* bin/cr-publish-dcat-to-endpoint.sh +
-* [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) * (uses `# - - - -` to delineate the source/* linking)
-* bin/cr-publish-isdefinedby-to-endpoint.py
-* bin/cr-publish-isdefinedby-to-endpoint.sh
-* bin/cr-publish-params-to-endpoint.sh
-* bin/cr-publish-sameas-to-endpoint.sh
-* bin/cr-publish-tic-to-endpoint.sh +
-* bin/cr-publish-void-to-endpoint.sh +
+* bin/cr-publish-cockpit.sh +++
+* bin/cr-publish-dcat-to-endpoint.sh ++
+* [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) *+ (uses `# - - - -` to delineate the source/* linking)
+* bin/cr-publish-isdefinedby-to-endpoint.py +++
+* bin/cr-publish-isdefinedby-to-endpoint.sh +++
+* bin/cr-publish-params-to-endpoint.sh +++
+* bin/cr-publish-sameas-to-endpoint.sh +++
+* bin/cr-publish-tic-to-endpoint.sh ++
+* bin/cr-publish-void-to-endpoint.sh ++
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) (avoids using aggregate-source-rdf.sh)
 
 The pattern for all of these scripts is:
