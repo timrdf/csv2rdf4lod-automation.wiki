@@ -182,7 +182,20 @@ Recursive automation scripts are directory-type sensitive, but also call themsel
 
 Any script with `$0 $*` is likely to be recursive.
 
-Use [dryrun.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dryrun.sh) for a default-dryrun script:
+Using [dryrun.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dryrun.sh) in a script that doesn't dry run by default:
+
+```
+dryRun="false"
+if [ "$1" == "-n" ]; then
+   dryRun="true"
+   dryrun.sh $dryrun beginning
+   shift
+fi
+...
+dryrun.sh $dryrun ending
+```
+
+Using [dryrun.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dryrun.sh) in script that dry runs by default:
 
 ```
 write="no"
@@ -197,6 +210,5 @@ if [ "$write" != "yes" ]; then
    dryrun.sh yes ending
 fi
 ```
-
 
 ### What is next
