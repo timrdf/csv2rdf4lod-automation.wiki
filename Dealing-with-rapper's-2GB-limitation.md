@@ -22,9 +22,9 @@ Logic to determine if a turtle file is too big for rapper is in:
 
 * $CSV2RDF4LOD_HOME/[bin/util/too-big-for-rapper.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/too-big-for-rapper.sh) will tell you "yes" or "no".
 
-* $CSV2RDF4LOD_HOME/[bin/split_ttl.pl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/split_ttl.pl) will take a list of files and split them into `chunk-FILENAME-NNN.ttl`
+* $CSV2RDF4LOD_HOME/[bin/split_ttl.pl](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/split_ttl.pl) will take a list of files and split them into `chunk-FILENAME-NNN.ttl` Assumes that `@prefix` definitions are sprinkled every 1.9 gig or so (acceptable for csv2rdf4lod outputs, but does not work generally).
 
-* $CSV2RDF4LOD_HOME/[bin/util/bigttl2nt.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/bigttl2nt.sh) will print ntriples to stdout.
+* $CSV2RDF4LOD_HOME/[bin/util/bigttl2nt.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/bigttl2nt.sh) will print ntriples to stdout. Assumes that `@prefix` definitions are sprinkled every 1.9 gig or so (acceptable for csv2rdf4lod outputs, but does not work generally).
 
 ### And then there was serdi!
 
