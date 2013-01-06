@@ -378,7 +378,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 
 The pattern for all of these scripts is:
 
-* Invoke from the conversion data root (i.e., [cr-pwd.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pwd.sh) `cr:data-root`)
+* Invoke from the conversion data root (i.e., [cr-pwd-type.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pwd-type.sh) `cr:data-root`)
 * Use [env var](CSV2RDF4LOD environment variables) `$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID` to know which source (organization) directory to create the aggregate dataset.
 * Make a cockpit for a new versioned dataset. e.g. `source/tw-rpi-edu/dataset/cr-publish-dcat-to-endpoint/version/2012-Sep-07`
 * Hard link files into the new cockpit's `source/` directory.
