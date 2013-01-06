@@ -166,7 +166,7 @@ Parts of the pattern:
 
 Recursive automation scripts are directory-type sensitive, but also call themselves when at a particular directory type. (starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently).
 
-* [bin/util/cr-list-versioned-dataset-dumps.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-list-versioned-dataset-dumps.sh) * (uses [dryrun.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dryrun.sh) for a default-dryrun script)
+* [bin/util/cr-list-versioned-dataset-dumps.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-list-versioned-dataset-dumps.sh)
 * [util/cr-droid.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-droid.sh)
 * bin/cr-publish-cockpit.sh ++*
 * bin/util/cr-trim-reproducible-output.sh ++*
@@ -180,5 +180,22 @@ Recursive automation scripts are directory-type sensitive, but also call themsel
 * [bin/util/cr-make-today-version.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-make-today-version.sh) ++++++
 
 Any script with `$0 $*` is likely to be recursive.
+
+Use [dryrun.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dryrun.sh) for a default-dryrun script:
+
+```
+write="no"
+if [[ "$1" == "-w" || "$1" == "--write" ]]; then
+   write="yes"
+   shift
+else
+   dryrun.sh 'yes beginning'
+fi
+...
+if [ "$write" != "yes" ]; then
+   dryrun.sh yes ending
+fi
+```
+
 
 ### What is next
