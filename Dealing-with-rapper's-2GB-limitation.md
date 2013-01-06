@@ -28,6 +28,6 @@ Logic to determine if a turtle file is too big for rapper is in:
 
 ### And then there was serdi!
 
-serdi does not have the 2GB restriction that rapper has. And it's fast, with no dependencies.
+serdi does not have the 2GB restriction that rapper has. And it's fast, with "no" dependencies. serdi doesn't handle RDF/XML, so rapper is still in the game...
 
 http://drobilla.net/software/serd/
