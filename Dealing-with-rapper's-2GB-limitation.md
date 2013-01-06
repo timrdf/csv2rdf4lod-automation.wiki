@@ -8,6 +8,15 @@ Problem: csv2rdf4lod outputs Turtle and rapper cannot parse turtle files >2GB.
 * `stat -c "%s"` OR `stat -f "%z"`, depending on the flavor of unix...
 * `du -sch *.ttl | tail -1` will show file size
 
+### Encapsulating the logic
+
+Logic to determine if a turtle file is too big for rapper is in:
+
+* $CSV2RDF4LOD_HOME/[bin/util/too-big-for-rapper.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/too-big-for-rapper.sh) (use this one)
+* bin/convert-aggregate.sh
+* bin/util/pvload.sh
+* bin/util/rdf2nt.sh (reproduced logic to avoid csv2rdf4lod dependencies, so that this script can stand alone.)
+
 ### Dealing with a too-big file.
 
 * $CSV2RDF4LOD_HOME/[bin/util/too-big-for-rapper.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/too-big-for-rapper.sh) will tell you "yes" or "no".
@@ -21,4 +30,3 @@ Problem: csv2rdf4lod outputs Turtle and rapper cannot parse turtle files >2GB.
 serdi does not have the 2GB restriction that rapper has. And it's fast, with no dependencies.
 
 http://drobilla.net/software/serd/
-
