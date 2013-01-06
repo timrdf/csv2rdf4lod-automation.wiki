@@ -167,7 +167,7 @@ Parts of the pattern:
 Recursive automation scripts are directory-type sensitive, but also call themselves when at a particular directory type. (starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently).
 
 * [bin/util/cr-sdv.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-sdv.sh)
-* [bin/util/cr-list-versioned-dataset-dumps.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-list-versioned-dataset-dumps.sh) +
+* [bin/util/cr-list-versioned-dataset-dumps.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-list-versioned-dataset-dumps.sh) +* (handles for `directories.sh` in one condition, prepared for issue 311)
 * [util/cr-droid.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-droid.sh) ++
 * bin/cr-publish-cockpit.sh +++*
 * bin/util/cr-trim-reproducible-output.sh +++*
