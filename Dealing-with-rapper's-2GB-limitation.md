@@ -12,7 +12,7 @@ Problem: csv2rdf4lod outputs Turtle and rapper cannot parse turtle files >2GB.
 
 Logic to determine if a turtle file is too big for rapper is in:
 
-* $CSV2RDF4LOD_HOME/[bin/util/too-big-for-rapper.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/too-big-for-rapper.sh) (use this one)
+* [bin/util/too-big-for-rapper.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/too-big-for-rapper.sh) (use this one)
 * bin/convert-aggregate.sh
 * bin/util/pvload.sh
 * bin/util/rdf2nt.sh (reproduced logic to avoid csv2rdf4lod dependencies, so that this script can stand alone.)
