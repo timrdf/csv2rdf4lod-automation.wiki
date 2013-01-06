@@ -361,6 +361,31 @@ The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three s
 - <a href="http://purl.org/twc/vocab/conversion/MetaDataset">http://purl.org/twc/vocab/conversion/MetaDataset</a> contains information about datasets obtained from other sources. For example, it includes data.gov's Dataset 92 because it describes the rest of data.gov's offerings. A second dataset is TWC's own data catalog that describes similar aspects for datasets from other sources.
 - <a href="http://purl.org/twc/vocab/conversion/SameAsDataset">http://purl.org/twc/vocab/conversion/SameAsDataset</a> contains owl:sameAs links among entities within the LOGD datasets as well as into <a href="http://dbpedia.org/About">DBPedia</a>, <a href="http://www.geonames.org/ontology/">Geonames</a>, and <a href="http://www.govtrack.us/">GovTrack</a>. All of the links are co-located in a single graph to help explore the interconnectivity of the LOGD datasets.
 
+### Development notes
+
+Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently.
+
+* bin/cr-publish-cockpit.sh
+* bin/cr-publish-dcat-to-endpoint.sh +
+* bin/cr-publish-droid-to-endpoint.sh * (uses `# - - - -` to delineate the source/* linking)
+* bin/cr-publish-isdefinedby-to-endpoint.py
+* bin/cr-publish-isdefinedby-to-endpoint.sh
+* bin/cr-publish-params-to-endpoint.sh
+* bin/cr-publish-sameas-to-endpoint.sh
+* bin/cr-publish-tic-to-endpoint.sh +
+* bin/cr-publish-void-to-endpoint.sh +
+* bin/util/cr-full-dump.sh
+
+The pattern for all of these scripts is:
+
+* Invoke from the conversion data root (i.e., [cr-pwd.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pwd.sh) `cr:data-root`)
+* Use [env var](CSV2RDF4LOD environment variables) `$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID` to know which source (organization) directory to create the aggregate dataset.
+* Make a cockpit for a new versioned dataset. e.g. `source/tw-rpi-edu/dataset/cr-publish-dcat-to-endpoint/version/2012-Sep-07`
+* Hard link files into the new cockpit's `source/` directory.
+* Aggregate `source/*` into `publish/*` with `aggregate-source-rdf.sh --link-as-latest source/*`
+* Use the `publish/bin/*` scripts to publish like a normal dataset.
+* Remember the `dryrun.sh $dryrun beginning` and `dryrun.sh $dryrun ending`
+
 ### Old
 
 Each type of aggregation is described below and is performed by `$CSV2RDF4LOD_HOME/`[bin/util/cr-virtuoso-load-metadata.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadata.sh), whose behavior is controlled by changing certain [[CSV2RDF4LOD environment variables]]:
