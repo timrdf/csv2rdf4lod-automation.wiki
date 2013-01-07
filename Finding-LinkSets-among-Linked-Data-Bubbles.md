@@ -1,6 +1,6 @@
 ### What is first
 
-* [CKAN](https://github.com/timrdf/DataFAQs/wiki/CKAN)
+* [CKAN](https://github.com/timrdf/DataFAQs/wiki/CKAN) - a walk through of how to add and annotate dataset entries (and the extra requirements to suit the lodcloud group).
 * https://github.com/jimmccusker/twc-healthdata/wiki/Listing-twc-healthdata-as-a-LOD-Cloud-Bubble
 
 ### What we will cover
