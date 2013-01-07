@@ -12,6 +12,24 @@
 
 [cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) gathers all versioned dataset dump files into a single gzipped ntriples file that contains all RDF data in a csv2rdf4lod node. The URL of the "one-click data download" can (will) be found in the VoID description of the csv2rdf4lod node (e.g. http://healthdata.tw.rpi.edu/void.ttl). (TODO: the file is created from [cron](https://github.com/jimmccusker/twc-healthdata/blob/master/data/source/healthdata-tw-rpi-edu/cr-cron/version/cron.sh), but it isn't published and isn't mentioned in the void file yet).
 
+Produced by aggregate-rdf.sh:
+
+```
+<http://purl.org/twc/health/source/healthdata-tw-rpi-edu/dataset/cr-full-dump/version/latest>
+   a void:Dataset;
+   void:dataDump <SOME_FILE>
+.
+```
+
+We want to be sneaky and include, *as part of the dataset*, another dataDump and void:inDataset references from every URI to the dump dataset:
+
+```
+<http://purl.org/twc/health/void>
+   void:dataDump <SOME_FILE>
+.
+<cowboy>        void:inDataset <http://purl.org/twc/health/source/healthdata-tw-rpi-edu/dataset/cr-full-dump> .
+dbpedia:Montana void:inDataset <http://purl.org/twc/health/source/healthdata-tw-rpi-edu/dataset/cr-full-dump> .
+```
 
 
 ### What is next
