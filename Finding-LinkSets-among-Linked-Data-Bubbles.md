@@ -16,7 +16,7 @@ To find links, we need two things:
     * http://datahub.io/dataset/2000-us-census-rdf's namespace is `http://www.rdfabout.com/rdf/usgov/geo/`, and 
     * http://datahub.io/dataset/a-seobook-dataset's namespace is `http://seobook.blog.com`.
 
-We can get a bubble's namespace by POSTing its URI to a deployed instance of [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) (e.g. [here](http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan), which provides a good RDF description of the contorted annotations in the CKAN data entry.
+We can get a bubble's namespace by POSTing its URI to a deployed instance of [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) (e.g. [here](http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan)), which provides a good RDF description of the contorted annotations in the CKAN data entry.
 
 ```
 curl -H "Content-Type: text/turtle" \
