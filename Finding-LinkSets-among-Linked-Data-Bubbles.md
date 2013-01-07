@@ -25,3 +25,4 @@ This is cheaper to calculate because we don't need to go through the hassle of f
 * How hard is it to get [[one click data dump]]s for bubbles that do not use csv2rdf4lod-automation?
 * What is the disparity between the manual assertion on the CKAN entry and what was actually found?
 * How can we model the LinkSet calculation so that it naturally provides justification for the resulting CKAN annotation? (SIO-qualifying the void:triples triple and saying it prov:wasDerivedFrom the analysis that produced it. Tie into Jim's aggregation thesis?)
+* Some thoughts on [How to characterize a list of RDF node URIs](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs)
