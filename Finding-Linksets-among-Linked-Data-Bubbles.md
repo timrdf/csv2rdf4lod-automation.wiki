@@ -48,6 +48,7 @@ When 50 URIs occur in both http://datahub.io/dataset/twc-healthdata and http://d
           <http://datahub.io/dataset/2000-us-census-rdf>;
         void:triples 50;
     ], 
+.
 ```
 
 #### Limitations of this approach
