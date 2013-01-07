@@ -21,3 +21,4 @@ To find links, we need two things:
 
 * How hard is it to get [[one click data dump]]s for bubbles that do not use csv2rdf4lod-automation?
 * What is the disparity between the manual assertion on the CKAN entry and what was actually found?
+* How can we model the LinkSet calculation so that it naturally provides justification for the resulting CKAN annotation? (SIO-qualifying the void:triples triple and saying it prov:wasDerivedFrom the analysis that produced it. Tie into Jim's aggregation thesis?)
