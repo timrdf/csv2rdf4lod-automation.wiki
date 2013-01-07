@@ -24,6 +24,17 @@ curl -H "Content-Type: text/turtle" \
     http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan
 ```
 
+returns the following RDF triples (among others):
+
+```
+<http://datahub.io/dataset/2000-us-census-rdf> a datafaqs:CKANDataset;
+    ov:shortName "US Census (rdfabout)";
+    dcterms:title "2000 U.S. Census in RDF (rdfabout.com)";
+    void:sparqlEndpoint <http://www.rdfabout.com/sparql>;
+    void:triples 1002848918;
+    void:uriSpace "http://www.rdfabout.com/rdf/usgov/geo/" .
+```
+
 #### Limitations of this approach
 
 This is cheaper to calculate because we don't need to go through the hassle of finding and retrieving the full data dump of each bubble, and we don't have as much instance data to process. However, this will miss connections between our bubble and others' when they mention the same URIs that we do, but are not in their own namespace.
