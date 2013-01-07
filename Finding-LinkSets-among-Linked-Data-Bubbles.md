@@ -13,8 +13,8 @@ To find links, we need two things:
 
 * A list of all RDF nodes in a bubble. We can get this rather easily by running csv2rdf4lod's [[one-click data dump]] through [nt-nodes.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/nt-nodes.sh).
 * The namespace for each [Linked Data bubble](http://datahub.io/group/lodcloud), which is given with the "namespace" annotation in CKAN. For example, 
-    * http://datahub.io/dataset/2000-us-census-rdf's namespace is `http://www.rdfabout.com/rdf/usgov/geo/`, and 
-    * http://datahub.io/dataset/a-seobook-dataset's namespace is `http://seobook.blog.com`.
+    * [[http://datahub.io/dataset/2000-us-census-rdf]]'s namespace is `http://www.rdfabout.com/rdf/usgov/geo/`, and 
+    * [[http://datahub.io/dataset/a-seobook-dataset]]'s namespace is `http://seobook.blog.com`.
 
 We can get a bubble's namespace by POSTing its URI to a deployed instance of [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) (e.g. [here](http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan)), which provides a good RDF description of the [contorted annotations in the CKAN data entry](https://github.com/timrdf/DataFAQs/wiki/CKAN-lodcloud-RDF-vocabulary).
 
