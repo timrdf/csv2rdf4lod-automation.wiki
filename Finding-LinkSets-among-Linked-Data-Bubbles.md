@@ -10,7 +10,9 @@ This page describes how to use csv2rdf4lod-automations' "one-click data dump" an
 
 To find links, we need two things:
 
-* A list of all RDF nodes in a bubble. We can get this rather easily with csv2rdf4lod's [[one-click data dump]]
+* A list of all RDF nodes in a bubble. We can get this rather easily by running csv2rdf4lod's [[one-click data dump]] through [nt-nodes.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/nt-nodes.sh).
+* The namespace for each Linked Data bubble.
+
 
 
 
