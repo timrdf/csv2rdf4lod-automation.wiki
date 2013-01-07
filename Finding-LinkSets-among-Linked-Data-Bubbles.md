@@ -11,7 +11,7 @@ This page describes how to use csv2rdf4lod-automations' "one-click data dump" an
 To find links, we need two things:
 
 * A list of all RDF nodes in a bubble. We can get this rather easily by running csv2rdf4lod's [[one-click data dump]] through [nt-nodes.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/nt-nodes.sh).
-* The namespace for each Linked Data bubble.
+* The namespace for each [Linked Data bubble](http://datahub.io/group/lodcloud), which is given with the "namespace" annotation in CKAN. For example, http://datahub.io/dataset/2000-us-census-rdf's namespace is `http://www.rdfabout.com/rdf/usgov/geo/`.
 
 
 
