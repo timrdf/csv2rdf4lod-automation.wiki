@@ -5,7 +5,7 @@
 
 ### What we will cover
 
-This page describes how to calculate [VoID LinkSets](http://www.w3.org/TR/void/#describing-linksets) between a csv2rdf4lod node and all other bubbles in the [Linked Data Diagram](http://richard.cyganiak.de/2007/10/lod/), using csv2rdf4lod-automations' [[one-click data dump]] and [lodcloud](http://datahub.io/group/lodcloud)'s "namespace" annotations. Calculating the LinkSets makes it easier to find out how a bubble is connected to others, which also makes it easier to assert the CKAN lodcloud annotation required to get into the diagram.
+This page describes how to calculate [VoID Linksets](http://www.w3.org/TR/void/#describing-linksets) between a csv2rdf4lod node and all other bubbles in the [Linked Data Diagram](http://richard.cyganiak.de/2007/10/lod/), using csv2rdf4lod-automations' [[one-click data dump]] and [lodcloud](http://datahub.io/group/lodcloud)'s "namespace" annotations. Calculating the Linksets makes it easier to find out how a bubble is connected to others, which also makes it easier to assert the CKAN lodcloud annotation required to get into the diagram.
 
 ### Let's get to it!
 
@@ -43,6 +43,6 @@ This is cheaper to calculate because we don't need to go through the hassle of f
 
 * How hard is it to get [[one click data dump]]s for bubbles that do not use csv2rdf4lod-automation?
 * What is the disparity between the manual assertion on the CKAN entry and what was actually found?
-* How can we model the LinkSet calculation so that it naturally provides justification for the resulting CKAN annotation? (SIO-qualifying the void:triples triple and saying it prov:wasDerivedFrom the analysis that produced it. Tie into Jim's aggregation thesis?)
+* How can we model the Linkset calculation so that it naturally provides justification for the resulting CKAN annotation? (SIO-qualifying the void:triples triple and saying it prov:wasDerivedFrom the analysis that produced it. Tie into Jim's aggregation thesis?)
 * Some thoughts on [How to characterize a list of RDF node URIs](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs)
-* [[CKAN lodcloud RDF vocabulary]] to use [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) to submit the LinkSets to CKAN.
+* [[CKAN lodcloud RDF vocabulary]] to use [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) to submit the Linksets to CKAN.
