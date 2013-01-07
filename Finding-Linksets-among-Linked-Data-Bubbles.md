@@ -41,14 +41,25 @@ When 50 URIs occur in both http://datahub.io/dataset/twc-healthdata and http://d
 
 ```
 <http://datahub.io/dataset/twc-healthdata>
-    void:subset [
-        a void:Linkset;
-        void:target 
-          <http://datahub.io/dataset/twc-healthdata>, 
-          <http://datahub.io/dataset/2000-us-census-rdf>;
-        void:triples 50;
-    ], 
+    void:subset :linkset_2000c93158fafa9776550172052af7dc .
+
+:linkset_2000c93158fafa9776550172052af7dc 
+     a void:Linkset, void:Dataset;
+     void:target 
+       <http://datahub.io/dataset/twc-healthdata>, 
+       <http://datahub.io/dataset/2000-us-census-rdf>;
+     void:triples 50; 
 .
+
+<http://www.rdfabout.com/rdf/usgov/geo/blah_1> void:inDataset :linkset_2000c93158fafa9776550172052af7dc .
+<http://www.rdfabout.com/rdf/usgov/geo/blah_2> void:inDataset :linkset_2000c93158fafa9776550172052af7dc .
+```
+
+We can name the Linkset by hashing the targets and current date. For example:
+
+```
+md5.sh -qs http://datahub.io/dataset/twc-healthdata`date +%s`http://datahub.io/dataset/2000-us-census-rdf
+2000c93158fafa9776550172052af7dc
 ```
 
 #### Limitations of this approach
