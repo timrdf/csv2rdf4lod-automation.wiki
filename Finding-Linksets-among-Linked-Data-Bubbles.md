@@ -35,7 +35,7 @@ returns the following RDF triples (among others). The one we need is **void:uriS
     void:uriSpace "http://www.rdfabout.com/rdf/usgov/geo/" .
 ```
 
-http://datahub.io/dataset/twc-logd]]'s namespace is `http://logd.tw.rpi.edu/`, and http://datahub.io/dataset/twc-healthdata references URIs <http://logd.tw.rpi.edu/id/medicare-gov/provider/340070> and 
+[[http://datahub.io/dataset/twc-logd]]'s namespace is `http://logd.tw.rpi.edu/`, and http://datahub.io/dataset/twc-healthdata references URIs <http://logd.tw.rpi.edu/id/medicare-gov/provider/340070> and 
 <http://logd.tw.rpi.edu/id/medicare-gov/provider/340071>.
 
 #### Modeling the Linkset
