@@ -18,6 +18,12 @@ To find links, we need two things:
 
 We can get a bubble's namespace by POSTing its URI to a deployed instance of [lift-ckan.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/lift-ckan.py) (e.g. [here](http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan), which provides a good RDF description of the contorted annotations in the CKAN data entry.
 
+```
+curl -H "Content-Type: text/turtle" \
+-d ' @prefix datafaqs: <http://purl.org/twc/vocab/datafaqs#> . <http://datahub.io/dataset/2000-us-census-rdf> a datafaqs:CKANDataset .' \
+http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan
+```
+
 #### Limitations of this approach
 
 This is cheaper to calculate because we don't need to go through the hassle of finding and retrieving the full data dump of each bubble, and we don't have as much instance data to process. However, this will miss connections between our bubble and others' when they mention the same URIs that we do, but are not in their own namespace.
