@@ -12,7 +12,7 @@
 
 [cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) gathers all versioned dataset dump files into a single gzipped ntriples file that contains all RDF data in a csv2rdf4lod node. The URL of the "one-click data download" can (will) be found in the VoID description of the csv2rdf4lod node (e.g. http://healthdata.tw.rpi.edu/void.ttl). (TODO: the file is created from [cron](https://github.com/jimmccusker/twc-healthdata/blob/master/data/source/healthdata-tw-rpi-edu/cr-cron/version/cron.sh), but it isn't published and isn't mentioned in the void file yet).
 
-[nt-nodes.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/nt-nodes.sh) takes a RDF file and produces a list URI nodes in the graph.
+
 
 ### What is next
 
