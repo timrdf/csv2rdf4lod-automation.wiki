@@ -8,4 +8,10 @@ This page describes how to use csv2rdf4lod-automations' "one-click data dump" an
 
 ### Lets' get to it!
 
+To find links, we need two things:
+
+* A list of all RDF nodes in a bubble. We can get this rather easily with csv2rdf4lod's [[one-click data dump]]
+
+
+
 ### What is next?
