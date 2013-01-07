@@ -35,6 +35,21 @@ returns the following RDF triples (among others). The one we need is **void:uriS
     void:uriSpace "http://www.rdfabout.com/rdf/usgov/geo/" .
 ```
 
+#### Modeling the Linkset
+
+When 50 URIs occur in both http://datahub.io/dataset/twc-healthdata and http://datahub.io/dataset/2000-us-census-rdf, it is represented in VoID like this:
+
+```
+<http://datahub.io/dataset/twc-healthdata>
+    void:subset [
+        a void:Linkset;
+        void:target 
+          <http://datahub.io/dataset/twc-healthdata>, 
+          <http://datahub.io/dataset/2000-us-census-rdf>;
+        void:triples 50;
+    ], 
+```
+
 #### Limitations of this approach
 
 This is cheaper to calculate because we don't need to go through the hassle of finding and retrieving the full data dump of each bubble, and we don't have as much instance data to process. However, this will miss connections between our bubble and others' when they mention the same URIs that we do, but are not in their own namespace.
