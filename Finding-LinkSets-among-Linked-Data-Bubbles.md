@@ -24,7 +24,7 @@ curl -H "Content-Type: text/turtle" \
     http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan
 ```
 
-returns the following RDF triples (among others):
+returns the following RDF triples (among others). The one we need is **void:uriSpace**.
 
 ```
 <http://datahub.io/dataset/2000-us-census-rdf> a datafaqs:CKANDataset;
