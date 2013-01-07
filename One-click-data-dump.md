@@ -15,6 +15,9 @@
 Produced by [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh):
 
 ```
+<http://purl.org/twc/health/void>
+   void:subset <http://purl.org/twc/health/source/healthdata-tw-rpi-edu/dataset/cr-full-dump/version/latest> .
+
 <http://purl.org/twc/health/source/healthdata-tw-rpi-edu/dataset/cr-full-dump/version/latest>
    a void:Dataset;
    void:dataDump <SOME_FILE>
