@@ -18,3 +18,6 @@ To find links, we need two things:
 
 
 ### What is next?
+
+* How hard is it to get [[one click data dump]]s for bubbles that do not use csv2rdf4lod-automation?
+* What is the disparity between the manual assertion on the CKAN entry and what was actually found?
