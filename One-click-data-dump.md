@@ -1,5 +1,7 @@
 ### What is first
 
+* [Vocabulary of Interlinked Datasets (VoID)](http://www.w3.org/TR/void/) is an RDF vocabulary to describe sets of RDF graphs -- including where to download them.
+* We use the [[Aggregating subsets of converted datasets]] pattern to producing the "one click data dump" within csv2rdf4lod-automation.
 
 ### What we will cover
 
