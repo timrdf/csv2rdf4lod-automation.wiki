@@ -20,8 +20,8 @@ We can get a bubble's namespace by POSTing its URI to a deployed instance of [li
 
 ```
 curl -H "Content-Type: text/turtle" \
--d '<http://datahub.io/dataset/2000-us-census-rdf> a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .' \
-http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan
+  -d '<http://datahub.io/dataset/2000-us-census-rdf> a <http://purl.org/twc/vocab/datafaqs#CKANDataset> .' \
+    http://aquarius.tw.rpi.edu/projects/datafaqs/services/sadi/ckan/lift-ckan
 ```
 
 #### Limitations of this approach
