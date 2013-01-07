@@ -24,14 +24,15 @@ Produced by [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-auto
 .
 ```
 
-We want to be sneaky and include, *as part of the dataset*, another dataDump and void:inDataset references from every URI to the dump dataset:
+The `cr-full-dump` dataset contains mostly void:inDataset links from every resource in the csv2rdf4lod node to itself. It also includes a void:dataDump from the top-level dataset to the dump file that we created (it's just reusing the dump file from `cr-full-dump`.
 
 ```
+<cowboy>        void:inDataset <http://purl.org/twc/health/source/healthdata-tw-rpi-edu/dataset/cr-full-dump> .
+dbpedia:Montana void:inDataset <http://purl.org/twc/health/source/healthdata-tw-rpi-edu/dataset/cr-full-dump> .
+...
 <http://purl.org/twc/health/void>
    void:dataDump <SOME_FILE>
 .
-<cowboy>        void:inDataset <http://purl.org/twc/health/source/healthdata-tw-rpi-edu/dataset/cr-full-dump> .
-dbpedia:Montana void:inDataset <http://purl.org/twc/health/source/healthdata-tw-rpi-edu/dataset/cr-full-dump> .
 ```
 
 
