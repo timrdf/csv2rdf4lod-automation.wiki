@@ -7,7 +7,7 @@
 
 This page describes how to calculate [VoID LinkSets](http://www.w3.org/TR/void/#describing-linksets) between a csv2rdf4lod node and all other bubbles in the [Linked Data Diagram](http://richard.cyganiak.de/2007/10/lod/), using csv2rdf4lod-automations' [[one-click data dump]] and [lodcloud](http://datahub.io/group/lodcloud)'s "namespace" annotations. Calculating the LinkSets makes it easier to find out how a bubble is connected to others, which also makes it easier to assert the CKAN lodcloud annotation required to get into the diagram.
 
-### Lets' get to it!
+### Let's get to it!
 
 To find links, we need two things:
 
