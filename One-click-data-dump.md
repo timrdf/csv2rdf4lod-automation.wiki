@@ -8,7 +8,12 @@
 
 ### Let's get to it!
 
-[cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) gathers all versioned dataset dump files into a single gzipped ntriples file that contains all RDF data in a csv2rdf4lod node. The URL of the "one-click data download" can (will) be found in the VoID description of the csv2rdf4lod node (e.g. http://healthdata.tw.rpi.edu/void.ttl). (TODO: the file is created from [cron](https://github.com/jimmccusker/twc-healthdata/blob/master/data/source/healthdata-tw-rpi-edu/cr-cron/version/cron.sh), but it isn't published and isn't mentioned in the void file yet).
+[cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) gathers all versioned dataset dump files into a single gzipped ntriples file that contains all RDF data in a csv2rdf4lod node:
+
+source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ du -sh publish/purl-org-twc-health.nt.gz 
+```
+52M	publish/purl-org-twc-health.nt.gz
+```
 
 source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/purl-org-twc-health-uri-node-occurrences.txt`
 ```
@@ -45,6 +50,10 @@ Produced by [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-auto
    void:dataDump <SOME_FILE>
 .
 ```
+
+
+The URL of the "one-click data download" can (will) be found in the VoID description of the csv2rdf4lod node (e.g. http://healthdata.tw.rpi.edu/void.ttl). (TODO: the file is created from [cron](https://github.com/jimmccusker/twc-healthdata/blob/master/data/source/healthdata-tw-rpi-edu/cr-cron/version/cron.sh), but it isn't published and isn't mentioned in the void file yet).
+
 
 The `cr-full-dump` dataset contains mostly void:inDataset links from every resource in the csv2rdf4lod node to itself. It also includes a void:dataDump from the top-level dataset to the dump file that we created (it's just reusing the dump file from `cr-full-dump`.
 
