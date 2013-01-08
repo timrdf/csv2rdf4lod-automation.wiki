@@ -169,6 +169,7 @@ export PATH=$PATH`$CSV2RDF4LOD_HOME/bin/util/cr-situate-paths.sh`
 
 ### What is next
 
+* https://github.com/jimmccusker/twc-healthdata/tree/master/data/source, which follows these conventions.
 * [my-csv2rdf4lod-source-me.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh), the simple place to set environment variables.
 * [[Reusing enhancement parameters for multiple versions or datasets]]
 * https://github.com/jimmccusker/twc-healthdata/wiki/The-Benefits-of-Mass-Raw-Conversions provides an example of this applied to the healthdata.tw.rpi.edu project.
