@@ -9,7 +9,7 @@ This page describes how csv2rdf4lod-automation produces the "one click data dump
 
 ### Let's get to it!
 
-[cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) gathers all versioned dataset dump files into a single gzipped ntriples file that contains all RDF data in a csv2rdf4lod node:
+[cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) gathers [all versioned dataset dump files](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-list-versioned-dataset-dumps.sh) into a single gzipped ntriples file that contains all RDF data in a csv2rdf4lod node:
 
 source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ du -sh publish/purl-org-twc-health.nt.gz 
 ```
