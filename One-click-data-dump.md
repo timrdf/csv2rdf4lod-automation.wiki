@@ -5,6 +5,7 @@
 
 ### What we will cover
 
+This page describes how csv2rdf4lod-automation produces the "one click data dump", how it is published, and how it is described in the VoID metadata.
 
 ### Let's get to it!
 
