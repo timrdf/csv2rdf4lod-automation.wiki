@@ -16,7 +16,7 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ du -sh `publish/purl-o
 52M	publish/purl-org-twc-health.nt.gz
 ```
 
-It also extracts all URI subjects and objects from the full data dump, using [uri-nodes.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/uri-nodes.sh):
+It also extracts all URI subjects and objects from the full data dump, using [uri-nodes.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/uri-nodes.sh). The output file contains duplicates so that we can investigate popularity of different nodes.
 
 source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/purl-org-twc-health-uri-node-occurrences.txt`
 ```
