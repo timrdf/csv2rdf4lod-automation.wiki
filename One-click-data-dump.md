@@ -16,6 +16,8 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ du -sh `publish/purl-o
 52M	publish/purl-org-twc-health.nt.gz
 ```
 
+It also extracts all URI subjects and objects from the full data dump, using [uri-nodes.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/uri-nodes.sh):
+
 source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/purl-org-twc-health-uri-node-occurrences.txt`
 ```
 <http://purl.org/twc/health/source/bioontology-org/dataset/annotator-description-subject>
