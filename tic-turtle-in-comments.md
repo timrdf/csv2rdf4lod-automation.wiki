@@ -35,3 +35,4 @@ bash-3.2$ tic.sh `which tic.sh`
     rdfs:seeAlso <https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments> .
 ```
 
+TODO: https://github.com/timrdf/csv2rdf4lod-automation/issues/313
