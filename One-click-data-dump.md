@@ -76,6 +76,10 @@ publish/bin/virtuoso-delete-healthdata-tw-rpi-edu-cr-full-dump-latest.sh
 `publish/healthdata-tw-rpi-edu-cr-full-dump-latest.void.ttl` above is published to
 [healthdata-tw-rpi-edu-cr-full-dump-latest.void.ttl](http://purl.org/twc/health/source/healthdata-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/healthdata-tw-rpi-edu-cr-full-dump-latest.void.ttl), so [[http://healthdata.tw.rpi.edu/void]]'s dump file would be [purl-org-twc-health.nt.gz](http://purl.org/twc/health/source/healthdata-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/purl-org-twc-health.nt.gz)
 
+http://healthdata.tw.rpi.edu/source/healthdata-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/healthdata-tw-rpi-edu-cr-full-dump-latest.ttl.gz contains the minimal RDF file that lists all RDF URI nodes in Turtle.
+
+
+### Ignore 
 
 Produced by [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh):
 
@@ -104,7 +108,7 @@ dbpedia:Montana void:inDataset <http://purl.org/twc/health/source/healthdata-tw-
 .
 ```
 
-http://healthdata.tw.rpi.edu/source/healthdata-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/healthdata-tw-rpi-edu-cr-full-dump-latest.ttl.gz
+
 
 ### What is next
 
