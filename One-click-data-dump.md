@@ -44,6 +44,14 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/pur
 <di:sha-256;0bep7TlAaIUzGzQe6gN-5Mz0MLwUOi-U6GZAbePGY5s=> a rdfs:Resource .
 ```
 
+We can reuse [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) to package the resource list into the conventional filenames, publish as dump files on the web, and publish to the triple store:
+
+source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) automatic/purl-org-twc-health-uri-nodes.ttl
+```
+
+```
+
+
 Produced by [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh):
 
 ```
