@@ -10,7 +10,7 @@
 
 [cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) gathers all versioned dataset dump files into a single gzipped ntriples file that contains all RDF data in a csv2rdf4lod node. The URL of the "one-click data download" can (will) be found in the VoID description of the csv2rdf4lod node (e.g. http://healthdata.tw.rpi.edu/void.ttl). (TODO: the file is created from [cron](https://github.com/jimmccusker/twc-healthdata/blob/master/data/source/healthdata-tw-rpi-edu/cr-cron/version/cron.sh), but it isn't published and isn't mentioned in the void file yet).
 
-source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 **automatic/purl-org-twc-health-uri-node-occurrences.txt**
+source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/purl-org-twc-health-uri-node-occurrences.txt`
 ```
 <http://purl.org/twc/health/source/bioontology-org/dataset/annotator-description-subject>
 <http://purl.org/twc/health/source/bioontology-org/dataset/annotator-description-subject/version/2012-Dec-20>
@@ -18,7 +18,7 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 **automatic/pu
 <http://purl.org/twc/health/source/bioontology-org/dataset/annotator-description-subject>
 ```
 
-source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 **automatic/purl-org-twc-health-uri-nodes.txt**
+source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/purl-org-twc-health-uri-nodes.txt`
 ```
 <di:sha-256;09Szn5b5AWS6seKOEtGI4AI44oDMEO9AMYwlA3AdgeY=>
 <di:sha-256;0bep7TlAaIUzGzQe6gN-5Mz0MLwUOi-U6GZAbePGY5s=>
@@ -26,7 +26,7 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 **automatic/pu
 <di:sha-256;0gSL5RbDvMTnayr9nZqQFPxDfwazT9O1ougjGk3LYVs=>
 ```
 
-/source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 **publish/purl-org-twc-health-uri-nodes.ttl** 
+/source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `publish/purl-org-twc-health-uri-nodes.ttl` 
 ```
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
