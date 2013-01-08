@@ -56,11 +56,22 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/pur
 
 We can reuse [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) to package the resource list into the conventional filenames, publish as dump files on the web, and publish to the triple store:
 
-source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) automatic/purl-org-twc-health-uri-nodes.ttl
+source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) `automatic/purl-org-twc-health-uri-nodes.ttl`
+```
+publish/purl-org-twc-health.nt.gz
+
+publish/healthdata-tw-rpi-edu-cr-full-dump-latest.ttl
+publish/healthdata-tw-rpi-edu-cr-full-dump-latest.nt
+publish/healthdata-tw-rpi-edu-cr-full-dump-latest.sd_name
+publish/healthdata-tw-rpi-edu-cr-full-dump-latest.void.ttl
+
+publish/bin
+publish/bin/ln-to-www-root-healthdata-tw-rpi-edu-cr-full-dump-latest.sh
+publish/bin/virtuoso-load-healthdata-tw-rpi-edu-cr-full-dump-latest.sh
+publish/bin/virtuoso-delete-healthdata-tw-rpi-edu-cr-full-dump-latest.sh
 ```
 
-```
-
+----
 
 Produced by [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh):
 
