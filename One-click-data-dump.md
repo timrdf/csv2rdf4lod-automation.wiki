@@ -36,7 +36,7 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/pur
 <di:sha-256;0gSL5RbDvMTnayr9nZqQFPxDfwazT9O1ougjGk3LYVs=>
 ```
 
-/source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `publish/purl-org-twc-health-uri-nodes.ttl` 
+source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `publish/purl-org-twc-health-uri-nodes.ttl` 
 ```
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
