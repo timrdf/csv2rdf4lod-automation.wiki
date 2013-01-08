@@ -16,6 +16,8 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ du -sh `publish/purl-o
 52M	publish/purl-org-twc-health.nt.gz
 ```
 
+----
+
 It also extracts all URI subjects and objects from the full data dump, using [uri-nodes.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/uri-nodes.sh). The output file contains duplicates so that we can investigate popularity of different nodes.
 
 source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/purl-org-twc-health-uri-node-occurrences.txt`
@@ -25,6 +27,8 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/pur
 <http://purl.org/twc/health/source/bioontology-org/dataset/annotator-description-subject/version/2012-Dec-20>
 <http://purl.org/twc/health/source/bioontology-org/dataset/annotator-description-subject>
 ```
+
+----
 
 It also distills the occurrences into a list of unique URI nodes. These also happen to be sorted.
 
@@ -36,6 +40,10 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/pur
 <di:sha-256;0gSL5RbDvMTnayr9nZqQFPxDfwazT9O1ougjGk3LYVs=>
 ```
 
+----
+
+The previous list of unique RDF URI nodes can be used to create a simple RDF file to relate all of the nodes to a special dataset:
+
 source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/purl-org-twc-health-uri-nodes.ttl` 
 ```
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -43,6 +51,8 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/pur
 <di:sha-256;09Szn5b5AWS6seKOEtGI4AI44oDMEO9AMYwlA3AdgeY=> a rdfs:Resource .
 <di:sha-256;0bep7TlAaIUzGzQe6gN-5Mz0MLwUOi-U6GZAbePGY5s=> a rdfs:Resource .
 ```
+
+----
 
 We can reuse [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) to package the resource list into the conventional filenames, publish as dump files on the web, and publish to the triple store:
 
