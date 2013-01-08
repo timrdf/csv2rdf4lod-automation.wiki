@@ -79,7 +79,7 @@ publish/bin/virtuoso-delete-healthdata-tw-rpi-edu-cr-full-dump-latest.sh
 http://healthdata.tw.rpi.edu/source/healthdata-tw-rpi-edu/file/cr-full-dump/version/latest/conversion/healthdata-tw-rpi-edu-cr-full-dump-latest.ttl.gz contains the minimal RDF file that lists all RDF URI nodes in Turtle.
 
 
-### Ignore 
+### Ignore - this needs to be edited
 
 Produced by [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh):
 
