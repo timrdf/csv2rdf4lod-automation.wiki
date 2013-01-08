@@ -26,6 +26,8 @@ source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/pur
 <http://purl.org/twc/health/source/bioontology-org/dataset/annotator-description-subject>
 ```
 
+It also distills the occurrences into a list of unique URI nodes. These also happen to be sorted.
+
 source/healthdata-tw-rpi-edu/cr-full-dump/version/latest$ head -4 `automatic/purl-org-twc-health-uri-nodes.txt`
 ```
 <di:sha-256;09Szn5b5AWS6seKOEtGI4AI44oDMEO9AMYwlA3AdgeY=>
