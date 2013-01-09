@@ -269,3 +269,5 @@ Simon: ontology just published by the Press Association for representing news. I
 with PROV, which I guess isn't surprising as it's also about "what has happened". http://data.press.net/ontology/
 
 [1] "lift" used here in the sense described by: R. V. Guha, Contexts: A Formalization and Some Applications, Ph.D. Thesis, Stanford University, 1995, linked from http://www-formal.stanford.edu/guha/.
+
+http://nanopub.org/wordpress/?page_id=57
