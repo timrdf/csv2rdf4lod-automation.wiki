@@ -139,7 +139,7 @@ $ cr-trim-logs.sh | grep total
 
 These are in tmp b/c Virtuoso needs permission to write.
 
-$[[CSV2RDF4LOD_HOME]][/bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) stores logs to `$CSV2RDF4LOD_HOME/tmp/vload/input-files/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vload/input-files/latest.log`.
+$[[CSV2RDF4LOD_HOME]][/bin/util/virtuoso/vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) stores logs to `$CSV2RDF4LOD_HOME/tmp/vload/input-files/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vload/input-files/latest.log`. More properly configured installs will log to `$conversion_root/$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/$me/version/$versionID/doc/logs`, e.g. `/srv/logd/data/source/twc-rpi-edu/cr-vload/version/17f34aca66e186e543d3f1a649fdb0fe/doc/logs/`.
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/virtuoso/vdelete](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vdelete) stores logs to `$CSV2RDF4LOD_HOME/tmp/vdelete/*.log` with the latest at `$CSV2RDF4LOD_HOME/tmp/vdelete/latest.log`.
 
