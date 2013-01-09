@@ -39,6 +39,10 @@ returns the following RDF triples (among others). The one we need is **void:uriS
 [[http://datahub.io/dataset/twc-logd]]'s namespace is `http://logd.tw.rpi.edu/`, and http://datahub.io/dataset/twc-healthdata references URIs <http://logd.tw.rpi.edu/id/medicare-gov/provider/340070> and 
 <http://logd.tw.rpi.edu/id/medicare-gov/provider/340071>.
 
+
+[cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh) creates a versioned dataset.
+
+
 #### Modeling the Linkset
 
 When 50 URIs occur in both http://datahub.io/dataset/twc-healthdata and http://datahub.io/dataset/2000-us-census-rdf, it is represented in VoID like this:
