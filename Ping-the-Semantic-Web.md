@@ -1,5 +1,16 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
+### What is first
+
+
+### What we will cover
+
+This page describes http://pingthesemanticweb.com and http://sindice.com/developers/pingApi, and how to use them. These two services accept pointers to Linked Data URIs or files. They index them, so it's easier for others to find your data. Sindice seems to be the leader in this capability.
+
+### Let's get to it!
+
+#### Ping the Semantic Web
+
 $[[CSV2RDF4LOD_HOME]][/bin/util/ptsw.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/ptsw.sh) returns the URLs required to notify Ping the Semantic Web about the RDF documents listed.
 
 Must be done from a machine whose IP is registered at http://pingthesemanticweb.com
@@ -41,3 +52,9 @@ Would not work on:
 	<flerror>1</flerror>
 </response>
 ```
+
+#### Sindice
+
+http://sindice.com/developers/pingApi
+
+### What is next
