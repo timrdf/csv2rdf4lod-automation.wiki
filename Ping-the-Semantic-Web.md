@@ -58,3 +58,5 @@ Would not work on:
 http://sindice.com/developers/pingApi
 
 ### What is next
+
+* csv2rdf4lod-automation does not announce new datasets by default; it must be enabled using [[CSV2RDF4LOD environment variables]].
