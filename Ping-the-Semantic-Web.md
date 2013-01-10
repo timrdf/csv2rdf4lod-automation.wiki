@@ -10,7 +10,7 @@ This page describes http://pingthesemanticweb.com and http://sindice.com/develop
 
 ### Let's get to it!
 
-#### Ping the Semantic Web
+#### Platform 1 of 2: Ping the Semantic Web
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/ptsw.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/ptsw.sh) returns the URLs required to notify Ping the Semantic Web about the RDF documents listed.
 
@@ -54,7 +54,7 @@ Would not work on:
 </response>
 ```
 
-#### Sindice
+#### Platform 2 of 2: Sindice
 
 http://sindice.com/developers/pingApi
 
