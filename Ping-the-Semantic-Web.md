@@ -62,4 +62,4 @@ http://sindice.com/developers/pingApi
 
 ### What is next
 
-* csv2rdf4lod-automation does not announce new datasets by default; it must be enabled using [[CSV2RDF4LOD environment variables]].
+* csv2rdf4lod-automation does not announce new datasets by default; it must be setting the [[CSV2RDF4LOD environment variables]] `CSV2RDF4LOD_PUBLISH_ANNOUNCE_TO_SINDICE=true` and/or `CSV2RDF4LOD_PUBLISH_ANNOUNCE_TO_PTSW=true`.
