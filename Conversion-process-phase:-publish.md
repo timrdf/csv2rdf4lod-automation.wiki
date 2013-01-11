@@ -163,6 +163,7 @@ The csv2rdf4lod Java converter accepts the following arguments that are related 
 
 * The aggregation in [bin/convert-aggregate.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert-aggregate.sh) is deprecated in favor of [bin/aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh). While the "raw" and "enhancement" layer aggregation logic make sense to keep, the creation of the full union should be replaced by bin/aggregate-source-rdf.sh.
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) does a quick link to /var/www, but should now be handled by an update to bin/aggregate-source-rdf.sh
+* [bin/cr-ln-to-www-root.sh]() will generalize and replace the cockpit-specific scripts.
 
 ### What's next?
 
