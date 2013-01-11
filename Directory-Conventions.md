@@ -214,6 +214,6 @@ fi
 Scripts that work from where they are:
 
 * [bin/pl-situate-classpath.sh](https://github.com/timrdf/plunk/blob/master/bin/pl-situate-classpath.sh) uses `$(cd ${0%/*} && echo ${PWD%/*})`
-* [bin/df-mirror-endpoint.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh) uses `HOME=$(cd ${0%/*} && echo ${PWD%/*})` and `me=$(cd ${0%/*} && echo ${PWD})/`basename $0``
+* [bin/df-mirror-endpoint.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh) uses `HOME=$(cd ${0%/*} && echo ${PWD%/*})` and <code>me=$(cd ${0%/*} && echo ${PWD})/`basename $0`</code>
 
 ### What is next
