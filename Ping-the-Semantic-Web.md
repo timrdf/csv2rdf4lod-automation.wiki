@@ -61,8 +61,7 @@ Would not work on:
 http://sindice.com/developers/pingApi
 
 ```
-curl -H "Accept: text/plain" --data-binary http://healthdata.tw.rpi.edu/source/healthdata-tw-r
-pi-edu/dataset/cr-linksets/version/2013-Jan-08 http://api.sindice.com/v2/ping
+curl -H "Accept: text/plain" --data-binary http://healthdata.tw.rpi.edu/source/healthdata-tw-rpi-edu/dataset/cr-linksets/version/2013-Jan-08 http://api.sindice.com/v2/ping
 
 1 pings submitted, 1 accepted
 ```
