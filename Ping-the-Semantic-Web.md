@@ -66,6 +66,9 @@ curl -H "Accept: text/plain" --data-binary http://healthdata.tw.rpi.edu/source/h
 1 pings submitted, 1 accepted
 ```
 
+http://sindice.com/search?q=date:last_week+domain:purl.org/twc/health
+http://sindice.com/search?q=date:last_week+domain:healthdata.tw.rpi.edu
+
 ### What is next
 
 * csv2rdf4lod-automation does not announce new datasets by default; it must be setting the [[CSV2RDF4LOD environment variables]] `CSV2RDF4LOD_PUBLISH_ANNOUNCE_TO_SINDICE=true` and/or `CSV2RDF4LOD_PUBLISH_ANNOUNCE_TO_PTSW=true`.
