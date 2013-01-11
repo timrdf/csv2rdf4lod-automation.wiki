@@ -159,6 +159,11 @@ The csv2rdf4lod Java converter accepts the following arguments that are related 
     * The void:dataDump to void files do not respond to this parameter. More to look at here...
 * `-outputExtension` / `-oe` does not appear to be given to the converter - was for the extension of the data dump?
 
+#### Developer notes
+
+* The aggregation in [bin/convert-aggregate.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert-aggregate.sh) is deprecated in favor of [bin/aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh)
+* [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) does a quick link to /var/www, but should now be handled by an update to bin/aggregate-source-rdf.sh
+
 ### What's next?
 
 * [[Aggregating subsets of converted datasets]] to publish the metadata before all of the data.
