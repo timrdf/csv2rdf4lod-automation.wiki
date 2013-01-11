@@ -70,6 +70,8 @@ See what they index in the last week:
 * http://sindice.com/search?q=date:last_week+domain:purl.org/twc/health
 * http://sindice.com/search?q=date:last_week+domain:healthdata.tw.rpi.edu
 
+http://sindice.com/developers/publishing
+
 ### What is next
 
 * csv2rdf4lod-automation does not announce new datasets by default; it must be setting the [[CSV2RDF4LOD environment variables]] `CSV2RDF4LOD_PUBLISH_ANNOUNCE_TO_SINDICE=true` and/or `CSV2RDF4LOD_PUBLISH_ANNOUNCE_TO_PTSW=true`.
