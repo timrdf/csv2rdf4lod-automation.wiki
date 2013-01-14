@@ -6,6 +6,7 @@ Implementations this technique:
 
 * in XSL: sparql-service-descriptions.xsl uses XSL
 * in python: DataFAQs' [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) FAqT Service
+* in bash / perl: not done, but [this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh) gets you most of the way.
 
 ### What we will cover
 
