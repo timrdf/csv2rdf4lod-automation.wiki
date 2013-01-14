@@ -7,7 +7,7 @@ Implementations of the technique introduced on this page:
 * in XSL: sparql-service-descriptions.xsl (key function shown <a href="#xsl-implementation">below</a>).
 * in python: DataFAQs' [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) FAqT Service
 * in bash / perl: not done, but [this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh) gets you most of the way.
-* in Java: implemented in `edu.rpi.tw.string.NameFactory#getSPARQLEndpointGraphName(String endpoint, String named_graph)`
+* in Java: implemented in [csv2rdf4lod.jar](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dup/csv2rdf4lod.jar)/`edu.rpi.tw.string.NameFactory#getSPARQLEndpointGraphName(String endpoint, String named_graph)`
 
 ### What we will cover
 
