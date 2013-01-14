@@ -4,7 +4,7 @@
 
 Implementations of the technique introduced on this page:
 
-* in XSL: sparql-service-descriptions.xsl (key function shown below).
+* in XSL: sparql-service-descriptions.xsl (key function shown <a href="#xsl-implementation">below</a>).
 * in python: DataFAQs' [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) FAqT Service
 * in bash / perl: not done, but [this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh) gets you most of the way.
 * in Java: should be done in `edu.rpi.tw.string.NameFactory`
@@ -82,6 +82,8 @@ and [normalizing its white space](http://www.w3.org/TR/xpath/#function-normalize
 Now, if the SPARQL service has the named graph, and a [service description](http://www.w3.org/TR/sparql11-service-description) is within this named graph describing itself, then a snippet of RDF will be returned when requesting the named graph's URI. Note that the service description doesn't actually *need* to be in the named graph for the URI to be "valid" (since "valid" doesn't even make sense) -- it just means that **IF** it were there, **THEN** we'd get some "interesting" RDF back describing it. The *perfect* canonical URI, created by anyone and responsive without modification to the SPARQL service implementation.
 
 An XSL 2.0 function that implements this is:
+
+<a id="xsl-implementation"></a>
 
 ```
 <xsl:function name="vsr:name-sparql-endpoints-named-graph">
