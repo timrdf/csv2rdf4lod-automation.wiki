@@ -81,9 +81,9 @@ and [normalizing its white space](http://www.w3.org/TR/xpath/#function-normalize
 
 Now, if the SPARQL service has the named graph, and a [service description](http://www.w3.org/TR/sparql11-service-description) is within this named graph describing itself, then a snippet of RDF will be returned when requesting the named graph's URI. Note that the service description doesn't actually *need* to be in the named graph for the URI to be "valid" (since "valid" doesn't even make sense) -- it just means that **IF** it were there, **THEN** we'd get some "interesting" RDF back describing it. The *perfect* canonical URI, created by anyone and responsive without modification to the SPARQL service implementation.
 
-An XSL 2.0 function that implements this is:
-
 <a id="xsl-implementation"></a>
+
+An XSL 2.0 function that implements this is:
 
 ```
 <xsl:function name="vsr:name-sparql-endpoints-named-graph">
