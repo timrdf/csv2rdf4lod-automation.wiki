@@ -1,12 +1,16 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
+### What is first
+
+### What we will cover
+
 <http://www.w3.org/TR/sparql11-service-description> is a draft document describing how to describe what a SPARQL endpoint "is or can do". For example _"do you accept SPARQL 1.1 queries?"_, and _"what named graphs do you have?"_. This page is about the latter. In the examples that [Greg](http://kasei.us/about/foaf.xrdf#greg) and [Ivan](http://www.ivan-herman.net/foaf#me) provide, blank nodes are used to (not) name the `sd:NamedGraph` instances that pair the named graphs in a SPARQL service with the SPARQL service itself (note that a named graph's name within two different endpoints ARE DISTINCT, and BOTH are distinct with the resource itself outside of the context of a SPARQL service). 
 
 However, I need to give the `sd:NamedGraph` a URI so that I can refer to it when describing the [[provenance]] of data loaded into the named graph. Is there a "good" URI we can use? **YES**! This page describes how to create a canonical URI for a `sd:NamedGraph` that conforms to Linked Data principles and nicely uses the SPARQL service itself to provide the functionality. The approach reuses the SPARQL endpoint's namespace to provide a nice canonical method to name any of its named graphs -- without inappropriately [stomping on someone else's namespace](http://linkeddatabook.com/editions/1.0/#htoc38).
 
-TODO: discuss <http://www.w3.org/TR/sparql11-http-rdf-update/#indirect-graph-identification>
+### Let's get to it!
 
-### SPARQL Service Description
+#### SPARQL Service Description
 
 An illustration of the [full vocabulary](http://www.w3.org/ns/sparql-service-description#):
 
@@ -16,7 +20,7 @@ An illustration of the example provided at <http://www.w3.org/TR/sparql11-servic
 
 <center><a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/naming-sparql-endpoint-named-graphs.png" width="60%"></a></center>
 
-### Getting started
+#### Getting started
 
 `sparql-service-descriptions.xsl` queries a SPARQL endpoint for all named graphs and returns a [SPARQL Service Description](http://www.w3.org/TR/2010/WD-sparql11-service-description-20100126/).
 
@@ -70,7 +74,7 @@ and [normalizing its white space](http://www.w3.org/TR/xpath/#function-normalize
 
 Now, if the SPARQL service has the named graph, and a [service description](http://www.w3.org/TR/sparql11-service-description) is within this named graph describing itself, then a snippet of RDF will be returned when requesting the named graph's URI. Note that the service description doesn't actually *need* to be in the named graph for the URI to be "valid" (since "valid" doesn't even make sense) -- it just means that **IF** it were there, **THEN** we'd get some "interesting" RDF back describing it. The *perfect* canonical URI, created by anyone and responsive without modification to the SPARQL service implementation.
 
-### Locating a sd:NamedGraph - template
+#### Locating a sd:NamedGraph - template
 
 For graph named `<name>` (cf. SELECT * WHERE { GRAPH <name> {} } ) available for query from endpoint `<endpoint>` (cf. endpoint?query="@prefix"):
 
@@ -99,3 +103,8 @@ For graph named `<name>` (cf. SELECT * WHERE { GRAPH <name> {} } ) available for
    void:dataDump <file>;          # Some RDF file that has 10 triples in it.
 .
 ```
+
+TODO: discuss <http://www.w3.org/TR/sparql11-http-rdf-update/#indirect-graph-identification>
+
+
+### What is next
