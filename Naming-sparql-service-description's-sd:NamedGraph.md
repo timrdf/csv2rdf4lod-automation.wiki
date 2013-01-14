@@ -2,7 +2,7 @@
 
 ### What is first
 
-Implementations of the technique shown on this page:
+Implementations of the technique introduced on this page:
 
 * in XSL: sparql-service-descriptions.xsl (key function shown below).
 * in python: DataFAQs' [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) FAqT Service
