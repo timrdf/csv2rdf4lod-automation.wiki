@@ -83,7 +83,7 @@ Now, if the SPARQL service has the named graph, and a [service description](http
 
 <a id="xsl-implementation"></a>
 
-An XSL 2.0 function that implements this is:
+An XSL 2.0 function that implements the canonical URI for a `sd:NamedGraph` given the `endpoint` that hosts it and the `sd:name`:
 
 ```
 <xsl:function name="vsr:name-sparql-endpoints-named-graph">
