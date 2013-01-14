@@ -2,6 +2,12 @@
 
 ### What is first
 
+Implementations this technique:
+
+* sparql-service-descriptions.xsl uses XSL
+* DataFAQs' [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) FAqT Service names the sd:NamedGraph using python.
+* something in https://github.com/timrdf/DataFAQs/tree/master/bin?
+
 ### What we will cover
 
 <http://www.w3.org/TR/sparql11-service-description> is a draft document describing how to describe what a SPARQL endpoint "is or can do". For example _"do you accept SPARQL 1.1 queries?"_, and _"what named graphs do you have?"_. This page is about the latter. In the examples that [Greg](http://kasei.us/about/foaf.xrdf#greg) and [Ivan](http://www.ivan-herman.net/foaf#me) provide, blank nodes are used to (not) name the `sd:NamedGraph` instances that pair the named graphs in a SPARQL service with the SPARQL service itself (note that a named graph's name within two different endpoints ARE DISTINCT, and BOTH are distinct with the resource itself outside of the context of a SPARQL service). 
