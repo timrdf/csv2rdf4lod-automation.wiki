@@ -109,6 +109,9 @@ For graph named `<name>` (cf. SELECT * WHERE { GRAPH <name> {} } ) available for
 .
 ```
 
+https://github.com/timrdf/DataFAQs/tree/master/services/sadi/ckan/add-metadata-materials/sample-inputs shows examples for how to model a service, named graph, and dataset. The examples are sample inputs for [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py), a service to update CKAN given a good RDF description of the datafaqs:CKANDataset.
+
+
 TODO: discuss <http://www.w3.org/TR/sparql11-http-rdf-update/#indirect-graph-identification>
 
 
