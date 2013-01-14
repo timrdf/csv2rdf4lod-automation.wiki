@@ -90,3 +90,26 @@ As mentioned in [1](https://github.com/timrdf/csv2rdf4lod-automation/blob/master
 
 * <http://data-gov-wiki.googlecode.com/svn/trunk/web/logd.tw.rpi.edu/2010/virtuoso/>
 * <https://scm.escience.rpi.edu/svn/public/logd-virtuoso-scripts/>
+
+### Debugging notes
+
+```
+15:09:49 OpenLink Virtuoso Universal Server
+15:09:49 Version 06.01.3126-pthreads for Linux as of Feb 19 2010
+15:09:49 uses parts of OpenSSL, PCRE, Html Tidy
+15:09:49 Database version 3126
+15:09:50 SQL Optimizer enabled (max 1000 layouts)
+15:09:51 Compiler unit is timed at 0.000803 msec
+15:09:52 Roll forward started
+15:09:52     2 transactions, 87 bytes replayed (100 %)
+15:09:52 Roll forward complete
+15:09:52 Checkpoint started
+15:09:52 Checkpoint finished, log reused
+15:10:13 Can listen but can't connect to self
+15:10:13 Server exiting
+```
+
+* ServerPort to the VM's IP?
+* An artifact of using our VMs. What's needed is to set the localhost IP to be the external IP and not 127.0.0.1. That IP is shared with the host server, and so everything connects to that rather than the VM.
+* Changing /etc/hosts for "localhost"...
+
