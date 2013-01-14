@@ -4,9 +4,8 @@
 
 Implementations this technique:
 
-* sparql-service-descriptions.xsl uses XSL
-* DataFAQs' [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) FAqT Service names the sd:NamedGraph using python.
-* something in https://github.com/timrdf/DataFAQs/tree/master/bin?
+* in XSL: sparql-service-descriptions.xsl uses XSL
+* in python: DataFAQs' [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) FAqT Service
 
 ### What we will cover
 
