@@ -81,6 +81,42 @@ and [normalizing its white space](http://www.w3.org/TR/xpath/#function-normalize
 
 Now, if the SPARQL service has the named graph, and a [service description](http://www.w3.org/TR/sparql11-service-description) is within this named graph describing itself, then a snippet of RDF will be returned when requesting the named graph's URI. Note that the service description doesn't actually *need* to be in the named graph for the URI to be "valid" (since "valid" doesn't even make sense) -- it just means that **IF** it were there, **THEN** we'd get some "interesting" RDF back describing it. The *perfect* canonical URI, created by anyone and responsive without modification to the SPARQL service implementation.
 
+An XSL 2.0 function that implements this is:
+
+```
+<xsl:function name="vsr:name-sparql-endpoints-named-graph">
+   <xsl:param name="endpoint"/>
+   <xsl:param name="named-graph"/>
+   <xsl:variable name="query-constructing-named-graph-description">
+      PREFIX sd: &lt;http://www.w3.org/ns/sparql-service-description#>
+
+      CONSTRUCT { ?endpoints_named_graph ?p ?o }
+      WHERE {
+        GRAPH 
+        ?:NAMED_GRAPH {
+           [] sd:url ?:ENDPOINT;
+              sd:defaultDatasetDescription [
+                 sd:namedGraph ?endpoints_named_graph
+              ]
+           .
+           ?endpoints_named_graph 
+              sd:name 
+           ?:NAMED_GRAPH;
+              ?p ?o .
+         }
+      }
+   </xsl:variable>
+   <xsl:value-of select="concat($endpoint,
+                                       '?query=',
+                                       encode-for-uri(
+                                       normalize-space(
+                                       vsr:bind-variable(
+                                       vsr:bind-variable($query-constructing-named-graph-description,
+                                                        'ENDPOINT',   concat('&lt;',$endpoint,'>')),
+                                                        'NAMED_GRAPH',concat('&lt;',$named-graph,'>')))))"/>
+</xsl:function>
+```
+
 #### Locating a sd:NamedGraph - template
 
 For graph named `<name>` (cf. SELECT * WHERE { GRAPH <name> {} } ) available for query from endpoint `<endpoint>` (cf. endpoint?query="@prefix"):
