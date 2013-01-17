@@ -1,6 +1,6 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-email list:  publishing-statistical-data@googlegroups.com
+email list:  [publishing-statistical-data@googlegroups.com](https://groups.google.com/forum/?fromgroups#!forum/publishing-statistical-data)
 
 ### May 2012
 
