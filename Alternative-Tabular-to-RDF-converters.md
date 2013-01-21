@@ -22,6 +22,7 @@ Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://
 * <http://dataist.wordpress.com/2012/04/10/tutorial-using-google-refine-to-clean-mortgage-data/>
 * http://ckan.org/2011/07/05/google-refine-extension-for-ckan/
 * [screencast](http://googlerefine.blogspot.com/2012/11/from-excel-file-to-rdf-with-links-to.html)
+* For one-off conversion Google Refine is quite easy to get started.  It has a great deal of data cleaning facilities for noisy or illogical data.  With its RDF extension you have *automated* data reconciliation  with outside linked data sources of your choice as DBpedia. ([Rafael](http://www.w3.org/mid/29C2E86EB9143E4397BDFA62B6F6E74811D3D92B@BAYEXCH-CL-4.win.ad.jhu.edu))
 
 ### T2LD
 
@@ -114,7 +115,7 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * VIVO slurps their csvs into a relational database and uses the JDBC or d2r widgets to produce RDF.
 * Hibernate to map SPARQL to object-relational model.
 * RDB-RDF
-* <http://www.cambridgesemantics.com/products/anzo_for_excel>
+* <http://www.cambridgesemantics.com/products/anzo_for_excel> - designed to keep large numbers (potentially hundreds) of spreadsheets continuously integrated and in sync across an enterprise, each independently curated.
 * <http://www.w3.org/2001/sw/rdb2rdf/>
 * <http://tiree.snipit.org/talis/tables/>
 * C. Bizer, D2R MAP – A Database to RDF Mapping Language, Proceedings of the 12th In- ternational World Wide Web, 2003.
