@@ -70,7 +70,6 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * <http://aksw.org/Projects/Stats2RDF>
 * Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
 * H2R Michael Krauthammer
-* Cambridge Semantics Anzo
 * [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
 * Mapping Master <http://data.semanticweb.org/conference/iswc/2010/paper/414/html>
 * <http://tiree.snipit.org/talis/tables/>
@@ -116,12 +115,26 @@ doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.708090
 * VIVO slurps their csvs into a relational database and uses the JDBC or d2r widgets to produce RDF.
 * Hibernate to map SPARQL to object-relational model.
 * RDB-RDF
-* <http://www.cambridgesemantics.com/products/anzo_for_excel> - designed to keep large numbers (potentially hundreds) of spreadsheets continuously integrated and in sync across an enterprise, each independently curated.
 * <http://www.w3.org/2001/sw/rdb2rdf/>
 * <http://tiree.snipit.org/talis/tables/>
 * C. Bizer, D2R MAP – A Database to RDF Mapping Language, Proceedings of the 12th In- ternational World Wide Web, 2003.
 * Assem et al. mention their own in [ISWC 2010](http://data.semanticweb.org/conference/iswc/2010/paper/167)
 * Interactively Mapping Data Sources into the Semantic Web (presented at ISWC) http://ceur-ws.org/Vol-783/paper2.pdf 
+
+### Anzo
+
+* Cambridge Semantics Anzo
+* <http://www.cambridgesemantics.com/products/anzo_for_excel> - designed to keep large numbers (potentially hundreds) of spreadsheets continuously integrated and in sync across an enterprise, each independently curated.
+
+Anzo (in particular Anzo for Excel) is designed for enterprises to curate large numbers of spreadsheets, map them to ontologies & to existing RDF instance data, and maintain them as changes are made to the spreadsheets or to the data in the spreadsheets. It can be used for CSV-style "tabular" spreadsheets and also for arbitrarily "human-oriented" spreadsheets. It can be used both in interactive modes (where people are opening up and interacting with spreadsheets) and also in automated batch modes.
+
+Anzo stores the RDF data from spreadsheets in an RDF database. Anzo includes both authenticated and unauthenticated SPARQL endpoints for this data; Anzo can also directly publish the data as Linked Data. Finally, Anzo gives you several ways to export RDF data from the database.
+
+Anzo is available in several editions:
+Anzo Express Starter -- includes Anzo for Excel as above for limited #s of users; freely available
+Anzo Express -- includes Anzo for Excel and Anzo on the Web, a user-friendly browser-based dashboard tool for visualization, searching, and analyzing RDF data
+Anzo Enterprise -- includes the above in addition to tools to connect to data in relational databases, to integrate unstructured data from documents, web pages, etc., to run rules and reasoning and work flow processes, various server-side and client-side APIs, etc.
+We also make Anzo available for free for academic use. ([Lee](http://www.w3.org/mid/50FD4CCD.1060305@thefigtrees.net))
 
 ### Grinder
 
