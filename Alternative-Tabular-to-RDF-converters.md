@@ -82,7 +82,6 @@ The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc
 * Pentaho Data Integration suite (http://kettle.pentaho.com/) for converting from relational DBs to RDF. They also used it to translate from XML to RDF.
 * Populous (http://populous.org.uk) uses the ontology pre-processing language (OPPL) to convert spreadsheet data in OWL/RDF. It also supports validating spreadsheet content against existing ontologies. Populous is a spawn of RightField (http://rightfield.org.uk). RightField allows the creation of spreadsheets that have ontology terms embedded within them for data validation. -Simon Jupp RightField (http://www.rightfield.org.uk), allows you to embed ontology term selection into spreadsheets, and to extract these selections as RDF. It is designed more for assisting in the data collection process (i.e. when users fill in a spreadsheet that has been marked-up using RightField, they are automatically collecting semantically enriched data). Our paper from last year's eScience conference describes the RDF extraction in more detail: Wolstencroft, Katherine; Owen, Stuart; Goble, Carole; Nguyen, Quyen; Krebs, Olga; Muller, Wolfgang; , "RightField: Semantic enrichment of Systems Biology data using spreadsheets," E-Science (e-Science), 2012 IEEE 8th International Conference on , vol., no., pp.1-8, 8-12 Oct. 2012
 doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.7080908@manchester.ac.uk))
-* IO informatics Knowledge Explorer, a good tool. I used Google Refine+ RDF plugin and faced some problem with large datasets but KE worked perfectly well. -Abdul Mateen Rajput
 * ALOE - Assisted Linked Data Consumption framework http://aksw.org/projects/aloe
 * Information Workbench6 [5] developed by fluid Operations Haase, P., Schmidt, M., Schwarte, A.: The Information Workbench as a Self-Service Platform for Linked Data Applications. 2nd International Workshop on Consuming Linked Data (COLD 2011), Bonn, Oktober 2011. http://www.fluidops.com/information-workbench/
 * http://arxiv.org/abs/1202.3667
@@ -140,6 +139,16 @@ We also make Anzo available for free for academic use. ([Lee](http://www.w3.org/
 
 * <https://github.com/cgutteridge/Grinder>
 * Christopher Gutteridge's <http://graphite.ecs.soton.ac.uk/stuff2rdf/>
+
+### IO Informatics’ Knowledge Explorer
+
+* IO informatics Knowledge Explorer, a good tool. I used Google Refine+ RDF plugin and faced some problem with large datasets but KE worked perfectly well. -Abdul Mateen Rajput
+* IO Informatics’ Knowledge Explorer. Professional Edition, also provides an automated way to facilitate import and updating a triplestore backend of your choice via monitored folders which will map and import incoming spreadsheets to RDF. You can set up multiple monitored folders with different data mappings, and this will run as background processes to continuously update one or multiple connected triplestores (or different graphs in a single triplestore.
+ 
+The Knowledge Explorer also provide scripting within the import mapping, application of thesauri and other mechanisms for data transformation to clean, consolidate and harmonize data during the import.
+ 
+You can find out more about this tool here: http://www.io-informatics.com/products/sentient-KE.html -[Erich Gombocz](http://www.w3.org/mid/08AE3015BD5DF149951910A5E851F010F57970@MAIL-02.io-informatics.com)
+
 
 ### Other (non-converter) related work
 
