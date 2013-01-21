@@ -5,6 +5,7 @@ Scripts that apply the *situate shell pattern* (listed from oldest to newest):
 PATH:
 * https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-situate-paths.sh
 * https://github.com/timrdf/DataFAQs/blob/master/bin/df-situate-paths.sh
+* https://github.com/timrdf/prizms/blob/master/bin/install/paths.sh
 
 CLASSPATH:
 * https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-situate-classpaths.sh
