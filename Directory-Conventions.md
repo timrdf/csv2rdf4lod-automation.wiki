@@ -228,5 +228,15 @@ VSR_HOME=$(cd ${0%/*} && echo ${PWD%/*})
 me=$(cd ${0%/*} && echo ${PWD})/`basename $0`
 ```
 
+[bin/util/install-csv2rdf4lod-dependencies.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/install-csv2rdf4lod-dependencies.sh):
+
+```
+this=$(cd ${0%/*} && echo $PWD/${0##*/})
+base=${this%/bin/util/install-csv2rdf4lod-dependencies.sh}
+base=${base%/*}
+```
+
 
 ### What is next
+
+* [[Situate shell paths pattern]]
