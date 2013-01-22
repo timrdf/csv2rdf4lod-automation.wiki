@@ -135,6 +135,20 @@ Anzo Express -- includes Anzo for Excel and Anzo on the Web, a user-friendly bro
 Anzo Enterprise -- includes the above in addition to tools to connect to data in relational databases, to integrate unstructured data from documents, web pages, etc., to run rules and reasoning and work flow processes, various server-side and client-side APIs, etc.
 We also make Anzo available for free for academic use. ([Lee](http://www.w3.org/mid/50FD4CCD.1060305@thefigtrees.net))
 
+### Michel Dumontier's php-lib
+
+Michel Dumontier's php-lib library is what Bio2RDF has been using for converting TSV, CSV files (and other file formats) to RDF [1]. It contains some aspects that are Bio2RDF specific, namely its support for prefixed URIs, but any Pull Requests on GitHub would be appreciated to generalise that. OSX has PHP installed by default as far as I know so you can use it on the command line without any other dependencies. 
+
+You can find examples of scripts using php-lib in the bio2rdf-scripts repository on GitHub [2]. A fairly simple example would be the HGNC converter, which is Tab separated, but quite similar [3].
+
+Cheers,
+
+[Peter](http://www.w3.org/mid/CAGYFOCTTv=VOh7WD7KqPAnEgiWu2iaC43+5GtTfzcnoOri1ZNw@mail.gmail.com)
+
+[1] https://github.com/micheldumontier/php-lib
+[2] https://github.com/bio2rdf/bio2rdf-scripts
+[3] https://github.com/bio2rdf/bio2rdf-scripts/blob/master/hgnc/hgnc.php#L129
+
 ### Grinder
 
 * <https://github.com/cgutteridge/Grinder>
