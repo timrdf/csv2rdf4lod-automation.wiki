@@ -31,3 +31,7 @@ bash-3.2$ export CLASSPATH=$CLASSPATH`/Users/me/projects/plunk/bin/pl-situate-cl
 bash-3.2$ /Users/me/projects/plunk/bin/pl-situate-classpath.sh
 <nothing returned, since no new paths need to be added>
 ```
+
+### What is next
+
+* [[Directory conventions]]
