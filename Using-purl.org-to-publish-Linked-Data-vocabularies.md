@@ -27,4 +27,10 @@ AddType application/rdf+xml .rdf .owl
 AddType text/turtle .ttl
 ```
 
+* __Create an Advanced PURL__ at [purl.org](http://purl.org/docs/purl.html)
+    * __Path__ : http://purl.org/twc/vocab/between-the-edges/
+    * __Type of PURL__ : `Partial-redirect PURL`
+    * Target URL: http://sparql.tw.rpi.edu/vocab/between-the-edges
+    * __Maintainer IDs__ : `timrdf` (or, your user name in purl.org)
+
 ### What is next
