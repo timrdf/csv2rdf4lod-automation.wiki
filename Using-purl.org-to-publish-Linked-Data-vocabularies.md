@@ -38,4 +38,6 @@ AddType text/turtle .ttl
     * Target URL: http://sparql.tw.rpi.edu/vocab/between-the-edges
     * __Maintainer IDs__ : `timrdf` (or, your user name in purl.org)
 
+<a href="https://raw.github.com/timrdf/csv2rdf4lod-automation/master/doc/images/purl-org-partial-redirect-for-slash.png" alt="Creating an Advanced PURL"/>
+
 ### What is next
