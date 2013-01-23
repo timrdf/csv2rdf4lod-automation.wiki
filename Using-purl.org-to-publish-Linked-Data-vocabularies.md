@@ -11,7 +11,7 @@ Previous namespaces:
 
 Make a new one:
 * http://prefix.cc/bte, submit namespace http://purl.org/twc/vocab/between-the-edges/
-* Manage the OWL under version control:
+* Manage the OWL and TTL under version control:
     * https://github.com/timrdf/DataFAQs/blob/master/ontology/between-the-edges.owl
     * https://github.com/timrdf/DataFAQs/blob/master/ontology/between-the-edges.owl.ttl
 * Host the OWL and TTL on your server
