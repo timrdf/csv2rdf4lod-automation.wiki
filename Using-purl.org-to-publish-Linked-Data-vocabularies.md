@@ -21,6 +21,7 @@ Make a new one:
 Add an Apache multi-view:
 
 ```
+$ cat .htaccess 
 Options +MultiViews
 AddType application/rdf+xml .rdf .owl
 AddType text/turtle .ttl
