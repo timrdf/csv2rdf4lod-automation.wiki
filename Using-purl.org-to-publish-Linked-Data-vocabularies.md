@@ -40,4 +40,6 @@ AddType text/turtle .ttl
 
 <img src="https://raw.github.com/timrdf/csv2rdf4lod-automation/master/doc/images/purl-org-partial-redirect-for-slash.png" alt="Creating an Advanced PURL"/>
 
+<img src="https://raw.github.com/timrdf/csv2rdf4lod-automation/master/doc/images/purl-org-simple-redirect-for-base.png" alt="Creating a new PURL"/>
+
 ### What is next
