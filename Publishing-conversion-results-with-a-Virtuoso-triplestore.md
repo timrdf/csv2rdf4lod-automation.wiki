@@ -9,7 +9,7 @@ We assume that the Virtuoso triple store is already installed. If not, see <http
 
 ### Paths you need to know about an installed instance of Virtuoso
 
-When someone says, "_Hey! I just finished installing Virtuoso!_", ask them the locations of the following:
+When someone says, _"Hey! I just finished installing Virtuoso!"_, ask them the locations of the following:
 
 * 1) `/opt/virtuoso/` - the directory created when installing Virtuoso. It contains `bin/ lib/ share/ var/`.
 * 2) `/opt/virtuoso/bin/isql-v` - the command line client to the Virtuoso database.
