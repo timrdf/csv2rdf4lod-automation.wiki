@@ -4,6 +4,8 @@ This page describes how to configure and use [csv2rdf4lod-automation](https://gi
 
 We assume that the Virtuoso triple store is already installed. If not, see <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso>.
 
+Note that the [Prizms installer](https://github.com/timrdf/prizms/wiki/Installing-Prizms)handles much of this automatically now.
+
 
 ## Finding out what you need to know
 
@@ -112,4 +114,3 @@ As mentioned in [1](https://github.com/timrdf/csv2rdf4lod-automation/blob/master
 * ServerPort to the VM's IP?
 * An artifact of using our VMs. What's needed is to set the localhost IP to be the external IP and not 127.0.0.1. That IP is shared with the host server, and so everything connects to that rather than the VM.
 * Changing /etc/hosts for "localhost"...
-
