@@ -2,9 +2,9 @@
 
 `CSV2RDF4LOD_CONVERT_DATA_ROOT` is used in:
 
-* bin/util/cr-load-endpoint-metadata.sh
-* bin/util/cr-load-endpoint-metadataset.sh
-* bin/util/virtuoso/vdelete - to create a log file in `source/$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/cr-vdelete/version/$versionID/doc/logs`
+* bin/util/cr-load-endpoint-metadata.sh when [[Aggregating subsets of converted datasets]].
+* bin/util/cr-load-endpoint-metadataset.sh when [[Aggregating subsets of converted datasets]].
+* bin/util/virtuoso/vdelete - to create a log file in `source/$CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/cr-vdelete/version/$versionID/doc/logs`.
 * bin/util/virtuoso/vload - to see if Virtuoso can access the file that is to be loaded.
 
 
