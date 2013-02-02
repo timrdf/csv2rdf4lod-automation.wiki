@@ -4,6 +4,8 @@
 
 This page extends the minimal installation introduced in [[Installing csv2rdf4lod automation]]. See that first. 
 
+The [Prizms installer](https://github.com/timrdf/prizms/wiki/Installing-Prizms) accounts for everything on this page, so use that.
+
 For announcements that affect existing installations, see [[announcements regarding distribution]].
 
 ### Included Dependencies
