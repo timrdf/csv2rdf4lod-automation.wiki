@@ -12,6 +12,8 @@ For example, you could be working on LOGD, LOBD, SWQP, or OrgPedia. All of which
 
 In simple environments, the [my-csv2rdf4lod-source-me.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh) created when [installing csv2rdf4lod-automation](Installing csv2rdf4lod automation) does the job. But as you start working on many projects, collaborating with others through version control, and start using different machines, things can start to get a bit messy. This page offers some recommendations and best practices for managing the issues in these more complicated environments.
 
+Templates for each group of environment variables are available [here](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/conversion-root-stub/source).
+
 ### Naming conventions
 
 In the simple case of one machine, one project, and one you, stick with [my-csv2rdf4lod-source-me.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-source-me.sh). When you get more of any of those, the following naming conventions help organize the settings for [[CSV2RDF4LOD environment variables]] according to how, when, or why they should be used. The **for-**, **on-**, **as-**, and **when-** lend themselves to a nice sort order and indicate the type of environment variables the file contains.
