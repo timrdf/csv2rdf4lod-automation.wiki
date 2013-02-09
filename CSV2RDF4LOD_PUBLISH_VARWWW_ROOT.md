@@ -13,10 +13,10 @@ The htdocs directory has restricted unix permissions, and it is bad practice to 
 
 ### Scripts that use CSV2RDF4LOD_PUBLISH_VARWWW_ROOT
 
-* [bin/aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/aggregate-source-rdf.sh)
-* [bin/convert-aggregate.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/convert-aggregate.sh)
+* [bin/aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/aggregate-source-rdf.sh) uses it to determine which directory to link dump files to.
 * [bin/cr-ln-to-www-root.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-ln-to-www-root.sh)
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-full-dump.sh)
+* [bin/convert-aggregate.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/convert-aggregate.sh) This was the original script, but is deprecated in favor of the three above. This one is specific to aggregating RDF conversions of tabular data, while the newer scripts handle arbitrary RDF files.
 
 ### Getting the unix permissions correct
 
