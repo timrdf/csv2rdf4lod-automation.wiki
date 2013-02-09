@@ -5,11 +5,18 @@
 
 ### What we will cover
 
-The htdocs directory has restricted unix permissions, and it is bad practice to use `root` to write to that directory. This page describes how to set up a user for the project so that it can write to `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`.
+The htdocs directory has restricted unix permissions, and it is bad practice to use `root` to write to that directory. This page describes which scripts use the `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT` variable, and how to set up a user for the project so that it can write to `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`.
 
 ### Let's get to it!
 
 `CSV2RDF4LOD_PUBLISH_VARWWW_ROOT` is used to specify the path to the htdocs directory -- linking files within this directory will make them available on the web for download. The VoID metadata (created by the converter) references data dump URLs that need to exist within `$CSV2RDF4LOD_PUBLISH_VARWWW_ROOT`. The automation correctly places these files if `CSV2RDF4LOD_PUBLISH_VARWWW_DUMP_FILES` is true.
+
+### Scripts that use CSV2RDF4LOD_PUBLISH_VARWWW_ROOT
+
+* [bin/aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/aggregate-source-rdf.sh)
+* [bin/convert-aggregate.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/convert-aggregate.sh)
+* [bin/cr-ln-to-www-root.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-ln-to-www-root.sh)
+* [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-full-dump.sh)
 
 ### Getting the unix permissions correct
 
