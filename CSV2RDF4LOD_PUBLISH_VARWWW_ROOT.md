@@ -15,7 +15,7 @@ The htdocs directory has restricted unix permissions, and it is bad practice to 
 
 * [bin/aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/aggregate-source-rdf.sh) uses it to determine which directory to link dump files to. It avoids `sudo` ([here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh#L201)) if the directory's `stat --format=%U` is the same as `whoami`.
 * [bin/cr-ln-to-www-root.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-ln-to-www-root.sh) avoids `sudo` ([here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-ln-to-www-root.sh#L43)) if the directory's `stat --format=%U` is the same as `whoami`.
-* [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-full-dump.sh)
+* [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/cr-full-dump.sh) avoids `sudo` ([here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L178)) if the directory's `stat --format=%U` is the same as `whoami`.
 * [bin/convert-aggregate.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/convert-aggregate.sh) This was the original script, but is deprecated in favor of the three above. This one is specific to aggregating RDF conversions of tabular data, while the newer scripts handle arbitrary RDF files. It avoids `sudo` ([here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert-aggregate.sh#L492)) if the directory's `stat --format=%U` is the same as `whoami`.
 
 ### Getting the unix permissions correct
