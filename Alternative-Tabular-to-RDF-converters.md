@@ -189,3 +189,7 @@ Conversion to RDF is reported by the triple store evaluation literature, where t
 ### meta
 
 reuse comparison table from <http://www.toodledo.com/info/compare.php>?
+
+### Conferences
+
+PCI 2013 - [Special Session on the Web of Data (DATAWEB) Production and deployment of Open, Linked and Big Data](http://dataweb.medialab.ntua.gr/)
