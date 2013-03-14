@@ -6,7 +6,7 @@ When [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) conver
 
 So, the "largest" void:Dataset in the list above is conversion:AbstractDataset, and the "smallest" is conversion:LayerDataset.
 
-As described in [the naming phase](Conversion process phase: name), three provenance-related aspects are used to organize any third party data that are retrieved and converted by csv2rdf4lod. This allows us to clearly distinguish where our data came from, and which version we actually got. Each aspect is given a short, URI-friendly identifier string:
+As described in [the naming phase](Conversion process phase: name), three provenance-related aspects are used to organize any third party data that are csv2rdf4lod retrieves, converts, and republishes. This allows us to clearly distinguish where our data came from, and which version we actually got. Each aspect is given a short, URI-friendly identifier string:
 
 * source identifier - indicates the person/agent/organization that provided the data. For example, "epa-gov" provides a variety of datasets.
 * dataset identifier - indicates the logical group of data. For example, the EPA distinguishes between the datasets "photochemical-assessment-monitoring-stations-pams" and "historical-radnet-air-quality-data".
