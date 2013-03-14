@@ -11,3 +11,12 @@ As described in [the naming phase](https://github.com/timrdf/csv2rdf4lod-automat
 * source identifier - indicates the person/agent/organization that provided the data. For example, "epa-gov" provides a variety of datasets.
 * dataset identifier - indicates the logical group of data. For example, the EPA distinguishes between the datasets "photochemical-assessment-monitoring-stations-pams" and "historical-radnet-air-quality-data".
 * version identifier - indicates the version of a particular dataset. For example, you could have retrieved version "r23" (a designation from EPA themselves) three years ago, or I could have retrieved version "2013-Mar-14" today (because the EPA didn't provide a version designation for what they provided). For naming conventions, see [naming](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name).
+
+Given the base URI of our Linked Data site (say, http://lod.mine.org), we can create URIs for different groups of triples (void:Datasets):
+
+* http://lod.mine.org/source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams
+    * http://lod.mine.org/source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams/version/2011-Jan-11
+    * http://lod.mine.org/source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams/version/2013-Mar-14
+* http://lod.mine.org/source/epa-gov/dataset/historical-radnet-air-quality-data
+    * http://lod.mine.org/source/epa-gov/dataset/historical-radnet-air-quality-data/version/r23
+    * http://lod.mine.org/source/epa-gov/dataset/historical-radnet-air-quality-data/version/2013-Mar-14
