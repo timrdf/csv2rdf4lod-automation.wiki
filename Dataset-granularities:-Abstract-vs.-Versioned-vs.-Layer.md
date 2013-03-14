@@ -14,9 +14,9 @@ As described in [the naming phase](https://github.com/timrdf/csv2rdf4lod-automat
 
 Given the base URI of our Linked Data site (say, http://lod.mine.org), we can create URIs for different groups of triples (void:Datasets):
 
-* `http://lod.mine.org/`source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams
-    * `http://lod.mine.org/`source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams/version/2011-Jan-11
-    * `http://lod.mine.org/`source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams/version/2013-Mar-14
-* `http://lod.mine.org/`source/epa-gov/dataset/historical-radnet-air-quality-data
-    * `http://lod.mine.org/`source/epa-gov/dataset/historical-radnet-air-quality-data/version/r23
-    * `http://lod.mine.org/`source/epa-gov/dataset/historical-radnet-air-quality-data/version/2013-Mar-14
+* `http://lod.mine.org/source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams`
+    * `http://lod.mine.org/source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams/version/2011-Jan-11`
+    * `http://lod.mine.org/source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams/version/2013-Mar-14`
+* `http://lod.mine.org/source/epa-gov/dataset/historical-radnet-air-quality-data`
+    * `http://lod.mine.org/source/epa-gov/dataset/historical-radnet-air-quality-data/version/r23`
+    * `http://lod.mine.org/source/epa-gov/dataset/historical-radnet-air-quality-data/version/2013-Mar-14`
