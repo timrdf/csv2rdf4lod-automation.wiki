@@ -14,7 +14,12 @@ As described in [the naming phase](https://github.com/timrdf/csv2rdf4lod-automat
 
 To see the "Source/Dataset/Version" naming and the resulting "Abstract/Versioned/Layer" datasets hierarchy in action check out how it's used to (attempt to) keep the [White House Visitor Access Records](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Example:-White-House-Visitor-Access-Records) organized.
 
-Given the base URI of our Linked Data site (say, http://lod.mine.org), we can create URIs for different groups of triples (void:Datasets):
+Given the base URI of our Linked Data site (say, http://lod.mine.org), we can create URIs for different groups of triples (void:Datasets).
+
+* A conversion:AbstactDataset is the union of all triples from all its VersionedDatasets.
+* A conversion:VersionedDataset is created each time a group of files is retrieved from the third party. All triples produced from these files are grouped into the same conversion:VersionedDataset.
+* A conversion:LayerDataset is created each time the curator wants to produce a new RDF structure from the files in a conversion:VersionedDataset. Often, there are only two LayerDatasets: `raw` and `enhancement/1`, which is the naive conversion (with minimal interpretation and curation) and a first enhancement (which is a human curated restructuring to reuse vocabulary, entities, etc.). If some data users start using `enhancement/1` and the curator wishes to create an even better RDF representation, they can create a third (or, fourth, etc.) LayerDataset to provide the new value while maintaining backward data compatibility with those that are using previous layers.
+
 
 * `http://lod.mine.org/source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams` (a conversion:AbstractDataset) is the group of all triples from the following:
     * `http://lod.mine.org/source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams/version/2011-Jan-11` (a conversion:VersionedDataset) is the group of all triples that are produced from the group of files retrieved on January 11th, 2011.
