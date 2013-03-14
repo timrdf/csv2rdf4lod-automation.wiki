@@ -4,6 +4,7 @@ When [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) conver
 * conversion:VersionedDataset (subclass of void:Dataset that is a void:subset of conversion:AbstractDataset)
 * conversion:LayerDataset (subclass of void:Dataset that is a void:subset of conversion:VersionsedDataset)
 
+So, the "largest" void:Dataset in the list above is conversion:AbstractDataset, and the "smallest" is conversion:LayerDataset.
 
 As described in [the naming phase](Conversion process phase: name), three provenance-related aspects are used to organize any third party data that are retrieved. Each aspect is given a short, URI-friendly identifier string:
 
