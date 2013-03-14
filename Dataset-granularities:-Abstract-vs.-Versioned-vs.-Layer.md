@@ -10,4 +10,4 @@ As described in [the naming phase](Conversion process phase: name), three proven
 
 * source identifier - indicates the person/agent/organization that provided the data. For example, "epa-gov" provides a variety of datasets.
 * dataset identifier - indicates the logical group of data. For example, the EPA distinguishes between the datasets "photochemical-assessment-monitoring-stations-pams" and "historical-radnet-air-quality-data".
-* version identifier - indicates the version of a particular dataset. For example, you could have retrieved version "r23" - a designation from EPA themselves, or I could have retrieved version "2013-Mar-14" because the EPA didn't provide a version designation for what they provided.
+* version identifier - indicates the version of a particular dataset. For example, you could have retrieved version "r23" (a designation from EPA themselves) three years ago, or I could have retrieved version "2013-Mar-14" today (because the EPA didn't provide a version designation for what they provided).
