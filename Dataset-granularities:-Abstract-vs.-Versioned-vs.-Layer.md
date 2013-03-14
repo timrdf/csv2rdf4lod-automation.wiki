@@ -1,8 +1,8 @@
 When [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) converts tabular data to RDF, it also asserts metadata about the RDF using the [conversion](http://prefix.cc/conversion) vocabulary. One type of metadata that it asserts is [void](http://prefix.cc/void):Dataset details, which lets us group collections of triples in a hierarchical fashion. csv2rdf4lod groups triples into three specific types of void:Dataset:
 
 * conversion:AbstractDataset (subclass of void:Dataset)
-* conversion:VersionedDataset (subclass of void:Dataset that is a void:subset of conversion:AbstractDataset)
-* conversion:LayerDataset (subclass of void:Dataset that is a void:subset of conversion:VersionsedDataset)
+    * conversion:VersionedDataset (subclass of void:Dataset that is a void:subset of conversion:AbstractDataset)
+        * conversion:LayerDataset (subclass of void:Dataset that is a void:subset of conversion:VersionsedDataset)
 
 So, the "largest" void:Dataset in the list above is conversion:AbstractDataset, and the "smallest" is conversion:LayerDataset.
 
