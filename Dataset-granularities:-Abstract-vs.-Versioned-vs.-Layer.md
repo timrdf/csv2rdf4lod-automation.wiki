@@ -12,7 +12,7 @@ As described in [the naming phase](https://github.com/timrdf/csv2rdf4lod-automat
 * dataset identifier - indicates the logical group of data. For example, the EPA distinguishes between the datasets "photochemical-assessment-monitoring-stations-pams" and "historical-radnet-air-quality-data".
 * version identifier - indicates the version of a particular dataset. For example, you could have retrieved version "r23" (a designation from EPA themselves) three years ago, or I could have retrieved version "2013-Mar-14" today (because the EPA didn't provide a version designation for what they provided). For naming conventions, see [naming](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name).
 
-To see the "Source/Dataset/Version" naming and the resulting "Abstract/Versioned/Layer" datasets in action check out how it's used to (attempt to) keep the [White House Visitor Access Records](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Example:-White-House-Visitor-Access-Records) organized.
+To see the "Source/Dataset/Version" naming and the resulting "Abstract/Versioned/Layer" datasets hierarchy in action check out how it's used to (attempt to) keep the [White House Visitor Access Records](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Example:-White-House-Visitor-Access-Records) organized.
 
 Given the base URI of our Linked Data site (say, http://lod.mine.org), we can create URIs for different groups of triples (void:Datasets):
 
