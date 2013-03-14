@@ -17,6 +17,6 @@ Given the base URI of our Linked Data site (say, http://lod.mine.org), we can cr
 * `http://lod.mine.org/`source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams
     * `http://lod.mine.org/`source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams/version/2011-Jan-11
     * `http://lod.mine.org/`source/epa-gov/dataset/photochemical-assessment-monitoring-stations-pams/version/2013-Mar-14
-* `http://lod.mine.org/`source/__epa-gov__/dataset/__historical-radnet-air-quality-data__
-    * `http://lod.mine.org/`source/epa-gov/dataset/historical-radnet-air-quality-data/version/__r23__
-    * `http://lod.mine.org/`source/epa-gov/dataset/historical-radnet-air-quality-data/version/**2013-Mar-14**
+* `http://lod.mine.org/`source/epa-gov/dataset/historical-radnet-air-quality-data
+    * `http://lod.mine.org/`source/epa-gov/dataset/historical-radnet-air-quality-data/version/r23
+    * `http://lod.mine.org/`source/epa-gov/dataset/historical-radnet-air-quality-data/version/2013-Mar-14
