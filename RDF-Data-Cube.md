@@ -2,6 +2,12 @@
 
 email list:  [publishing-statistical-data@googlegroups.com](https://groups.google.com/forum/?fromgroups#!forum/publishing-statistical-data)
 
+### March 2013
+
+[A Dynamic Faceted Browser for Data Cube Statistical Data (pdf)](http://www.w3.org/2012/06/pmod/pmod2012_submission_12.pdf)
+
+[demo](http://vmsgov03.deri.ie:8080/RDF-faceted-browser/index.html?endpoint=http%3A%2F%2Fvmdeg01.deri.ie%3A8080%2Fqb%2Fquery)
+
 ### May 2012
 
 Sarven Capadisli:
