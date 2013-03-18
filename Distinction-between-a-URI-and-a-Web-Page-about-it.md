@@ -15,6 +15,10 @@ WHERE {
 } GROUP BY ?graph ORDER BY desc(?count)
 ```
 
+### Related work
+
+* http://dbooth.org/2012/fyn/Booth-fyn.pdf
+
 ### Historical notes
 
 * <http://logd.tw.rpi.edu/lab/faq/which_logd_uri_has_web_page>
