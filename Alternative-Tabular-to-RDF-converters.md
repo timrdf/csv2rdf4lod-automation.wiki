@@ -172,6 +172,7 @@ You can find out more about this tool here: http://www.io-informatics.com/produc
 * <http://tools.ietf.org/html/draft-gregorio-uritemplate-04>
 * <http://www.vivoweb.org/blog/2011/02/vivo-release-12-announcement>
 * http://www.applications.sciverse.com/action/appDetail/292651
+* http://www.niemanlab.org/2013/04/a-new-tool-for-extracting-tables-of-data-from-pdfs/
 
 ### Simple Sloppy Semantic Database
 
