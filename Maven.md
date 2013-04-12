@@ -1,5 +1,7 @@
 The csv2rdf4lod.jar is available via maven from https://orion.tw.rpi.edu/artifactory
 
+Your `pom.xml` should contain:
+
 ```
   <repositories>
     <repository>
