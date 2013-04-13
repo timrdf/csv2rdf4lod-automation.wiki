@@ -2,6 +2,9 @@
 
 **Semantic Automated Discovery and Integration** ([SADI](http://sadiframework.org)) is the coolest way to do web services. It requires so little, and naturally reuses the semantic web to communicate what each service *does* by using OWL semantics for its inputs and outputs. If OWL is too heavyweight, then you can also just use RDFS. Their source code is on [google code](http://code.google.com/p/sadi/source/browse/#svn%2Ftrunk), they have [sadi-discuss](http://groups.google.com/group/sadi-discuss) and [sadi-dev](http://groups.google.com/group/sadi-dev) email lists, and they offer some [training sessions](http://sadiframework.org/training/), which have some very straightforward and concise introduction materials.
 
+(protege's SADI plugin or [curl to POST](http://groups.google.com/group/sadi-discuss/browse_thread/thread/feab9db673108d68/e28d4d0e7538cb43?lnk=gst&q=curl#e28d4d0e7538cb43) an RDF file to it)
+
+
 ### SADI's hello world from curl
 
 Let's walk through a typical interaction with a SADI service.
@@ -178,8 +181,6 @@ and get the very disappointing response:
 ```
 
 A bit anti-climatic. And, the service doesn't provide contact information, so we're stuck. Bummer.
-
-
 
 ### What next?
 
