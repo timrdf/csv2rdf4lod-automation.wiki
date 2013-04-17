@@ -194,7 +194,7 @@ cp $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh retrieve.sh
 # it is invoked by retrieve.sh (or cr-retrieve.sh).
 #   (see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions)
 #
-# The conversion cockpit is the current working directory when this script is invoked.
+# When this script is invoked, the conversion cockpit is the current working directory.
 #
 ```
 
