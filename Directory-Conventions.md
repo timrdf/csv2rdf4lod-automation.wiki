@@ -236,6 +236,13 @@ base=${this%/bin/util/install-csv2rdf4lod-dependencies.sh}
 base=${base%/*}
 ```
 
+Setting classpath and path without depending on `CSV2RDF4LOD_HOME` being set.
+
+```
+HOME=$(cd ${0%/*/*} && echo ${PWD%/*})
+export CLASSPATH=$CLASSPATH`$HOME/bin/util/cr-situate-classpaths.sh`
+CSV2RDF4LOD_HOME=${CSV2RDF4LOD_HOME:?$HOME}
+```
 
 ### What is next
 
