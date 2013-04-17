@@ -185,7 +185,7 @@ cp $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh retrieve.sh
 #3> .
 #
 # This script is responsible for processing files in source/ and storing their modified forms
-# as files in manual/ directory. These modifies files should be ready for conversion.
+# as files in the manual/ directory. These modified files should be ready for conversion.
 # 
 # This script is also responsible for constructing the conversion trigger
 #   (e.g., with cr-create-conversion-trigger.sh -w manual/*.csv)
