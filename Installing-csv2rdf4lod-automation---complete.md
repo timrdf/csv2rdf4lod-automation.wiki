@@ -105,4 +105,4 @@ git checkout master
 
 ### Misc - Alternative CSV Parsers
 
-* <http://opencsv.sourceforge.net/>
+* <http://opencsv.sourceforge.net/> may have better licensing.
