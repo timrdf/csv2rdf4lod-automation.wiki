@@ -69,6 +69,7 @@ curl -H "Accept: text/plain" --data-binary http://healthdata.tw.rpi.edu/source/h
 See what they index in the last week:
 * http://sindice.com/search?q=date:last_week+domain:purl.org/twc/health
 * http://sindice.com/search?q=date:last_week+domain:healthdata.tw.rpi.edu
+* http://sindice.com/search?q=domain%3Aieeevis.tw.rpi.edu&nq=&fq=date%3Alast_week
 
 http://sindice.com/developers/publishing
 
