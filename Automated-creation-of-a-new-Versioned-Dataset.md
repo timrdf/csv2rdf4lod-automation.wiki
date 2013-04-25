@@ -171,7 +171,9 @@ cp $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh retrieve.sh
 ```
 
 
-### Codifying intermediate tweaks with a global 2manual.sh
+### Global 2manual.sh
+
+A global `2manual.sh` can codifying intermediate tweaks from `source/` to `manual/`.
 
 ```
 #!/bin/bash
