@@ -171,7 +171,7 @@ cp $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh retrieve.sh
 ```
 
 
-### Global 2manual.sh
+### Preparation trigger
 
 A global `2manual.sh` can codifying intermediate tweaks from `source/` to `manual/`.
 
