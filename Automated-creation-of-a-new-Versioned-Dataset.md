@@ -193,6 +193,7 @@ A global `2manual.sh` can codifying intermediate tweaks from `source/` to `manua
 #   (e.g., with cr-create-conversion-trigger.sh -w manual/*.csv)
 #
 # When this script resides in a cr:directory-of-versions directory,
+# (e.g. source/datahub-io/corpwatch/version)
 # it is invoked by retrieve.sh (or cr-retrieve.sh).
 #   (see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions)
 #
