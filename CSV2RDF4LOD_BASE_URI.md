@@ -19,4 +19,8 @@ export CSV2RDF4LOD_BASE_URI='http://aquarius.tw.rpi.edu/projects/provenanceweb'
 # or ...
 ```
 
+#### Needed by bin/cr-dataset-uri.sh
+
+[cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) needs `CSV2RDF4LOD_BASE_URI` to be set so that it can produce the dataset URI. If the variable is not set, it returns 
+
 ### What is next
