@@ -242,11 +242,13 @@ Setting classpath and path without depending on `CSV2RDF4LOD_HOME` being set.
 ```
 # from e.g. bin/cr-retrieve.sh
 HOME=$(cd ${0%/*} && echo ${PWD%/*})
+export PATH=$PATH`$HOME/bin/util/cr-situate-paths.sh`
 export CLASSPATH=$CLASSPATH`$HOME/bin/util/cr-situate-classpaths.sh`
 CSV2RDF4LOD_HOME=${CSV2RDF4LOD_HOME:?$HOME}
 
 # from e.g. bin/util/rdf2nt.sh (one extra /*)
 HOME=$(cd ${0%/*/*} && echo ${PWD%/*})
+export PATH=$PATH`$HOME/bin/util/cr-situate-paths.sh`
 export CLASSPATH=$CLASSPATH`$HOME/bin/util/cr-situate-classpaths.sh`
 CSV2RDF4LOD_HOME=${CSV2RDF4LOD_HOME:?$HOME}
 ```
