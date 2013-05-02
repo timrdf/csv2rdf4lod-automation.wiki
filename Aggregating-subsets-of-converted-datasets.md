@@ -365,10 +365,10 @@ The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three s
 
 Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently. (When a new entry appears, add a `+` to every other existing entry).
 
-* [bin/cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) (does not depend on `CSV2RDF4LOD_HOME`)
+* [bin/cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) * (does not depend on `CSV2RDF4LOD_HOME`)
 * bin/cr-publish-cockpit.sh ++++
 * bin/cr-publish-dcat-to-endpoint.sh +++
-* [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) ++* (uses `# - - - -` to delineate the source/* linking)
+* [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) ++ (uses `# - - - -` to delineate the source/* linking)
 * bin/cr-publish-isdefinedby-to-endpoint.py ++++
 * bin/cr-publish-isdefinedby-to-endpoint.sh ++++
 * bin/cr-publish-params-to-endpoint.sh ++++
