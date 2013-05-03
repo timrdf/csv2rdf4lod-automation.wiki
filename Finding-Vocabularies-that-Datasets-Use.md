@@ -15,7 +15,24 @@
 
 #### csv2rdf4lod-automation after conversion (via LOV)
 
-`tdbquery --loc=manual/lov.rdf.tdb --query=../../src/preferredNamespaceUri.rq --results csv | grep -v "^namespace"`
+LOV updates http://lov.okfn.org/dataset/lov/lov.rdf daily.
+
+`tdbquery --loc=manual/lov.rdf.tdb --query=../../src/preferredNamespaceUri.rq --results csv | grep -v "^namespace" | sort -u` produces:
+
+```
+http://aims.fao.org/aos/geopolitical.owl#
+http://cms-wg.sti2.org/ns/minimal-service-model#
+http://commontag.org/ns#
+http://contextus.net/ontology/ontomedia/core/expression#
+http://contextus.net/ontology/ontomedia/ext/common/trait#
+http://courseware.rkbexplorer.com/ontologies/courseware#
+http://creativecommons.org/ns#
+http://d-nb.info/standards/elementset/agrelon.owl#
+http://d-nb.info/standards/elementset/gnd#
+http://data.archiveshub.ac.uk/def/
+http://data.lirmm.fr/ontologies/food#
+...
+```
 
 #### csv2rdf4lod-automation after conversion (via prefix.cc)
 
