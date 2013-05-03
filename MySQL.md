@@ -1,6 +1,6 @@
 ### What we will cover
 
-This page describes how to generate an ERD diagram of an unknown mysql database (e.g. [corpwatch's](http://api.corpwatch.org/documentation/db_dump/corpwatch_api_tables_mysql.tar.gz)). First, we tried SchemaSpy, couldn't read from SQL scripts. Then, we [MySQL Workbench](http://dev.mysql.com/workbench/)
+This page describes how to generate an ERD diagram of an unknown mysql database (e.g. [corpwatch's](http://api.corpwatch.org/documentation/db_dump/corpwatch_api_tables_mysql.tar.gz)). First, we tried SchemaSpy, couldn't read from SQL scripts. Then, we [MySQL Workbench](http://dev.mysql.com/workbench/) to get what we want. 
 
 ### Let's get to it
 
@@ -37,3 +37,8 @@ http://dev.mysql.com/workbench
 
 * Notice the "No thanks, just start my download." in the bottom left corner that lets you download without signing up.
 * "Data Modeling" center pane when the application loads, "Create EER Model from SQL Script".
+
+
+#### database-diagram
+
+https://code.google.com/p/database-diagram looks worthwhile, but haven't played with it.
