@@ -2,6 +2,7 @@
 
 * [[One click data dump]] makes it easy to get all RDF from a Prizms node.
 * [util/p-and-c.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/p-and-c.sh) lists all properties and classes used in an RDF file.
+* [Linked Open Vocabularies](http://lov.okfn.org/dataset/lov/) and [prefix.cc](http://prefix.cc) maintain collections of vocabulary namespaces.
 * VoID can be used to describe [which vocabularies a dataset uses](http://www.w3.org/TR/2011/NOTE-void-20110303/#vocabularies).
 
 ### What we will cover
