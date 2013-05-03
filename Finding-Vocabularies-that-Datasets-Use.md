@@ -11,7 +11,13 @@
 
 ### Let's get to it
 
+#### csv2rdf4lod during conversion
+
+#### csv2rdf4lod-automation after conversion (via LOV)
+
 `tdbquery --loc=manual/lov.rdf.tdb --query=../../src/preferredNamespaceUri.rq --results csv | grep -v "^namespace"`
+
+#### csv2rdf4lod-automation after conversion (via prefix.cc)
 
 ### What is next
 
