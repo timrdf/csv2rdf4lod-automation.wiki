@@ -1,3 +1,9 @@
+### What we will cover
+
+This page describes how to generate an ERD diagram of an unknown mysql database (e.g. [corpwatch's](http://api.corpwatch.org/documentation/db_dump/corpwatch_api_tables_mysql.tar.gz)).
+
+### Let's get to it
+
 http://schemaspy.sourceforge.net/
 
 ```
