@@ -1,5 +1,6 @@
 ### What is first
 
+* VoID can be used to describe [which vocabularies a dataset uses](http://www.w3.org/TR/2011/NOTE-void-20110303/#vocabularies).
 
 ### What we will cover
 
