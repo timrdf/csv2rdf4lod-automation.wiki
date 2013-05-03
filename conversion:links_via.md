@@ -58,7 +58,8 @@ e.g. [data-gov's 1147 dataset](http://logd.tw.rpi.edu/source/data-gov/dataset/11
          a conversion:ObjectSameAsEnhancementViaLookup;
          conversion:links_via <http://www.rpi.edu/~lebot/lod-links/state-fips-dbpedia.ttl>,
                               <http://www.rpi.edu/~lebot/lod-links/state-fips-geonames.ttl>,
-                              <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>;
+                              <http://www.rpi.edu/~lebot/lod-links/state-fips-govtrack.ttl>,
+                              <http://logd.tw.rpi.edu/source/twc-rpi-edu/file/instance-hub-us-states-and-territories/version/2011-Apr-09/conversion/instance-hub-us-states-and-territories.csv.e1.ttl>;
          conversion:subject_of dcterms:identifier;
          # a conversion:DirectSameAsEnhancement; # This will reference any matching external URIs, too.
       ];
