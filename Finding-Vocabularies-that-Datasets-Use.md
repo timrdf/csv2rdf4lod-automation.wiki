@@ -64,6 +64,8 @@ http://data.lirmm.fr/ontologies/food#
 
 #### csv2rdf4lod-automation after conversion (via prefix.cc)
 
+prefix.cc provides its prefix mappings as [RDF](http://prefix.cc/popular/all.file.vann) and [CSV](http://prefix.cc/popular/all.file.csv).
+
 ### What is next
 
 * [[Finding Linksets among Linked Data Bubbles]]
