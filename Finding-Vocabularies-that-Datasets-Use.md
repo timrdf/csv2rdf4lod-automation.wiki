@@ -16,6 +16,17 @@
 
 #### csv2rdf4lod during conversion
 
+Every time the Java implementation of csv2rdf4lod asserts a triple, it also asserts the property and class that it asserted. The class `edu.rpi.tw.data.csv.valuehandlers.DefaultValueHandler` maintains `Set<URI>`s `assertedPredicates` and `assertedClasses`. Example code looks like:
+
+```
+ancilConn.add(valueR, additionalPredicate, templateFiller.tryExpand(additionalObject));
+super.assertedPredicates.add(additionalPredicate);
+if( additionalPredicate.equals(RDF.TYPE) ) {
+	super.assertedClasses.add((URI)templateFiller.tryExpand(additionalObject));
+}
+```
+
+
 #### csv2rdf4lod-automation after conversion (via LOV)
 
 LOV updates http://lov.okfn.org/dataset/lov/lov.rdf daily. We can get the vocabulary namespaces by applying the [query](https://github.com/timrdf/lodcloud/blob/master/data/source/lov-okfn-org/lov/src/preferredNamespaceUri.rq):
