@@ -3,6 +3,8 @@
 
 ### What we will cover
 
+* How csv2rdf4lod asserts `void:vocabulary` during conversion.
+* How csv2rdf4lod-automation discovers `void:vocabulary` after conversion.
 
 ### Let's get to it
 
