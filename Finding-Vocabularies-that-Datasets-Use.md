@@ -6,6 +6,8 @@
 
 * How csv2rdf4lod asserts `void:vocabulary` during conversion.
 * How csv2rdf4lod-automation discovers `void:vocabulary` after conversion.
+    * ... thanks to [Linked Open Vocabularies](http://lov.okfn.org/dataset/lov/)
+    * ... thanks to [prefix.cc](http://prefix.cc)
 
 ### Let's get to it
 
