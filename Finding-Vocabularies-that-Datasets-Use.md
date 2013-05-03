@@ -29,7 +29,8 @@ if( additionalPredicate.equals(RDF.TYPE) ) {
 The Java instrumenation above results in the metadata in `automatic/*.void.ttl`:
 
 ```
-<http://lofd.tw.rpi.edu/source/datahub-io/dataset/corpwatch/version/2013-Apr-24/conversion/enhancement/1> a void:Dataset;
+<http://lofd.tw.rpi.edu/source/datahub-io/dataset/corpwatch/version/2013-Apr-24/conversion/enhancement/1> 
+   a void:Dataset;
    conversion:uses_predicate void:inDataset , ov:csvRow , 
       ov:subjectDiscriminator , dcterms:isReferencedBy , e1:no_sic , 
       rdfs:label , e1:most_recent , e1:year , corpwatch_vocab:company_name , 
