@@ -23,5 +23,5 @@ Built-in database types and their required connection parameters:
 ```
 
 ```
-java -jar schemaSpy.jar -t mysql -db <dbName> [-s <schema>] -u <user> [-p <password>] -o <outputDir>
+java -jar schemaSpy.jar -t mysql -db <dbName> --all -u <user> [-p <password>] -o <outputDir>
 ```
