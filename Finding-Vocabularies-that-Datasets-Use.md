@@ -30,25 +30,23 @@ The Java instrumenation above results in the metadata in `automatic/*.void.ttl`:
 
 ```
 <http://lofd.tw.rpi.edu/source/datahub-io/dataset/corpwatch/version/2013-Apr-24/conversion/enhancement/1> a void:Dataset;
-        conversion:uses_predicate void:inDataset , ov:csvRow , 
-ov:subjectDiscriminator , dcterms:isReferencedBy , e1:no_sic , 
-rdfs:label , e1:most_recent , e1:year , corpwatch_vocab:company_name , 
-dcterms:
-title , e1:source_type , foaf:page , e1:top_parent_id , e1:min_year , 
-e1:num_children , dcterms:isPartOf , skos:broader , con:preferredURI , 
-e1:max_year , dcterms:identifier , e1:num_parents , prov:alterna
-teOf , datahub-io_vocab:bestLocation ;
-        void:vocabulary <http://rdfs.org/ns/void#> , 
-<http://open.vocab.org/terms/> , <http://purl.org/dc/terms/> , 
-<http://lofd.tw.rpi.edu/source/datahub-io/dataset/corpwatch/vocab/enhancement/1/> , 
-<http
-://www.w3.org/2000/01/rdf-schema#> , 
-<http://lofd.tw.rpi.edu/source/datahub-io/dataset/corpwatch/vocab/> , 
-<http://xmlns.com/foaf/0.1/> , <http://www.w3.org/2004/02/skos/core#> , 
-<http://www.w3.org/2000/10
-/swap/pim/contact#> , 
-<http://www.w3.org/ns/prov#> , 
-<http://lofd.tw.rpi.edu/source/datahub-io/vocab/> .
+   conversion:uses_predicate void:inDataset , ov:csvRow , 
+      ov:subjectDiscriminator , dcterms:isReferencedBy , e1:no_sic , 
+      rdfs:label , e1:most_recent , e1:year , corpwatch_vocab:company_name , 
+      dcterms:title , e1:source_type , foaf:page , e1:top_parent_id , e1:min_year , 
+      e1:num_children , dcterms:isPartOf , skos:broader , con:preferredURI , 
+      e1:max_year , dcterms:identifier , e1:num_parents , prov:alternateOf , 
+      datahub-io_vocab:bestLocation ;
+
+   void:vocabulary <http://rdfs.org/ns/void#> , 
+      <http://open.vocab.org/terms/> , <http://purl.org/dc/terms/> , 
+      <http://lofd.tw.rpi.edu/source/datahub-io/dataset/corpwatch/vocab/enhancement/1/> , 
+      <http://www.w3.org/2000/01/rdf-schema#> , 
+      <http://lofd.tw.rpi.edu/source/datahub-io/dataset/corpwatch/vocab/> , 
+      <http://xmlns.com/foaf/0.1/> , <http://www.w3.org/2004/02/skos/core#> , 
+      <http://www.w3.org/2000/10/swap/pim/contact#> , 
+      <http://www.w3.org/ns/prov#> , 
+      <http://lofd.tw.rpi.edu/source/datahub-io/vocab/> .
 ```
 
 
