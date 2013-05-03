@@ -16,10 +16,10 @@
 
 #### csv2rdf4lod during conversion
 
-Every time the Java implementation of csv2rdf4lod asserts a triple, it also asserts the property and class that it asserted. The class `edu.rpi.tw.data.csv.valuehandlers.DefaultValueHandler` maintains `Set<URI>`s `assertedPredicates` and `assertedClasses`. Example code looks like:
+Every time the Java implementation of csv2rdf4lod asserts a triple, it also asserts the property and class that it asserted. The class `edu.rpi.tw.data.csv.valuehandlers.DefaultValueHandler` maintains `Set<URI>`s `assertedPredicates` and `assertedClasses`. Example [Sesame](http://www.openrdf.org/) code looks like:
 
 ```
-ancilConn.add(valueR, additionalPredicate, templateFiller.tryExpand(additionalObject));
+repositoryConnection.add(valueR, additionalPredicate, templateFiller.tryExpand(additionalObject));
 super.assertedPredicates.add(additionalPredicate);
 if( additionalPredicate.equals(RDF.TYPE) ) {
 	super.assertedClasses.add((URI)templateFiller.tryExpand(additionalObject));
