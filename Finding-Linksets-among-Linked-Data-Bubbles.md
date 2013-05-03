@@ -81,3 +81,4 @@ This is cheaper to calculate because we don't need to go through the hassle of f
 * How can we model the Linkset calculation so that it naturally provides justification for the resulting CKAN annotation? (SIO-qualifying the void:triples triple and saying it prov:wasDerivedFrom the analysis that produced it. Tie into Jim's aggregation thesis?)
 * Some thoughts on [How to characterize a list of RDF node URIs](https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs)
 * [CKAN lodcloud RDF vocabulary](https://github.com/timrdf/DataFAQs/wiki/CKAN-lodcloud-RDF-vocabulary) to use [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) to submit the Linksets to CKAN.
+* [[Finding Vocabularies that Datasets Use]]
