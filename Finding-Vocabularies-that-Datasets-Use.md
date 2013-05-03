@@ -1,7 +1,7 @@
 ### What is first
 
 * [[One click data dump]] makes it easy to get all RDF from a Prizms node.
-* [util/p-and-c.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/p-and-c.sh) provides all properties and classes used in an RDF file.
+* [util/p-and-c.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/p-and-c.sh) lists all properties and classes used in an RDF file.
 * VoID can be used to describe [which vocabularies a dataset uses](http://www.w3.org/TR/2011/NOTE-void-20110303/#vocabularies).
 
 ### What we will cover
