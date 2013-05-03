@@ -86,6 +86,46 @@ http://data.lirmm.fr/ontologies/food#
 ...
 ```
 
+
+`lofd@lofd:~/prizms/lofd/data/source/us/cr-full-dump/version/latest$ p-and-c.sh publish/lofd-tw-rpi-edu.nt.gz  | sort -u` lists all properties and classes used in the [[One click data dump]], which looks like:
+
+```
+
+http://inference-web.org/2.0/pml-justification.owl#hasAntecedentList
+http://inference-web.org/2.0/pml-justification.owl#hasConclusion
+http://inference-web.org/2.0/pml-justification.owl#hasIndex
+http://inference-web.org/2.0/pml-justification.owl#hasInferenceEngine
+http://inference-web.org/2.0/pml-justification.owl#hasInferenceRule
+http://inference-web.org/2.0/pml-justification.owl#hasSourceUsage
+http://inference-web.org/2.0/pml-justification.owl#InferenceStep
+http://inference-web.org/2.0/pml-justification.owl#isConsequentOf
+http://inference-web.org/2.0/pml-justification.owl#NodeSet
+http://inference-web.org/2.0/pml-provenance.owl#hasFormat
+...
+http://openprovenance.org/ontology#cause
+http://openprovenance.org/ontology#effect
+http://openprovenance.org/ontology#endTime
+http://openprovenance.org/ontology#WasControlledBy
+http://open.vocab.org/terms/csvCol
+http://open.vocab.org/terms/csvHeader
+http://open.vocab.org/terms/csvRow
+http://provenanceweb.org/ns/pml#TranslationActivity
+http://purl.org/dc/terms/author
+http://purl.org/dc/terms/contributor
+http://purl.org/dc/terms/created
+http://purl.org/dc/terms/creator
+...
+http://www.w3.org/ns/prov#wasGeneratedBy
+http://www.w3.org/ns/prov#wasQuotedFrom
+http://xmlns.com/foaf/0.1/accountName
+http://xmlns.com/foaf/0.1/Agent
+http://xmlns.com/foaf/0.1/isPrimaryTopicOf
+http://xmlns.com/foaf/0.1/OnlineAccount
+http://xmlns.com/foaf/0.1/primaryTopic
+http://xmlns.com/foaf/0.1/topic
+```
+
+
 #### csv2rdf4lod-automation after conversion (via prefix.cc)
 
 prefix.cc provides its prefix mappings as [RDF](http://prefix.cc/popular/all.file.vann) and [CSV](http://prefix.cc/popular/all.file.csv).
