@@ -125,6 +125,7 @@ http://xmlns.com/foaf/0.1/primaryTopic
 http://xmlns.com/foaf/0.1/topic
 ```
 
+[This update](https://github.com/timrdf/csv2rdf4lod-automation/commit/ccbe429c1385637207bb2f2055c4a3336df1eaaf#L0R185) to [bin/secondary/cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh) implements it, which is invoked by [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh).
 
 #### csv2rdf4lod-automation after conversion (via prefix.cc)
 
