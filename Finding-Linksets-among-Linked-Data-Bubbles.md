@@ -40,7 +40,7 @@ returns the following RDF triples (among others). The one we need is **void:uriS
 <http://logd.tw.rpi.edu/id/medicare-gov/provider/340071>.
 
 
-[cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh) creates a versioned dataset.
+[cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh) creates a versioned dataset. Use `find automatic -type f -size +0b -name linkset.txt` to find non-zero linksets.
 
 
 #### Modeling the Linkset
