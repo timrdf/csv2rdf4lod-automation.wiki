@@ -1,5 +1,6 @@
 ### What is first
 
+* Partial redirects described at http://purl.oclc.org/docs/faq.html#toc1.9
 
 ### What we will cover
 
