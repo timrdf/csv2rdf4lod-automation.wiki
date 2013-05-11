@@ -107,7 +107,7 @@ doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.708090
     * Uses SPARQL-inspired mapping language.
     * Creates a wiki page ([e.g.](http://wiki.publicdata.eu/wiki/Csv2rdf:0001d90c-eeb8-4857-bf33-ea25850a24cc)) for each mapping. Page permit "retransform" and "download result RDF" functions, and points back to original dataset download file.
     * Enables dataset navigation according to shared property use (but not actually useful when you click around as a user).
-    * Results are not available as best-practice Linked Data. ([this](http://wiki.publicdata.eu/wiki/Special:URIResolver/Csv2rdf-3A0001d90c-2Deeb8-2D4857-2Dbf33-2Dea25850a24cc) is sitting around, but doesn't reuse appropriate properties and is not available via conneg)
+    * Results are not available as best-practice Linked Data. ([this](http://wiki.publicdata.eu/wiki/Special:URIResolver/Csv2rdf-3A0001d90c-2Deeb8-2D4857-2Dbf33-2Dea25850a24cc) is sitting around, but doesn't reuse appropriate properties, is not available via conneg, and does not provide the mapping itself.)
     * "mapping creation can be easily crowdsourced" - but I doubt many in a crowd could figure out how to use their system.
     * Only provides one namespace for properties (plus reuse of external properties). csv2rdf4lod provides for hierarchical vocabulary namespaces according to the source organization and dataset (and, dataset version if desired).
     * Converts at 4k triples/second, which is the same order of magnitude as csv2rdf4lod.
