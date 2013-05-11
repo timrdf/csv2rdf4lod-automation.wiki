@@ -108,6 +108,7 @@ doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.708090
     * Creates a wiki page ([e.g.](http://wiki.publicdata.eu/wiki/Csv2rdf:0001d90c-eeb8-4857-bf33-ea25850a24cc)) for each mapping. Page permit "retransform" and "download result RDF" functions, and points back to original dataset download file.
     * Enables dataset navigation according to shared property use (but not actually useful when you click around as a user).
     * Their exemplar: http://wiki.publicdata.eu/wiki/Csv2rdf:00e0737c-6920-479a-9916-ff83b9de692c
+    * Can get a wiki page's source text by submitting the page name to [Special:Export](http://wiki.publicdata.eu/wiki/Special:Export).
     * Results are not available as best-practice Linked Data. ([this](http://wiki.publicdata.eu/wiki/Special:URIResolver/Csv2rdf-3A0001d90c-2Deeb8-2D4857-2Dbf33-2Dea25850a24cc) is sitting around or could be found from the [RDF export module](http://wiki.publicdata.eu/wiki/Special:ExportRDF), but it doesn't reuse appropriate properties, is not available via conneg, and does not provide the mapping itself.)
     * The [most used properties](http://wiki.publicdata.eu/wiki/Most_used_properties) are all invented - nothing is reused from an external vocab.
     * "mapping creation can be easily crowdsourced" - but I doubt many in a crowd could figure out how to use their system.
