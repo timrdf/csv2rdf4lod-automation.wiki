@@ -115,7 +115,7 @@ doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.708090
     * Does not report on real use or acceptance of tool/results
     * Claims "main challenge" is to find headers. That's our biggest problem?
     * Cannot handle multiple tables in an archive file.
-    * Very "deliberately minimal" "mapping language": where is the header, what is delimiter, what property do I use for a column, what row/col do I omit? 
+    * Very "deliberately minimal" "mapping language", which is a subset of csv2rdf4lod's structural parameters: [where is the header](conversion:HeaderRow), what is [delimiter](conversion:delimits_cell), what property do I use for a column ([conversion:label](conversion:label), [conversion:equivalent_property](conversion:equivalent_property), [conversion:subproperty_of](conversion:subproperty_of)), what row/col do I [omit](conversion:Omitted) (especially [if it is empty](conversion:Only_if_column))? 
     * Can only handle "one dimensional" tabular organizations (i.e. row-based, as opposed to [cell-based](Converting with cell based subjects))
 * Mulwad et al. [Automatically Generating Government Linked Data from Tables](http://ebiquity.umbc.edu/paper/html/id/552/Automatically-Generating-Government-Linked-Data-from-Tables) (AAAI 2011) use ontologies and existing linked data to drive suggestions for enhancements.
 
