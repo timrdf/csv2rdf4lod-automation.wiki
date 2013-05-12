@@ -4,7 +4,11 @@
 
 ### What we will cover
 
+Ermilov et al. presented a wiki-based approach to crowd-sourcing the enhancements of ~9k datasets listed at http://publicdata.eu.
+
 A summary and review of Ermilov's wiki.publicdata.eu [CSV2RDF Application](http://wiki.publicdata.eu/wiki/CSV2RDF_Application).
+
+A year after its publication, how far have the enhancements come?
 
 ### Let's get to it
 
@@ -20,7 +24,7 @@ A summary and review of Ermilov's wiki.publicdata.eu [CSV2RDF Application](http:
       prov:wasAttributedTo <http://wiki.publicdata.eu/wiki/User:Soeren>;
 ```
 
-#### How many existing vocabulary terms did the crowd-sourced enhancement produce:
+#### How many existing vocabulary terms did the crowd-sourced enhancement produce?
 
 `find manual/pages -name "*.xml.ttl" | xargs -L1 grep "conversion:label" | sed 's/conversion:label//' | grep : | sed 's/^ *"/"/' | grep -v " " | sort -u` only shows 18 CURIE/URIs:
 
