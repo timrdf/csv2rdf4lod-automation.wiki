@@ -78,4 +78,4 @@ Mapping Capabilities Shortcomings:
 * It can't specify a datatype for a cell's value like [conversion:range](conversion:range) does (e.g. ""85" is an xsd:integer).
 * It can't "promote" a cell value to a URI like [conversion:range](conversion:range) does (e.g. "http://www.google.co.nz" becomes <<http://www.google.co.nz>>).
 * It can't type a URI to a given class like [conversion:range_template](conversion:range_template)/[conversion:subclass_of](conversion:subclass_of) do (e.g. <<http://www.google.co.nz>> is a sioc:Space).
-* It's property creation strategy (put everything into http://wiki.publicdata.eu/ontology/) is not conservative enough and fosters collisions.
+* It's property creation strategy (put everything into http://wiki.publicdata.eu/ontology/) is not conservative enough and fosters collisions. csv2rdf4lod uses a hierarchical naming based on the publishing organization, the dataset, and the version of the dataset (the so-called "[SDV naming](Conversion process phase: name)").
