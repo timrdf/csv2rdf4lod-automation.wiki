@@ -6,7 +6,7 @@
 
 Ermilov et al. presented a wiki-based approach to crowd-sourcing the enhancements of ~9k datasets listed at http://publicdata.eu ([WebSci 2012 paper](http://svn.aksw.org/papers/2013/WebSci_CSV2RDF/public.pdf)).
 
-A year after its publication, how far have the enhancements come?
+A year after its publication, how far has the crowd-sourcing come?
 
 This pages provides a summary and review of Ermilov's wiki.publicdata.eu [CSV2RDF Application](http://wiki.publicdata.eu/wiki/CSV2RDF_Application).
 
