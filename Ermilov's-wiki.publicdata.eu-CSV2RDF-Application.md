@@ -56,6 +56,7 @@ Fifteen terms were reused from [nine vocabularies](http://prefix.cc/cgov,dce,foa
 ### Benefits
 
 * Enables community-editable mappings using an existing mechanism (wikimedia).
+* The main CKAN dataset listing site links to the mapping wiki.
 * User-invokable reconversion.
 
 ### Shortcomings
@@ -67,8 +68,10 @@ Usability:
 
 Linked Data Best Practices:
 
+* `curl -H "Accept: application/rdf+xml" -L http://publicdata.eu/dataset/directgov-referring-sites` returns a gzipped HTML file.
 * The mappings are expressed in RDF; they are only expressed mediawiki template arguments (and sparqlify behind the scenes, but they aren't available for public inspection).
 * The mappings are not described with RDF, since it's just a wiki page. They do not refer back to the dataset that they enhance, and they do not refer to the resulting RDF conversion.
+
 
 Mapping capabilities:
 
