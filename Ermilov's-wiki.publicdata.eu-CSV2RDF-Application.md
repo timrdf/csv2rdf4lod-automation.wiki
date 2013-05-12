@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-Ermilov et al. presented a wiki-based approach to crowd-sourcing the enhancements of ~9k datasets listed at http://publicdata.eu.
+At WebSci 2013, Ermilov et al. presented a wiki-based approach to crowd-sourcing the enhancements of ~9k datasets listed at http://publicdata.eu ([paper](http://svn.aksw.org/papers/2013/WebSci_CSV2RDF/public.pdf)).
 
 A year after its publication, how far have the enhancements come?
 
