@@ -70,7 +70,7 @@ Linked Data Best Practices Shortcomings:
 
 * `curl -H "Accept: application/rdf+xml" -L http://publicdata.eu/dataset/directgov-referring-sites` returns a gzipped HTML file (appending `.rdf` works, though: http://publicdata.eu/dataset/directgov-referring-sites.rdf).
 * The mappings are NOT expressed in RDF; they are only expressed as mediawiki template arguments (and sparqlify behind the scenes, but they aren't available for public inspection). Although the intent is to make them easy to read/write for a novice, that does not mean that they shouldn't be lifted behind the scenes and made available as RDF for other systems to use.
-* The mappings are NOT described with RDF, since it's just a wiki page (The Special:Export can be used, but it's not findable from the page itself using linked data principles). The mapping description does NOT refer back to the dataset that they enhance [using RDF], and they do NOT refer to the resulting RDF conversion [using RDF].
+* The mappings are NOT described with RDF, since it's just a wiki page (The [Special:Export](http://wiki.publicdata.eu/wiki/Special:Export) can be used, but it's not findable from the page itself using linked data principles). The mapping description does NOT refer back to the dataset that they enhance [using RDF], and they do NOT refer to the resulting RDF conversion [using RDF].
 * The namespace used (http://wiki.publicdata.eu/ontology/) for the RDF properties 404s.
 
 Mapping Capabilities Shortcomings:
