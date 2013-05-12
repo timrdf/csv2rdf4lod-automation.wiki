@@ -1,5 +1,15 @@
 http://wiki.publicdata.eu/wiki/CSV2RDF_Application
 
+`find manual/pages -name "*.ttl" | xargs -L1 grep "wasAttributedTo" | sort -u` shows only a handful of contributors:
+
+```
+      prov:wasAttributedTo <http://wiki.publicdata.eu/wiki/User:178.25.43.32>;
+      prov:wasAttributedTo <http://wiki.publicdata.eu/wiki/User:2001:638:902:2010:0:168:35:101>;
+      prov:wasAttributedTo <http://wiki.publicdata.eu/wiki/User:Iermilov>;
+      prov:wasAttributedTo <http://wiki.publicdata.eu/wiki/User:IvanErmilov>;
+      prov:wasAttributedTo <http://wiki.publicdata.eu/wiki/User:Soeren>;
+```
+
 `find manual/pages -name "*.xml.ttl" | xargs -L1 grep "conversion:label" | sed 's/conversion:label//' | grep : | sed 's/^ *"/"/' | grep -v " " | sort -u` only shows 18 CURIE/URIs:
 
 ```
