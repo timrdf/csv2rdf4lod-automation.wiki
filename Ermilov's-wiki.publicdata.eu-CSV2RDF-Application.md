@@ -63,7 +63,7 @@ Fifteen terms were reused from [nine vocabularies](http://prefix.cc/cgov,dce,foa
 
 Usability Shortcomings:
 
-* The wiki-page is hard to use because it is disconnected from the original and resulting data.
+* The wiki-page is hard to use because it is disconnected from both the original and resulting data.
 * The community hasn't used the tool, even though it has been available for a year.
 
 Linked Data Best Practices Shortcomings:
