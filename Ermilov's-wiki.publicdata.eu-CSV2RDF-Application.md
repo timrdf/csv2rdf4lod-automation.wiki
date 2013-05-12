@@ -8,7 +8,7 @@ A summary and review of Ermilov's wiki.publicdata.eu [CSV2RDF Application](http:
 
 ### Let's get to it
 
-How many people contributed to the "crowd-source" enhancement?
+#### How many people contributed to the "crowd-source" enhancement?
 
 `find manual/pages -name "*.ttl" | xargs -L1 grep "wasAttributedTo" | sort -u` shows only a handful of contributors:
 
@@ -19,6 +19,8 @@ How many people contributed to the "crowd-source" enhancement?
       prov:wasAttributedTo <http://wiki.publicdata.eu/wiki/User:IvanErmilov>;
       prov:wasAttributedTo <http://wiki.publicdata.eu/wiki/User:Soeren>;
 ```
+
+#### How many existing vocabulary terms did the crowd-sourced enhancement produce:
 
 `find manual/pages -name "*.xml.ttl" | xargs -L1 grep "conversion:label" | sed 's/conversion:label//' | grep : | sed 's/^ *"/"/' | grep -v " " | sort -u` only shows 18 CURIE/URIs:
 
