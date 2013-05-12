@@ -14,6 +14,8 @@ This pages provides a summary and review of Ermilov's wiki.publicdata.eu [CSV2RD
 
 #### How many people contributed to the "crowd-source" enhancement?
 
+Four accounts contributed, and the two non-author accounts provided fewer than ten contributions.
+
 `find manual/pages -name "*.ttl" | xargs -L1 grep "wasAttributedTo" | sort -u` shows only a handful of contributors:
 
 ```
