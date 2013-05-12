@@ -55,6 +55,7 @@ Fifteen terms were reused from [nine vocabularies](http://prefix.cc/cgov,dce,foa
 
 ### Benefits
 
+* Enables community-editable mappings using an existing mechanism (wikimedia).
 * User-invokable reconversion.
 
 ### Shortcomings
@@ -62,6 +63,7 @@ Fifteen terms were reused from [nine vocabularies](http://prefix.cc/cgov,dce,foa
 Usability:
 
 * The wiki-page is hard to use because it is disconnected from the original and resulting data.
+* The community hasn't used the tool, even though it has been available for use for a year.
 
 Linked Data Best Practices:
 
