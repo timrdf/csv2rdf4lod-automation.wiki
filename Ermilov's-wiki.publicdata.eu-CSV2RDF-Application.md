@@ -30,7 +30,7 @@ Four accounts contributed, and the two non-author accounts provided fewer than t
 
 Fifteen terms were reused from [nine vocabularies](http://prefix.cc/cgov,dce,foaf,org,pc,rdf,rdfs,skos,whois) for more than 9,000 datasets. We skip the three non-CURIEs listed below because it is not clear that they are RDF terms.
 
-`find manual/pages -name "*.xml.ttl" | xargs -L1 grep "conversion:label" | sed 's/conversion:label//' | grep : | sed 's/^ *"/"/' | grep -v " " | sort -u` only shows 18 CURIE/URIs:
+`find manual/pages -name "*.xml.ttl" | xargs -L1 grep "conversion:label" | sed 's/conversion:label//' | grep : | sed 's/^ *"/"/' | grep -v " " | sort -u`:
 
 ```
 "cgov:fullTimeEquivalentSalary";
