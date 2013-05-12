@@ -85,4 +85,4 @@ Mapping Capabilities Shortcomings:
 
 Provenance and Metadata Shortcomings:
 
-* The RDF produced by 
+* (to be enumerated)
