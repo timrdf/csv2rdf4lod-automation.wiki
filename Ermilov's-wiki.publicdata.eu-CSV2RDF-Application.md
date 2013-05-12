@@ -8,6 +8,8 @@ A summary and review of Ermilov's wiki.publicdata.eu [CSV2RDF Application](http:
 
 ### Let's get to it
 
+How many people contributed to the "crowd-source" enhancement?
+
 `find manual/pages -name "*.ttl" | xargs -L1 grep "wasAttributedTo" | sort -u` shows only a handful of contributors:
 
 ```
