@@ -61,18 +61,18 @@ Fifteen terms were reused from [nine vocabularies](http://prefix.cc/cgov,dce,foa
 
 ### Shortcomings
 
-Usability:
+Usability Shortcomings:
 
 * The wiki-page is hard to use because it is disconnected from the original and resulting data.
 * The community hasn't used the tool, even though it has been available for use for a year.
 
-Linked Data Best Practices:
+Linked Data Best Practices Shortcomings:
 
 * `curl -H "Accept: application/rdf+xml" -L http://publicdata.eu/dataset/directgov-referring-sites` returns a gzipped HTML file (appending `.rdf` works, though: http://publicdata.eu/dataset/directgov-referring-sites.rdf).
 * The mappings are NOT expressed in RDF; they are only expressed as mediawiki template arguments (and sparqlify behind the scenes, but they aren't available for public inspection). Although the intent is to make them easy to read/write for a novice, that does not mean that they shouldn't be lifted behind the scenes and made available as RDF for other systems to use.
 * The mappings are NOT described with RDF, since it's just a wiki page (The Special:Export can be used, but it's not findable from the page itself using linked data principles). The mapping description does NOT refer back to the dataset that they enhance [using RDF], and they do NOT refer to the resulting RDF conversion [using RDF].
 
-Mapping capabilities:
+Mapping Capabilities Shortcomings:
 
 * It can't specify a datatype for a cell's value like [conversion:range](conversion:range) does (e.g. ""85" is an xsd:integer).
 * It can't "promote" a cell value to a URI like [conversion:range](conversion:range) does (e.g. "http://www.google.co.nz" becomes <http://www.google.co.nz>).
