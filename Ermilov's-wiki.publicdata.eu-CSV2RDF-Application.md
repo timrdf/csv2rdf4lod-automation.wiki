@@ -63,6 +63,11 @@ Usability:
 
 * The wiki-page is hard to use because it is disconnected from the original and resulting data.
 
+Linked Data Best Practices:
+
+* The mappings are expressed in RDF; they are only expressed mediawiki template arguments (and sparqlify behind the scenes, but they aren't available for public inspection).
+* The mappings are not described with RDF, since it's just a wiki page. They do not refer back to the dataset that they enhance, and they do not refer to the resulting RDF conversion.
+
 Mapping capabilities:
 
 * It can't specify a datatype for a cell's value like [conversion:range](conversion:range) does (e.g. ""85" is an xsd:integer).
