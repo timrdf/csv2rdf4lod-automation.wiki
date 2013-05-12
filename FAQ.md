@@ -14,13 +14,13 @@
     cat: automatic/uk-offshore-oil-wells.csv.raw.ttl: No such file or directory
        convert.sh done
     convert-aggregate.sh delaying publishing until an enhancement is available.
-      To publish with only raw, set CSV2RDF4LOD_PUBLISH_DELAY_UNTIL_ENHANCED="false" in $CSV2RDF4LOD_HOME/source-me.sh.
+      To publish with only raw, set CSV2RDF4LOD_PUBLISH_DELAY_UNTIL_ENHANCED="false" in $CSV2RDF4LOD_HOME/my-csv2rdf4lod-source-me.sh.
       To publish raw with enhanced, add enhancement to manual/uk-offshore-oil-wells.csv.e1.params.ttl and rerun convert...wells.sh
       To force publishing now, run publish/bin/publish.sh
     ===========================================================================================
 
 By default, csv2rdf4lod-automation requests 3GB of memory for csv2rdf4lod.
-To reduce that, in your `source-me.sh`, change:
+To reduce that, in your `my-csv2rdf4lod-source-me.sh`, change:
 ```
     export CSV2RDF4LOD_CONVERTER=""
 ```
