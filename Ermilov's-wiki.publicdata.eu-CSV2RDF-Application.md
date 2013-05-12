@@ -74,7 +74,7 @@ Linked Data Best Practices Shortcomings:
 * The mappings are NOT described with RDF, since it's just a wiki page (The [Special:Export](http://wiki.publicdata.eu/wiki/Special:Export) can be used, but it's not findable from the page itself using linked data principles). The mapping description does NOT refer back to the dataset that they enhance [using RDF], and they do NOT refer to the resulting RDF conversion [using RDF].
 * The namespace used (http://wiki.publicdata.eu/ontology/) for the RDF properties 404s.
 * The site for the converter tool (http://sparqlify.org/wiki/Main_Page) 404s.
-* The RDF conversion dump files use the NTriples serialization but have the extension `.rdf` (which is generally reserved for `application/rdf+xml` serialization). (e.g. http://csv2rdf.aksw.org/sparqlified/f449751c-68d3-4f84-8fe3-5c3a4cb86c84_default-tranformation-configuration.rdf)
+* The RDF conversion dump files use the NTriples serialization but have the extension `.rdf` (which is generally reserved for `application/rdf+xml` serialization). (e.g. http://csv2rdf.aksw.org/sparqlified/f449751c-68d3-4f84-8fe3-5c3a4cb86c84_default-tranformation-configuration.rdf). This confuses even the best-of-breed RDF serialization tools.
 
 Mapping Capabilities Shortcomings:
 
