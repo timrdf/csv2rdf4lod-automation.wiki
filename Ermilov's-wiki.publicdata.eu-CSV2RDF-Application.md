@@ -1,6 +1,6 @@
 ### What is first
 
-* [Notes within the alternates list](Alternative-Tabular-to-RDF-converters#ermilovs-wikipublicdataeu-csv2rdf-application)
+* [Notes within the alternate converters list](Alternative-Tabular-to-RDF-converters#ermilovs-wikipublicdataeu-csv2rdf-application)
 
 ### What we will cover
 
