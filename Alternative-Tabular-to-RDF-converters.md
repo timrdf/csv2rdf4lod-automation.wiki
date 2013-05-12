@@ -102,6 +102,9 @@ doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.708090
 * Karma: http://www.isi.edu/integration/karma/
 * VIVO Harvester: http://vivo-project.github.com/
 * https://github.com/AKSW/Sparqlify
+
+### Ermilov's wiki.publicdata.eu CSV2RDF Application
+
 * Ivan Ermilov, Sören Auer, Claus Stadler: [Crowd-Sourcing the Large-Scale Semantic Mapping of Tabular Data](http://svn.aksw.org/papers/2013/WebSci_CSV2RDF/public.pdf) at WebSci 2013 ([wiki intro](http://wiki.publicdata.eu/wiki/CSV2RDF_Application))
     * Claims "formal tabular model" and provides classifications of 100 tables in the wild (which?).
     * Uses SPARQL-inspired mapping language.
