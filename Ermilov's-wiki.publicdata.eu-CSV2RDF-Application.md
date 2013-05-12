@@ -55,6 +55,7 @@ Fifteen terms were reused from [nine vocabularies](http://prefix.cc/cgov,dce,foa
 
 ### Benefits
 
+* http://publicdata.eu aggregates from many other European-based CKAN instances.
 * Enables community-editable mappings using an existing mechanism (wikimedia).
 * The main CKAN dataset listing site links to the mapping wiki.
 * User-invokable reconversion.
@@ -86,3 +87,4 @@ Mapping Capabilities Shortcomings:
 Provenance and Metadata Shortcomings:
 
 * (to be enumerated)
+* Can we trust the aggregation that http://publicdata.eu does from the many other European-based CKAN instances? Or, do we have to redo it to get better results?
