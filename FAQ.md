@@ -20,7 +20,7 @@
     ===========================================================================================
 
 By default, csv2rdf4lod-automation requests 3GB of memory for csv2rdf4lod.
-To reduce that, in your `my-csv2rdf4lod-source-me.sh`, change:
+To reduce that, in your [my-csv2rdf4lod-source-me.sh](Script: source me.sh), change:
 ```
     export CSV2RDF4LOD_CONVERTER=""
 ```
