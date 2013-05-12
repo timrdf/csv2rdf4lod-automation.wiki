@@ -28,6 +28,8 @@ Four accounts contributed, and the two non-author accounts provided fewer than t
 
 #### How many existing vocabulary terms did the crowd-sourced enhancement produce?
 
+Fewer than twenty terms were reused for more than 9,000 datasets.
+
 `find manual/pages -name "*.xml.ttl" | xargs -L1 grep "conversion:label" | sed 's/conversion:label//' | grep : | sed 's/^ *"/"/' | grep -v " " | sort -u` only shows 18 CURIE/URIs:
 
 ```
