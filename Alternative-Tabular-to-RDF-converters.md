@@ -122,6 +122,7 @@ doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.708090
     * Cannot handle multiple tables in an archive file.
     * Very "deliberately minimal" "mapping language", which is a subset of csv2rdf4lod's structural parameters: [where is the header](conversion:HeaderRow), what is [delimiter](conversion:delimits_cell), what property do I use for a column ([conversion:label](conversion:label), [conversion:equivalent_property](conversion:equivalent_property), [conversion:subproperty_of](conversion:subproperty_of)), what row/col do I [omit](conversion:Omitted) (especially [if it is empty](conversion:Only_if_column))? 
     * Can only handle "one dimensional" tabular organizations (i.e. row-based, as opposed to [cell-based](Converting with cell based subjects))
+    * more at [[Ermilov's wiki.publicdata.eu CSV2RDF Application]]
 
 
 ### DataLift
