@@ -1,4 +1,12 @@
-http://wiki.publicdata.eu/wiki/CSV2RDF_Application
+### What is first
+
+* [[Alternative-Tabular-to-RDF-converters#ermilovs-wikipublicdataeu-csv2rdf-application]]
+
+### What we will cover
+
+A summary and review of Ermilov's wiki.publicdata.eu [CSV2RDF Application](http://wiki.publicdata.eu/wiki/CSV2RDF_Application).
+
+### Let's get to it
 
 `find manual/pages -name "*.ttl" | xargs -L1 grep "wasAttributedTo" | sort -u` shows only a handful of contributors:
 
