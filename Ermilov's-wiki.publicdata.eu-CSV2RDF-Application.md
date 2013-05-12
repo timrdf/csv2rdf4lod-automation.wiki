@@ -65,6 +65,7 @@ Usability Shortcomings:
 
 * The wiki-page is hard to use because it is disconnected from both the original and resulting data.
 * The community hasn't used the tool, even though it has been available for a year.
+* The mapping wiki pages have meaningless names (e.g. http://wiki.publicdata.eu/wiki/Csv2rdf:F449751c-68d3-4f84-8fe3-5c3a4cb86c84).
 
 Linked Data Best Practices Shortcomings:
 
@@ -72,6 +73,8 @@ Linked Data Best Practices Shortcomings:
 * The mappings are NOT expressed in RDF; they are only expressed as mediawiki template arguments (and sparqlify behind the scenes, but they aren't available for public inspection). Although the intent is to make them easy to read/write for a novice, that does not mean that they shouldn't be lifted behind the scenes and made available as RDF for other systems to use.
 * The mappings are NOT described with RDF, since it's just a wiki page (The [Special:Export](http://wiki.publicdata.eu/wiki/Special:Export) can be used, but it's not findable from the page itself using linked data principles). The mapping description does NOT refer back to the dataset that they enhance [using RDF], and they do NOT refer to the resulting RDF conversion [using RDF].
 * The namespace used (http://wiki.publicdata.eu/ontology/) for the RDF properties 404s.
+* The site for the converter tool (http://sparqlify.org/wiki/Main_Page) 404s.
+* The RDF conversion dump files use the NTriples serialization but have the extension `.rdf` (which is generally reserved for `application/rdf+xml` serialization). (e.g. http://csv2rdf.aksw.org/sparqlified/f449751c-68d3-4f84-8fe3-5c3a4cb86c84_default-tranformation-configuration.rdf)
 
 Mapping Capabilities Shortcomings:
 
@@ -79,3 +82,7 @@ Mapping Capabilities Shortcomings:
 * It can't "promote" a cell value to a URI like [conversion:range](conversion:range) does (e.g. "http://www.google.co.nz" becomes <<http://www.google.co.nz>>).
 * It can't type a URI to a given class like [conversion:range_template](conversion:range_template)/[conversion:subclass_of](conversion:subclass_of) do (e.g. <<http://www.google.co.nz>> is a sioc:Space).
 * It's property creation strategy (put everything into http://wiki.publicdata.eu/ontology/) is not conservative enough and fosters collisions. csv2rdf4lod uses a hierarchical naming based on the publishing organization, the dataset, and the version of the dataset (the so-called "[SDV naming](Conversion process phase: name)") to avoid terminology collisions while facilitating natural and incremental dataset integration.
+
+Provenance and Metadata Shortcomings:
+
+* The RDF produced by 
