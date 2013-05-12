@@ -52,3 +52,19 @@ Fifteen terms were reused from [nine vocabularies](http://prefix.cc/cgov,dce,foa
 "skos:Amount";
 "whois:Job";
 ```
+
+### Benefits
+
+* User-invokable reconversion.
+
+### Shortcomings
+
+Usability:
+
+* The wiki-page is hard to use because it is disconnected from the original and resulting data.
+
+Mapping capabilities:
+
+* It can't specify a datatype for a cell's value like [conversion:range](conversion:range) does (e.g. ""85" is an xsd:integer).
+* It can't "promote" a cell value to a URI like [conversion:range](conversion:range) does (e.g. "http://www.google.co.nz" becomes <http://www.google.co.nz>).
+* It can't type a URI to a given class like [conversion:range_template](conversion:range_template)/[conversion:subclass_of](conversion:subclass_of) do (e.g. <http://www.google.co.nz> is a sioc:Space).
