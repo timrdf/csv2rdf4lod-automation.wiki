@@ -30,7 +30,18 @@ Four accounts contributed, and the two non-author accounts provided fewer than t
 
 2,035 of the [19,000](http://publicdata.eu/dataset) are mentioned in [their mapping wiki](http://wiki.publicdata.eu/index.php?title=Special%3AAllPages&from=&to=&namespace=505).
 
-`find manual/pages -name "*.ttl" | xargs grep -h -B1 "datafaqs:CKANDataset" | grep -v "^--" | grep -v datafaqs:CKANDataset | sort -u | wc -l`
+`find manual/pages -name "*.ttl" | xargs grep -h -B1 "datafaqs:CKANDataset" | grep -v "^--" | grep -v datafaqs:CKANDataset | sort -u | wc -l` verified by SPARQL query:
+
+```
+PREFIX datafaqs: <http://purl.org/twc/vocab/datafaqs#>
+PREFIX dcat:     <http://www.w3.org/ns/dcat#>
+
+SELECT ?dataset
+WHERE {
+  ?dataset a datafaqs:CKANDataset, dcat:Dataset .
+}
+```
+
 
 ```
 <http://publicdata.eu/dataset/-municipal-waste-generation-in-england-from-2000-01-to-2009-10>
