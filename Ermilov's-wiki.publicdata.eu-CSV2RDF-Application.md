@@ -26,6 +26,31 @@ Four accounts contributed, and the two non-author accounts provided fewer than t
       prov:wasAttributedTo <http://wiki.publicdata.eu/wiki/User:Soeren>;
 ```
 
+#### How many datasets are covered?
+
+2035
+
+`find manual/pages -name "*.ttl" | xargs grep -h -B1 "datafaqs:CKANDataset" | grep -v "^--" | grep -v datafaqs:CKANDataset | sort -u | wc -l`
+
+```
+<http://publicdata.eu/dataset/-municipal-waste-generation-in-england-from-2000-01-to-2009-10>
+<http://publicdata.eu/dataset/01-bve-adressen-instellingen--ministerie-van-ocw>
+<http://publicdata.eu/dataset/01-bve-crebo--beroepsopleidingen-ministerie-van-ocw-2010-2011-ministerie-van-ocw>
+<http://publicdata.eu/dataset/01-bve-deelnemers-per-instelling-en-type-mbo-ministerie-van-ocw>
+<http://publicdata.eu/dataset/01-ho-adressen-hbo-instellingen-en-universiteiten--ministerie-van-ocw>
+<http://publicdata.eu/dataset/01-po-hoofdvestigingen-basisonderwijs-ministerie-van-ocw>
+<http://publicdata.eu/dataset/01-po-leerlingen-basisonderwijs-naar-gewicht-ministerie-van-ocw>
+<http://publicdata.eu/dataset/01-vo-adressen-hoofdvestigingen--ministerie-van-ocw>
+...
+<http://publicdata.eu/dataset/years-of-life-lost-due-to-suicide>
+<http://publicdata.eu/dataset/young-first-time-offenders-borough>
+<http://publicdata.eu/dataset/ypla_financial_transactions_december>
+<http://publicdata.eu/dataset/ypla_financial_transactions_november>
+<http://publicdata.eu/dataset/ypla_financial_transactions_october>
+<http://publicdata.eu/dataset/zuzuge>
+```
+
+
 #### How many existing vocabulary terms did the crowd-sourced enhancement produce?
 
 Fifteen terms were reused from [nine vocabularies](http://prefix.cc/cgov,dce,foaf,org,pc,rdf,rdfs,skos,whois) for more than 9,000 datasets. We skip the three non-CURIEs listed below because it is not clear that they are RDF terms.
