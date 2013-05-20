@@ -12,7 +12,7 @@ Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://
 
 ### Other listings
 
-* [http://esw.w3.org/ConverterToRdf](http://esw.w3.org/ConverterToRdf) [mindswap version](http://www.mindswap.org/~mhgrove/ConvertToRDF/)
+* http://www.w3.org/wiki/ConverterToRdf [mindswap version](http://www.mindswap.org/~mhgrove/ConvertToRDF/)
 * [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
 * <http://simile.mit.edu/wiki/RDFizers>
 * [LOD2 survey](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf) [another](https://grips.punkt.at/display/LOD2OGD/Introduction)
