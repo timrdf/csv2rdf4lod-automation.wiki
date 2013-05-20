@@ -6,6 +6,10 @@ email list:  [publishing-statistical-data@googlegroups.com](https://groups.googl
 
 Data Documentation Initiative (DDI): http://events.linkeddata.org/ldow2013/papers/ldow2013-paper-12.pdf
 
+[LOD2 Webinar Series: CubeViz](https://www4.gotomeeting.com/register/687215863) Michael Martin presents CubeViz - a facetted browser for statistical data utilizing the RDF Data Cube vocabulary which is the state-of-the-art in representing statistical data in RDF. This vocabulary is compatible with SDMX and increasingly being adopted. Based on the vocabulary and the encoded Data Cube, CubeViz is generating a facetted browsing widget that can be used to filter interactively observations to be visualized in charts. Based on the selected structure, CubeViz offer beneficiary chart types and options which can be selected by users.
+
+If you are interested in Linked (Open) Data principles and mechanisms, LOD tools & services and concrete use cases that can be realised using LOD then join us in the free LOD2 webinar series!
+
 ### March 2013
 
 [A Dynamic Faceted Browser for Data Cube Statistical Data (pdf)](http://www.w3.org/2012/06/pmod/pmod2012_submission_12.pdf)
