@@ -149,7 +149,7 @@ Command line version of [[#Michael Grove's Mindswap Convert To RDF Tool]]
 
 ### Michael Grove's Mindswap Convert To RDF Tool
 
-GUI version of [[#Michael Grove's ConvertToRDF]]
+GUI version of [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
 
 * homepage: http://www.mindswap.org/~mhgrove/convert/
 
