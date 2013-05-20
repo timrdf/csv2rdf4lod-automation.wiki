@@ -2,7 +2,7 @@
 
 ### What is first
 
-* The cr-vars.sh script shows all [relevant] [[CSV2RDF4LOD environment variables]] that are used to control csv2rdf4lod-automation.
+* The `cr-vars.sh` script shows all [relevant] [[CSV2RDF4LOD environment variables]] that are used to control csv2rdf4lod-automation.
 * The [source code](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-vars.sh) for cr-var.sh
 
 ### What we will cover
