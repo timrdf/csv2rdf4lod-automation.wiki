@@ -48,7 +48,9 @@ Structured Sources](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 
 ### OWL spreadsheets
 
-The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/doc/bibs/kwarc.bib) is to enrich spreadsheets with an ontology that makes the semantics of the spreadsheet cells, particularly of derived/computed values, more explicit, and using that information to provide user assistance. -Christoph
+The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/doc/bibs/kwarc.bib) is to enrich spreadsheets with an ontology that makes the semantics of the spreadsheet cells, particularly of derived/computed values, more explicit, and using that information to provide user assistance. -Christoph
+
+* [Spreadsheets with a Semantic Layer](http://kwarc.info/kohlhase/papers/easst11.pdf)
 
 ### AKSW's CSVImport
 
