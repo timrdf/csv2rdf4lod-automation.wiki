@@ -1,5 +1,15 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
+### What is first
+
+* The [[CSV2RDF4LOD environment variables]] that are used to control csv2rdf4lod-automation.
+
+### What we will cover
+
+The cr-vars.sh script shows all [relevant] [[CSV2RDF4LOD environment variables]] that are used to control csv2rdf4lod-automation.
+
+### Let's get to it
+
 [cr-vars.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cr-vars.sh) shows all of the environment variables used to control the conversion automation, which are set by sourcing source-me.sh. You can also `export` for temporary tweaks.
 
     [lebot@sam 2011-Feb-06]$ cr-vars.sh
