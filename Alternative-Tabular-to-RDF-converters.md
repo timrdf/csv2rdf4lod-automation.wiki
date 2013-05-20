@@ -10,6 +10,17 @@ Please note that [csv2rdf4lod](Home) was **NOT** used to produce the RDF availab
 
 Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://tw.rpi.edu/instances/AlvaroGraves) for their help in developing this list.
 
+### Other listings
+
+* [http://esw.w3.org/ConverterToRdf](http://esw.w3.org/ConverterToRdf) [mindswap version](http://www.mindswap.org/~mhgrove/ConvertToRDF/)
+* [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
+* <http://simile.mit.edu/wiki/RDFizers>
+* [LOD2 survey](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf) [another](https://grips.punkt.at/display/LOD2OGD/Introduction)
+* <http://www.mkbergman.com/sweet-tools/>
+* http://www4.wiwiss.fu-berlin.de/latc/toollibrary/
+* https://github.com/theodi/open-data-tech-review/wiki
+* http://linkeduniversities.org/lu/index.php/tools/
+
 ### Google Refine
 
 * Browser based
@@ -52,64 +63,11 @@ Representing multi-dimensional statistical data as RDF using the RDF Data Cube V
 * Chunks output into multiple files to suit Tabulator's memory constraints.
 * Uses hash-based URIs for quick and easy Linked Data deployment.
 
-### Other listings
-
-* [http://esw.w3.org/ConverterToRdf](http://esw.w3.org/ConverterToRdf) [mindswap version](http://www.mindswap.org/~mhgrove/ConvertToRDF/)
-* [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
-* <http://simile.mit.edu/wiki/RDFizers>
-* [LOD2 survey](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf) [another](https://grips.punkt.at/display/LOD2OGD/Introduction)
-* <http://www.mkbergman.com/sweet-tools/>
-* http://www4.wiwiss.fu-berlin.de/latc/toollibrary/
-* https://github.com/theodi/open-data-tech-review/wiki
-* http://linkeduniversities.org/lu/index.php/tools/
-
 ### RDBToOnto
 
 * <http://www.tao-project.eu/researchanddevelopment/demosanddownloads/RDBToOnto.html>
 
-### Others
-* [XLWrap](http://www.epimorphics.com/web/wiki/generating-rdf-csv-example-using-xlwrap) ([ISWC 2009 paper](http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf))
-* [RDF123](http://rdf123.umbc.edu/) by UMBC's [Lushan Han](http://ebiquity.umbc.edu/person/html/Lushan/Han/); see [ebiquity's RDF123 page](http://ebiquity.umbc.edu/project/html/id/82/RDF123). [pdf](http://ebiquity.umbc.edu/get/a/publication/370.pdf) [ontology](http://rdf123.umbc.edu/ns/).
-* W3C's [A Direct Mapping of Relational Data to RDF](http://www.w3.org/TR/rdb-direct-mapping/) First Public Working Draft
-* Stanford's [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
-* <http://www.mindawap.org/~mhgoeve/convert/>
-* <http://www.mindswap.org/~rreck/excel2rdf.shtml>
-* Auer's [Triplify](http://aksw.org/Projects/Triplify) / http://aksw.org/Projects/ReDDObservatory/OntoWiki_sCSV2RDFPlugin
-    * S ̈oren Auer, Sebastian Dietzold, Jens Lehmann, Sebastian Hellmann, and David Aumueller. Triplify: Light-weight linked data publication from relational databases. In Juan Quemada, Gonzalo Le ́on, Yo ̈elle S. Maarek, and Wolfgang Nejdl, editors, Proceedings of the 18th International Conference on World Wide Web, WWW 2009, Madrid, Spain, April 20-24, 2009, pages 621–630. ACM, 2009. ([eprint](http://www2009.eprints.org/63/))
-* <http://aksw.org/Projects/Stats2RDF>
-* Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
-* H2R Michael Krauthammer
-* [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
-* Mapping Master <http://data.semanticweb.org/conference/iswc/2010/paper/414/html>
-* <http://tiree.snipit.org/talis/tables/>
-* EasyRdf (php)
-    Homepage: http://www.aelius.com/njh/easyrdf/
-    Download: http://github.com/downloads/njh/easyrdf/easyrdf-0.6.0.tar.gz
-    API Docs: http://www.aelius.com/njh/easyrdf/docs/
-* [Linked Data Integration Framework](http://www4.wiwiss.fu-berlin.de/bizer/ldif/) (uses R2R Mapping and SILK)
-* [Spotfire](http://spotfire.tibco.com/) "[Spreadsheets in Spotfire as Linked Open Data](http://semanticommunity.info/@api/deki/files/13040/=BrandNiemann07282011.pptx)"
-* Pentaho Data Integration suite (http://kettle.pentaho.com/) for converting from relational DBs to RDF. They also used it to translate from XML to RDF.
-* Populous (http://populous.org.uk) uses the ontology pre-processing language (OPPL) to convert spreadsheet data in OWL/RDF. It also supports validating spreadsheet content against existing ontologies. Populous is a spawn of RightField (http://rightfield.org.uk). RightField allows the creation of spreadsheets that have ontology terms embedded within them for data validation. -Simon Jupp RightField (http://www.rightfield.org.uk), allows you to embed ontology term selection into spreadsheets, and to extract these selections as RDF. It is designed more for assisting in the data collection process (i.e. when users fill in a spreadsheet that has been marked-up using RightField, they are automatically collecting semantically enriched data). Our paper from last year's eScience conference describes the RDF extraction in more detail: Wolstencroft, Katherine; Owen, Stuart; Goble, Carole; Nguyen, Quyen; Krebs, Olga; Muller, Wolfgang; , "RightField: Semantic enrichment of Systems Biology data using spreadsheets," E-Science (e-Science), 2012 IEEE 8th International Conference on , vol., no., pp.1-8, 8-12 Oct. 2012
-doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.7080908@manchester.ac.uk))
-* ALOE - Assisted Linked Data Consumption framework http://aksw.org/projects/aloe
-* Information Workbench6 [5] developed by fluid Operations Haase, P., Schmidt, M., Schwarte, A.: The Information Workbench as a Self-Service Platform for Linked Data Applications. 2nd International Workshop on Consuming Linked Data (COLD 2011), Bonn, Oktober 2011. http://www.fluidops.com/information-workbench/
-* http://arxiv.org/abs/1202.3667
-* http://www.sysmo-db.org/rightfield
-* Stanford’s DataWrangler app – a tool for visually creating a script to reformat/clean data
-* [Tabels]( http://idi.fundacionctic.org/tabels/) is a tool by CTIC to bridge the gap between tabular formats and linked data. Tabels is able to process spreadsheets, csv files, but also other tabular formats such as statistical specific ones, analysis tool formats and so on. Moreover, Tabels is more than a transformation tool. It is geared up with data-sensitive front-end widgets to facilitate end-users the exploitation of data. Regarding multidimensional information, Tabels programs are able to produce DataCube-compliant datasets, which can be dynamically explored using the chart view. A HTML5-based visualization component that automatically generates an interactive interface to explore the data. An example of how to transform an Eurostat PX file to Data Cube with a generic Tabels program is found at http://idi.fundacionctic.org/tabels/project/eurostat/. Ermilov et al. claim that it is the most advanced because it features "Tables Language": "This language is similar to Sparqlify-ML in the sense that it re-uses syn- tactic constructs already known from SPARQL. However, it introduces additional features specifically for CSV-RDF transformations, such as loops for iterating over CSV files in ZIP archives and workbooks and pages in Excel spreadsheets." 
-* https://github.com/njh/easyrdf
-* http://www.data2semantics.org/2012/11/09/update-tablinker-untablinker/
-* Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
-* http://any23.apache.org/
-* revelytix makes a tool called Spyder, which is not open-source, but is free - http://www.revelytix.com/content/spyder.  It will let you use R2RML over a CVS file directly to convert to RDF (or query with SPARQL without converting).
-* R2RML tutorial (circa April 2013) http://rdb2rdf.org/ 
-* OpenRefine (formerly Google Refine): http://github.com/OpenRefine/OpenRefine/wiki
-* [NOR2O](http://oeg-dev.dia.fi.upm.es/nor2o/)
-* Data Shapes and data transformations http://www.slideshare.net/boricles/data-shapes-and-data-transformations  http://arxiv.org/abs/1211.1565
-* http://linkdata.org/
-* Karma: http://www.isi.edu/integration/karma/
-* VIVO Harvester: http://vivo-project.github.com/
-* https://github.com/AKSW/Sparqlify
+
 
 ### Ermilov's wiki.publicdata.eu CSV2RDF Application
 
@@ -139,20 +97,6 @@ doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.708090
 ### DataLift
 
 * <http://datalift.org/en/>
-
-### Others
-
-* <http://dataincubator.org/>
-* <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2843%29>, <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2847%29>
-* VIVO slurps their csvs into a relational database and uses the JDBC or d2r widgets to produce RDF.
-* Hibernate to map SPARQL to object-relational model.
-* RDB-RDF
-* <http://www.w3.org/2001/sw/rdb2rdf/>
-* <http://tiree.snipit.org/talis/tables/>
-* C. Bizer, D2R MAP – A Database to RDF Mapping Language, Proceedings of the 12th In- ternational World Wide Web, 2003.
-* Assem et al. mention their own in [ISWC 2010](http://data.semanticweb.org/conference/iswc/2010/paper/167)
-* Interactively Mapping Data Sources into the Semantic Web (presented at ISWC) http://ceur-ws.org/Vol-783/paper2.pdf 
-* http://rdf-translator.appspot.com/
 
 ### Anzo
 
@@ -197,6 +141,70 @@ The Knowledge Explorer also provide scripting within the import mapping, applica
  
 You can find out more about this tool here: http://www.io-informatics.com/products/sentient-KE.html -[Erich Gombocz](http://www.w3.org/mid/08AE3015BD5DF149951910A5E851F010F57970@MAIL-02.io-informatics.com)
 
+### Simple Sloppy Semantic Database
+
+S3DB stands for Simple Sloppy Semantic Database. It is a way to represent information on the Semantic Web without the rigidness of relational/XML schema while avoiding the "spaghetti" of unconstrained RDF stores. The critical feature of S3DB is a core datamodel that makes an explicit distinction between domain of discourse and its instantiation. The motivation and basic design is introduced in our publications [Nature Biotechnology - 24, 1070 - 1071 (2006)], [PLoS ONE 3(8) 2008] and [BMC Bioinformatics 11:387 (2010)].
+For a shortcut to the syntax of the REST protocol used to expose S3DB's API click here. For the sprawling list of documents and media describing installation and usage see the documentation page. <https://sites.google.com/a/s3db.org/s3db/> <http://www.biomedcentral.com/content/pdf/1471-2105-11-387.pdf> <http://ibl.mdanderson.org/~jsalmeida/>
+
+### lod-apps
+
+<http://code.google.com/p/lod-apps/wiki/phpLod#phpCsv2Rdf>
+
+### Others
+
+* <http://dataincubator.org/>
+* <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2843%29>, <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2847%29>
+* VIVO slurps their csvs into a relational database and uses the JDBC or d2r widgets to produce RDF.
+* Hibernate to map SPARQL to object-relational model.
+* RDB-RDF
+* <http://www.w3.org/2001/sw/rdb2rdf/>
+* <http://tiree.snipit.org/talis/tables/>
+* C. Bizer, D2R MAP – A Database to RDF Mapping Language, Proceedings of the 12th In- ternational World Wide Web, 2003.
+* Assem et al. mention their own in [ISWC 2010](http://data.semanticweb.org/conference/iswc/2010/paper/167)
+* Interactively Mapping Data Sources into the Semantic Web (presented at ISWC) http://ceur-ws.org/Vol-783/paper2.pdf 
+* http://rdf-translator.appspot.com/
+* [XLWrap](http://www.epimorphics.com/web/wiki/generating-rdf-csv-example-using-xlwrap) ([ISWC 2009 paper](http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf))
+* [RDF123](http://rdf123.umbc.edu/) by UMBC's [Lushan Han](http://ebiquity.umbc.edu/person/html/Lushan/Han/); see [ebiquity's RDF123 page](http://ebiquity.umbc.edu/project/html/id/82/RDF123). [pdf](http://ebiquity.umbc.edu/get/a/publication/370.pdf) [ontology](http://rdf123.umbc.edu/ns/).
+* W3C's [A Direct Mapping of Relational Data to RDF](http://www.w3.org/TR/rdb-direct-mapping/) First Public Working Draft
+* Stanford's [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
+* <http://www.mindawap.org/~mhgoeve/convert/>
+* <http://www.mindswap.org/~rreck/excel2rdf.shtml>
+* Auer's [Triplify](http://aksw.org/Projects/Triplify) / http://aksw.org/Projects/ReDDObservatory/OntoWiki_sCSV2RDFPlugin
+    * S ̈oren Auer, Sebastian Dietzold, Jens Lehmann, Sebastian Hellmann, and David Aumueller. Triplify: Light-weight linked data publication from relational databases. In Juan Quemada, Gonzalo Le ́on, Yo ̈elle S. Maarek, and Wolfgang Nejdl, editors, Proceedings of the 18th International Conference on World Wide Web, WWW 2009, Madrid, Spain, April 20-24, 2009, pages 621–630. ACM, 2009. ([eprint](http://www2009.eprints.org/63/))
+* <http://aksw.org/Projects/Stats2RDF>
+* Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
+* H2R Michael Krauthammer
+* [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
+* Mapping Master <http://data.semanticweb.org/conference/iswc/2010/paper/414/html>
+* <http://tiree.snipit.org/talis/tables/>
+* EasyRdf (php)
+    Homepage: http://www.aelius.com/njh/easyrdf/
+    Download: http://github.com/downloads/njh/easyrdf/easyrdf-0.6.0.tar.gz
+    API Docs: http://www.aelius.com/njh/easyrdf/docs/
+* [Linked Data Integration Framework](http://www4.wiwiss.fu-berlin.de/bizer/ldif/) (uses R2R Mapping and SILK)
+* [Spotfire](http://spotfire.tibco.com/) "[Spreadsheets in Spotfire as Linked Open Data](http://semanticommunity.info/@api/deki/files/13040/=BrandNiemann07282011.pptx)"
+* Pentaho Data Integration suite (http://kettle.pentaho.com/) for converting from relational DBs to RDF. They also used it to translate from XML to RDF.
+* Populous (http://populous.org.uk) uses the ontology pre-processing language (OPPL) to convert spreadsheet data in OWL/RDF. It also supports validating spreadsheet content against existing ontologies. Populous is a spawn of RightField (http://rightfield.org.uk). RightField allows the creation of spreadsheets that have ontology terms embedded within them for data validation. -Simon Jupp RightField (http://www.rightfield.org.uk), allows you to embed ontology term selection into spreadsheets, and to extract these selections as RDF. It is designed more for assisting in the data collection process (i.e. when users fill in a spreadsheet that has been marked-up using RightField, they are automatically collecting semantically enriched data). Our paper from last year's eScience conference describes the RDF extraction in more detail: Wolstencroft, Katherine; Owen, Stuart; Goble, Carole; Nguyen, Quyen; Krebs, Olga; Muller, Wolfgang; , "RightField: Semantic enrichment of Systems Biology data using spreadsheets," E-Science (e-Science), 2012 IEEE 8th International Conference on , vol., no., pp.1-8, 8-12 Oct. 2012
+doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.7080908@manchester.ac.uk))
+* ALOE - Assisted Linked Data Consumption framework http://aksw.org/projects/aloe
+* Information Workbench6 [5] developed by fluid Operations Haase, P., Schmidt, M., Schwarte, A.: The Information Workbench as a Self-Service Platform for Linked Data Applications. 2nd International Workshop on Consuming Linked Data (COLD 2011), Bonn, Oktober 2011. http://www.fluidops.com/information-workbench/
+* http://arxiv.org/abs/1202.3667
+* http://www.sysmo-db.org/rightfield
+* Stanford’s DataWrangler app – a tool for visually creating a script to reformat/clean data
+* [Tabels]( http://idi.fundacionctic.org/tabels/) is a tool by CTIC to bridge the gap between tabular formats and linked data. Tabels is able to process spreadsheets, csv files, but also other tabular formats such as statistical specific ones, analysis tool formats and so on. Moreover, Tabels is more than a transformation tool. It is geared up with data-sensitive front-end widgets to facilitate end-users the exploitation of data. Regarding multidimensional information, Tabels programs are able to produce DataCube-compliant datasets, which can be dynamically explored using the chart view. A HTML5-based visualization component that automatically generates an interactive interface to explore the data. An example of how to transform an Eurostat PX file to Data Cube with a generic Tabels program is found at http://idi.fundacionctic.org/tabels/project/eurostat/. Ermilov et al. claim that it is the most advanced because it features "Tables Language": "This language is similar to Sparqlify-ML in the sense that it re-uses syn- tactic constructs already known from SPARQL. However, it introduces additional features specifically for CSV-RDF transformations, such as loops for iterating over CSV files in ZIP archives and workbooks and pages in Excel spreadsheets." 
+* https://github.com/njh/easyrdf
+* http://www.data2semantics.org/2012/11/09/update-tablinker-untablinker/
+* Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
+* http://any23.apache.org/
+* revelytix makes a tool called Spyder, which is not open-source, but is free - http://www.revelytix.com/content/spyder.  It will let you use R2RML over a CVS file directly to convert to RDF (or query with SPARQL without converting).
+* R2RML tutorial (circa April 2013) http://rdb2rdf.org/ 
+* OpenRefine (formerly Google Refine): http://github.com/OpenRefine/OpenRefine/wiki
+* [NOR2O](http://oeg-dev.dia.fi.upm.es/nor2o/)
+* Data Shapes and data transformations http://www.slideshare.net/boricles/data-shapes-and-data-transformations  http://arxiv.org/abs/1211.1565
+* http://linkdata.org/
+* Karma: http://www.isi.edu/integration/karma/
+* VIVO Harvester: http://vivo-project.github.com/
+* https://github.com/AKSW/Sparqlify
 
 ### Other (non-converter) related work
 
@@ -206,16 +214,6 @@ You can find out more about this tool here: http://www.io-informatics.com/produc
 * http://www.applications.sciverse.com/action/appDetail/292651
 * http://www.niemanlab.org/2013/04/a-new-tool-for-extracting-tables-of-data-from-pdfs/
 * https://github.com/coolwanglu/pdf2htmlEX#readme
-
-### Simple Sloppy Semantic Database
-
-S3DB stands for Simple Sloppy Semantic Database. It is a way to represent information on the Semantic Web without the rigidness of relational/XML schema while avoiding the "spaghetti" of unconstrained RDF stores. The critical feature of S3DB is a core datamodel that makes an explicit distinction between domain of discourse and its instantiation. The motivation and basic design is introduced in our publications [Nature Biotechnology - 24, 1070 - 1071 (2006)], [PLoS ONE 3(8) 2008] and [BMC Bioinformatics 11:387 (2010)].
-For a shortcut to the syntax of the REST protocol used to expose S3DB's API click here. For the sprawling list of documents and media describing installation and usage see the documentation page. <https://sites.google.com/a/s3db.org/s3db/> <http://www.biomedcentral.com/content/pdf/1471-2105-11-387.pdf> <http://ibl.mdanderson.org/~jsalmeida/>
-
-
-### lod-apps
-
-<http://code.google.com/p/lod-apps/wiki/phpLod#phpCsv2Rdf>
 
 ### Triple Store Evaluation
 
