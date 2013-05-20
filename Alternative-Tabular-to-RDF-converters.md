@@ -76,6 +76,7 @@ More notes and comments at [[Ermilov's wiki.publicdata.eu CSV2RDF Application]]
 Datalift brings raw structured data coming from various formats (relational databases, CSV, XML, ...) to semantic data interlinked on the Web of Data.
 
 * homepage: http://datalift.org
+* [tutorial](http://datalift.org/wiki/index.php/How_to_use_the_Datalift_platform_to_publish_a_dataset_on_the_Web)
 
 ### Anzo
 
