@@ -197,6 +197,7 @@ You can find out more about this tool here: http://www.io-informatics.com/produc
 * <http://www.vivoweb.org/blog/2011/02/vivo-release-12-announcement>
 * http://www.applications.sciverse.com/action/appDetail/292651
 * http://www.niemanlab.org/2013/04/a-new-tool-for-extracting-tables-of-data-from-pdfs/
+* https://github.com/coolwanglu/pdf2htmlEX#readme
 
 ### Simple Sloppy Semantic Database
 
