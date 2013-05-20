@@ -103,6 +103,8 @@ $ cr-vars.sh --check
            see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Installing-csv2rdf4lod-automation---complete
 ```
 
+Note: The `--check` argument has been superseded by [bin/util/install-csv2rdf4lod-dependencies.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/install-csv2rdf4lod-dependencies.sh) as part of https://github.com/timrdf/prizms.
+
 ### See
 
 * [[CSV2RDF4LOD_CONVERT_PERSON_URI]]
