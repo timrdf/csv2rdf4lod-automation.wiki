@@ -67,6 +67,16 @@ How to use cr-vars.sh
     see documentation for variables in:
     /work/data-gov/v2010/csv2rdf4lod-automation/bin/setup.sh
 
+### All
+
+Running cr-vars.sh without arguments will show only the *relevant* environment variables. For example, if `CSV2RDF4LOD_PUBLISH_VIRTUOSO` is set to `false`, then it does not show `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT` and the other details involved with publishing to a Virtuoso endpoint.
+
+If you want to see all of the variables, use the `--all` argument to get an unabbreviated view of all variables that could ever be used by csv2rdf4lod-automation.
+
+```
+cr-vars.sh --all`
+```
+
 ### Dependency check
 
 If things are good:
