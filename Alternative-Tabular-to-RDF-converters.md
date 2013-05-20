@@ -35,7 +35,9 @@ Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://
 * [screencast](http://googlerefine.blogspot.com/2012/11/from-excel-file-to-rdf-with-links-to.html)
 * For one-off conversion Google Refine is quite easy to get started.  It has a great deal of data cleaning facilities for noisy or illogical data.  With its RDF extension you have *automated* data reconciliation  with outside linked data sources of your choice as DBpedia. ([Rafael](http://www.w3.org/mid/29C2E86EB9143E4397BDFA62B6F6E74811D3D92B@BAYEXCH-CL-4.win.ad.jhu.edu))
 
-### T2LD
+### UMBC's T2LD
+
+"Tabular to Linked Data"
 
 * UMBC's [Mulwad Varish](http://ebiquity.umbc.edu/person/html/Varish/Mulwad/?pub=on#pub)
 * [ISWC CEUR paper](http://ebiquity.umbc.edu/paper/html/id/502/T2LD-Interpreting-and-Representing-Tables-as-Linked-Data-)
