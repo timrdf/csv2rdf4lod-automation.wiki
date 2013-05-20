@@ -14,7 +14,8 @@ Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://
 
 * W3C's wiki: [ConverterToRdf](http://www.w3.org/wiki/ConverterToRdf)
 * MIT SIMILE listing: [RDFizers](http://simile.mit.edu/wiki/RDFizers)
-* [LOD2 survey](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf) [another](https://grips.punkt.at/display/LOD2OGD/Introduction)
+* LOD2 deliverable: [Report on Knowledge Extraction from
+Structured Sources]](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 * <http://www.mkbergman.com/sweet-tools/>
 * http://www4.wiwiss.fu-berlin.de/latc/toollibrary/
 * https://github.com/theodi/open-data-tech-review/wiki
