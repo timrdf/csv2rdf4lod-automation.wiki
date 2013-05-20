@@ -147,8 +147,8 @@ Environment variables that affect publishing:
 csv2rdf4lod-automation primarily uses Virtuoso. The environment variables that it needs to publish into a Virtuoso triple store are:
 
 * [CSV2RDF4LOD_PUBLISH_VIRTUOSO](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh#L725) needs to be `true`.
-* v-isql needs to be on PATH (or `CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH` needs to be set)
-* v-isql parameters `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT`, `CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME`, `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD`, and `CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT` need to be set.
+* v-isql needs to be on your PATH (or `CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH` needs to be set)
+* v-isql parameters `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT`, `CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME`, `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD`, and `CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT` need to be set. See details at [[Publishing conversion results with a Virtuoso triplestore]].
 
 
 #### Avoiding this dataset from being listed
