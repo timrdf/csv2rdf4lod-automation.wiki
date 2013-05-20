@@ -62,6 +62,11 @@ http://www.w3.org/2011/gld/wiki/Data_Cube_Vocabulary/Use_Cases
 
 Dave and Richard, FZI's Benedikt Kämpgen and are working actively on this.
 
+### Feb 2011
+
+http://aksw.org/Projects/CSVImport.html representation of multi-dimensional statistical data as RDF using the RDF Data Cube vocabulary by importing spreadsheets into the OntoWiki plugin.
+
+
 ### Other
 
 https://github.com/timrdf/csv2rdf4lod-automation/wiki/Example:-vivohack11 - we used data cube to expose coauthor SNA.
