@@ -143,7 +143,8 @@ You can find out more about this tool here: http://www.io-informatics.com/produc
 
 ### Michael Grove's ConvertToRDF / Mindswap Convert To RDF Tool
 
-http://www.mindswap.org/~mhgrove/ConvertToRDF/
+* homepage: http://www.mindswap.org/~mhgrove/ConvertToRDF/
+* homepage: http://www.mindswap.org/~mhgrove/convert/
 
 ### Simple Sloppy Semantic Database
 
