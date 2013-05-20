@@ -143,7 +143,7 @@ You can find out more about this tool here: http://www.io-informatics.com/produc
 
 ### Michael Grove's ConvertToRDF
 
-Command line version of [[#Michael Grove's Mindswap Convert To RDF Tool]]
+Command line version of [Mindswap Convert To RDF Tool](#michael-groves-mindswap-convert-to-rdf-tool)
 
 * homepage: http://www.mindswap.org/~mhgrove/ConvertToRDF/
 
