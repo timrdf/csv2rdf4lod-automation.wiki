@@ -2,6 +2,10 @@
 
 email list:  [publishing-statistical-data@googlegroups.com](https://groups.google.com/forum/?fromgroups#!forum/publishing-statistical-data)
 
+### May 2013
+
+Data Documentation Initiative (DDI): http://events.linkeddata.org/ldow2013/papers/ldow2013-paper-12.pdf
+
 ### March 2013
 
 [A Dynamic Faceted Browser for Data Cube Statistical Data (pdf)](http://www.w3.org/2012/06/pmod/pmod2012_submission_12.pdf)
