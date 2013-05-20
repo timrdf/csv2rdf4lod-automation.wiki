@@ -73,7 +73,9 @@ More notes and comments at [[Ermilov's wiki.publicdata.eu CSV2RDF Application]]
 
 ### DataLift
 
-* <http://datalift.org/en/>
+Datalift brings raw structured data coming from various formats (relational databases, CSV, XML, ...) to semantic data interlinked on the Web of Data.
+
+* homepage: http://datalift.org
 
 ### Anzo
 
