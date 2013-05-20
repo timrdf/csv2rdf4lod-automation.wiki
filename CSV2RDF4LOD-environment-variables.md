@@ -4,6 +4,7 @@
 
 * [[Home]] for an overview
 * [[Installing csv2rdf4lod automation]]
+* [[Script: cr vars.sh]] shows the current values for all [relevant] environment variables.
 
 ### What we will cover
 
