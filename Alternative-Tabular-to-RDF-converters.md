@@ -41,7 +41,7 @@ Representing multi-dimensional statistical data as RDF using the RDF Data Cube V
 
 (csv2rdf4lod handles n-ary relations in spreadsheets, including multi-dimentional statistics; see [[Converting with cell based subjects]])
 
-### Google Refine
+### Google's Refine
 
 * Browser based
 * Faceted browsing
