@@ -46,11 +46,6 @@ Structured Sources](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 * Arbitrary target structures
 * Mulwad et al. [Automatically Generating Government Linked Data from Tables](http://ebiquity.umbc.edu/paper/html/id/552/Automatically-Generating-Government-Linked-Data-from-Tables) (AAAI 2011) use ontologies and existing linked data to drive suggestions for enhancements.
 
-### OWL spreadsheets
-
-The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/doc/bibs/kwarc.bib) is to enrich spreadsheets with an ontology that makes the semantics of the spreadsheet cells, particularly of derived/computed values, more explicit, and using that information to provide user assistance. -Christoph
-
-* [Spreadsheets with a Semantic Layer](http://kwarc.info/kohlhase/papers/easst11.pdf)
 
 ### AKSW's CSVImport
 
@@ -166,6 +161,12 @@ For a shortcut to the syntax of the REST protocol used to expose S3DB's API clic
 ### lod-apps
 
 <http://code.google.com/p/lod-apps/wiki/phpLod#phpCsv2Rdf>
+
+### OWL spreadsheets
+
+The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/doc/bibs/kwarc.bib) is to enrich spreadsheets with an ontology that makes the semantics of the spreadsheet cells, particularly of derived/computed values, more explicit, and using that information to provide user assistance. -Christoph
+
+* [Spreadsheets with a Semantic Layer](http://kwarc.info/kohlhase/papers/easst11.pdf)
 
 ### Others
 
