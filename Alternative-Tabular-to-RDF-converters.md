@@ -22,6 +22,25 @@ Structured Sources](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 * Linked University's [Converting Legacy Data to RDF](http://linkeduniversities.org/lu/index.php/tools/)
 * (broken) [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
 
+### UMBC's T2LD
+
+"Tabular to Linked Data"
+
+* UMBC's [Mulwad Varish](http://ebiquity.umbc.edu/person/html/Varish/Mulwad/?pub=on#pub)
+* [ISWC CEUR paper](http://ebiquity.umbc.edu/paper/html/id/502/T2LD-Interpreting-and-Representing-Tables-as-Linked-Data-)
+* Varish Mulwad/UMBC [T2LD](http://ebiquity.umbc.edu/paper/html/id/480/T2LD-An-automatic-framework-for-extracting-interpreting-and-representing-tables-as-Linked-Data) MS Thesis
+* Arbitrary target structures
+* Mulwad et al. [Automatically Generating Government Linked Data from Tables](http://ebiquity.umbc.edu/paper/html/id/552/Automatically-Generating-Government-Linked-Data-from-Tables) (AAAI 2011) use ontologies and existing linked data to drive suggestions for enhancements.
+
+### AKSW's CSVImport
+
+Representing multi-dimensional statistical data as RDF using the RDF Data Cube Vocabulary
+
+* [homepage](http://aksw.org/Projects/CSVImport.html)
+* [github](https://github.com/AKSW/csvimport.ontowiki)
+
+(csv2rdf4lod handles n-ary relations in spreadsheets, including multi-dimentional statistics; see [[Converting with cell based subjects]])
+
 ### Google Refine
 
 * Browser based
@@ -35,34 +54,6 @@ Structured Sources](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 * http://ckan.org/2011/07/05/google-refine-extension-for-ckan/
 * [screencast](http://googlerefine.blogspot.com/2012/11/from-excel-file-to-rdf-with-links-to.html)
 * For one-off conversion Google Refine is quite easy to get started.  It has a great deal of data cleaning facilities for noisy or illogical data.  With its RDF extension you have *automated* data reconciliation  with outside linked data sources of your choice as DBpedia. ([Rafael](http://www.w3.org/mid/29C2E86EB9143E4397BDFA62B6F6E74811D3D92B@BAYEXCH-CL-4.win.ad.jhu.edu))
-
-### UMBC's T2LD
-
-"Tabular to Linked Data"
-
-* UMBC's [Mulwad Varish](http://ebiquity.umbc.edu/person/html/Varish/Mulwad/?pub=on#pub)
-* [ISWC CEUR paper](http://ebiquity.umbc.edu/paper/html/id/502/T2LD-Interpreting-and-Representing-Tables-as-Linked-Data-)
-* Varish Mulwad/UMBC [T2LD](http://ebiquity.umbc.edu/paper/html/id/480/T2LD-An-automatic-framework-for-extracting-interpreting-and-representing-tables-as-Linked-Data) MS Thesis
-* Arbitrary target structures
-* Mulwad et al. [Automatically Generating Government Linked Data from Tables](http://ebiquity.umbc.edu/paper/html/id/552/Automatically-Generating-Government-Linked-Data-from-Tables) (AAAI 2011) use ontologies and existing linked data to drive suggestions for enhancements.
-
-
-### AKSW's CSVImport
-
-Representing multi-dimensional statistical data as RDF using the RDF Data Cube Vocabulary
-
-* [homepage](http://aksw.org/Projects/CSVImport.html)
-* [github](https://github.com/AKSW/csvimport.ontowiki)
-
-(csv2rdf4lod handles n-ary relations in spreadsheets, including multi-dimentional statistics; see [[Converting with cell based subjects]])
-
-### Spain I-SEM submission
-* <http://portal.acm.org/citation.cfm?id=1839753>
-
-### Tetherless World's 2009 data-gov converter
-* <http://code.google.com/p/data-gov-wiki/source/browse/#svn>
-* Chunks output into multiple files to suit Tabulator's memory constraints.
-* Uses hash-based URIs for quick and easy Linked Data deployment.
 
 ### RDBToOnto
 
@@ -122,6 +113,14 @@ Cheers,
 The Knowledge Explorer also provide scripting within the import mapping, application of thesauri and other mechanisms for data transformation to clean, consolidate and harmonize data during the import.
  
 You can find out more about this tool here: http://www.io-informatics.com/products/sentient-KE.html -[Erich Gombocz](http://www.w3.org/mid/08AE3015BD5DF149951910A5E851F010F57970@MAIL-02.io-informatics.com)
+
+### Spain I-SEM 2010 submission
+* <http://portal.acm.org/citation.cfm?id=1839753>
+
+### Tetherless World's 2009 data-gov converter
+* <http://code.google.com/p/data-gov-wiki/source/browse/#svn>
+* Chunks output into multiple files to suit Tabulator's memory constraints.
+* Uses hash-based URIs for quick and easy Linked Data deployment.
 
 ### Michael Grove's ConvertToRDF
 
