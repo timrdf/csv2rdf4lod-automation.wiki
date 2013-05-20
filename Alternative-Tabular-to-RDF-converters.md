@@ -73,27 +73,8 @@ Representing multi-dimensional statistical data as RDF using the RDF Data Cube V
 ### Ermilov's wiki.publicdata.eu CSV2RDF Application
 
 * Ivan Ermilov, Sören Auer, Claus Stadler: [Crowd-Sourcing the Large-Scale Semantic Mapping of Tabular Data](http://svn.aksw.org/papers/2013/WebSci_CSV2RDF/public.pdf) at WebSci 2013 ([wiki intro](http://wiki.publicdata.eu/wiki/CSV2RDF_Application))
-    * Claims "formal tabular model" and provides classifications of 100 tables in the wild (which?).
-    * Uses SPARQL-inspired mapping language.
-    * Creates a wiki page ([e.g.](http://wiki.publicdata.eu/wiki/Csv2rdf:0001d90c-eeb8-4857-bf33-ea25850a24cc)) for each mapping. Page permit "retransform" and "download result RDF" functions, and points back to original dataset download file.
-    * Enables dataset navigation according to shared property use (but not actually useful when you click around as a user).
-    * Their exemplar: http://wiki.publicdata.eu/wiki/Csv2rdf:00e0737c-6920-479a-9916-ff83b9de692c
-    * Can get a wiki page's source text by submitting the page name to [Special:Export](http://wiki.publicdata.eu/wiki/Special:Export).
-    * Results are not available as best-practice Linked Data. ([this](http://wiki.publicdata.eu/wiki/Special:URIResolver/Csv2rdf-3A0001d90c-2Deeb8-2D4857-2Dbf33-2Dea25850a24cc) is sitting around or could be found from the [RDF export module](http://wiki.publicdata.eu/wiki/Special:ExportRDF), but it doesn't reuse appropriate properties (e.g. `rdf_number_of_triples`), is not available via conneg, and does not provide the mapping itself.)
-    * The [most used properties](http://wiki.publicdata.eu/wiki/Most_used_properties) are all invented - nothing is reused from an external vocab.
-    * "mapping creation can be easily crowdsourced" - but I doubt many in a crowd could figure out how to use their system.
-    * Only provides one namespace for properties (plus reuse of external properties). csv2rdf4lod provides for hierarchical vocabulary namespaces according to the source organization and dataset (and, dataset version if desired).
-    * Converts at 4k triples/second, which is the same order of magnitude as csv2rdf4lod.
-    * Isn't reported as part of http://datahub.io/group/lodcloud
-    * Doesn't provide a compelling example
-    * Doesn't quantify quality of enhancements
-    * Does not report on real use or acceptance of tool/results
-    * Claims "main challenge" is to find headers. That's our biggest problem?
-    * Cannot handle multiple tables in an archive file.
-    * Very "deliberately minimal" "mapping language", which is a subset of csv2rdf4lod's structural parameters: [where is the header](conversion:HeaderRow), what is [delimiter](conversion:delimits_cell), what property do I use for a column ([conversion:label](conversion:label), [conversion:equivalent_property](conversion:equivalent_property), [conversion:subproperty_of](conversion:subproperty_of)), what row/col do I [omit](conversion:Omitted) (especially [if it is empty](conversion:Only_if_column))? 
-    * Can only handle "one dimensional" tabular organizations (i.e. row-based, as opposed to [cell-based](Converting with cell based subjects))
-    * more at [[Ermilov's wiki.publicdata.eu CSV2RDF Application]]
 
+More notes and comments at [[Ermilov's wiki.publicdata.eu CSV2RDF Application]]
 
 ### DataLift
 
