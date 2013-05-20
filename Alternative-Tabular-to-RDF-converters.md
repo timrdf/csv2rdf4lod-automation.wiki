@@ -36,6 +36,14 @@ Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://
 
 The idea [behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/doc/bibs/kwarc.bib) is to enrich spreadsheets with an ontology that makes the semantics of the spreadsheet cells, particularly of derived/computed values, more explicit, and using that information to provide user assistance. -Christoph
 
+### CSVImport
+
+Representing multi-dimensional statistical data as RDF using the RDF Data Cube Vocabulary
+
+* [homepage](http://aksw.org/Projects/CSVImport.html)
+* [github](https://github.com/AKSW/csvimport.ontowiki)
+
+
 ### Spain I-SEM submission
 * <http://portal.acm.org/citation.cfm?id=1839753>
 
