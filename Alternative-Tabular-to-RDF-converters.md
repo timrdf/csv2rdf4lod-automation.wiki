@@ -141,6 +141,10 @@ The Knowledge Explorer also provide scripting within the import mapping, applica
  
 You can find out more about this tool here: http://www.io-informatics.com/products/sentient-KE.html -[Erich Gombocz](http://www.w3.org/mid/08AE3015BD5DF149951910A5E851F010F57970@MAIL-02.io-informatics.com)
 
+### Michael Grove's ConvertToRDF
+
+http://www.mindswap.org/~mhgrove/ConvertToRDF/
+
 ### Simple Sloppy Semantic Database
 
 S3DB stands for Simple Sloppy Semantic Database. It is a way to represent information on the Semantic Web without the rigidness of relational/XML schema while avoiding the "spaghetti" of unconstrained RDF stores. The critical feature of S3DB is a core datamodel that makes an explicit distinction between domain of discourse and its instantiation. The motivation and basic design is introduced in our publications [Nature Biotechnology - 24, 1070 - 1071 (2006)], [PLoS ONE 3(8) 2008] and [BMC Bioinformatics 11:387 (2010)].
