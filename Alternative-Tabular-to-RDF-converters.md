@@ -109,7 +109,7 @@ Cheers,
 [2] https://github.com/bio2rdf/bio2rdf-scripts
 [3] https://github.com/bio2rdf/bio2rdf-scripts/blob/master/hgnc/hgnc.php#L129
 
-### Grinder
+### Christopher Gutteridge's Grinder
 
 * <https://github.com/cgutteridge/Grinder>
 * Christopher Gutteridge's <http://graphite.ecs.soton.ac.uk/stuff2rdf/>
