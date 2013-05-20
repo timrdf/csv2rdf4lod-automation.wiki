@@ -54,6 +54,7 @@ Representing multi-dimensional statistical data as RDF using the RDF Data Cube V
 * [homepage](http://aksw.org/Projects/CSVImport.html)
 * [github](https://github.com/AKSW/csvimport.ontowiki)
 
+(csv2rdf4lod handles n-ary relations in spreadsheets, including multi-dimentional statistics; see [[Converting with cell based subjects]])
 
 ### Spain I-SEM submission
 * <http://portal.acm.org/citation.cfm?id=1839753>
