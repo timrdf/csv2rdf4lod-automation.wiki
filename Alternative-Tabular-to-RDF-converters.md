@@ -13,7 +13,7 @@ Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://
 ### Other listings
 
 * W3C's wiki: [ConverterToRdf](http://www.w3.org/wiki/ConverterToRdf)
-* <http://simile.mit.edu/wiki/RDFizers>
+* MIT SIMILE listing: [RDFizers](http://simile.mit.edu/wiki/RDFizers)
 * [LOD2 survey](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf) [another](https://grips.punkt.at/display/LOD2OGD/Introduction)
 * <http://www.mkbergman.com/sweet-tools/>
 * http://www4.wiwiss.fu-berlin.de/latc/toollibrary/
