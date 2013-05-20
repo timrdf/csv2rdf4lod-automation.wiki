@@ -142,6 +142,13 @@ csv2rdf4lod-automation primarily uses Virtuoso. The environment variables that i
 * [CSV2RDF4LOD_PUBLISH_FULL_CONVERSIONS](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh#L437) will load only sample files if `true` and will load the entire dataset if `false`.
 * pvload.sh demands that the file it loads be a remote URL (for provenance reasons). So, [CSV2RDF4LOD_PUBLISH_VARWWW_ROOT](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh#L570) and [CSV2RDF4LOD_PUBLISH_VARWWW_DUMP_FILES](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh#L558) must be set to a path and `true`, respectively.
 
+Virtuoso-specific environment variables:
+
+* [CSV2RDF4LOD_PUBLISH_VIRTUOSO](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/setup.sh#L725) needs to be `true`.
+* v-isql needs to be on PATH (or `CSV2RDF4LOD_PUBLISH_VIRTUOSO_ISQL_PATH` needs to be set)
+* v-isql parameters `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT`, `CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME`, `CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD`, and `CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT` need to be set.
+
+
 #### Avoiding this dataset from being listed
 
 We've run into a few situations where some third parties are OK with us having the data and hosting it, but not having it listed in our data catalog (*security through obscurity*).
