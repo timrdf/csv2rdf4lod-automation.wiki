@@ -109,6 +109,8 @@ Some variables are discussed beyond the authoritative comments in $[[CSV2RDF4LOD
 
 * CSV2RDF4LOD_PUBLISH_LOD_MATERIALIZATION_WWW_ROOT needs to be set to publish the dump files in each [[conversion cockpit]]'s `publish/` directory into your server's htdocs directory (e.g. `/var/www/`). No trailing slash.
 
+See also [Publishing phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish#publishing-what-is-in-publish).
+
 ### See also
 
 From conversion cockpit, conversion trigger will source the following if they exist:
