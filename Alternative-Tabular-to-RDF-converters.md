@@ -55,11 +55,15 @@ Representing multi-dimensional statistical data as RDF using the RDF Data Cube V
 * [screencast](http://googlerefine.blogspot.com/2012/11/from-excel-file-to-rdf-with-links-to.html)
 * For one-off conversion Google Refine is quite easy to get started.  It has a great deal of data cleaning facilities for noisy or illogical data.  With its RDF extension you have *automated* data reconciliation  with outside linked data sources of your choice as DBpedia. ([Rafael](http://www.w3.org/mid/29C2E86EB9143E4397BDFA62B6F6E74811D3D92B@BAYEXCH-CL-4.win.ad.jhu.edu))
 
-### RDBToOnto
+### TAO's RDBToOnto
 
-* <http://www.tao-project.eu/researchanddevelopment/demosanddownloads/RDBToOnto.html>
+RDBToOnto is a tool that allows to automatically generate fine-tuned populated ontologies from relational databases (in RDFS/OWL). 
 
+A major feature of this tool is the ability to produce highly structured ontologies by exploiting both the database schema and structuring patterns hidden in the data (see publications for details on the RTAXON learning method, including its formal description). 
 
+Though automated to a large extent, the process can be constrained in many ways through a friendly user interface. It also provides a framework that eases the development and integration of new learning methods and database readers. A database optimization module allows to enhance the input database before ontology generation.
+
+* homepage: http://www.tao-project.eu/researchanddevelopment/demosanddownloads/RDBToOnto.html
 
 ### Ermilov's wiki.publicdata.eu CSV2RDF Application
 
