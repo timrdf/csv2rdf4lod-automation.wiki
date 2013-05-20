@@ -141,9 +141,16 @@ The Knowledge Explorer also provide scripting within the import mapping, applica
  
 You can find out more about this tool here: http://www.io-informatics.com/products/sentient-KE.html -[Erich Gombocz](http://www.w3.org/mid/08AE3015BD5DF149951910A5E851F010F57970@MAIL-02.io-informatics.com)
 
-### Michael Grove's ConvertToRDF / Mindswap Convert To RDF Tool
+### Michael Grove's ConvertToRDF
+
+Command line version of [[#Michael Grove's Mindswap Convert To RDF Tool]]
 
 * homepage: http://www.mindswap.org/~mhgrove/ConvertToRDF/
+
+### Michael Grove's Mindswap Convert To RDF Tool
+
+GUI version of [[#Michael Grove's ConvertToRDF]]
+
 * homepage: http://www.mindswap.org/~mhgrove/convert/
 
 ### Simple Sloppy Semantic Database
