@@ -19,7 +19,7 @@ Structured Sources](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 * Michael Bergman's [Sweet Tools](http://www.mkbergman.com/sweet-tools-simple-list/) listing
 * LATC project's [Data Publication & Consumption Tools Library](http://www4.wiwiss.fu-berlin.de/latc/toollibrary/)
 * The Open Data Institute's [open data tech review](https://github.com/theodi/open-data-tech-review/wiki)
-* http://linkeduniversities.org/lu/index.php/tools/
+* Linked University's [Converting Legacy Data to RDF](http://linkeduniversities.org/lu/index.php/tools/)
 * (broken) [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
 
 ### Google Refine
