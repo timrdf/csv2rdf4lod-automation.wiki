@@ -47,6 +47,10 @@ Once an enhancement parameters file is created, csv2rdf4lod-automation never mod
 
 [cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) needs `CSV2RDF4LOD_BASE_URI` to be set so that it can produce the dataset URI. If the variable is not set, it returns [the URL of this wiki section](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_BASE_URI#needed-by-bincr-dataset-urish).
 
+#### Needed when publishing
+
+**CSV2RDF4LOD_BASE_URI** is also needed when [publishing](Conversion process phase: publish), since it needs to create the URLs of dump files and assert provenance/metadata about the publishing process.
+
 ### What is next
 
 * Other [[CSV2RDF4LOD environment variables]]
