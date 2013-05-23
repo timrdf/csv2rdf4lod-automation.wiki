@@ -1,6 +1,6 @@
 ### What is first
 
-* Setting the __CSV2RDF4LOD_BASE_URI__ environment variable is essential because it provides the base for all URIs created by csv2rdflod. See [[Conversion process phase: name]] for the "source-dataset-version" naming convention and how it is situated within __CSV2RDF4LOD_BASE_URI__.
+* Setting the __CSV2RDF4LOD_BASE_URI__ environment variable is essential because it provides the base for all URIs that csv2rdflod creates. See [[Conversion process phase: name]] for the "source-dataset-version" naming convention and how it is situated within __CSV2RDF4LOD_BASE_URI__.
 
 ### What we will cover
 
