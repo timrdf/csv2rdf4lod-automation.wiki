@@ -1,6 +1,6 @@
 ### What is first
 
-* [[Conversion process phase: name]] describes the "source-dataset-version" naming convention that csv2rdf4lod uses to build URIs for third-party data. All of the URIs are created using the namespace set in the **CSV2RDF4LOD_BASE_URI** environment variable.
+* Setting __CSV2RDF4LOD_BASE_URI__ is critically important because it provides the URI namespace for all URIs created by csv2rdflod. See [[Conversion process phase: name]] for the "source-dataset-version" naming convention build within the __CSV2RDF4LOD_BASE_URI__ namespace.
 * [[CSV2RDF4LOD environment variables]]
 
 ### What we will cover
