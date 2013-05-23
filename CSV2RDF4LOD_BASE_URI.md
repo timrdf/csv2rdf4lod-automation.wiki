@@ -20,7 +20,7 @@ export CSV2RDF4LOD_BASE_URI="http://lofd.tw.rpi.edu"
 The command above can also be placed in a file and `source`'d:
 
 ```
-echo "export CSV2RDF4LOD_BASE_URI="http://lofd.tw.rpi.edu" >> source-me.sh
+echo 'export CSV2RDF4LOD_BASE_URI="http://lofd.tw.rpi.edu"' >> source-me.sh
 source source-me.sh
 ```
 
