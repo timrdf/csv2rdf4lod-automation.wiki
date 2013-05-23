@@ -9,7 +9,37 @@ When, how, and why to set `CSV2RDF4LOD_BASE_URI`.
 
 ### Let's get to it!
 
-`CSV2RDF4LOD_BASE_URI` is a shell environment variable that is used when creating enhancement parameters.
+### Shell environment variable
+
+`CSV2RDF4LOD_BASE_URI` is a shell environment variable. It can be set using `export` on the command line:
+
+```
+export CSV2RDF4LOD_BASE_URI="http://lofd.tw.rpi.edu"
+```
+
+The command above can also be placed in a file and `source`'d:
+
+```
+echo "export CSV2RDF4LOD_BASE_URI="http://lofd.tw.rpi.edu" >> source-me.sh
+source source-me.sh
+```
+
+See [[Script: source me.sh]] for more about preserving and maintaining the values of `CSV2RDF4LOD_BASE_URI` or any of the other [[CSV2RDF4LOD environment variables]].
+
+#### Used When Generating Enhancement Parameters
+
+The value of the `CSV2RDF4LOD_BASE_URI` shell environment variable is used when [[generating enhancement parameters]], which appear in the [[conversion cockpit]]'s `manual/` directory. For example, `manual/filers.csv.e1.params.ttl` contains the value "http://lofd.tw.rpi.edu":
+
+```
+<http://lofd.tw.rpi.edu/source/datahub-io/dataset/corpwatch/version/2013-Apr-24/conversion/enhancement/1>
+   a conversion:LayerDataset, void:Dataset;
+
+   conversion:base_uri           "http://lofd.tw.rpi.edu"^^xsd:anyURI;
+...
+```
+
+
+ that is used when creating enhancement parameters.
 
 Edit your my-csv2rdf4lod-source-me.sh to set the value, for example, any of the following have been used for various projects:
 
