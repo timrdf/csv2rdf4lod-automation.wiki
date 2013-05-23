@@ -27,7 +27,7 @@ echo 'export CSV2RDF4LOD_BASE_URI="http://lofd.tw.rpi.edu"' >> source-me.sh
 source source-me.sh
 ```
 
-See [[Script: source me.sh]] for more about preserving and maintaining the values of `CSV2RDF4LOD_BASE_URI` or any of the other [[CSV2RDF4LOD environment variables]]. As described in [[Script: source me.sh]], you can use the `my-csv2rdf4lod-source-me.sh` file that is created for during installation to change the value of any environment variable. Then, just source this file once at log in (e.g., in your `~/.bashrc`).
+See [[Script: source me.sh]] for more about preserving and maintaining the values of `CSV2RDF4LOD_BASE_URI` or any of the other [[CSV2RDF4LOD environment variables]]. As described in [[Script: source me.sh]], you can use the `my-csv2rdf4lod-source-me.sh` file, which is created for during installation, to change the value of any environment variable. Then, just source this file once at log in (e.g., in your `~/.bashrc`).
 
 #### Used When Generating Enhancement Parameters
 
