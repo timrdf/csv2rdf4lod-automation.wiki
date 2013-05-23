@@ -5,10 +5,10 @@
 
 ### What we will cover
 
-When, how, and why to set `CSV2RDF4LOD_BASE_URI`. In short:
+When, why, and how to set `CSV2RDF4LOD_BASE_URI`. In short:
 * When? Always.
-* How? `export` or `source`.
 * Why? Because you're making Linked Data, and csv2rdf4lod needs to know where your URIs should live.
+* How? `export` or `source`.
 
 ### Let's get to it!
 
