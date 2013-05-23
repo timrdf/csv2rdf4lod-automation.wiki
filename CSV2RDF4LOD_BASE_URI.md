@@ -29,6 +29,14 @@ source source-me.sh
 
 See [[Script: source me.sh]] for more about preserving and maintaining the values of `CSV2RDF4LOD_BASE_URI` or any of the other [[CSV2RDF4LOD environment variables]]. As described in [[Script: source me.sh]], you can use the `my-csv2rdf4lod-source-me.sh` file, which is created for during installation, to change the value of any environment variable. Then, just source this file once at log in (e.g., in your `~/.bashrc`).
 
+Base URIs that have been used by different projects:
+
+* http://logd.tw.rpi.edu
+* http://lofd.tw.rpi.edu
+* http://ieeevis.tw.rpi.edu
+* http://healthdata.tw.rpi.edu
+* http://melagrid.tw.rpi.edu
+
 #### Used When Generating Enhancement Parameters
 
 The value of the `CSV2RDF4LOD_BASE_URI` shell environment variable is used when [[generating enhancement parameters]], which appear in the [[conversion cockpit]]'s `manual/` directory. For example, `manual/filers.csv.e1.params.ttl` contains the value "http://lofd.tw.rpi.edu":
