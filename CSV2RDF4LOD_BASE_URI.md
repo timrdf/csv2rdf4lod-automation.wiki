@@ -5,14 +5,14 @@
 
 ### What we will cover
 
-When, how, and why to set `CSV2RDF4LOD_BASE_URI`.
-* When? Always
-* How? `export` or `source`
+When, how, and why to set `CSV2RDF4LOD_BASE_URI`. In short:
+* When? Always.
+* How? `export` or `source`.
 * Why? Because you're making Linked Data, and csv2rdf4lod needs to know where your URIs should live.
 
 ### Let's get to it!
 
-### Shell environment variable
+#### Shell environment variable
 
 `CSV2RDF4LOD_BASE_URI` is a shell environment variable. It can be set using `export` on the command line:
 
