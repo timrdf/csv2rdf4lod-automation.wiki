@@ -41,7 +41,7 @@ The value of the `CSV2RDF4LOD_BASE_URI` shell environment variable is used when 
 ...
 ```
 
-Once an enhancement parameters file is created, csv2rdf4lod-automation never modifies it again. If your `conversion:base_uri` is incorrect, you need to change it yourself.
+Once an enhancement parameters file is created, csv2rdf4lod-automation never modifies it again. If your `conversion:base_uri` is incorrect, you need to change it yourself. So, set **CSV2RDF4LOD_BASE_URI** correctly from the onset of your project.
 
 #### Needed by bin/cr-dataset-uri.sh
 
