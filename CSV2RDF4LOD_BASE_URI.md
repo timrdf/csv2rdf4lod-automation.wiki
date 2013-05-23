@@ -1,7 +1,6 @@
 ### What is first
 
-* Setting __CSV2RDF4LOD_BASE_URI__ is critically important because it provides the URI namespace for all URIs created by csv2rdflod. See [[Conversion process phase: name]] for the "source-dataset-version" naming convention build within the __CSV2RDF4LOD_BASE_URI__ namespace.
-* [[CSV2RDF4LOD environment variables]]
+* Setting the __CSV2RDF4LOD_BASE_URI__ environment variable is essential because it provides the base for all URIs created by csv2rdflod. See [[Conversion process phase: name]] for the "source-dataset-version" naming convention and how it is situated within __CSV2RDF4LOD_BASE_URI__.
 
 ### What we will cover
 
@@ -25,3 +24,5 @@ export CSV2RDF4LOD_BASE_URI='http://aquarius.tw.rpi.edu/projects/provenanceweb'
 [cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) needs `CSV2RDF4LOD_BASE_URI` to be set so that it can produce the dataset URI. If the variable is not set, it returns [the URL of this wiki section](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_BASE_URI#needed-by-bincr-dataset-urish).
 
 ### What is next
+
+* Other [[CSV2RDF4LOD environment variables]]
