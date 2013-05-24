@@ -1,1 +1,1 @@
-https://beta.scraperwiki.com/help/make-your-own-tool/
+https://beta.scraperwiki.com/help/make-your-own-tool/ (includes Wikipedia image scraper)
