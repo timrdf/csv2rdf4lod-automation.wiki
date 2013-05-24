@@ -157,6 +157,11 @@ bash-3.2$ cr-default-prefixes.sh --turtle
 @prefix twi:        <http://tw.rpi.edu/instances/> .
 ```
 
+#### rdf2ttl.sh
+
+[rdf2ttl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/rdf2ttl.sh) uses the prefixes from prefix.cc to create a Turtle file from RDF/XML, N-Triples.
+
+
 ### What is next
 
 * [[Querying datasets created by csv2rdf4lod]]
