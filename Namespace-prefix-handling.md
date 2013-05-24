@@ -1,5 +1,12 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
+### What is first
+
+
+### What we will cover
+
+### Let's get to it
+
 Reading URIs is almost always easier when viewing them as CURIEs (aka QNames, like in XML). e.g., instead of:
 
 ```
@@ -86,6 +93,70 @@ See [[Aggregating subsets of converted datasets]] for more queries against aggre
       }
     } order by ?namespace ?prefix
 
-### See also
+#### Default prefixes for a new Turtle file
+
+[cr-default-prefixes.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-default-prefixes.sh) prints the prefixes commonly used.
+
+```
+bash-3.2$ cr-default-prefixes.sh
+prefix rdf:        <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+prefix rdfs:       <http://www.w3.org/2000/01/rdf-schema#>
+prefix xsd:        <http://www.w3.org/2001/XMLSchema#>
+prefix owl:        <http://www.w3.org/2002/07/owl#>
+prefix wgs:        <http://www.w3.org/2003/01/geo/wgs84_pos#>
+prefix dcterms:    <http://purl.org/dc/terms/>
+prefix doap:       <http://usefulinc.com/ns/doap#>
+prefix foaf:       <http://xmlns.com/foaf/0.1/>
+prefix skos:       <http://www.w3.org/2004/02/skos/core#>
+prefix sioc:       <http://rdfs.org/sioc/ns#>
+prefix dcat:       <http://www.w3.org/ns/dcat#>
+prefix void:       <http://rdfs.org/ns/void#>
+prefix ov:         <http://open.vocab.org/terms/>
+prefix frbr:       <http://purl.org/vocab/frbr/core#>
+prefix qb:         <http://purl.org/linked-data/cube#>
+prefix sd:         <http://www.w3.org/ns/sparql-service-description#>
+prefix moby:       <http://www.mygrid.org.uk/mygrid-moby-service#>
+prefix conversion: <http://purl.org/twc/vocab/conversion/>
+prefix datafaqs:   <http://purl.org/twc/vocab/datafaqs#>
+prefix dbpedia:    <http://dbpedia.org/resource/>
+prefix prov:       <http://www.w3.org/ns/prov#>
+prefix nfo:        <http://www.semanticdesktop.org/ontologies/nfo/#>
+prefix sio:        <http://semanticscience.org/resource/>
+prefix org:        <http://www.w3.org/ns/org#>
+prefix vsr:        <http://purl.org/twc/vocab/vsr#>
+prefix pml:        <http://provenanceweb.org/ns/pml#>
+prefix twi:        <http://tw.rpi.edu/instances/>
+
+bash-3.2$ cr-default-prefixes.sh --turtle
+@prefix rdf:        <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:       <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:        <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl:        <http://www.w3.org/2002/07/owl#> .
+@prefix wgs:        <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix dcterms:    <http://purl.org/dc/terms/> .
+@prefix doap:       <http://usefulinc.com/ns/doap#> .
+@prefix foaf:       <http://xmlns.com/foaf/0.1/> .
+@prefix skos:       <http://www.w3.org/2004/02/skos/core#> .
+@prefix sioc:       <http://rdfs.org/sioc/ns#> .
+@prefix dcat:       <http://www.w3.org/ns/dcat#> .
+@prefix void:       <http://rdfs.org/ns/void#> .
+@prefix ov:         <http://open.vocab.org/terms/> .
+@prefix frbr:       <http://purl.org/vocab/frbr/core#> .
+@prefix qb:         <http://purl.org/linked-data/cube#> .
+@prefix sd:         <http://www.w3.org/ns/sparql-service-description#> .
+@prefix moby:       <http://www.mygrid.org.uk/mygrid-moby-service#> .
+@prefix conversion: <http://purl.org/twc/vocab/conversion/> .
+@prefix datafaqs:   <http://purl.org/twc/vocab/datafaqs#> .
+@prefix dbpedia:    <http://dbpedia.org/resource/> .
+@prefix prov:       <http://www.w3.org/ns/prov#> .
+@prefix nfo:        <http://www.semanticdesktop.org/ontologies/nfo/#> .
+@prefix sio:        <http://semanticscience.org/resource/> .
+@prefix org:        <http://www.w3.org/ns/org#> .
+@prefix vsr:        <http://purl.org/twc/vocab/vsr#> .
+@prefix pml:        <http://provenanceweb.org/ns/pml#> .
+@prefix twi:        <http://tw.rpi.edu/instances/> .
+```
+
+### What is next
 
 * [[Querying datasets created by csv2rdf4lod]]
