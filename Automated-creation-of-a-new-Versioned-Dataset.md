@@ -201,6 +201,8 @@ A global `2manual.sh` can codifying intermediate tweaks from `source/` to `manua
 #
 ```
 
+`../../src/html2csv.xsl` will convert a `source/*.html.tidy` into `manual/*.csv` because [of this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh#L192).
+
 ### See also
 
 * [[Reusing enhancement parameters for multiple versions or datasets]]
