@@ -173,7 +173,7 @@ cp $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh retrieve.sh
 
 ### Preparation trigger
 
-A global `2manual.sh` can codifying intermediate tweaks from `source/` to `manual/`.
+A global `prepare.sh` (or, historically `2manual.sh`) can codifying intermediate tweaks from `source/` to `manual/`.
 
 ```
 #!/bin/bash
@@ -201,7 +201,8 @@ A global `2manual.sh` can codifying intermediate tweaks from `source/` to `manua
 #
 ```
 
-`../../src/html2csv.xsl` will convert a `source/*.html.tidy` into `manual/*.csv` because [of this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh#L192).
+* if `source/*.xsl`, then they will be converted to `manual/*.csv` because [of this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh#L182).
+* `../../src/html2csv.xsl` will convert a `source/*.html.tidy` into `manual/*.csv` because [of this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh#L192).
 
 ### See also
 
