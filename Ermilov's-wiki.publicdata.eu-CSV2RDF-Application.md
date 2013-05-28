@@ -149,4 +149,4 @@ Provenance and Metadata Shortcomings:
 
 ## Using wiki enhancements in csv2rdf4lod
 
-We crawled the enhancements on their wiki to produce csv2rdf4lod enhancement parameters. They are currently unpublished with the URI http://logd.tw.rpi.edu/source/publicdata-eu/dataset/wiki-csv2rdf-mappings/version/2013-May-13
+We crawled the enhancements on their wiki to produce csv2rdf4lod enhancement parameters. They are currently unpublished with the URI http://logd.tw.rpi.edu/source/publicdata-eu/dataset/wiki-csv2rdf-mappings/version/2013-May-13 (we need to find an appropriate home for these before publishing them).
