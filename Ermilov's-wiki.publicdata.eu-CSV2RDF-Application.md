@@ -125,7 +125,6 @@ Provenance and Metadata Shortcomings:
 * (to be enumerated)
 * Can we trust the aggregation that http://publicdata.eu does from the many other European-based CKAN instances? Or, do we have to redo it to get better results?
 
-
 ## organize:
 
     * Claims "formal tabular model" and provides classifications of 100 tables in the wild (which?).
@@ -147,3 +146,7 @@ Provenance and Metadata Shortcomings:
     * Cannot handle multiple tables in an archive file.
     * Very "deliberately minimal" "mapping language", which is a subset of csv2rdf4lod's structural parameters: [where is the header](conversion:HeaderRow), what is [delimiter](conversion:delimits_cell), what property do I use for a column ([conversion:label](conversion:label), [conversion:equivalent_property](conversion:equivalent_property), [conversion:subproperty_of](conversion:subproperty_of)), what row/col do I [omit](conversion:Omitted) (especially [if it is empty](conversion:Only_if_column))? 
     * Can only handle "one dimensional" tabular organizations (i.e. row-based, as opposed to [cell-based](Converting with cell based subjects))
+
+## Using wiki enhancements in csv2rdf4lod
+
+We crawled the enhancements on their wiki to produce csv2rdf4lod enhancement parameters. They are currently unpublished with the URI http://logd.tw.rpi.edu/source/publicdata-eu/dataset/wiki-csv2rdf-mappings/version/2013-May-13
