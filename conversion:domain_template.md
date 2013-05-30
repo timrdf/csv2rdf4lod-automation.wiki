@@ -5,13 +5,14 @@
 The **conversion:domain_template** enhancement overrides how the URI for each row's subject is created (or, for each cell if [[converting with cell based subjects]]). For example, if the subject of each row is identified within one of the row's columns using something like a DOI:
 
 ```
+"autor","id"
 "David Tilman","doi:10.6073/AA/knb-lter-cdr.157002.122"
 ```
 
 ```
 dataone-objects:thing_2
-   e1:author "David Tilman" ;
-   e1:id "doi:10.6073/AA/knb-lter-cdr.157002.122" ;
+   raw:author "David Tilman" ;
+   raw:id "doi:10.6073/AA/knb-lter-cdr.157002.122" ;
    ...
 ```
 
