@@ -16,7 +16,7 @@ passes through conversion to a rdfs:comment on the predicate created for this co
       ];
 ```
 
-leads to an rdfs:comment with the same value as the enhancement's conversion:comment:
+leads a conversion output containing an **rdfs:comment** with the same value as the enhancement's **conversion:comment**:
 
 ```
 e1:accession_code_sample
