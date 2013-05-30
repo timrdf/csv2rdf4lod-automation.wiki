@@ -11,6 +11,12 @@ dataone-objects:thing_2
    ...
 ```
 
+What the following would be better:
+
+```
+  <doi:10.6073/AA/knb-lter-cdr.157002.122> dcterms:author "David Tilman" .
+```
+
 
 
 #### Deprecation
