@@ -5,16 +5,40 @@
 The **conversion:domain_template** enhancement overrides how the URI for each row's subject is created (or, for each cell if [[converting with cell based subjects]]). For example, if the subject of each row is identified within one of the row's columns using something like a DOI:
 
 ```
+"doi:10.6073/AA/knb-lter-cdr.157002.122",
+```
+
+```
 dataone-objects:thing_2
    e1:author "David Tilman" ;
    e1:id "doi:10.6073/AA/knb-lter-cdr.157002.122" ;
    ...
 ```
 
-What the following would be better:
+The following enhancement tells the converter to use the value from column 2 as the URI for the subject of the row.
 
 ```
-  <doi:10.6073/AA/knb-lter-cdr.157002.122> dcterms:author "David Tilman" .
+      conversion:enhance [
+         conversion:domain_template "[#2]";
+      ];
+      conversion:enhance [
+         ov:csvCol 1;
+         conversion:equivalent_property dcterms:author;
+      ];
+      conversion:enhance [
+         ov:csvCol 2;
+         conversion:equivalent_property dcterms:identifier;
+      ];
+```
+
+Which results in
+
+```
+<doi:10.6073/AA/knb-lter-cdr.157002.122>
+   dcterms:author "David Tilman";
+   bibo:doi "10.6073/AA/knb-lter-cdr.157002.122" ;
+   prov:generalizationOf <http://doi.org/10.6073/AA/knb-lter-cdr.157002.122> ;
+.
 ```
 
 
