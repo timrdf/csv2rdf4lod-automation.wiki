@@ -1,6 +1,19 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-DEPRECATED [[conversion:Enhancement]]. Will use [[conversion:subject_template]].
+The **conversion:domain_template** enhancement controls the URI created for the subject of each row (or, cell if [[converting with cell based subjects]]).
+
+```
+dataone-objects:thing_2
+   e1:author "David Tilman" ;
+   e1:id "doi:10.6073/AA/knb-lter-cdr.157002.122" ;
+   ...
+```
+
+
+
+#### Deprecation
+
+DEPRECATED (but is still widely used) [[conversion:Enhancement]] because the naming is a bit of a misnomer. We should have called this enhancement [[conversion:subject_template]] since the value is not talking about the type/class of the subject. It is actually talking about the subject.
 
 ### See also
 
