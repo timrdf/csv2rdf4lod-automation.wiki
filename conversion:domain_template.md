@@ -48,6 +48,7 @@ Which results in
 ```
 <doi:10.6073/AA/knb-lter-cdr.157002.122>
    dcterms:author "David Tilman";
+   dcterms:identifier               "doi:10.6073/AA/knb-lter-cdr.157002.122" ;
    bibo:doi                             "10.6073/AA/knb-lter-cdr.157002.122" ;
    prov:generalizationOf <http://doi.org/10.6073/AA/knb-lter-cdr.157002.122> ;
 .
