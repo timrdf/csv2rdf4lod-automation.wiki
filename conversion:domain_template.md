@@ -5,7 +5,7 @@
 The **conversion:domain_template** enhancement overrides how the URI for each row's subject is created (or, for each cell if [[converting with cell based subjects]]). For example, if the subject of each row is identified within one of the row's columns using something like a DOI:
 
 ```
-"David Tilman","doi:10.6073/AA/knb-lter-cdr.157002.122",
+"David Tilman","doi:10.6073/AA/knb-lter-cdr.157002.122"
 ```
 
 ```
