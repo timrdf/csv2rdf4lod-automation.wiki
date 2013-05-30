@@ -2,7 +2,7 @@
 
 ### Let's get to it
 
-The **conversion:domain_template** enhancement overrides how the URI for each row's subject is created (or, for each cell if [[converting with cell based subjects]]).
+The **conversion:domain_template** enhancement overrides how the URI for each row's subject is created (or, for each cell if [[converting with cell based subjects]]). For example, if the subject of each row is identified within one of the row's columns using something like a DOI:
 
 ```
 dataone-objects:thing_2
