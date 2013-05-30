@@ -37,7 +37,8 @@ The following enhancement tells the converter to use the value from column 2 as 
          ];
          conversion:object_search [
             conversion:regex     "^doi:(.+)*$";
-            conversion:predicate bibo:doi;
+            conversion:predicate bibo:doi,
+                                 dcterms:identifier;
             conversion:object    "[\\1]";
          ];
       ];
@@ -49,6 +50,7 @@ Which results in
 <doi:10.6073/AA/knb-lter-cdr.157002.122>
    dcterms:author "David Tilman";
    dcterms:identifier               "doi:10.6073/AA/knb-lter-cdr.157002.122";
+   dcterms:identifier                   "10.6073/AA/knb-lter-cdr.157002.122";
    bibo:doi                             "10.6073/AA/knb-lter-cdr.157002.122";
    prov:generalizationOf <http://doi.org/10.6073/AA/knb-lter-cdr.157002.122>;
 .
