@@ -28,6 +28,17 @@ The following enhancement tells the converter to use the value from column 2 as 
       conversion:enhance [
          ov:csvCol 2;
          conversion:equivalent_property dcterms:identifier;
+         conversion:range   rdfs:Literal;
+         conversion:object_search [
+            conversion:regex     "^doi:(.+)*$";
+            conversion:predicate prov:generalizationOf;
+            conversion:object    "http://doi.org/[\\1]";
+         ];
+         conversion:object_search [
+            conversion:regex     "^doi:(.+)*$";
+            conversion:predicate bibo:doi;
+            conversion:object    "[\\1]";
+         ];
       ];
 ```
 
@@ -36,7 +47,7 @@ Which results in
 ```
 <doi:10.6073/AA/knb-lter-cdr.157002.122>
    dcterms:author "David Tilman";
-   bibo:doi "10.6073/AA/knb-lter-cdr.157002.122" ;
+   bibo:doi                             "10.6073/AA/knb-lter-cdr.157002.122" ;
    prov:generalizationOf <http://doi.org/10.6073/AA/knb-lter-cdr.157002.122> ;
 .
 ```
