@@ -22,6 +22,22 @@ Structured Sources](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 * Linked University's [Converting Legacy Data to RDF](http://linkeduniversities.org/lu/index.php/tools/)
 * (broken) [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
 
+### KARMA
+
+* homepage: http://www.isi.edu/integration/karma/
+* Available under Apache 2 License [on GitHub](https://github.com/InformationIntegrationGroup/Web-Karma-Public)
+* GUI based
+* Uses Conditional Random Field (CRF) to propose mappings to classes and properties.
+* Uses relational database and views.
+* Avoids data preparation - requires it as a preprocessing step.
+* Provides entity matching based on Song and Heflin's entity coreference approach (Silk did not work for them)
+* Permits manual curation of sameAs links. Uses PROV-O to distinguish different sets of links.
+
+Publications:
+
+* Used in best in-use paper ESWC 2013: [Connecting the Smithsonian American Art Museum to the Linked Data Cloud](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
+* [Earliest paper](http://www.isi.edu/integration/papers/tuchinda07-iui.pdf) 2007 in IUI
+
 ### UMBC's T2LD
 
 "Tabular to Linked Data"
@@ -155,22 +171,6 @@ For a shortcut to the syntax of the REST protocol used to expose S3DB's API clic
 The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/doc/bibs/kwarc.bib) is to enrich spreadsheets with an ontology that makes the semantics of the spreadsheet cells, particularly of derived/computed values, more explicit, and using that information to provide user assistance. -Christoph
 
 * [Spreadsheets with a Semantic Layer](http://kwarc.info/kohlhase/papers/easst11.pdf)
-
-### KARMA
-
-* homepage: http://www.isi.edu/integration/karma/
-* Available under Apache 2 License [on GitHub](https://github.com/InformationIntegrationGroup/Web-Karma-Public)
-* GUI based
-* Uses Conditional Random Field (CRF) to propose mappings to classes and properties.
-* Uses relational database and views.
-* Avoids data preparation - requires it as a preprocessing step.
-* Provides entity matching based on Song and Heflin's entity coreference approach (Silk did not work for them)
-* Permits manual curation of sameAs links. Uses PROV-O to distinguish different sets of links.
-
-Publications:
-
-* Used in best in-use paper ESWC 2013: [Connecting the Smithsonian American Art Museum to the Linked Data Cloud](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
-* [Earliest paper](http://www.isi.edu/integration/papers/tuchinda07-iui.pdf) 2007 in IUI
 
 ### Others
 
