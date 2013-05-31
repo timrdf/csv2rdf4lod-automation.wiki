@@ -11,7 +11,7 @@ __conversion:interpret__ can be used to override input values with predetermined
 conversion:interpret can be used to:
 
 * [Decipher codes](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret#deciphering-codes)
-* Ignoring certain values
+* Ignoring certain values [globally](#interpret-as-null-in-all-columns) or for [certain columns](#interpret-as-null-in-all-columns)
 * *Cleaning up* values
 
 ### Let's get to it
