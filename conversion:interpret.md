@@ -138,8 +138,8 @@ The "doi:" prefix can be removed when processing the following input with conver
          ov:csvHeader       "doi";
          conversion:equivalent_property bibo:doi;
          conversion:interpret [
-            conversion:regex     "^doi:";
-            conversion:object    "";
+            conversion:regex          "^doi:";
+            conversion:interpretation "";
          ];
          conversion:range   rdfs:Literal;
 ```
