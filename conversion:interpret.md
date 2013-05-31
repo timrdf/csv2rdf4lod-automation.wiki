@@ -13,6 +13,7 @@ conversion:interpret can be used to:
 * [Decipher codes](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret#deciphering-codes)
 * Ignoring certain values [globally](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret#interpret-as-null-in-all-columns) or for [certain columns](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret#interpret-as-null-in-a-specific-column-specific)
 * [Cleaning up values](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret#cleaning-up-some-values)
+* [Applying regex to values](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret#applying-regex)
 
 ### Let's get to it
 
