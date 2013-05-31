@@ -1,14 +1,20 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-See [[conversion:Enhancement]].
+### What is first
 
-__conversion:interpret__ can be used to override input values with predetermined replacements, which has a variety of uses:
+* conversion:interpret is one of many [[conversion:Enhancement]]s.
 
-* Deciphering codes
+### What we will cover
+
+__conversion:interpret__ can be used to override input values with predetermined replacements. This can help avoid the need to modify the original input file to prepare for conversion. Avoiding such a step helps maintain the fidelity of the original source.
+
+conversion:interpret can be used to:
+
+* [Decipher codes](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret#deciphering-codes)
 * Ignoring certain values
 * *Cleaning up* values
 
-This is done to avoid modifying the input file.
+### Let's get to it
 
 ### Deciphering codes
 
