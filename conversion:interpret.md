@@ -144,7 +144,7 @@ The "doi:" prefix can be removed when processing the following input with conver
          conversion:range   rdfs:Literal;
 ```
 
-(see also [[conversion:object_search]] 
+(see also [[conversion:object_search]])
 
 ### Why does the output RDF have conversion:symbol and conversion:interpretation?
 
