@@ -159,6 +159,7 @@ The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/
 ### KARMA
 
 * homepage: http://www.isi.edu/integration/karma/
+* Available under Apache 2 License [on GitHub](https://github.com/InformationIntegrationGroup/Web-Karma-Public)
 * GUI based
 * Uses Conditional Random Field (CRF) to propose mappings to classes and properties.
 * Uses relational database and views.
