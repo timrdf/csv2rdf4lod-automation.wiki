@@ -144,6 +144,14 @@ The "doi:" prefix can be removed when processing the following input with conver
          conversion:range   rdfs:Literal;
 ```
 
+results in:
+
+```
+<http://dx.doi.org/10.6073/AA/knb-lter-cdr.157002.122>
+   dcterms:author "David Tilman" ;
+   bibo:doi "10.6073/AA/knb-lter-cdr.157002.122" ;
+```
+
 (see also [[conversion:object_search]])
 
 ### Why does the output RDF have conversion:symbol and conversion:interpretation?
