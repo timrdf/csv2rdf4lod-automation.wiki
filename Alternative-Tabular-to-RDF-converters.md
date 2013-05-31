@@ -179,6 +179,15 @@ The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/
 
 * [Spreadsheets with a Semantic Layer](http://kwarc.info/kohlhase/papers/easst11.pdf)
 
+### Talend Open Studio
+
+* "tons of connectors to get your data from any sources"
+* "nice data cleaning and transormation components to massage your data"
+* "fuzzymatch option (using levenshtein‎ and metaphone) for reconciliation"
+* "job can be exported in a shell script and included in a cron job."
+
+* "Talend is more complex than Refine and the learning curve a bit longer"
+
 ### Others
 
 * <http://dataincubator.org/>
