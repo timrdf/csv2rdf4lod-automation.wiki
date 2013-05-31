@@ -119,6 +119,7 @@ NOTE: This should only be used in degenerate cases when you can't do it with [[c
 ```
 If you're wrestling around with spacing, try the `[>\\1<]` [template variable](Using template variables to construct new values).
 
-### See also
+### What is next
 
+* [[conversion:interpret]] specifies how to "rewrite" the input before it is handled for conversion.
 * [[Using template variables to construct new values]] for use within values of `conversion:object_search`.
