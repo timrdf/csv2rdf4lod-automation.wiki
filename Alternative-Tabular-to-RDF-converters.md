@@ -160,6 +160,7 @@ The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/
 
 * homepage: http://www.isi.edu/integration/karma/
 * Used in best in-use paper ESWC 2013: [Connecting the Smithsonian American Art Museum to the Linked Data Cloud](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
+* [Earliest paper](http://www.isi.edu/integration/papers/tuchinda07-iui.pdf) 2007 in IUI
 
 ### Others
 
