@@ -125,7 +125,7 @@ For example, NITRD added some footnotes when mentioning some agencies. We can ti
 
 ### Applying regex
 
-It would be nice to remove the "doi:" prefix when processing the following input.
+The "doi:" prefix can be removed when processing the following input with conversion:interpret.
 
 ```
 "David Tilman","doi:10.6073/AA/knb-lter-cdr.157002.122"
