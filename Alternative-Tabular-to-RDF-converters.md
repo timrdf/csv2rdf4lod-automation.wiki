@@ -159,6 +159,15 @@ The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/
 ### KARMA
 
 * homepage: http://www.isi.edu/integration/karma/
+* GUI based
+* Uses Conditional Random Field (CRF) to propose mappings to classes and properties.
+* Uses relational database and views.
+* Avoids data preparation - requires it as a preprocessing step.
+* Provides entity matching based on Song and Heflin's entity coreference approach (Silk did not work for them)
+* Permits manual curation of sameAs links. Uses PROV-O to distinguish different sets of links.
+
+Publications:
+
 * Used in best in-use paper ESWC 2013: [Connecting the Smithsonian American Art Museum to the Linked Data Cloud](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
 * [Earliest paper](http://www.isi.edu/integration/papers/tuchinda07-iui.pdf) 2007 in IUI
 
