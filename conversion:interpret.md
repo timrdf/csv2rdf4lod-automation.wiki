@@ -123,6 +123,28 @@ For example, NITRD added some footnotes when mentioning some agencies. We can ti
          ];
 ```
 
+### Applying regex
+
+It would be nice to remove the "doi:" prefix when processing the following input.
+
+```
+"David Tilman","doi:10.6073/AA/knb-lter-cdr.157002.122"
+```
+
+```
+      conversion:enhance [
+         ov:csvCol          2;
+         ov:csvHeader       "doi";
+         conversion:equivalent_property bibo:doi;
+         conversion:interpret [
+            conversion:regex     "^doi:";
+            conversion:object    "";
+         ];
+         conversion:range   rdfs:Literal;
+```
+
+(see also [[conversion:object_search]] 
+
 ### Why does the output RDF have conversion:symbol and conversion:interpretation?
 
 Although this output might look like a bug with [[conversion:symbol]] and [[conversion:interpretation]], it is actually intended:
