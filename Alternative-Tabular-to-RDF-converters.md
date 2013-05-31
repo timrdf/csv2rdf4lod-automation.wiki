@@ -156,6 +156,11 @@ The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/
 
 * [Spreadsheets with a Semantic Layer](http://kwarc.info/kohlhase/papers/easst11.pdf)
 
+### KARMA
+
+* homepage: http://www.isi.edu/integration/karma/
+* Used in best in-use paper ESWC 2013: [Connecting the Smithsonian American Art Museum to the Linked Data Cloud](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
+
 ### Others
 
 * <http://dataincubator.org/>
@@ -208,7 +213,6 @@ doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.708090
 * [NOR2O](http://oeg-dev.dia.fi.upm.es/nor2o/)
 * Data Shapes and data transformations http://www.slideshare.net/boricles/data-shapes-and-data-transformations  http://arxiv.org/abs/1211.1565
 * http://linkdata.org/
-* Karma: http://www.isi.edu/integration/karma/
 * VIVO Harvester: http://vivo-project.github.com/
 * https://github.com/AKSW/Sparqlify
 
