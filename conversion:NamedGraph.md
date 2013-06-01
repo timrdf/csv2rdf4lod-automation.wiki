@@ -1,4 +1,4 @@
-_Note that conversion:NamedGraph is distinct from [sd:NamedGraph](http://www.w3.org/TR/sparql11-service-description/#sd-NamedGraph). If you're trying to model named graphs, use sd:NamedGraphs. conversion:NamedGraph is only used within the context of specifying how conversion results._
+_Note that conversion:NamedGraph is distinct from [sd:NamedGraph](http://www.w3.org/TR/sparql11-service-description/#sd-NamedGraph). If you're trying to model named graphs, use sd:NamedGraphs. conversion:NamedGraph is only used within the context of specifying conversion results._
 
 https://github.com/timrdf/csv2rdf4lod-automation/issues/331
 
