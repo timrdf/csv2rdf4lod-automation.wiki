@@ -22,6 +22,7 @@ graph <http://purl.org/twc/lobd/source/ncbi-nlm-nih-gov/entrez_gene_go/2_in_GO:0
 Without the new feature, we can get the triples:
 
 ```
+## To be #assertion
 <http://bio2rdf/geneid:2> sio:is_part_of <http://purl.org/obo/go/GO_0051056> .
 
 <http://purl.org/obo/go/GO_0051056>
@@ -33,7 +34,7 @@ Without the new feature, we can get the triples:
    rdfs:label "Process" .
 
 
-
+## To be #supporting
 <http://localhost/source/lebot/issue-331-target-ngs/2_in_GO:0051056>
    sio:has-evidence <http://localhost/source/lebot/dataset/issue-331-target-ngs/version/2013-May-31/evidence/2>;
 .
