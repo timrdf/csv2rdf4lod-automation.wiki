@@ -7,7 +7,7 @@ tax_id,GeneID,GO_ID,Evidence,Qualifier,GO_term,PubMed,Category
 9606,2,GO:0051056,TAS,-,regulation of small GTPase mediated signal transduction,-,Process
 ```
 
-Jim's looking for TRiG like:
+#### Jim is looking for TRiG like:
 
 ```
 graph <http://purl.org/twc/lobd/source/ncbi-nlm-nih-gov/entrez_gene_go/2_in_GO:0051056#assertion> {
@@ -20,6 +20,8 @@ graph <http://purl.org/twc/lobd/source/ncbi-nlm-nih-gov/entrez_gene_go/2_in_GO:0
       [a <http://purl.org/go/evidence/TAS>].
 }
 ```
+
+#### Before conversion:NamedGraph
 
 Without the new feature, we can get the same triples (shown below). We just need to work to get them into the correct graphs.
 
@@ -47,6 +49,8 @@ Without the new feature, we can get the same triples (shown below). We just need
 <http://purl.org/go/evidence/TAS> dcterms:identifier "TAS" ;
    rdfs:label "TAS" .
 ```
+
+#### Specifying conversion:NamedGraph
 
 The new **conversion:in_graph** enhancement property points to an instance of **conversion:NamedGraph**, which  has a [[conversion:name_template]]. The pattern is similar to the implicit [[conversion:bundled_by]] enhancement, where the columns point to an instance that is further described instead of just providing a direct value to be interpreted by the converter.
 
@@ -90,7 +94,7 @@ The new **conversion:in_graph** enhancement property points to an instance of **
 ...
 ```
 
-results after implementation:
+#### After implementing conversion:NamedGraph
 
 ```
 <http://localhost/source/lebot/issue-331-target-ngs/2_in_GO:0051056#supporting> {
