@@ -49,12 +49,12 @@ Without the new feature, we can get the triples:
 The new **conversion:in_graph** enhancement property points to an instance of **conversion:NamedGraph**, which  has a [[conversion:name_template]].
 
 ```
-:assertion     #### <--- A graph which can be inserted into
+:assertion                                           #### <--- A graph which can be inserted into
    a conversion:NamedGraph;
    conversion:name_template "[/s][d][#2]_in_GO:[#3]#assertion";
 .
 
-:supporting    #### <--- A graph which can be inserted into
+:supporting                                          #### <--- A graph which can be inserted into
    a conversion:NamedGraph;
    conversion:name_template "[/s][d][#2]_in_GO:[#3]#supporting";
 .
@@ -64,7 +64,7 @@ The new **conversion:in_graph** enhancement property points to an instance of **
    conversion:property_name sio:has-evidence;
    conversion:name_template "[/sdv]evidence/[r]";
    #conversion:type_name     "http://purl.org/go/evidence/[#4]";
-   conversion:in_graph :supporting;   #### <--- Bundle indicates which graph to assert into
+   conversion:in_graph :supporting;                  #### <--- Bundle indicates which graph to assert into
 .
 ...
       conversion:enhance [
