@@ -19,7 +19,7 @@ graph <http://purl.org/twc/lobd/source/ncbi-nlm-nih-gov/entrez_gene_go/2_in_GO:0
 }
 ```
 
-Without the new feature, we can get the triples:
+Without the new feature, we can get the same triples (shown below). We just need to work to get them into the correct graphs.
 
 ```
 ## To be #assertion
