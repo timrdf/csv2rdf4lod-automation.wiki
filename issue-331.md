@@ -46,7 +46,7 @@ Without the new feature, we can get the same triples (shown below). We just need
    rdfs:label "TAS" .
 ```
 
-The new **conversion:in_graph** enhancement property points to an instance of **conversion:NamedGraph**, which  has a [[conversion:name_template]]. The pattern is similar to the explicit [[conversion:bundled_by]] enhancement, where the columns point to an instance that is further described instead of just providing a direct value to be interpreted by the converter.
+The new **conversion:in_graph** enhancement property points to an instance of **conversion:NamedGraph**, which  has a [[conversion:name_template]]. The pattern is similar to the implicit [[conversion:bundled_by]] enhancement, where the columns point to an instance that is further described instead of just providing a direct value to be interpreted by the converter.
 
 ```
 :assertion                                           #### <--- A graph which can be inserted into
