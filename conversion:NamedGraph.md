@@ -21,7 +21,7 @@ graph <http://purl.org/twc/lobd/source/ncbi-nlm-nih-gov/entrez_gene_go/2_in_GO:0
 }
 ```
 
-#### Before conversion:NamedGraph
+#### Conversion before implementing conversion:NamedGraph
 
 Without the new feature, we can get the same triples (shown below). We just need to work to get them into the correct graphs.
 
@@ -94,7 +94,7 @@ The new **conversion:in_graph** enhancement property points to an instance of **
 ...
 ```
 
-#### After implementing conversion:NamedGraph
+#### Conversion after implementing conversion:NamedGraph
 
 ```
 <http://localhost/source/lebot/issue-331-target-ngs/2_in_GO:0051056#supporting> {
