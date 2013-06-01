@@ -45,3 +45,45 @@ Without the new feature, we can get the triples:
 <http://purl.org/go/evidence/TAS> dcterms:identifier "TAS" ;
    rdfs:label "TAS" .
 ```
+
+The new **conversion:in_graph** enhancement property points to an instance of **conversion:NamedGraph**, which  has a [[conversion:name_template]].
+
+```
+:assertion
+   a conversion:NamedGraph;
+   conversion:name_template "[/s][d][#2]_in_GO:[#3]#assertion";
+.
+
+:supporting
+   a conversion:NamedGraph;
+   conversion:name_template "[/s][d][#2]_in_GO:[#3]#supporting";
+.
+
+:evidence_bundle
+   a conversion:ImplicitBundle;
+   conversion:property_name sio:has-evidence;
+   conversion:name_template "[/sdv]evidence/[r]";
+   #conversion:type_name     "http://purl.org/go/evidence/[#4]";
+   conversion:in_graph :supporting;
+.
+...
+      conversion:enhance [
+         conversion:domain_template "[/s][d]/[#2]_in_GO:[#3]";
+         #conversion:domain_name     "Thing";
+      ];
+...
+      conversion:enhance [
+         ov:csvCol          3;
+         ov:csvHeader       "GO_ID";
+         conversion:bundled_by [ ov:csvCol 2 ];
+         conversion:equivalent_property sio:is_part_of;
+         conversion:interpret [
+            conversion:regex          "^GO:";
+            conversion:interpretation "";
+         ];
+         conversion:range_template "http://purl.org/obo/go/GO_[.]";
+         conversion:range <http://purl.org/obo/go/Process>;
+         conversion:in_graph :assertion;
+      ];
+...
+```
