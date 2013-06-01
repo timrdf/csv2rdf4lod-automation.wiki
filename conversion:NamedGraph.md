@@ -89,3 +89,32 @@ The new **conversion:in_graph** enhancement property points to an instance of **
       ];
 ...
 ```
+
+results after implementation:
+
+```
+<http://localhost/source/lebot/issue-331-target-ngs/2_in_GO:0051056#supporting> {
+   <http://localhost/source/lebot/issue-331-target-ngs/2_in_GO:0051056>
+      sio:has-evidence <http://localhost/source/lebot/dataset/issue-331-target-ngs/version/2013-May-31/evidence/2> .
+}
+<http://localhost/source/lebot/issue-331-target-ngs/2_in_GO:0051056#supporting> {
+   <http://localhost/source/lebot/dataset/issue-331-target-ngs/version/2013-May-31/evidence/2>
+      a <http://purl.org/go/evidence/TAS> .
+
+   <http://purl.org/go/evidence/TAS> dcterms:identifier "TAS" ;
+      rdfs:label "TAS" .
+}
+
+<http://localhost/source/lebot/issue-331-target-ngs/2_in_GO:0051056#assertion> {
+   <http://bio2rdf/geneid:2> sio:is_part_of <http://purl.org/obo/go/GO_0051056> .
+   
+   <http://purl.org/obo/go/GO_0051056>
+      dcterms:identifier "0051056" ;
+      a <http://purl.org/obo/go/Process> ;
+      rdfs:label "0051056" .
+}     
+<http://localhost/source/lebot/issue-331-target-ngs/2_in_GO:0051056#assertion> {
+   <http://purl.org/obo/go/Process> dcterms:identifier "Process" ;
+      rdfs:label "Process" .
+}
+```
