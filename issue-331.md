@@ -49,12 +49,12 @@ Without the new feature, we can get the triples:
 The new **conversion:in_graph** enhancement property points to an instance of **conversion:NamedGraph**, which  has a [[conversion:name_template]].
 
 ```
-:assertion
+:assertion     #### <--- A graph which can be inserted into
    a conversion:NamedGraph;
    conversion:name_template "[/s][d][#2]_in_GO:[#3]#assertion";
 .
 
-:supporting
+:supporting    #### <--- A graph which can be inserted into
    a conversion:NamedGraph;
    conversion:name_template "[/s][d][#2]_in_GO:[#3]#supporting";
 .
@@ -64,7 +64,7 @@ The new **conversion:in_graph** enhancement property points to an instance of **
    conversion:property_name sio:has-evidence;
    conversion:name_template "[/sdv]evidence/[r]";
    #conversion:type_name     "http://purl.org/go/evidence/[#4]";
-   conversion:in_graph :supporting;
+   conversion:in_graph :supporting;   #### <--- Bundle indicates which graph to assert into
 .
 ...
       conversion:enhance [
@@ -83,7 +83,7 @@ The new **conversion:in_graph** enhancement property points to an instance of **
          ];
          conversion:range_template "http://purl.org/obo/go/GO_[.]";
          conversion:range <http://purl.org/obo/go/Process>;
-         conversion:in_graph :assertion;
+         conversion:in_graph :assertion;            #### <--- Column indicates which graph to assert into
       ];
 ...
 ```
