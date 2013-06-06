@@ -251,6 +251,7 @@ doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.708090
 * http://www.applications.sciverse.com/action/appDetail/292651
 * http://www.niemanlab.org/2013/04/a-new-tool-for-extracting-tables-of-data-from-pdfs/
 * https://github.com/coolwanglu/pdf2htmlEX#readme
+* [Spreadsheet horror stories](http://www.eusprig.org/horror-stories.htm)
 
 ### Triple Store Evaluation
 
