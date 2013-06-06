@@ -3,7 +3,7 @@
 ### What is first
 
 * All [[conversion:Enhancement]]s
-* [[Using template variables to construct new values]] for use within values of `conversion:range_template`.
+* **conversion:range_template** accepts [[using template variables to construct new values]].
 
 ### What we will cover
 
