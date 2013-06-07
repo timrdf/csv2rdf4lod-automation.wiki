@@ -159,6 +159,11 @@ The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/
 
 * [Spreadsheets with a Semantic Layer](http://kwarc.info/kohlhase/papers/easst11.pdf)
 
+### Talis' csvmapper
+
+* homepage: http://tiree.snipit.org/talis/tables
+* download: http://tiree.snipit.org/talis/tables/downloads/csv_mapper_remote.zip
+
 ### Tetherless World's 2009 data-gov converter
 * <http://code.google.com/p/data-gov-wiki/source/browse/#svn>
 * Chunks output into multiple files to suit Tabulator's memory constraints.
@@ -202,7 +207,7 @@ For a shortcut to the syntax of the REST protocol used to expose S3DB's API clic
 * Hibernate to map SPARQL to object-relational model.
 * RDB-RDF
 * <http://www.w3.org/2001/sw/rdb2rdf/>
-* <http://tiree.snipit.org/talis/tables/>
+
 * C. Bizer, D2R MAP – A Database to RDF Mapping Language, Proceedings of the 12th In- ternational World Wide Web, 2003.
 * Assem et al. mention their own in [ISWC 2010](http://data.semanticweb.org/conference/iswc/2010/paper/167)
 * Interactively Mapping Data Sources into the Semantic Web (presented at ISWC) http://ceur-ws.org/Vol-783/paper2.pdf 
@@ -219,7 +224,6 @@ For a shortcut to the syntax of the REST protocol used to expose S3DB's API clic
 * H2R Michael Krauthammer
 * [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
 * Mapping Master <http://data.semanticweb.org/conference/iswc/2010/paper/414/html>
-* <http://tiree.snipit.org/talis/tables/>
 * EasyRdf (php)
     Homepage: http://www.aelius.com/njh/easyrdf/
     Download: http://github.com/downloads/njh/easyrdf/easyrdf-0.6.0.tar.gz
