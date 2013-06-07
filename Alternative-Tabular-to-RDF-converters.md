@@ -181,6 +181,13 @@ GUI version of [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
 
 * homepage: http://www.mindswap.org/~mhgrove/convert/
 
+### Mindswap's Excel2RDF
+
+* Windows exe circa 2002
+* Can convert up to 26 columns and 100 rows.
+* [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
+* Defers to [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
+
 ### Simple Sloppy Semantic Database
 
 S3DB stands for Simple Sloppy Semantic Database. It is a way to represent information on the Semantic Web without the rigidness of relational/XML schema while avoiding the "spaghetti" of unconstrained RDF stores. The critical feature of S3DB is a core datamodel that makes an explicit distinction between domain of discourse and its instantiation. The motivation and basic design is introduced in our publications [Nature Biotechnology - 24, 1070 - 1071 (2006)], [PLoS ONE 3(8) 2008] and [BMC Bioinformatics 11:387 (2010)].
@@ -217,14 +224,13 @@ For a shortcut to the syntax of the REST protocol used to expose S3DB's API clic
 * [XLWrap](http://www.epimorphics.com/web/wiki/generating-rdf-csv-example-using-xlwrap) ([ISWC 2009 paper](http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf))
 * W3C's [A Direct Mapping of Relational Data to RDF](http://www.w3.org/TR/rdb-direct-mapping/) First Public Working Draft
 * Stanford's [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
-* <http://www.mindawap.org/~mhgoeve/convert/>
+
 * <http://www.mindswap.org/~rreck/excel2rdf.shtml>
 * Auer's [Triplify](http://aksw.org/Projects/Triplify) / http://aksw.org/Projects/ReDDObservatory/OntoWiki_sCSV2RDFPlugin
     * S ̈oren Auer, Sebastian Dietzold, Jens Lehmann, Sebastian Hellmann, and David Aumueller. Triplify: Light-weight linked data publication from relational databases. In Juan Quemada, Gonzalo Le ́on, Yo ̈elle S. Maarek, and Wolfgang Nejdl, editors, Proceedings of the 18th International Conference on World Wide Web, WWW 2009, Madrid, Spain, April 20-24, 2009, pages 621–630. ACM, 2009. ([eprint](http://www2009.eprints.org/63/))
 * <http://aksw.org/Projects/Stats2RDF>
 * Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
 * H2R Michael Krauthammer
-* [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
 * Mapping Master <http://data.semanticweb.org/conference/iswc/2010/paper/414/html>
 * EasyRdf (php)
     Homepage: http://www.aelius.com/njh/easyrdf/
