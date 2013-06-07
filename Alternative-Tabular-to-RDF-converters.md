@@ -153,6 +153,11 @@ You can find out more about this tool here: http://www.io-informatics.com/produc
 * [google group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/rdf123) last non-spam entry was 19 Sept 2007
 * [RDF123](http://rdf123.umbc.edu/) by UMBC's [Lushan Han](http://ebiquity.umbc.edu/person/html/Lushan/Han/); see [ebiquity's RDF123 page](http://ebiquity.umbc.edu/project/html/id/82/RDF123). [pdf](http://ebiquity.umbc.edu/get/a/publication/370.pdf) [ontology](http://rdf123.umbc.edu/ns/).
 
+### OWL spreadsheets
+
+The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/doc/bibs/kwarc.bib) is to enrich spreadsheets with an ontology that makes the semantics of the spreadsheet cells, particularly of derived/computed values, more explicit, and using that information to provide user assistance. -Christoph
+
+* [Spreadsheets with a Semantic Layer](http://kwarc.info/kohlhase/papers/easst11.pdf)
 
 ### Tetherless World's 2009 data-gov converter
 * <http://code.google.com/p/data-gov-wiki/source/browse/#svn>
@@ -179,12 +184,6 @@ For a shortcut to the syntax of the REST protocol used to expose S3DB's API clic
 ### lod-apps
 
 <http://code.google.com/p/lod-apps/wiki/phpLod#phpCsv2Rdf>
-
-### OWL spreadsheets
-
-The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/doc/bibs/kwarc.bib) is to enrich spreadsheets with an ontology that makes the semantics of the spreadsheet cells, particularly of derived/computed values, more explicit, and using that information to provide user assistance. -Christoph
-
-* [Spreadsheets with a Semantic Layer](http://kwarc.info/kohlhase/papers/easst11.pdf)
 
 ### Talend Open Studio
 
