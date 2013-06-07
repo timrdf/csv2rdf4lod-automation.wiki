@@ -188,7 +188,8 @@ For a shortcut to the syntax of the REST protocol used to expose S3DB's API clic
 
 ### lod-apps
 
-<http://code.google.com/p/lod-apps/wiki/phpLod#phpCsv2Rdf>
+* page: http://code.google.com/p/lod-apps/wiki/phpLod#phpCsv2Rdf
+* "testing status"
 
 ### Talend Open Studio
 
