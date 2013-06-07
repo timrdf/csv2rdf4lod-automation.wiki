@@ -147,6 +147,11 @@ You can find out more about this tool here: http://www.io-informatics.com/produc
 ### Spain I-SEM 2010 submission
 * <http://portal.acm.org/citation.cfm?id=1839753>
 
+### RDF123
+
+* [RDF123](http://rdf123.umbc.edu/) by UMBC's [Lushan Han](http://ebiquity.umbc.edu/person/html/Lushan/Han/); see [ebiquity's RDF123 page](http://ebiquity.umbc.edu/project/html/id/82/RDF123). [pdf](http://ebiquity.umbc.edu/get/a/publication/370.pdf) [ontology](http://rdf123.umbc.edu/ns/).
+
+
 ### Tetherless World's 2009 data-gov converter
 * <http://code.google.com/p/data-gov-wiki/source/browse/#svn>
 * Chunks output into multiple files to suit Tabulator's memory constraints.
@@ -202,7 +207,6 @@ The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/
 * Interactively Mapping Data Sources into the Semantic Web (presented at ISWC) http://ceur-ws.org/Vol-783/paper2.pdf 
 * http://rdf-translator.appspot.com/
 * [XLWrap](http://www.epimorphics.com/web/wiki/generating-rdf-csv-example-using-xlwrap) ([ISWC 2009 paper](http://data.semanticweb.org/pdfs/iswc/2009/paper203.pdf))
-* [RDF123](http://rdf123.umbc.edu/) by UMBC's [Lushan Han](http://ebiquity.umbc.edu/person/html/Lushan/Han/); see [ebiquity's RDF123 page](http://ebiquity.umbc.edu/project/html/id/82/RDF123). [pdf](http://ebiquity.umbc.edu/get/a/publication/370.pdf) [ontology](http://rdf123.umbc.edu/ns/).
 * W3C's [A Direct Mapping of Relational Data to RDF](http://www.w3.org/TR/rdb-direct-mapping/) First Public Working Draft
 * Stanford's [M2: a Language for Mapping Spreadsheets to OWL](http://www.webont.org/owled/2010/papers/owled2010_submission_17.pdf) from OWLED 2010
 * <http://www.mindawap.org/~mhgoeve/convert/>
