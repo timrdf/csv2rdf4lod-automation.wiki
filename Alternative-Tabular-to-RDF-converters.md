@@ -196,7 +196,7 @@ For a shortcut to the syntax of the REST protocol used to expose S3DB's API clic
 
 ### Others
 
-* <http://dataincubator.org/>
+* http://dataincubator.org [google group](https://groups.google.com/forum/?fromgroups#!forum/dataincubator) active April 2009 to August 2011)
 * <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2843%29>, <http://www.w3.org/2011/Talks/0223-cshals-egp/#%2847%29>
 * VIVO slurps their csvs into a relational database and uses the JDBC or d2r widgets to produce RDF.
 * Hibernate to map SPARQL to object-relational model.
