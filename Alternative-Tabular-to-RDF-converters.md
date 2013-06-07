@@ -147,8 +147,10 @@ You can find out more about this tool here: http://www.io-informatics.com/produc
 ### Spain I-SEM 2010 submission
 * <http://portal.acm.org/citation.cfm?id=1839753>
 
-### Lushan Han's RDF123
+### eBiquity's RDF123
 
+* © 2007; status "Past project"; active April-December 2007
+* [google group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/rdf123) last non-spam entry was 19 Sept 2007
 * [RDF123](http://rdf123.umbc.edu/) by UMBC's [Lushan Han](http://ebiquity.umbc.edu/person/html/Lushan/Han/); see [ebiquity's RDF123 page](http://ebiquity.umbc.edu/project/html/id/82/RDF123). [pdf](http://ebiquity.umbc.edu/get/a/publication/370.pdf) [ontology](http://rdf123.umbc.edu/ns/).
 
 
