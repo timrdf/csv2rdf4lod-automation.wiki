@@ -169,6 +169,25 @@ The idea behind "spreadsheet" work in [.bib](https://svn.kwarc.info/repos/kwarc/
 * Chunks output into multiple files to suit Tabulator's memory constraints.
 * Uses hash-based URIs for quick and easy Linked Data deployment.
 
+### Simple Sloppy Semantic Database
+
+S3DB stands for Simple Sloppy Semantic Database. It is a way to represent information on the Semantic Web without the rigidness of relational/XML schema while avoiding the "spaghetti" of unconstrained RDF stores. The critical feature of S3DB is a core datamodel that makes an explicit distinction between domain of discourse and its instantiation. The motivation and basic design is introduced in our publications [Nature Biotechnology - 24, 1070 - 1071 (2006)], [PLoS ONE 3(8) 2008] and [BMC Bioinformatics 11:387 (2010)].
+For a shortcut to the syntax of the REST protocol used to expose S3DB's API click here. For the sprawling list of documents and media describing installation and usage see the documentation page. <https://sites.google.com/a/s3db.org/s3db/> <http://www.biomedcentral.com/content/pdf/1471-2105-11-387.pdf> <http://ibl.mdanderson.org/~jsalmeida/>
+
+### Li Ding's lod-apps
+
+* page: http://code.google.com/p/lod-apps/wiki/phpLod#phpCsv2Rdf
+* last code update: Aug 4, 2011
+* version 2011-02-08 is in "testing status"
+
+### Talend Open Studio
+
+* "tons of connectors to get your data from any sources"
+* "nice data cleaning and transormation components to massage your data"
+* "fuzzymatch option (using levenshtein‎ and metaphone) for reconciliation"
+* "job can be exported in a shell script and included in a cron job."
+* "Talend is more complex than Refine and the learning curve a bit longer"
+
 ### Michael Grove's ConvertToRDF
 
 Command line version of [Mindswap Convert To RDF Tool](#michael-groves-mindswap-convert-to-rdf-tool)
@@ -187,26 +206,6 @@ GUI version of [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
 * Can convert up to 26 columns and 100 rows.
 * [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
 * Defers to [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
-
-### Simple Sloppy Semantic Database
-
-S3DB stands for Simple Sloppy Semantic Database. It is a way to represent information on the Semantic Web without the rigidness of relational/XML schema while avoiding the "spaghetti" of unconstrained RDF stores. The critical feature of S3DB is a core datamodel that makes an explicit distinction between domain of discourse and its instantiation. The motivation and basic design is introduced in our publications [Nature Biotechnology - 24, 1070 - 1071 (2006)], [PLoS ONE 3(8) 2008] and [BMC Bioinformatics 11:387 (2010)].
-For a shortcut to the syntax of the REST protocol used to expose S3DB's API click here. For the sprawling list of documents and media describing installation and usage see the documentation page. <https://sites.google.com/a/s3db.org/s3db/> <http://www.biomedcentral.com/content/pdf/1471-2105-11-387.pdf> <http://ibl.mdanderson.org/~jsalmeida/>
-
-### Li Ding's lod-apps
-
-* page: http://code.google.com/p/lod-apps/wiki/phpLod#phpCsv2Rdf
-* last code update: Aug 4, 2011
-* version 2011-02-08 is in "testing status"
-
-### Talend Open Studio
-
-* "tons of connectors to get your data from any sources"
-* "nice data cleaning and transormation components to massage your data"
-* "fuzzymatch option (using levenshtein‎ and metaphone) for reconciliation"
-* "job can be exported in a shell script and included in a cron job."
-
-* "Talend is more complex than Refine and the learning curve a bit longer"
 
 ### Others
 
