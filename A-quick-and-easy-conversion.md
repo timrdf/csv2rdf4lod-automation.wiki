@@ -27,6 +27,8 @@ Hop into `source/` and grab the data (with [pcurl.sh](https://github.com/timrdf/
     bash-3.2$ pcurl.sh http://purl.org/twc/query/scraperwiki/uk-offshore-oil-wells -e csv
     bash-3.2$ cd ..
 
+(If scraperwiki doesn't return the CSV, you can point `pcurl.sh` to [our cached copy of uk-offshore-oil-wells.csv](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24/source/uk-offshore-oil-wells.csv?raw=true) instead.)
+
 [Make the conversion trigger](Conversion process phase: create conversion trigger), [pull it](Conversion process phase: pull conversion trigger) (if you hit a memory error, see [[FAQ]]), and see [what it did](A guided tour of csv2rdf4lod's Turtle dump file):
 
     ~/Desktop/source/scraperwiki-com/uk-offshore-oil-wells/version/2011-Jan-24
