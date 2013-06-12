@@ -6,6 +6,7 @@
 
 * [[Installing csv2rdf4lod automation]]
 * [[Conversion process phase: name]]
+* [[Script: pcurl.sh]] can and should be used during the retrieval phase.
 
 ### What we'll cover here
 
@@ -145,6 +146,7 @@ If the data isn't available from a URL (like our via-email jogging example), jus
 Now that you retrieved the data, you need to make sure it is CSV. If so, you can press on to create the conversion trigger.
 
 * [[Conversion cockpit]] - the canonical working directory to convert a dataset.
+* [[Script: pcurl.sh]] can and should be used during the retrieval phase.
 * [[Conversion process phase: csv-ify]]
 * [[Conversion process phase: create conversion trigger]]
 * [[Conversion process phase: pull conversion trigger]]
