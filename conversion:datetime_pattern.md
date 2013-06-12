@@ -33,7 +33,7 @@ DATETIME FAILED: "Tue 14 Dec 2010 01:49:21 +0000" !~ 0 patterns @ :thing_2 :comp
 
 This is telling you that the string did not match any of the zero patterns provided. So let's add some patterns!
 
-### Step 2: Add the conversion:datetime_pattern
+### Step 2: Add the conversion:pattern
 
 This tells the converter how to parse the date. It is also very helpful to include a sample value using [[conversion:eg]], so you can see an example while you determine the pattern. It is also helpful for documentation in the future.
 
@@ -43,7 +43,7 @@ This tells the converter how to parse the date. It is also very helpful to inclu
      ov:csvHeader     "Completion_Date";
      conversion:label "Completion_Date";
      conversion:eg           "Tue 14 Dec 2010 01:49:21 +0000";
-     conversion:datetime_pattern "EEE dd MMM yyyy HH:mm:ss Z";
+     conversion:pattern "EEE dd MMM yyyy HH:mm:ss Z";
      conversion:comment "";
      conversion:range  xsd:dateTime;
   ];
@@ -66,7 +66,7 @@ where {
     ?dataset conversion:conversion_process [
       conversion:enhancement_identifier ?e;
       conversion:enhance [ 
-        conversion:datetime_pattern ?datetime
+        conversion:pattern ?datetime
       ]
     ] 
   }
