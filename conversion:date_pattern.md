@@ -27,7 +27,7 @@ DATE FAILED: "1989-10-02" !~ 0 patterns @ :thing_2 :completion_date
 
 This is telling you that the string did not match any of the zero patterns provided. So let's add some patterns!
 
-### Step 2: Add the conversion:date_pattern
+### Step 2: Add the conversion:pattern
 
 This tells the converter how to parse the date.
 
@@ -38,7 +38,7 @@ This tells the converter how to parse the date.
      conversion:label "Completion_Date";
      conversion:comment "";
      conversion:eg           "1989-10-02";
-     conversion:date_pattern "yyyy-MM-dd";
+     conversion:pattern "yyyy-MM-dd";
      conversion:range  xsd:date;
   ];
 ```
@@ -60,7 +60,7 @@ PREFIX conversion: <http://purl.org/twc/vocab/conversion/>
 SELECT distinct ?pattern
 WHERE {
   GRAPH <http://purl.org/twc/vocab/conversion/ConversionProcess> {
-    ?enhancement conversion:date_pattern ?pattern .
+    ?enhancement conversion:pattern ?pattern .
   }
 }
 ```
@@ -81,7 +81,7 @@ WHERE {
             conversion:enhance ?enhancement
           ]
         .
-        ?enhancement conversion:date_pattern ?pattern .
+        ?enhancement conversion:pattern ?pattern .
       }
     }
 
