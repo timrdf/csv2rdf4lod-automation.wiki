@@ -111,6 +111,10 @@ Some variables are discussed beyond the authoritative comments in $[[CSV2RDF4LOD
 
 See also [Publishing phase](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-publish#publishing-what-is-in-publish).
 
+#### CSV2RDF4LOD_CONVERT_ALWAYS_UPDATE_CONVERTER
+
+This will always 'git pull' the csv2rdf4lod-automation repository.
+
 ### See also
 
 From conversion cockpit, conversion trigger will source the following if they exist:
