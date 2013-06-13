@@ -36,12 +36,22 @@ For binary (row-based) tables:
 ### Writing the enhancement parameters
 
 * Type the [[conversion:Enhancement]] to `qb:Observation` (or `scovo:Item`)
+
+Controlling the "up triple":
+
 * The [[conversion:label]] will now be used to name the predicate of the triple from the cell to the `up value` (instead of using it to name the predicate of the triple from the row to the cell value).
 * [[conversion:equivalent_property]] with a URI or [template](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Using-template-variables-to-construct-new-values) will override the ("up") property that would have been created with [[conversion:label]].
-* If the [[conversion:object]] predicate is omitted, the object will be a Resource named using the original column header. (hhs chsi e.g.)
+* If the [[conversion:object]] predicate is omitted, the object of the up triple will be a Resource named using the original column header. (hhs chsi e.g.)
     * Note that this misses using header as a literal automatically, but one shouldn't be going out of their way to keep something a literal, especially something important enough to be listed in the header.
 * An [[conversion:object]] value of `"[/sd]/value-of/[@]/[.]"` will omit the subject discriminator when naming the Resource.
 * The [[conversion:object]] can be a template, e.g. `conversion:object "[/sd]typed/council/[H]";` will type-promote the header outside of the subjectDiscrimiator.
+
+Controlling the "out triple":
+
+* The predicate of the out triple is rdf:value by default. This can be overridden with an independent triple `rdf:value conversion:equivalent_property foo:bar` within the enhancements file.
+* [[conversion:range]] controls how the cell value is interpreted in the usual way (promoting to a resource, data typing, etc).
+* [[conversion:range_template]] controls how the cell value's URI is constructed in the usual way when the value is promoted to a resource.
+
 
 When facing many cell-based subjects, the [[Script: cell ify params.awk]] can help automate to modify the enhancement parameters.
 
