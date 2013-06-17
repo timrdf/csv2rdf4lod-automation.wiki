@@ -12,6 +12,8 @@ Implementations of the technique introduced on this page:
 Example applications of naming a SPARQL service's named graph:
 
 * [TiNG Triples in Named Graph](https://github.com/timrdf/vsr/wiki/TiNG-Triples-in-Named-Graph) ([implementation](https://github.com/timrdf/vsr/blob/master/bin/vsr-ting.sh#L78))
+* cache-queries.sh
+* pvload.sh
 
 ### What we will cover
 
