@@ -9,6 +9,10 @@ Implementations of the technique introduced on this page:
 * in bash / perl: [resource-name.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/resource-name.sh) `--named-graph <endpoint> <graph-name>` ([this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh) was an predecessor that got most of the way).
 * in Java: implemented in [csv2rdf4lod.jar](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dup/csv2rdf4lod.jar)/`edu.rpi.tw.string.NameFactory#getSPARQLEndpointGraphName(String endpoint, String named_graph)`
 
+Example applications of naming a SPARQL service's named graph:
+
+* [TiNG Triples in Named Graph](https://github.com/timrdf/vsr/wiki/TiNG-Triples-in-Named-Graph) ([implementation](https://github.com/timrdf/vsr/blob/master/bin/vsr-ting.sh#L78))
+
 ### What we will cover
 
 <http://www.w3.org/TR/sparql11-service-description> is a draft document describing how to describe what a SPARQL endpoint "is or can do". For example _"do you accept SPARQL 1.1 queries?"_, and _"what named graphs do you have?"_. This page is about the latter. In the examples that [Greg](http://kasei.us/about/foaf.xrdf#greg) and [Ivan](http://www.ivan-herman.net/foaf#me) provide, blank nodes are used to (not) name the `sd:NamedGraph` instances that pair the named graphs in a SPARQL service with the SPARQL service itself (note that a named graph's name within two different endpoints ARE DISTINCT, and BOTH are distinct with the resource itself outside of the context of a SPARQL service). 
