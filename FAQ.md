@@ -19,7 +19,7 @@
       To force publishing now, run publish/bin/publish.sh
     ===========================================================================================
 
-By default, csv2rdf4lod-automation requests 3GB of memory for csv2rdf4lod.
+By default, csv2rdf4lod-automation [requests 3GB of memory](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert.sh#L230) for csv2rdf4lod.
 To reduce that, in your [my-csv2rdf4lod-source-me.sh](Script: source me.sh), change:
 ```
     export CSV2RDF4LOD_CONVERTER=""
@@ -28,6 +28,13 @@ to:
 ```
     export CSV2RDF4LOD_CONVERTER="java edu.rpi.tw.data.csv.CSVtoRDF"
 ```
+
+If you want to adjust the amount of memory to use (say, to 4GB):
+
+```
+    export CSV2RDF4LOD_CONVERTER="java -Xmx4096m edu.rpi.tw.data.csv.CSVtoRDF"
+```
+
 
 ### __Q__: *Do you start counting at 0 or 1?*
 
