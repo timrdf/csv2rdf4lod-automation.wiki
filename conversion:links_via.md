@@ -103,6 +103,33 @@ ds1147:thing_1  e1:state_code_origin <http://logd.tw.rpi.edu/source/data-gov/dat
 .
 ```
 
+### conversion:subject_of
+
+`conversion:subject_of` can be used to specify the property used to link. For example, the lod-link file gives the identifiers as `your:foo`, specifying `conversion:subject_of your:foo` will achieve the same as above but use `your:foo` instead of the default `dcterms:identifier`.
+
+```
+@prefix dcterms: <http://purl.org/dc/terms/> .
+ 
+state-fips-dbpedia.ttl:
+ <http://dbpedia.org/resource/Alabama> your:foo "AL", "01", "Alabama", "ALABAMA", "alabama" .
+state-fips-geonames.ttl:
+ <http://sws.geonames.org/4829764/> your:foo "AL", "01", "Alabama", "ALABAMA", "alabama" .
+state-fips-govtrack.ttl
+ <http://www.rdfabout.com/rdf/usgov/geo/us/AL> your:foo "01", "AL", "Alabama", "ALABAMA", "alabama" .
+```
+
+```
+      conversion:enhance [
+         ov:csvCol           1;
+         ov:csvHeader       "State_Code_Origin";
+         conversion:property_name "state_code_origin";
+         conversion:range          rdfs:Resource;
+
+         conversion:links_via <http://your.org/lod-links-file>;
+         conversion:subject_of your:foo;
+      ];
+```
+
 ### Example: lod-linking countries
 
 Thanks to [Maryam](http://tw.rpi.edu/instances/MaryamFazel-Zarandi) for this example from her enhancements to World Bank's [World Development Indicators dataset](http://logd.tw.rpi.edu/source/data-worldbank-org/dataset/world-development-index/version/2011-May-05):
