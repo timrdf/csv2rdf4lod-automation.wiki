@@ -58,6 +58,7 @@ Enhancements that affect the **object** of the triple produced:
 Enhancements that affect the **descriptions of the object** of the triple produced:
 
 * [[conversion:range]] - {rdfs:Literal, rdfs:Resource, xsd:integer, xsd:decimal}
+* [[conversion:Unlabeled]] - suppresses rdfs:labels on resources promoted from a particular column.
 * [[conversion:multiplier]] - for any numeric [[conversion:range]]
 * [[conversion:range_name]] - to specify a class name to type resources promoted from cell values. A local class URI is constructed from this label.
 * [[conversion:links_via]] - cites lod-link files that can be used to assert owl:sameAs from the subject or object.
