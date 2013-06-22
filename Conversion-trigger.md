@@ -14,6 +14,32 @@ If you just don't care about saving time, and want "the latest conversion" to ju
 ./convert-DATASET.sh --force
 ```
 
+For example,
+
+```
+bash-3.2$ ./convert-cell-based-range.sh
+--------------------------------------------------------------------------------
+test.csv
+E1 output automatic/test.csv.e1.ttl newer than enhancement parameters manual/test.csv.e1.params.ttl; skipping.
+   convert.sh done
+convert-aggregate.sh not publishing b/c $CSV2RDF4LOD_PUBLISH=false.
+===========================================================================================
+bash-3.2$ ./convert-cell-based-range.sh --force
+--------------------------------------------------------------------------------
+test.csv
+E1 output automatic/test.csv.e1.ttl is newer than enhancement parameters manual/test.csv.e1.params.ttl, but you --force'd so we'll do it anyway.
+2 rows in manual/test.csv
+convert-cell-based-range.sh overriding conversion:base_uri in parameters file with http://localhost
+E1 CONVERSION
+========== edu.rpi.tw.data.csv.CSVtoRDF version 2013-June-22 initiated:
+fileName:                     manual/test.csv
+...
+Generated 48 triples in 0 min. ( 25945.9 triples/min )
+...
+INFO: writing metadata to separate file from data automatic/test.csv.e1.void.ttl
+========== edu.rpi.tw.data.csv.CSVtoRDF complete. ==========
+...
+```
 
 #### Rerunning the verbatim conversion
 
