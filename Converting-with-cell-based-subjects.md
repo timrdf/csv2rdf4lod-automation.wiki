@@ -37,7 +37,7 @@ For binary (row-based) tables:
 
 * Type the [[conversion:Enhancement]] to `qb:Observation` (or `scovo:Item`)
 
-Controlling the "up triple":
+#### Controlling the "up triple":
 
 * The [[conversion:label]] will now be used to name the predicate of the triple from the cell to the `up value` (instead of using it to name the predicate of the triple from the row to the cell value).
 * [[conversion:equivalent_property]] with a URI or [template](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Using-template-variables-to-construct-new-values) will override the ("up") property that would have been created with [[conversion:label]].
@@ -46,7 +46,7 @@ Controlling the "up triple":
 * An [[conversion:object]] value of `"[/sd]/value-of/[@]/[.]"` will omit the subject discriminator when naming the Resource.
 * The [[conversion:object]] can be a template, e.g. `conversion:object "[/sd]typed/council/[H]";` will type-promote the header outside of the subjectDiscrimiator.
 
-Controlling the "out triple":
+#### Controlling the "out triple":
 
 * The predicate of the out triple is rdf:value by default. This can be overridden with an independent triple `rdf:value conversion:equivalent_property foo:bar` within the enhancements file.
 * [[conversion:range]] controls how the cell value is interpreted in the usual way (promoting to a resource, data typing, etc).
