@@ -2,6 +2,21 @@
 
 __Conversion trigger__ is a metaphor for the shell script _created_ **once** and _executed_ one **or more** times to invoke the conversion process. The conversion trigger sits within a [[conversion cockpit]], a directory dedicated to converting data files retrieved from a particular source organization. Once created, the trigger is used to create verbatim conversions and enhancement 1 conversions automatically. Creating additional enhancement conversions can be done with the parameter `-e`, e.g. `./convert-mydataset.sh -e 2`.
 
+### Cheat Sheet
+
+This section outlines the files that are used to produce a conversion.
+
+#### Rerunning the verbatim conversion
+
+To save time, the conversion trigger avoids rerunning conversions that already exist.
+
+So, if you already have the verbatim conversion at `automatic/*.raw.ttl`, remove those files and rerun the conversion trigger:
+
+```
+rm automatic/*.raw.ttl
+./convert-DATASET.sh
+```
+
 ### Notes
 
 * The `surrogate` variable is an old name for [base_uri](http://purl.org/twc/vocab/conversion/). It was originally named _surrogate_ because csv2rdf4lod is designed to aggregate data from third party source organizations and republish RDF representations to third party consumers. [base_uri](http://purl.org/twc/vocab/conversion/) is the web host that csv2rdf4lod users will provide their data, which acts as a _surrogate_ for the third party source organizations that have not adopted linked data publishing principles. The values of [base_uri](http://purl.org/twc/vocab/conversion/) are drawn from the shell environment variable `CSV2RDF4LOD_BASE_URI`.
