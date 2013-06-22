@@ -4,8 +4,9 @@ The latest and greatest is [[Conversion process phases]].
 
 ### Related
 
+* [Patrice/Brendan/Katie's 2013 notes](https://github.com/apseyed/SemantGeo/wiki/Partial-Guide-to-using-Tim's-Tool-%7C-Bundling,-Cell-Based,-and-more) 
 * <http://www.semanticoverflow.com/questions/2848/how-do-you-explain-the-semantic-web-to-people/3265>
-* Li's **IN PROGRESS** notes <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/README>
+* Li's 2010 notes <https://scm.escience.rpi.edu/svn/public/logd-csv2rdf4lod/data/README>
 
 ### Historical notes
 
