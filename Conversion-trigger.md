@@ -24,6 +24,11 @@ E1 output automatic/test.csv.e1.ttl newer than enhancement parameters manual/tes
    convert.sh done
 convert-aggregate.sh not publishing b/c $CSV2RDF4LOD_PUBLISH=false.
 ===========================================================================================
+```
+
+The above avoids redundant processing, which you can force by adding the `--force` argument:
+
+```
 bash-3.2$ ./convert-cell-based-range.sh --force
 --------------------------------------------------------------------------------
 test.csv
