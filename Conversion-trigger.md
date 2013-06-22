@@ -6,6 +6,15 @@ __Conversion trigger__ is a metaphor for the shell script _created_ **once** and
 
 This section outlines the files that are used to produce a conversion.
 
+#### --force
+
+If you just don't care about saving time, and want "the latest conversion" to just regenerate, use the `--force` argument to the conversion trigger:
+
+```
+./convert-DATASET.sh --force
+```
+
+
 #### Rerunning the verbatim conversion
 
 To save time, the conversion trigger avoids rerunning conversions that already exist.
