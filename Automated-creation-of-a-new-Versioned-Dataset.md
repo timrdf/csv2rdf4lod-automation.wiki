@@ -65,7 +65,7 @@ If Google returns an empty row before the header, use [[conversion:HeaderRow]].
 
 ### Creating a new Versioned Dataset from any URL (Acting on stand-along metadata)
 
-If we have a [data download URL](http://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/CostReports/DOCS/HHA-DOCUMENTATION.zip) and [determined the source identifier and the dataset identifier](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name) with which we want to organize its RDF conversion, we can use describe it in DCAT and let [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) act upon the access metadata to set up the directory structure and convert.
+If we have a [data download URL](http://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/CostReports/DOCS/HHA-DOCUMENTATION.zip) and [determined the source identifier and the dataset identifier](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name) with which we want to organize its RDF conversion, we can use describe it in DCAT and let [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) act upon the access metadata to set up the directory structure and convert. This is done with [cr-dcat-retrieval-url.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dcat-retrieval-url.sh)
 
 ```
 > cr-pwd.sh 
