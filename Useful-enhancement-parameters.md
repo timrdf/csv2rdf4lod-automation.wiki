@@ -1,0 +1,1 @@
+useful enhancement parameters are enhancement parameters that contain more than the default created by csv2rdf4lod-automation.
