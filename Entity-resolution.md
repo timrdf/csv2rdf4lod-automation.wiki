@@ -1,0 +1,1 @@
+* http://labs.yahoo.com/publication/effective-and-efficient-entity-search-in-rdf-data/
