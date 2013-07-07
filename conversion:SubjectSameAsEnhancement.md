@@ -20,6 +20,22 @@ bash-3.2$ head manual/NUTR_DEF.txt.csv
 "213","g","LACS","Lactose","2","1900"
 ```
 
+and enhancement:
+
+```
+      conversion:enhance [
+         ov:csvCol          2;
+         ov:csvHeader       "g";
+         conversion:label   "Measurement Unit";
+         conversion:equivalent_property units:hasUnit;
+         conversion:interpret [
+            conversion:symbol         "g";
+            conversion:interpretation "gram";
+         ];
+         conversion:range   rdfs:Resource;
+         conversion:range_template "[/]units/[.]";
+```
+
 and initial conversion:
 
 ```
@@ -39,4 +55,3 @@ and initial conversion:
 ```
 
 we want to link to "gram" http://purl.obolibrary.org/obo/UO_0000021 in http://www.berkeleybop.org/ontologies/uo.owl#
-
