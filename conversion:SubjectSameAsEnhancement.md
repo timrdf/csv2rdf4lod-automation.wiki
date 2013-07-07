@@ -34,6 +34,9 @@ and enhancement:
          conversion:equivalent_property units:hasUnit;
          conversion:range   rdfs:Resource;
          conversion:range_template "[/]units/[.]";
+
+         conversion:links_via <http://purl.obolibrary.org/obo/uo.owl#>;
+         conversion:subject_of rdfs:label;
 ```
 
 and initial conversion:
