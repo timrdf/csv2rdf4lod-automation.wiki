@@ -27,11 +27,11 @@ and enhancement:
          ov:csvCol          2;
          ov:csvHeader       "g";
          conversion:label   "Measurement Unit";
-         conversion:equivalent_property units:hasUnit;
          conversion:interpret [
             conversion:symbol         "g";
             conversion:interpretation "gram";
          ];
+         conversion:equivalent_property units:hasUnit;
          conversion:range   rdfs:Resource;
          conversion:range_template "[/]units/[.]";
 ```
