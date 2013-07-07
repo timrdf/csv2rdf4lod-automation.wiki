@@ -27,7 +27,7 @@ which is OPTION 2
          ];
 ```
 
-# Plus no need for an external lod-link file.
+(and  no need for an external lod-link file.)
 
 
 Or is it just a matter of taste?
