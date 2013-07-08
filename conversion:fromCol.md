@@ -1,4 +1,8 @@
-https://github.com/timrdf/csv2rdf4lod-automation/issues/339
+### What is first
+
+* conversion:fromCol is a type of [[conversion:Enhancement]]
+
+### Let's get to it
 
 ```
       conversion:enhance [
@@ -16,3 +20,7 @@ is equivalent to:
          a qb:Observation;
       ];
 ```
+
+### What is next
+
+* Created in response to #339
