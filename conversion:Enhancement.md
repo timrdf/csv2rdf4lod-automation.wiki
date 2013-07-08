@@ -11,6 +11,7 @@ Although order does not matter for the predicates on a __conversion:Enhancement_
 ---
 
 * `ov:csvCol` - referencing the column that this enhancement affects.
+* [[conversion:fromCol]] / [[conversion:toCol]] - shorthand for referencing more than one column on a single enhancement.
 * `conversion:property_name` - an alternative way to reference the column via its resulting predicate's local name. NOTE: not implemented.
 
 ---
