@@ -23,4 +23,4 @@ is equivalent to:
 
 ### What is next
 
-* Created in response to #339
+* Created in response to [#339](https://github.com/timrdf/csv2rdf4lod-automation/issues/339)
