@@ -2,6 +2,7 @@ This enhancement pattern combines the following enhancements:
 
 * [[conversion:interpret]]
 * [[conversion:range_template]]
+* [[Order of operations for multiple enhancements]]
 
 Literal handlers apply the [[conversion:range_template]] before they apply [symbol/interpretation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Ainterpret) enhancement.
 
