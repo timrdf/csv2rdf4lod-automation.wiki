@@ -1,3 +1,9 @@
+This enhancement pattern combines the following enhancements:
+
+* [[conversion:interpret]]
+* [[conversion:range_template]]
+
+
 ```
 comp,optional,unknown
 0,1,0
