@@ -11,3 +11,5 @@ However, ordering does need to be considered in a few situations. This page desc
 * When the [[conversion:range]] is rdfs:Literal, [[conversion:range_template]] is applied before [[conversion:interpret]].
     * aka "Codebook the Template"
     * This supports [[Enhancement pattern: interpreting multi column composition]]
+* When the [[conversion:range]] is rdfs:Resource, [[conversion:interpret]] is applied before [[conversion:range_template]].
+    * aka "Template the Codebook"
