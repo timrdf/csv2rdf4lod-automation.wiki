@@ -14,6 +14,7 @@ Global variables:
 * `[e]`    - the dataset's *enhancement_identifier*
 * `[/sD]`  - *base_uri*`/source/`*source_identifier*`/dataset/`*dataset_identifier*[`/`*subjectDiscriminator*]
 * `[/sDv]` - *base_uri*`/source/`*source_identifier*`/dataset/`*dataset_identifier*[`/`*subjectDiscriminator*]`/version/`*dataset_version*
+* `[uuid]` - provide a UUID (Note, this should only be used in extreme cases; try to construct your URIs from the data itself so that reconversion will produce the same URIs)
 
 Contextual:
 
