@@ -3,7 +3,7 @@ This enhancement pattern combines the following enhancements:
 * [[conversion:interpret]]
 * [[conversion:range_template]]
 
-Literal handlers apply the [[conversion:range_template]] before they apply [symbol/interpretation](conversion:interpret) enhancement.
+Literal handlers apply the [[conversion:range_template]] before they apply [symbol/interpretation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Ainterpret) enhancement.
 
 ### Example: Composing a dateTime from day, month, hour columns
 
