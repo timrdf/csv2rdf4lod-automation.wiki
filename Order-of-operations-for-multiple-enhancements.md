@@ -8,3 +8,4 @@ However, ordering does need to be considered in a few situations. This page desc
     * TODO: see `EnhancedLiteralValueHandler`
 * A column-specific [symbol/interpret](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:interpret) overrides a global symbol/interpretation.
 * if a codebook's (symbol/interpretation) applies, delimits_object does not take affect and the entire value is used.
+* When the conversion:range is rdfs:Literal, [[conversion:domain_template]] is applied before [[conversion:interpret]] 
