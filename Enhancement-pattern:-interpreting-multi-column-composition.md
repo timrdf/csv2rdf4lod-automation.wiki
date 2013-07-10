@@ -3,6 +3,9 @@ This enhancement pattern combines the following enhancements:
 * [[conversion:interpret]]
 * [[conversion:range_template]]
 
+### Example: Composing a dateTime from day, month, hour columns
+
+### Example: "Circuit design"
 
 ```
 comp,optional,unknown
