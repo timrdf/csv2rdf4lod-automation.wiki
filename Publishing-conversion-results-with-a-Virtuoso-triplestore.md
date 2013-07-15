@@ -114,3 +114,7 @@ As mentioned in [1](https://github.com/timrdf/csv2rdf4lod-automation/blob/master
 * ServerPort to the VM's IP?
 * An artifact of using our VMs. What's needed is to set the localhost IP to be the external IP and not 127.0.0.1. That IP is shared with the host server, and so everything connects to that rather than the VM.
 * Changing /etc/hosts for "localhost"...
+
+### Virtuoso support
+
+(Jul 2013, Hugh Williams) You can post questions on the support forum or in the Virtuoso open source mailing list at http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VOSMailingLists
