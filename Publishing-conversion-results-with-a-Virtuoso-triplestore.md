@@ -118,3 +118,12 @@ As mentioned in [1](https://github.com/timrdf/csv2rdf4lod-automation/blob/master
 ### Virtuoso support
 
 (Jul 2013, Hugh Williams) You can post questions on the support forum or in the Virtuoso open source mailing list at http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VOSMailingLists
+
+
+### Enabling reasoning in Virtuoso
+
+As described [here](http://docs.openlinksw.com/virtuoso/rdfsparqlrule.html):
+
+* Load an ontology into a named graph (say, `http://example.com/2/owl`) the normal way (i.e., using [[vload]] or pvload.sh)
+* Call the `rdfs_rule_set` function to associate the graph named `http://example.com/2/owl` with a "rule set logical name", which can just be the same string `http://example.com/2/owl`.
+* When a query wants to use reasoning, it specifies the rule set logical name in the query: `DEFINE input:inference <http://example.com/2/owl>`
