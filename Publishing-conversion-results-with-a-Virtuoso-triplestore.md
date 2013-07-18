@@ -140,3 +140,16 @@ SQL> rdfs_rule_set ('http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ont
 
 Done. -- 13 msec.
 ```
+
+Load an example instance:
+```
+<http://ichoose.tw.rpi.edu/fake_instance> 
+ a <http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest/trust_ontology#TrustworthinessGradeC> .
+```
+
+Then, submit SPARQL query:
+
+```
+DEFINE input:inference <http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest>
+DESCRIBE  <http://ichoose.tw.rpi.edu/fake_instance>
+```
