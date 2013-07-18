@@ -141,7 +141,7 @@ SQL> rdfs_rule_set ('http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ont
 Done. -- 13 msec.
 ```
 
-Load an example instance:
+Load an example instance (`vload ttl manual/one-instance.ttl http://ichoose.tw.rpi.edu/fake_instance -v`):
 ```
 <http://ichoose.tw.rpi.edu/fake_instance> 
  a <http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest/trust_ontology#TrustworthinessGradeC> .
