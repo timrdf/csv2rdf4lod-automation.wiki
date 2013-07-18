@@ -147,11 +147,9 @@ Load an example instance (`vload ttl manual/one-instance.ttl http://ichoose.tw.r
  a <http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest/trust_ontology#TrustworthinessGradeC> .
 ```
 
-Then, submit SPARQL query:
+Then, submit SPARQL query to get [results](http://ichoose.tw.rpi.edu/sparql?default-graph-uri=&query=DEFINE+input%3Ainference+%3Chttp%3A%2F%2Fichoose.tw.rpi.edu%2Fsource%2Fctg-albany-edu%2Fdataset%2Fontologies%2Fversion%2Flatest%3E%0D%0ADESCRIBE++%3Chttp%3A%2F%2Fichoose.tw.rpi.edu%2Ffake_instance%3E&format=text%2Frdf%2Bn3&timeout=0&debug=on) that includes the extra type for [their owl:Restriction](https://github.com/jluciano/ichoose/blob/master/data/source/ctg-albany-edu/ontologies/version/latest/manual/trust_ontology.owl#L306).
 
 ```
 DEFINE input:inference <http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest>
 DESCRIBE  <http://ichoose.tw.rpi.edu/fake_instance>
 ```
-
-To get [results](http://ichoose.tw.rpi.edu/sparql?default-graph-uri=&query=DEFINE+input%3Ainference+%3Chttp%3A%2F%2Fichoose.tw.rpi.edu%2Fsource%2Fctg-albany-edu%2Fdataset%2Fontologies%2Fversion%2Flatest%3E%0D%0ADESCRIBE++%3Chttp%3A%2F%2Fichoose.tw.rpi.edu%2Ffake_instance%3E&format=text%2Frdf%2Bn3&timeout=0&debug=on) that includes the extra type for [their owl:Restriction](https://github.com/jluciano/ichoose/blob/master/data/source/ctg-albany-edu/ontologies/version/latest/manual/trust_ontology.owl#L306).
