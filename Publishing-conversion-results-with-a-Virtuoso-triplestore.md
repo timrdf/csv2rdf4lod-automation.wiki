@@ -153,3 +153,11 @@ Then, submit SPARQL query to get [results](http://ichoose.tw.rpi.edu/sparql?defa
 DEFINE input:inference <http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest>
 DESCRIBE  <http://ichoose.tw.rpi.edu/fake_instance>
 ```
+
+```
+@prefix rdf:	<http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix ns1:	<http://ichoose.tw.rpi.edu/> .
+ns1:fake_instance	rdf:type	_:vb89901 .
+@prefix ns2:	<http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest/trust_ontology#> .
+ns1:fake_instance	rdf:type	ns2:TrustworthinessGradeC .
+```
