@@ -127,3 +127,17 @@ As described [here](http://docs.openlinksw.com/virtuoso/rdfsparqlrule.html):
 * Load an ontology into a named graph (say, `http://example.com/2/owl`) the normal way (i.e., using [vload or pvload.sh](vload))
 * Call the `rdfs_rule_set` function to associate the graph named (e.g.) `http://example.com/2/owl` with a "rule set logical name", which can just be the same string (e.g.) `http://example.com/2/owl`.
 * When a query wants to use reasoning, it specifies the rule set logical name in the query: `DEFINE input:inference <http://example.com/2/owl>`
+
+For a real example (for [ichoose](https://github.com/jluciano/ichoose), which uses [trust_ontology.owl](https://github.com/jluciano/ichoose/blob/master/data/source/ctg-albany-edu/ontologies/version/latest/manual/trust_ontology.owl) loaded into graph name [http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest](http://ichoose.tw.rpi.edu/graph/http/ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest)):
+
+```
+$ isql-v ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT:-"1111"} ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME:-"dba"} ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD:-"dba"}
+Connected to OpenLink Virtuoso
+Driver: 06.01.3127 OpenLink Virtuoso ODBC Driver
+OpenLink Interactive SQL (Virtuoso), version 0.9849b.
+Type HELP; for help and EXIT; to exit.
+SQL> rdfs_rule_set ('http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest', 'http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/lat
+est');
+
+Done. -- 13 msec.
+```
