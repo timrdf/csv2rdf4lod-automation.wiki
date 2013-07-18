@@ -125,7 +125,7 @@ As mentioned in [1](https://github.com/timrdf/csv2rdf4lod-automation/blob/master
 As described [here](http://docs.openlinksw.com/virtuoso/rdfsparqlrule.html):
 
 * Load an ontology into a named graph (say, `http://example.com/2/owl`) the normal way (i.e., using [vload or pvload.sh](vload))
-* Call the `rdfs_rule_set` function to associate the graph named (e.g.) `http://example.com/2/owl` with a "rule set logical name", which can just be the same string (e.g.) `http://example.com/2/owl`.
+* Log in with isql-v and call the `rdfs_rule_set` function to associate the graph named (e.g.) `http://example.com/2/owl` with a "rule set logical name", which can just be the same string (e.g.) `http://example.com/2/owl`.
 * When a query wants to use reasoning, it specifies the rule set logical name in the query: `DEFINE input:inference <http://example.com/2/owl>`
 
 For a real example (for [ichoose](https://github.com/jluciano/ichoose), which uses [trust_ontology.owl](https://github.com/jluciano/ichoose/blob/master/data/source/ctg-albany-edu/ontologies/version/latest/manual/trust_ontology.owl) loaded into graph name [http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest](http://ichoose.tw.rpi.edu/graph/http/ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest)):
