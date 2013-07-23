@@ -38,6 +38,20 @@ Publications:
 * Used in best in-use paper ESWC 2013: [Connecting the Smithsonian American Art Museum to the Linked Data Cloud](http://www.isi.edu/~szekely/contents/papers/2013/eswc-2013-saam.pdf)
 * [Earliest paper](http://www.isi.edu/integration/papers/tuchinda07-iui.pdf) 2007 in IUI
 
+### Any23
+
+Anything To Triples (any23) is a library, a web service and a command line tool that extracts structured data in RDF format from a variety of Web documents. 
+
+* http://any23.apache.org/download.html
+
+
+* July 2013 released [Apache Any23 0.8.0](http://www.apache.org/dist/any23/0.8.0/RELEASE-NOTES.txt) which includes a major re-factoring of the codebase providing improved modularity and enabling much better use of Any23 within your applications. Currently it supports the following input formats:
+    * RDF/XML, Turtle, Notation 3
+    * RDFa with RDFa1.1 prefix mechanism
+    * Microformats: Adr, Geo, hCalendar, hCard, hListing, hResume, hReview, License, XFN and Species
+    * HTML5 Microdata: (such as Schema.org)
+    * CSV: Comma Separated Values with separator autodetection.
+
 ### UMBC's T2LD
 
 "Tabular to Linked Data"
@@ -249,7 +263,6 @@ doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.708090
 * https://github.com/njh/easyrdf
 * http://www.data2semantics.org/2012/11/09/update-tablinker-untablinker/
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
-* http://any23.apache.org/
 * revelytix makes a tool called Spyder, which is not open-source, but is free - http://www.revelytix.com/content/spyder.  It will let you use R2RML over a CVS file directly to convert to RDF (or query with SPARQL without converting).
 * R2RML tutorial (circa April 2013) http://rdb2rdf.org/ 
 * OpenRefine (formerly Google Refine): http://github.com/OpenRefine/OpenRefine/wiki
