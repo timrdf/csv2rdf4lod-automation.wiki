@@ -161,3 +161,5 @@ ns1:fake_instance	rdf:type	_:vb89901 .
 @prefix ns2:	<http://ichoose.tw.rpi.edu/source/ctg-albany-edu/dataset/ontologies/version/latest/trust_ontology#> .
 ns1:fake_instance	rdf:type	ns2:TrustworthinessGradeC .
 ```
+
+[How to exploit RDF Schema and OWL Inference Rules with minimal effort?](http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuideRDFSchemaOWLInferenceRules)
