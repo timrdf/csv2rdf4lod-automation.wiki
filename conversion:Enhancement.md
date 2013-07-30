@@ -27,6 +27,7 @@ Enhancements that affect the **subject** of the triple produced:
 * [[conversion:bundled_by]] - changes the "location" from which to draw the subject of the triples instantiated by the current column.
 * [[conversion:domain_template]] - changes the URI used to name the subject (see [[DEPRECATING: conversion:domain_template]]).
 * [[conversion:domain_name]] - to specify a class name to type resources created for the rows of the table. A local class URI is constructed from this label.
+* [[conversion:subject]] - to specify triple patterns using [context-free templates](Using template variables to construct new values).
 * [[conversion:predicate]] - (when `ov:csvCol 0`) provides an arbitrary _predicate_ for an additional description of the resource **subject** created.
 * [[conversion:object]] - (when `ov:csvCol 0`) provides an arbitrary _object_ for an additional description of the resource **subject** created.
 * [[conversion:object_search]] - annotates the subject by searching the object literal.
