@@ -1,5 +1,7 @@
 conversion:Only_if is a [[conversion:Enhancement]].
 
+In a table where we keep track of how long each person's boat is:
+
 ```
 name,length
 Susy,0
