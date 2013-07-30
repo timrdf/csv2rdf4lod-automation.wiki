@@ -9,13 +9,12 @@ The conversion:Statement class can be used to assert triples that are not derive
 Protege requires an assertion like the following in an instance file:
 
 ```
-<
+<http://localhost/special-path/part-another> a owl:Ontology .
 ```
 
 ```
       conversion:enhance [
-         a conversion:Statement;
-         conversion:subject  "[/]special-path/this";
+         conversion:subject  "[/]special-path/part-[D]";
          conversion:predicate rdf:type;
          conversion:object    owl:Ontology;
       ];
