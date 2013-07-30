@@ -1,6 +1,6 @@
 conversion:Only_if is a [[conversion:Enhancement]].
 
-In a table where we keep track of how long each person's boat is:
+In a table where we keep track of how long each person's boat is, we can represent the implicit boat using a [conversion:ImplicitBundle](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Abundled_by#example---bundling-into-an-implicit-bundle)
 
 ```
 name,length
