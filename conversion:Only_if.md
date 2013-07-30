@@ -27,7 +27,7 @@ implicit_owns:boat_3 a local_vocab:Boat ;
    e1:length "10"^^xsd:integer .
 ```
 
-But, in some cases we may want to avoid asserting that there is a boat (`implicit_owns:boat_2`) at all. We can do this by typing the bundle as `conversion:Only_if`:
+But, in some cases we may want to avoid asserting that there is a boat (`implicit_owns:boat_2`) at all. We can do this by typing the bundle as `conversion:Only_if`. When an ImplcitBundle is also typed to `conversion:Only_if`, then it is only asserted if some cell values lead to a triple describing the ImplicitBundle. If no cell values lead to triples describing the ImplicitBundle, then the instance is not asserted.
 
 ```
 :a_bundle
