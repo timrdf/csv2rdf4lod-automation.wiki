@@ -24,3 +24,13 @@ implicit_owns:boat_2 a local_vocab:Boat .
 implicit_owns:boat_3 a local_vocab:Boat ;
    e1:length "10"^^xsd:integer .
 ```
+
+But, in some cases we may want to avoid asserting that there is a boat (`implicit_owns:boat_2`) at all. We can do this by typing the bundle as `conversion:Only_if`:
+
+```
+:a_bundle
+   a conversion:ImplicitBundle, conversion:Only_if; ## Add a second type.
+   conversion:property_name "Owns";
+   conversion:type_name     "Boat";
+.
+```
