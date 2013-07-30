@@ -36,3 +36,20 @@ But, in some cases we may want to avoid asserting that there is a boat (`implici
    conversion:type_name     "Boat";
 .
 ```
+
+```
+<Susy>
+   foaf:name "Susy" ;
+   ## Ownership of implicit_owns:boat_2 no longer asserted because no cells described the boat.
+   ov:csvRow "2"^^xsd:integer .
+   
+<Johny>
+   foaf:name "Johny" ;
+   e1:owns implicit_owns:boat_3 ;
+   ov:csvRow "3"^^xsd:integer . 
+
+### implicit_owns:boat_2 no longer asserted as a Boat.
+
+implicit_owns:boat_3 a local_vocab:Boat ;
+   e1:length "10"^^xsd:integer .
+```
