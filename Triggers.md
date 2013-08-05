@@ -21,6 +21,7 @@ A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermedia
 #3>    foaf:name "2manual.sh";
 #3> rdfs:seeAlso
 #3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>,
+#3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers>,
 #3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-trigger>,
 #3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit>;
 #3> .
