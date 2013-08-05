@@ -12,7 +12,7 @@ This page describes how to use and create triggers in csv2rdf4lod-automation. Tr
 
 #### Preparation triggers
 
-A global `prepare.sh` (or, historically `2manual.sh`) can codifying intermediate tweaks from `source/` to `manual/`.
+A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermediate tweaks that may be required before conversion. Preparation triggers use files in `source/` and generate files in `manual/`.
 
 ```
 #!/bin/bash
