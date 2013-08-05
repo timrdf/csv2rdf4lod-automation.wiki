@@ -8,7 +8,7 @@ This page describes how to use and create triggers in csv2rdf4lod-automation. Tr
 
 ### Let's get to it
 
-#### Retrieval triggers
+#### 1) Retrieval triggers
 
 Retrieval triggers generate files in a [[conversion cockpit]]'s `source/` directory.
 
@@ -20,7 +20,7 @@ A retrieval trigger may be global, i.e. cross-version. In this case, the retriev
 
 A retrieval trigger may apply only to a specific dataset version. This can apply when the source organization handles versioning themselves (e.g. [sociam](https://github.com/difrad/sociam-web-observatory/tree/master/data/source/snap-stanford-edu/raw-phrases/version/2008-Aug)). The global retrieval trigger is much more popular than local retrieval triggers.
 
-#### Preparation triggers
+#### 2) Preparation triggers
 
 A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermediate tweaks that may be required before conversion. Preparation triggers use files in `source/` and generate files in `manual/`.
 
@@ -55,7 +55,7 @@ A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermedia
 * `../../src/html2csv.xsl` will convert a `source/*.html.tidy` into `manual/*.csv` because [of this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh#L192).
 
 
-#### Conversion triggers
+#### 3) Conversion triggers
 
 
 ### What is next
