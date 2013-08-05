@@ -1,6 +1,6 @@
 ### What is first
 
-* [[Automated creation of a new Versioned Dataset]] is a predecessor to the generalized trigger.
+* [[Automated creation of a new Versioned Dataset]] is a predecessor to the generalized trigger pattern described here.
 
 ### What we will cover
 
@@ -11,6 +11,38 @@ This page describes how to use and create triggers in csv2rdf4lod-automation. Tr
 #### Retrieval triggers
 
 #### Preparation triggers
+
+A global `prepare.sh` (or, historically `2manual.sh`) can codifying intermediate tweaks from `source/` to `manual/`.
+
+```
+#!/bin/bash
+#
+#3> <> a conversion:PreparationTrigger;
+#3>    foaf:name "2manual.sh";
+#3> rdfs:seeAlso
+#3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>,
+#3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-trigger>,
+#3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit>;
+#3> .
+#
+# This script is responsible for processing files in source/ and storing their modified forms
+# as files in the manual/ directory. These modified files should be ready for conversion.
+# 
+# This script is also responsible for constructing the conversion trigger
+#   (e.g., with cr-create-conversion-trigger.sh -w manual/*.csv)
+#
+# When this script resides in a cr:directory-of-versions directory,
+# (e.g. source/datahub-io/corpwatch/version)
+# it is invoked by retrieve.sh (or cr-retrieve.sh).
+#   (see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions)
+#
+# When this script is invoked, the conversion cockpit is the current working directory.
+#
+```
+
+* if `source/*.xsl`, then they will be converted to `manual/*.csv` because [of this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh#L182).
+* `../../src/html2csv.xsl` will convert a `source/*.html.tidy` into `manual/*.csv` because [of this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh#L192).
+
 
 #### Conversion triggers
 
