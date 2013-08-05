@@ -16,6 +16,10 @@ Retrieval triggers generate files in a [[conversion cockpit]]'s `source/` direct
 
 A retrieval trigger may be global, i.e. cross-version. In this case, the retrieval trigger also creates the [[conversion cockpit]] directory. It also includes the logic to determine if a new versions should or should not be created. In the former case, calling the retrieval trigger multiple times has no effect.
 
+##### Local retrieval trigger
+
+A retrieval trigger may apply only to a specific dataset version. This can apply when the source organization handles versioning themselves (e.g. [sociam](https://github.com/difrad/sociam-web-observatory/tree/master/data/source/snap-stanford-edu/raw-phrases/version/2008-Aug)). The global retrieval trigger is much more popular than local retrieval triggers.
+
 #### Preparation triggers
 
 A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermediate tweaks that may be required before conversion. Preparation triggers use files in `source/` and generate files in `manual/`.
