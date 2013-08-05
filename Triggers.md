@@ -12,6 +12,10 @@ This page describes how to use and create triggers in csv2rdf4lod-automation. Tr
 
 Retrieval triggers generate files in a [[conversion cockpit]]'s `source/` directory.
 
+##### Global retrieval trigger
+
+A retrieval trigger may be global, i.e. cross-version. In this case, the retrieval trigger also creates the [[conversion cockpit]] directory. It also includes the logic to determine if a new versions should or should not be created. In the former case, calling the retrieval trigger multiple times has no effect.
+
 #### Preparation triggers
 
 A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermediate tweaks that may be required before conversion. Preparation triggers use files in `source/` and generate files in `manual/`.
