@@ -57,7 +57,7 @@ value_of_company:CA
    owl:sameAs dbpedia:Computer_Associates , <http://logd.tw.rpi.edu/id/us/state/California> .
 ```
 
-#### Example 1 - qualifying conversion:links_via with conversion::keys 
+#### Example 1 - qualifying conversion:links_via with conversion:keys 
 
 Update the eparams to specify additional restrictions that the target Resource must satisfy in order to link:
 
