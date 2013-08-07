@@ -67,7 +67,7 @@ Update the eparams to specify additional restrictions that the target Resource m
          ...
          conversion:links_via <links-via.ttl>;
          conversion:keys [
-            # The resources that we try to link to MUST be described with each predicate-object in this collection.
+            # The resources that we try to link to MUST also be described with each predicate-object in this collection.
             dcterms:hasPart [
               conversion:predicate rdf:type;
               conversion:object <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>;
@@ -84,7 +84,7 @@ Update the eparams to specify additional restrictions that the target Resource m
          ...
          conversion:links_via <links-via.ttl>;
          conversion:keys [
-            # The resources that we try to link to MUST be described with each predicate-object in this collection.
+            # The resources that we try to link to MUST also be described with each predicate-object in this collection.
             dcterms:hasPart [
               conversion:predicate rdf:type;
               conversion:object <http://dbpedia.org/ontology/Company>;
