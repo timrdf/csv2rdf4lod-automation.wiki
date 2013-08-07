@@ -2,7 +2,7 @@
 
 [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) automates the invocation of a converter that is controlled using explicit specifications described by a [[conversion vocabulary]] whose namespace is <http://purl.org/twc/vocab/conversion/>. This is done to [minimize human error](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Design-Objective%3A-Minimize-Manual-Modification-to-Input-Files), increase consistency and quality of the resulting RDF representation, and enable transparency and accessibility using [[provenance]]. It also provides interpretation metadata that can be efficiently queried to increase discoverability and [reapplied](Reusing enhancement parameters for multiple versions or datasets) to other datasets that share similar structures.
 
-These enhancement parameters have annealed throughout the past two years as it has been applied to hand-curate 100s of datasets from dozens of source organizations, and our experience has indicated that a small set of RDFS-inspired principles have broad applicability to wide structural variability and provide significant advantage for both curator and subsequent data consumer.
+These enhancement parameters have annealed throughout the past four years as it has been applied to hand-curate 100s of datasets from dozens of source organizations, and our experience has indicated that a small set of RDFS-inspired principles have broad applicability to wide structural variability and provide significant advantage for both curator and subsequent data consumer.
 
 ### Enhancements in "SPO" order
 
@@ -63,7 +63,7 @@ Enhancements that affect the **descriptions of the object** of the triple produc
 * `a `[[conversion:Unlabeled]] - suppresses rdfs:labels on resources promoted from a particular column.
 * [[conversion:multiplier]] - for any numeric [[conversion:range]]
 * [[conversion:range_name]] - to specify a class name to type resources promoted from cell values. A local class URI is constructed from this label.
-* [[conversion:links_via]] [ += [[conversion:keys]] ]- cites lod-link files that can be used to assert owl:sameAs from the subject or object, with additional optional constraints to restrict linking.
+* [[conversion:links_via]] [+= [[conversion:keys]]]- cites lod-link files that can be used to assert owl:sameAs from the subject or object, with additional optional constraints to restrict linking.
 * [[conversion:subject_of]] - identifies the predicate in the lod-link file that should behave as a owl:InverseFunctionalProperty.
 * [[conversion:predicate]] - (when `ov:csvCol` > `0`) provides an arbitrary _predicate_ for an additional description of the resource **object** created.
 * [[conversion:object]] - (when `ov:csvCol` > `0`) provides an arbitrary _object_ for an additional description of the resource **object** created.
