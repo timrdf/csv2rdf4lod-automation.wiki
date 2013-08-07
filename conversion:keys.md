@@ -63,7 +63,8 @@ Update the eparams to specify additional restrictions that the target Resource m
               conversion:predicate rdf:type;
               conversion:object <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>;
             ], [
-              conversion:predicate rdf:type; # More than one predicate-object pair could be specified, this example is being redundant.
+              conversion:predicate rdf:type; # More than one predicate-object pair could be specified, 
+                                             # this example is being redundant.
               conversion:object <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>;
             ];
          ];
@@ -78,7 +79,8 @@ Update the eparams to specify additional restrictions that the target Resource m
               conversion:predicate rdf:type;
               conversion:object <http://dbpedia.org/ontology/Company>;
             ], [
-              conversion:predicate rdf:type; # More than one predicate-object pair could be specified, this example is being redundant.
+              conversion:predicate rdf:type; # More than one predicate-object pair could be specified,
+                                             # this example is being redundant.
               conversion:object <http://dbpedia.org/ontology/Company>;
             ];
          ];
