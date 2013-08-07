@@ -9,6 +9,8 @@
 
 This [[conversion:Enhancement]] is loosely analogous to [owl:key](http://www.w3.org/TR/2012/REC-owl2-syntax-20121211/#Keys).
 
+#### Example 1 - input
+
 `bash-3.2$ cat manual/test.csv` contains: 
 
 ```
@@ -16,6 +18,8 @@ name,state,company
 susy,CA,CA
 paul,MA,MA
 ```
+
+#### Example 1 - links-via graph
 
 `bash-3.2$ cat manual/links-via.ttl ` contains:
 
@@ -39,6 +43,8 @@ paul,MA,MA
 
 without owl:keys qualification to [[conversion:links_via]], we get undesirable sameAs (the state and the company are both sameAs the state and the company):
 
+#### Example 1 - initial (undesired) output 
+
 ```
 value_of_state:CA
    dcterms:identifier "CA" ;
@@ -50,6 +56,8 @@ value_of_company:CA
    rdfs:label "CA" ;
    owl:sameAs dbpedia:Computer_Associates , <http://logd.tw.rpi.edu/id/us/state/California> .
 ```
+
+#### Example 1 - qualifying conversion:links_via with conversion::keys 
 
 Update the eparams to specify additional restrictions that the target Resource must satisfy in order to link:
 
