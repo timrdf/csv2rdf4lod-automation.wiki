@@ -37,4 +37,18 @@ paul,MA,MA
    a <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>.
 ```
 
+without owl:keys qualification to links_via, we get undesirable sameAs (the state and the company are both sameAs the state and the company):
+
+```
+value_of_state:CA
+   dcterms:identifier "CA" ;
+   rdfs:label "CA" ;
+   owl:sameAs dbpedia:Computer_Associates, <http://logd.tw.rpi.edu/id/us/state/California> .
+
+value_of_company:CA
+   dcterms:identifier "CA" ;
+   rdfs:label "CA" ;
+   owl:sameAs dbpedia:Computer_Associates , <http://logd.tw.rpi.edu/id/us/state/California> .
+```
+
 ### What is next
