@@ -9,6 +9,14 @@
 
 This [[conversion:Enhancement]] is loosely analogous to [owl:key](http://www.w3.org/TR/2012/REC-owl2-syntax-20121211/#Keys).
 
+`bash-3.2$ cat manual/test.csv` contains: 
+
+```
+name,state,company
+susy,CA,CA
+paul,MA,MA
+```
+
 `bash-3.2$ cat manual/links-via.ttl ` contains:
 
 ```
