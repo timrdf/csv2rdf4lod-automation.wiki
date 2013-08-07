@@ -51,4 +51,38 @@ value_of_company:CA
    owl:sameAs dbpedia:Computer_Associates , <http://logd.tw.rpi.edu/id/us/state/California> .
 ```
 
+Update the eparams to specify additional restrictions that the target Resource must satisfy in order to link:
+
+```
+      conversion:enhance [
+         ov:csvCol          2;
+         ...
+         conversion:links_via <links-via.ttl>;
+         conversion:keys [
+            dcterms:hasPart [
+              conversion:predicate rdf:type;
+              conversion:object <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>;
+            ], [
+              conversion:predicate rdf:type; # More than one predicate-object pair could be specified, this example is being redundant.
+              conversion:object <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>;
+            ];
+         ];
+      ];
+      ...
+      conversion:enhance [
+         ov:csvCol          3;
+         ...
+         conversion:links_via <links-via.ttl>;
+         conversion:keys [
+            dcterms:hasPart [
+              conversion:predicate rdf:type;
+              conversion:object <http://dbpedia.org/ontology/Company>;
+            ], [
+              conversion:predicate rdf:type; # More than one predicate-object pair could be specified, this example is being redundant.
+              conversion:object <http://dbpedia.org/ontology/Company>;
+            ];
+         ];
+      ];
+```
+
 ### What is next
