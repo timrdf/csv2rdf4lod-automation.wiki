@@ -58,5 +58,5 @@ The following comments are placed in csv2rdf4lod-source-me.sh scripts to provide
 
 ### What is next
 
-* [[Reusing enhancement parameters for multiple versions or datasets]]
+* [[Reusing enhancement parameters for multiple versions or datasets]] describes how additional source-me.sh scripts can be situated within the [conversion root](csv2rdf4lod automation data root) to change the [[CSV2RDF4LOD environment variables]] to different values for different source organizations, datasets, or versions.
 * For more advanced uses of the csv2rdf4lod-source-me.sh script in environments with many users, systems, and projects, see [CSV2RDF4LOD environment variables (considerations for a distributed workflow)](https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD-environment-variables-%28considerations-for-a-distributed-workflow%29).
