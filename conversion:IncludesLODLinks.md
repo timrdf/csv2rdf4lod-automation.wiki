@@ -1,3 +1,11 @@
+### What is first
+
+* This [[conversion:Enhancement]] was inspired by #274
+
+### What we will cover
+
+### Let's get to it
+
 `conversion:links_via` is used to find owl:sameAs links based on the cell value lookup. By default, the graph gathered is not included in the output. Adding a rdf:type `conversion:IncludesLODLinks` to the enhancement will pass the collected links_via graph through into the converted data output.
 
 ```
@@ -14,3 +22,6 @@
          conversion:links_via <http://logd.tw.rpi.edu:8890/sparql?query=...>;
       ];
 ```
+
+### What is next
+
