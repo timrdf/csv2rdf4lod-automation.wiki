@@ -1,5 +1,7 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
+If installing csv2rdf4lod-automation is not a pleasure for you, please contact [me](http://tw.rpi.edu/instances/TimLebo) so that I can do whatever it takes to make it better. I will update this documentation and the tool to accommodate your feedback.
+
 After installing, be sure to check out [[A quick and easy conversion]] by stepping through the [[Conversion process phases]].
 
 ### What you need
