@@ -64,6 +64,7 @@ Enhancements that affect the **descriptions of the object** of the triple produc
 * [[conversion:multiplier]] - for any numeric [[conversion:range]]
 * [[conversion:range_name]] - to specify a class name to type resources promoted from cell values. A local class URI is constructed from this label.
 * [[conversion:links_via]] [+= [[conversion:keys]]]- cites lod-link files that can be used to assert owl:sameAs from the subject or object, with additional optional constraints to restrict linking.
+* `a `[[conversion:IncludesLODLinks]] - transcludes the links-via graph as part of conversion output.
 * [[conversion:subject_of]] - identifies the predicate in the lod-link file that should behave as a owl:InverseFunctionalProperty.
 * [[conversion:predicate]] - (when `ov:csvCol` > `0`) provides an arbitrary _predicate_ for an additional description of the resource **object** created.
 * [[conversion:object]] - (when `ov:csvCol` > `0`) provides an arbitrary _object_ for an additional description of the resource **object** created.
