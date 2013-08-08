@@ -170,6 +170,31 @@ cd source/contactingthecongress/directory-for-the-112th-congress/version
 cp $CSV2RDF4LOD_HOME/bin/cr-create-versioned-dataset-dir.sh retrieve.sh
 ```
 
+### Letting RDFa drive
+
+These instructions repeat the instructions above, but use some automation driven by parameters available in an RDFa file on the web or local disk. If you did the stuff above, you don't need to do the stuff below. Note that this example requires `rapper`, which is discussed in [[Installing csv2rdf4lod automation - complete]]. 
+
+If you'd like to get more serious and set up a data skeleton so that anybody can set up their own version of the dataset, check out [[Automated creation of a new Versioned Dataset]].
+
+    bash-3.2$ cd ~Desktop/source
+
+    bash-3.2$ cr-create-dataset-dir.sh \
+    https://github.com/timrdf/csv2rdf4lod-automation/raw/master/bin/dup/scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml
+
+    bash-3.2$ ls -lt scraperwiki-com/uk-offshore-oil-wells/2011-Jan-24/source/
+    total 6856
+    -rw-r--r--  1 lebot  staff  3489521 Jan 24 20:54 uk-offshore-oil-wells.csv
+    -rw-r--r--  1 lebot  staff     3441 Jan 24 20:54 uk-offshore-oil-wells.csv.pml.ttl
+    -rw-r--r--  1 lebot  staff     1928 Jan 24 20:54 scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml
+    -rw-r--r--  1 lebot  staff     4278 Jan 24 20:54 scraperwiki-com-uk-offshore-oil-wells-2011-Jan-24.xhtml.pml.ttl
+
+    bash-3.2$ cd scraperwiki-com/uk-offshore-oil-wells/2011-Jan-24/
+
+    bash-3.2$ cr-create-convert-sh.sh -w source/uk-offshore-oil-wells.csv
+
+    bash-3.2$ ./convert-uk-offshore-oil-wells.sh
+
+    bash-3.2$ vi automatic/uk-offshore-oil-wells.csv.raw.ttl
 
 
 ### See also
