@@ -1,6 +1,6 @@
 ### What is first
 
-* This [[conversion:Enhancement]] was inspired by #274
+* This [[conversion:Enhancement]] was created to address [#274](https://github.com/timrdf/csv2rdf4lod-automation/issues/274).
 
 ### What we will cover
 
@@ -24,4 +24,3 @@
 ```
 
 ### What is next
-
