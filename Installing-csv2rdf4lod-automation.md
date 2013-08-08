@@ -8,8 +8,9 @@ After installing, be sure to check out [[A quick and easy conversion]] by steppi
 
 * Unix-flavor operating system (including Mac OS X Terminal.app or cygwin)
 * Familiarity with command line
-* svn (for [mac](http://benohead.com/mac-os-x-svn-subversion-missing-in-mountain-lion-10-8/))
 * git
+* svn (for [mac](http://benohead.com/mac-os-x-svn-subversion-missing-in-mountain-lion-10-8/))
+
 
 ### Step 1: Get the code
 
