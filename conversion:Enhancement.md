@@ -65,7 +65,7 @@ Enhancements that affect the **descriptions of the object** of the triple produc
 * [[conversion:range_name]] - to specify a class name to type resources promoted from cell values. A local class URI is constructed from this label.
 * [[conversion:links_via]] - cites lod-link graphs that can be used to assert owl:sameAs from the subject or object of a triple created during conversion.
     * [[conversion:subject_of]] - specifies the predicate in the lod-link file that should behave as a owl:InverseFunctionalProperty. If specified, overrides the default predicates of [dcterms:title](http://dublincore.org/documents/dcmi-terms/#terms-title) and [dcterms:identifier](http://dublincore.org/documents/dcmi-terms/#terms-identifier).
-    * [+= [[conversion:keys]]] - specifies additional attributes that the link-via resources must exhibit in order to infer identity.
+    * [[conversion:keys]] - specifies additional attributes that the link-via resources must exhibit in order to infer identity.
     * `a `[[conversion:IncludesLODLinks]] - transcludes the links-via graph as part of conversion output.
 * [[conversion:predicate]] - (when `ov:csvCol` > `0`) provides an arbitrary _predicate_ for an additional description of the resource **object** created.
 * [[conversion:object]] - (when `ov:csvCol` > `0`) provides an arbitrary _object_ for an additional description of the resource **object** created.
