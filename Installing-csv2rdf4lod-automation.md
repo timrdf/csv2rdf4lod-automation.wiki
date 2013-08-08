@@ -110,6 +110,7 @@ To see where these values are used, see [[CSV2RDF4LOD_CONVERT_PERSON_URI]].
 
 * Follow through [[A quick and easy conversion]]
 * Step through the [[Conversion process phases]]
+* [Prizms](https://github.com/timrdf/prizms/wiki) is a follow-on project to csv2rdf4lod-automation that combines a variety of semantic web tools to provide an end-to-end Linked Data cataloging, retrieving, integrating, publishing, and navigating.
 
 ### Historical note
 
