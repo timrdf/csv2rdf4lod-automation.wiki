@@ -42,6 +42,8 @@ Here, `source` indicates a person, organization, or other agent providing you th
 
 (Note that this perspective of `source` does not align with [dcterms:source](http://dublincore.org/documents/dcmi-terms/#terms-source) because our dataset is not *derived from* the source that we are citing. Dublin Core's [dcterms:publisher](http://dublincore.org/documents/dcmi-terms/#terms-publisher) is closer to what we are referencing, though our `source` may be an intermediary that was not the original publisher -- as is the case in *hand-me down* data sharing in cases such as scraperwiki.com (which scrapes gov sites and rehosts as csv) , impacteen.org (which aggregates statistics from many federal surveys that are not readily accessible), and Xian's company financial earnings (which states that the reports are from the gov -- but one can not be sure -- and in reality the reports were submitted to the government by the individual companies))
 
+(see also [[Considerations for choosing an identifier for conversion:source_identifier]]) 
+
 #### Step 2 of 3: Establish an identifier for the dataset
 
     The dataset identifier will be encoded in the conversion parameter: `conversion:dataset_identifier`
