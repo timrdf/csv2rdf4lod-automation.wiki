@@ -83,11 +83,7 @@ The conversion:keys enhancement modifies the behavior of conversion:links_via by
             dcterms:hasPart [
               conversion:predicate rdf:type;
               conversion:object <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>;
-            ], [
-              conversion:predicate rdf:type; # More than one predicate-object pair could be specified, 
-                                             # this example is being redundant.
-              conversion:object <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>;
-            ];
+            ]
          ];
       ];
       ...
@@ -101,9 +97,8 @@ The conversion:keys enhancement modifies the behavior of conversion:links_via by
               conversion:predicate rdf:type;
               conversion:object <http://dbpedia.org/ontology/Company>;
             ], [
-              conversion:predicate rdf:type; # More than one predicate-object pair could be specified,
-                                             # this example is being redundant.
-              conversion:object <http://dbpedia.org/ontology/Company>;
+              conversion:predicate geonames:parentFeature;
+              conversion:object "http://logd.tw.rpi.edu/id/us/state/[#2]";
             ];
          ];
       ];
