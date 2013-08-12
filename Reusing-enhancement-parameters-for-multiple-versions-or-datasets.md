@@ -86,7 +86,7 @@ datafile="Sample_PoC_Schema_DataSet_0810.xls_User_Profile.csv"
 datafile="Sample_PoC_Schema_DataSet_0810.xls_User_Skills.csv"
 ```
 
-but, the enhancement parameters from the previous version will not match because the strings "0810" and "08_02".
+but, the enhancement parameters from the previous version will not match because the strings "0810" and "08_02". So, we can't use the filename-specific global enhancement parameters (described in the previous section), and we can't use the file-independent global enhancement parameters (described in the next section). Instead, we'll name the global enhancement parameters according to their discriminators.
 
 ```
 bash-3.2$ ls ../2013-Aug-02/manual/*.e1.params.ttl | less
