@@ -24,7 +24,7 @@ Although a "one enhancement file for each CSV" clearly establishes which paramet
 * Create file-independent global enhancement parameters `../e1.params.ttl`
 * Pull the common enhancement parameters into a separate file and use [[conversion:includes]].
 
-### Create file-dependent global enhancement parameters `../my.csv.e1.params.ttl`
+### Creating file-dependent global enhancement parameters `../my.csv.e1.params.ttl`
 
 If yesterday's version of a dataset has two files:
 
@@ -51,7 +51,13 @@ with these file-dependent global enhancement parameters in place, the automation
 
 When constructing the `manual/*.global.params.ttl`, the value of `conversion:version_identifier` in the file-dependent global enhancement parameters is replaced with the appropriate value for the current version.
 
-### Create file-independent global enhancement parameters `../e1.params.ttl`
+### Creating discriminator-based global enhancement parameters `../user-profile.e1.params.ttl`
+
+Many times, the files provided in subsequent versions vary. When they do, they often include a date or version directly in the file name. For example, when we created version `2013-Aug-02` for the received file `Sample_PoC_Schema_dataSet_08_02.xlsx`, the next version `2013-Aug-10` was named `Sample_PoC_Schema_DataSet_0810.xlsx`. If this is the case, then the filenames will not align when looking for the corresponding enhancement parameters. This can be fixed by using discriminator-based global enhancement parameters.
+
+
+
+### Creating file-independent global enhancement parameters `../e1.params.ttl`
 
 If all files in all versions share the same structure (and thus, the same enhancements), a file-**in**dependent global enhancement parameters can be applied to all of them:
 
