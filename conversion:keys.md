@@ -51,7 +51,7 @@ The graph shown describes states and companies with the identifiers "CA" and "MA
 .
 ```
 
-Without the owl:keys qualification to [[conversion:links_via]], we get undesirable sameAs assertions. The URIs created for columns 2 and 3 are both sameAs the state and company.
+Without the owl:keys qualification to [[conversion:links_via]], we get undesirable owl:sameAs assertions, since the URIs created for columns 2 and 3 are both owl:sameAs both the state and company.
 
 #### Example 1 - initial (undesired) output 
 
