@@ -53,7 +53,7 @@ When constructing the `manual/*.global.params.ttl`, the value of `conversion:ver
 
 ### Creating discriminator-based global enhancement parameters `../user-profile.e1.params.ttl`
 
-Many times, the filenames provided for subsequent dataset versions vary. When they do, they often include a date or version directly in the file name. For example, when we created version `2013-Aug-02` for the received file `Sample_PoC_Schema_dataSet_08_02.xlsx`, the file that we got for the next version `2013-Aug-10` was named `Sample_PoC_Schema_DataSet_0810.xlsx`. In these cases, the filenames will not align when looking for the corresponding enhancement parameters. This can be fixed by using discriminator-based global enhancement parameters.
+Many times, the filenames provided for subsequent dataset versions vary. When they do, they often include a date or version directly in the file name. For example, when we created version `2013-Aug-02` for the received file `Sample_PoC_Schema_dataSet_08_02.xlsx`, the file that we got for the next version `2013-Aug-10` was named `Sample_PoC_Schema_DataSet_0810.xlsx`. In these cases, the filenames will not align when looking for the corresponding enhancement parameters. This can be fixed by using discriminator-based global enhancement parameters, which we describe with an example in this section.
 
 ```
 version/2013-Aug-10$ cr-create-conversion-trigger.sh -w manual/*.csv
