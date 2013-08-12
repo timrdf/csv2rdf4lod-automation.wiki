@@ -5,7 +5,7 @@
 
 ### What we will cover
 
-The page describes how to use the conversion:keys enhancement to constrain how the conversion:links_via enhancement links to external Resources.
+The page describes how to use the conversion:keys enhancement to constrain how conversion:links_via links to external Resources.
 
 ### Let's get to it
 
