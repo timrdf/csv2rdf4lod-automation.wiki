@@ -161,7 +161,7 @@ Note that this is not implemented. [#359](https://github.com/timrdf/csv2rdf4lod-
 
 ### Using templates to specify the required predicate and objects
 
-Note that this is not implemented.
+Note that this is not implemented. [#360](https://github.com/timrdf/csv2rdf4lod-automation/issues/360)
 
 ```         conversion:keys [
             # The resources that we try to link to MUST also be described with each predicate-object in this collection.
