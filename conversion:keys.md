@@ -45,17 +45,17 @@ The graph shown below has descriptions for states and companies with the identif
    a <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>.
 ```
 
-without owl:keys qualification to [[conversion:links_via]], we get undesirable sameAs (the state and the company are both sameAs the state and the company):
+Without the owl:keys qualification to [[conversion:links_via]], we get undesirable sameAs assertions. The URIs created for columns 3 and 4 are both sameAs the state and company.
 
 #### Example 1 - initial (undesired) output 
 
 ```
-value_of_state:CA
+value_of_state:CA              # The URI created for column 3
    dcterms:identifier "CA" ;
    rdfs:label "CA" ;
    owl:sameAs dbpedia:Computer_Associates, <http://logd.tw.rpi.edu/id/us/state/California> .
 
-value_of_company:CA
+value_of_company:CA            # The URI created for column 4
    dcterms:identifier "CA" ;
    rdfs:label "CA" ;
    owl:sameAs dbpedia:Computer_Associates , <http://logd.tw.rpi.edu/id/us/state/California> .
