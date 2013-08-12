@@ -11,6 +11,8 @@ This [[conversion:Enhancement]] is loosely analogous to [owl:key](http://www.w3.
 
 #### Example 1 - input
 
+The following example uses the same identifiers to refer to two different things. The distinguishing factor here is the *type* of thing being referenced. So, the "state CA" is distinguished enough from the "company CA".
+
 `bash-3.2$ cat manual/test.csv` contains: 
 
 ```
