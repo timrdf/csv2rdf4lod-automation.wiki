@@ -11,7 +11,7 @@ The page describes how to use the conversion:keys enhancement to constrain how c
 
 #### Example 1 - input
 
-The following example uses the same identifiers to refer to two different things. The distinguishing factor here is the *type* of thing being referenced. While "CA" is ambiguous, the "state CA" is distinguished enough from the "company CA".
+The following example uses the same identifiers to refer to two different things. The distinguishing factor here is the *type* of thing being referenced. While "CA" is ambiguous, the "state CA" can be distinguished enough from the "company CA".
 
 `bash-3.2$ cat manual/test.csv` contains: 
 
