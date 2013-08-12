@@ -104,7 +104,7 @@ The conversion:keys enhancement modifies the behavior of conversion:links_via by
       ];
 ```
 
-### Example 1 - corrected output by applying conversion:keys
+#### Example 1 - corrected output by applying conversion:keys
 
 Applying the conversion:keys enhancement shown above prevents the unwanted owl:sameAs that would occur with only the conversion:links_via enhancement.
 
