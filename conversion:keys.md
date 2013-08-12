@@ -1,13 +1,13 @@
 ### What is first
 
 * The owl:keys enhancement is a qualification that restricts the behavior of [[conversion:links_via]].
+* This [[conversion:Enhancement]] is loosely analogous to [owl:key](http://www.w3.org/TR/2012/REC-owl2-syntax-20121211/#Keys).
 
 ### What we will cover
 
+The page describes how to use the conversion:keys enhancement to constrain how the conversion:links_via enhancement links to external Resources.
 
 ### Let's get to it
-
-This [[conversion:Enhancement]] is loosely analogous to [owl:key](http://www.w3.org/TR/2012/REC-owl2-syntax-20121211/#Keys).
 
 #### Example 1 - input
 
