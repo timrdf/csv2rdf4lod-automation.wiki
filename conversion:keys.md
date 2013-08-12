@@ -104,4 +104,75 @@ The conversion:keys enhancement modifies the behavior of conversion:links_via by
       ];
 ```
 
+### Example 1 - corrected output by applying conversion:keys
+
+Applying the conversion:keys enhancement shown above prevents the unwanted owl:sameAs that would occur with only the conversion:links_via enhancement.
+
+```
+value_of_state:CA dcterms:identifier "CA" ;
+   rdfs:label "CA" ;
+   owl:sameAs <http://logd.tw.rpi.edu/id/us/state/California> .
+
+value_of_company:CA dcterms:identifier "CA" ;
+   rdfs:label "CA" ;
+   owl:sameAs dbpedia:Computer_Associates . 
+   
+value_of_state:MA dcterms:identifier "MA" ;
+   rdfs:label "MA" ;
+   owl:sameAs <http://logd.tw.rpi.edu/id/us/state/Massachusetts> .
+
+value_of_company:MA dcterms:identifier "MA" ;
+   rdfs:label "MA" ;
+   owl:sameAs <http://dbpedia.org/resource/M._A._Hanna_Company> .
+```
+
+### Requiring the target Resource to exhibit more than one property
+
+```
+         conversion:keys [
+            # The resources that we try to link to MUST also be described with each predicate-object in this collection.
+            dcterms:hasPart [
+              conversion:predicate rdf:type;
+              conversion:object <http://dbpedia.org/ontology/Company>;
+            ], [
+              conversion:predicate geonames:parentFeature;
+              conversion:object "http://logd.tw.rpi.edu/id/us/state/[#2]";
+            ];
+         ];
+```
+
+### Transitive predicates
+
+Note that this is not implemented.
+
+```
+         conversion:keys [
+            # The resources that we try to link to MUST also be described with each predicate-object in this collection.
+            dcterms:hasPart [
+              conversion:predicate rdf:type;
+              conversion:object <http://dbpedia.org/ontology/Company>;
+            ], [
+              a conversion:Transitive; # <--- walk geonames:parentFeature to find California.
+              conversion:predicate geonames:parentFeature;
+              conversion:object <http://logd.tw.rpi.edu/id/us/state/California>;
+            ];
+         ];
+```
+
+### Using templates to specify the required predicate and objects
+
+Note that this is not implemented.
+
+```         conversion:keys [
+            # The resources that we try to link to MUST also be described with each predicate-object in this collection.
+            dcterms:hasPart [
+              conversion:predicate rdf:type;
+              conversion:object <http://dbpedia.org/ontology/Company>;
+            ], [
+              conversion:predicate geonames:parentFeature;
+              conversion:object "http://logd.tw.rpi.edu/id/us/state/[#2]";
+            ];
+         ];
+```
+
 ### What is next
