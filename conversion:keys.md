@@ -56,15 +56,17 @@ Without the owl:keys qualification to [[conversion:links_via]], we get undesirab
 #### Example 1 - initial (undesired) output 
 
 ```
-value_of_state:CA              # The URI created for column 2
+value_of_state:CA              # The URI (for the state) created for column 2
    dcterms:identifier "CA" ;
    rdfs:label "CA" ;
-   owl:sameAs dbpedia:Computer_Associates, <http://logd.tw.rpi.edu/id/us/state/California> .
+   owl:sameAs dbpedia:Computer_Associates,                      # The state 
+              <http://logd.tw.rpi.edu/id/us/state/California> . # AND the company!?
 
-value_of_company:CA            # The URI created for column 3
+value_of_company:CA            # The URI (for the company) created for column 3
    dcterms:identifier "CA" ;
    rdfs:label "CA" ;
-   owl:sameAs dbpedia:Computer_Associates , <http://logd.tw.rpi.edu/id/us/state/California> .
+   owl:sameAs dbpedia:Computer_Associates,                      # The state
+              <http://logd.tw.rpi.edu/id/us/state/California> . # AND the company!?
 ```
 
 #### Example 1 - qualifying conversion:links_via with conversion:keys 
