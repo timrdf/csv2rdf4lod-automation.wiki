@@ -32,17 +32,23 @@ The graph shown describes states and companies with the identifiers "CA" and "MA
 
 <http://dbpedia.org/resource/M._A._Hanna_Company> 
    a <http://dbpedia.org/ontology/Company>;
-   dcterms:identifier "MA" .
+   dcterms:identifier "MA";
+.
 
 <http://logd.tw.rpi.edu/id/us/state/Massachusetts> 
-   a <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>.
+   a <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>;
+   dcterms:identifier "MA";
+.
 
 <http://dbpedia.org/resource/Computer_Associates> 
    a <http://dbpedia.org/ontology/Company>;
-   dcterms:identifier "CA" .
+   dcterms:identifier "CA";
+.
 
 <http://logd.tw.rpi.edu/id/us/state/California> 
-   a <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>.
+   a <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>;
+   dcterms:identifier "CA";
+.
 ```
 
 Without the owl:keys qualification to [[conversion:links_via]], we get undesirable sameAs assertions. The URIs created for columns 2 and 3 are both sameAs the state and company.
