@@ -23,6 +23,8 @@ paul,MA,MA
 
 #### Example 1 - links-via graph
 
+The graph shown below has descriptions for states and companies with the identifiers "CA" and "MA". We'll use this graph and the conversion:keys enhancement to refer to the correct thing when converting the strings "CA" and "MA".
+
 `bash-3.2$ cat manual/links-via.ttl ` contains:
 
 ```
