@@ -2,6 +2,11 @@
 
 See [[conversion:Enhancement]]. See also [[conversion:datetime_pattern]].
 
+
+Patterns are now processed with [Joda time](http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html).
+
+
+
 conversion:date_pattern specifies how to parse a cell's literal value into a date. The pattern is specified by Java's [date patterns](http://download.oracle.com/javase/6/docs/api/java/text/SimpleDateFormat.html). This only has effect when [[conversion:range]] is xsd:date.
 
 ### Step 1: Change the conversion:range to xsd:date
@@ -84,4 +89,3 @@ WHERE {
         ?enhancement conversion:pattern ?pattern .
       }
     }
-
