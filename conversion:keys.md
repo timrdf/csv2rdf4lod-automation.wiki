@@ -143,7 +143,7 @@ value_of_company:MA dcterms:identifier "MA" ;
 
 ### Transitive predicates
 
-Note that this is not implemented.
+Note that this is not implemented. [#359](https://github.com/timrdf/csv2rdf4lod-automation/issues/359)
 
 ```
          conversion:keys [
