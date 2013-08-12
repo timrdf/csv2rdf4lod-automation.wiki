@@ -45,17 +45,17 @@ The graph shown below has descriptions for states and companies with the identif
    a <http://dbpedia.org/class/yago/StatesOfTheUnitedStates>.
 ```
 
-Without the owl:keys qualification to [[conversion:links_via]], we get undesirable sameAs assertions. The URIs created for columns 3 and 4 are both sameAs the state and company.
+Without the owl:keys qualification to [[conversion:links_via]], we get undesirable sameAs assertions. The URIs created for columns 2 and 3 are both sameAs the state and company.
 
 #### Example 1 - initial (undesired) output 
 
 ```
-value_of_state:CA              # The URI created for column 3
+value_of_state:CA              # The URI created for column 2
    dcterms:identifier "CA" ;
    rdfs:label "CA" ;
    owl:sameAs dbpedia:Computer_Associates, <http://logd.tw.rpi.edu/id/us/state/California> .
 
-value_of_company:CA            # The URI created for column 4
+value_of_company:CA            # The URI created for column 3
    dcterms:identifier "CA" ;
    rdfs:label "CA" ;
    owl:sameAs dbpedia:Computer_Associates , <http://logd.tw.rpi.edu/id/us/state/California> .
@@ -63,7 +63,7 @@ value_of_company:CA            # The URI created for column 4
 
 #### Example 1 - qualifying conversion:links_via with conversion:keys 
 
-Update the eparams to specify additional restrictions that the target Resource must satisfy in order to link:
+The conversion:keys enhancement modifies the behavior of conversion:links_via by specifying additional properties that the target Resource must also exhibit in order to satisfy linking to it. In the example below, we indicate that in order for the URI from column 2 (`value_of_state:CA`) to link to a URI in the links-via graph, the Resource in the links-via graph must also have the property `rdf:type` with value `http://dbpedia.org/class/yago/StatesOfTheUnitedStates`. Similarly, we indicate that in order for the URI from column 3 (`value_of_company:CA`) to link to a URI in the links-via graph, the Resource in the links-via graph must also have the property `rdf:type` with value `http://dbpedia.org/ontology/Company`. The example redundantly states the same "property-value" condition a second time as an illustration for how to specify multiple properties.
 
 ```
       conversion:enhance [
