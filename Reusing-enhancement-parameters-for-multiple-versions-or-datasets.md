@@ -55,6 +55,58 @@ When constructing the `manual/*.global.params.ttl`, the value of `conversion:ver
 
 Many times, the files provided in subsequent versions vary. When they do, they often include a date or version directly in the file name. For example, when we created version `2013-Aug-02` for the received file `Sample_PoC_Schema_dataSet_08_02.xlsx`, the file that we got for the next version `2013-Aug-10` was named `Sample_PoC_Schema_DataSet_0810.xlsx`. In these cases, the filenames will not align when looking for the corresponding enhancement parameters. This can be fixed by using discriminator-based global enhancement parameters.
 
+```
+version/2013-Aug-10$ cr-create-conversion-trigger.sh -w manual/*.csv
+```
+
+focuses on converting the files:
+
+```
+bash-3.2$ grep datafile= convert-wcl.sh 
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Asset.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Asset_Endorsements.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Asset_Skills.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Asset_Types.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Certifications.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Course_Skills.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Courses.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Group_Member.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Group_Owner.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Group_Skills.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Groups.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Sheet3.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Skill_Endorsements.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Skill_Types.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Skills.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_Technology.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_User_Follower.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_User_Following.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_User_Learning.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_User_Profile.csv"
+datafile="Sample_PoC_Schema_DataSet_0810.xls_User_Skills.csv"
+```
+
+but, the enhancement parameters from the previous version will not match because the strings "0810" and "08_02".
+
+```
+bash-3.2$ ls ../2013-Aug-02/manual/*.e1.params.ttl | less
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Asset.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Asset_Skills.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Asset_Types.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Certifications.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Course_Skills.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Courses.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Group_Member.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Group_Owner.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Groups.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Skill_Types.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_Skills.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_User_Follower.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_User_Following.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_User_Learning.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_User_Profile.csv.e1.params.ttl
+../2013-Aug-02/manual/Sample_PoC_Schema_dataSet_08_02.xls_User_Skills.csv.e1.params.ttl
+```
 
 
 ### Creating file-independent global enhancement parameters `../e1.params.ttl`
