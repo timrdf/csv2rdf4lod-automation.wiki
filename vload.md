@@ -1,6 +1,7 @@
 ### What is first 
 
 * http://www.openlinksw.com/dataspace/dav/wiki/Main/VirtBulkRDFLoader - Virtuoso's tool
+* [[Publishing conversion results with a Virtuoso triplestore]] describes how to configure csv2rdf4lod-automation to talk to a Virtuoso triple store. Installation Virtuoso and configuring it to work with csv2rdf4lod-automation is handled automatically by our follow-on project [Prizms](https://github.com/timrdf/prizms/wiki).
 
 ### What we will cover
 
