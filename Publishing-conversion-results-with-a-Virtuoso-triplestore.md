@@ -4,8 +4,7 @@ This page describes how to configure and use [csv2rdf4lod-automation](https://gi
 
 We assume that the Virtuoso triple store is already installed. If not, see <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso>.
 
-Note that the [Prizms installer](https://github.com/timrdf/prizms/wiki/Installing-Prizms) handles much of this automatically now.
-
+Note that our follow-on project [Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms) handles Virtuoso installation and configuration automatically now.
 
 ## Finding out what you need to know
 
