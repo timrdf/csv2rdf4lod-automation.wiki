@@ -29,6 +29,16 @@ Subjects of the first, last and every hand-selected row will become [void:exampl
                        homologene:homologyCluster_128030
 .
 ```
+
+### Using row ranges
+
+```
+      conversion:enhance [
+         conversion:fromRow 16; conversion:toRow 29;
+         a conversion:ExampleResource;
+      ];
+```
+
 ### See also
 
 * [[Samples versus Examples]]
