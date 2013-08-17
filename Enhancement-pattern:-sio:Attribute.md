@@ -14,7 +14,7 @@ But, how well do I program Java? Well, I'm amazing of course:
 ```
 @prefix voag: <http://voag.linkedmodel.org/voag#> .
 
-:me
+<http://tw.rpi.edu/instances/TimLebo>
    sio:has-attribute :java_programming_maturity .
 
 :java_programming_maturity
@@ -29,7 +29,7 @@ But, who says I'm amazing? (Or is it "Who taught me"?)
 ```
 @prefix voag: <http://voag.linkedmodel.org/voag#> .
 
-:me
+<http://tw.rpi.edu/instances/TimLebo>
    sio:has-attribute :java_programming_maturity .
 
 :java_programming_maturity
