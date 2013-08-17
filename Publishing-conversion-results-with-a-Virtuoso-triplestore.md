@@ -92,6 +92,8 @@ As mentioned in [1](https://github.com/timrdf/csv2rdf4lod-automation/blob/master
 * <http://data-gov-wiki.googlecode.com/svn/trunk/web/logd.tw.rpi.edu/2010/virtuoso/>
 * <https://scm.escience.rpi.edu/svn/public/logd-virtuoso-scripts/>
 
+See our documentation for the latest [[vload]].
+
 ### Debugging notes
 
 ```
