@@ -9,7 +9,7 @@ What skills do I have?
    cco:skill <http://dbpedia.org/resource/Java_(programming_language)> .
 ```
 
-But, how well do I program Java? Well, I'm amazing of course:
+But, how well do I program Java? Well, I'm amazing of course. So I use the Directed [Qualification Pattern](http://patterns.dataincubator.org/book/qualified-relation.html) to say so:
 
 ```
 @prefix voag: <http://voag.linkedmodel.org/voag#> .
