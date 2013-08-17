@@ -33,6 +33,8 @@ But, who says I'm amazing? (Or is it "Who taught me"?)
 @prefix voag: <http://voag.linkedmodel.org/voag#> .
 
 <http://tw.rpi.edu/instances/TimLebo>
+   a foaf:Person;
+   cco:skill <http://dbpedia.org/resource/Java_(programming_language)>;
    sio:has-attribute :java_programming_maturity .
 
 :java_programming_maturity
