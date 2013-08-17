@@ -16,13 +16,13 @@ But, how well do I program Java? Well, I'm amazing of course. So I use the Direc
 
 <http://tw.rpi.edu/instances/TimLebo>
    a foaf:Person;
-   cco:skill <http://dbpedia.org/resource/Java_(programming_language)>;
-   sio:has-attribute :java_programming_maturity;
-.
-
-:java_programming_maturity
-   a sio:Attribute, cco:skill;
-   sio:refers-to    <http://dbpedia.org/resource/Java_(programming_language)>;
+   cco:skill <http://dbpedia.org/resource/Java_(programming_language)>;        # Unqualified form
+   sio:has-attribute :java_programming_maturity;                               #   Qualified form
+.                                                                              #
+                                                                               #
+:java_programming_maturity                                                     #
+   a sio:Attribute, cco:skill;                                                 #
+   sio:refers-to    <http://dbpedia.org/resource/Java_(programming_language)>; #
    voag:hasMaturity <http://dbpedia.org/resource/Wizard_(fantasy)>;
 .
 ```
