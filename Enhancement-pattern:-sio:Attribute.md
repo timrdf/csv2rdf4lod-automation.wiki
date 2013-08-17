@@ -5,8 +5,8 @@ What skills do I have?
 @prefix cco:  <http://purl.org/ontology/cco/core#> .
 
 <http://tw.rpi.edu/instances/TimLebo>
-  a foaf:Person;
-  cco:skill <http://dbpedia.org/resource/Java_(programming_language)> .
+   a foaf:Person;
+   cco:skill <http://dbpedia.org/resource/Java_(programming_language)> .
 ```
 
 But, how well do I program Java? Well, I'm amazing of course:
@@ -15,7 +15,10 @@ But, how well do I program Java? Well, I'm amazing of course:
 @prefix voag: <http://voag.linkedmodel.org/voag#> .
 
 <http://tw.rpi.edu/instances/TimLebo>
-   sio:has-attribute :java_programming_maturity .
+   a foaf:Person;
+   cco:skill <http://dbpedia.org/resource/Java_(programming_language)>;
+   sio:has-attribute :java_programming_maturity;
+.
 
 :java_programming_maturity
    a sio:Attribute, cco:skill;
