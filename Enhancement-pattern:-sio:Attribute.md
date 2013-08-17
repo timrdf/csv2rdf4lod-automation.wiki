@@ -9,7 +9,7 @@ What skills do I have?
   cco:skill <http://dbpedia.org/resource/Java_(programming_language)> .
 ```
 
-But, how well do I program Java?
+But, how well do I program Java? Well, I'm amazing of course:
 
 ```
 @prefix voag: <http://voag.linkedmodel.org/voag#> .
@@ -19,7 +19,7 @@ But, how well do I program Java?
 
 :java_programming_maturity
    a sio:Attribute, cco:skill;
-   sio:refers-to <http://dbpedia.org/resource/Java_(programming_language)>;
+   sio:refers-to    <http://dbpedia.org/resource/Java_(programming_language)>;
    voag:hasMaturity <http://dbpedia.org/resource/Wizard_(fantasy)>;
 .
 ```
