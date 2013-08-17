@@ -23,7 +23,8 @@ But, how well do I program Java? Well, I'm amazing of course. So we use the Dire
 .                                                                              #
                                                                                #
 :java_programming_maturity                                                     #
-   a sio:Attribute, cco:skill;                                                 #
+   a sio:Attribute;                                                            # => on rdf:predicate value cco:skill
+     cco:skill;                                                                # 
    sio:refers-to    <http://dbpedia.org/resource/Java_(programming_language)>; #
    voag:hasMaturity <http://dbpedia.org/resource/Wizard_(fantasy)>;
 .
