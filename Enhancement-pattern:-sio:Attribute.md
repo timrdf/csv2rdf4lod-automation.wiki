@@ -4,7 +4,7 @@ What skills do I have?
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix cco:  <http://purl.org/ontology/cco/core#> .
 
-:me 
+<http://tw.rpi.edu/instances/TimLebo>
   a foaf:Person;
   cco:skill <http://dbpedia.org/resource/Java_(programming_language)> .
 ```
