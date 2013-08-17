@@ -9,9 +9,11 @@ What skills do I have?
    cco:skill <http://dbpedia.org/resource/Java_(programming_language)> .
 ```
 
-But, how well do I program Java? Well, I'm amazing of course. So I use the Directed [Qualification Pattern](http://patterns.dataincubator.org/book/qualified-relation.html) to say so:
+But, how well do I program Java? Well, I'm amazing of course. So we use the Directed [Qualification Pattern](http://patterns.dataincubator.org/book/qualified-relation.html) to say so:
 
 ```
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix cco:  <http://purl.org/ontology/cco/core#> .
 @prefix voag: <http://voag.linkedmodel.org/voag#> .
 
 <http://tw.rpi.edu/instances/TimLebo>
@@ -30,7 +32,10 @@ But, how well do I program Java? Well, I'm amazing of course. So I use the Direc
 But, who says I'm amazing? (Or is it "Who taught me"?)
 
 ```
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix cco:  <http://purl.org/ontology/cco/core#> .
 @prefix voag: <http://voag.linkedmodel.org/voag#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
 
 <http://tw.rpi.edu/instances/TimLebo>
    a foaf:Person;
