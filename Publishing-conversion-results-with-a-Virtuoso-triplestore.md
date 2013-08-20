@@ -164,3 +164,5 @@ ns1:fake_instance	rdf:type	ns2:TrustworthinessGradeC .
 ```
 
 [How to exploit RDF Schema and OWL Inference Rules with minimal effort?](http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuideRDFSchemaOWLInferenceRules)
+
+[This Aug 2013 thread] indicates that property chains are not supported.
