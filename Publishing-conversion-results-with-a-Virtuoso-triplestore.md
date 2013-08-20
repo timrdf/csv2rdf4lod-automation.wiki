@@ -123,7 +123,7 @@ See our documentation for the latest [[vload]].
 
 ### Enabling reasoning in Virtuoso
 
-As described [here](http://docs.openlinksw.com/virtuoso/rdfsparqlrule.html):
+As described [here](http://docs.openlinksw.com/virtuoso/rdfsparqlrule.html), Virtuoso can employ RDFS reasoning during query execution. The SPARQL query defines a special value `input:inference` in the query header to indicate which ontology should be applied during query execution. The steps to take:
 
 * Load an ontology into a named graph (say, `http://example.com/2/owl`) the normal way (i.e., using [vload or pvload.sh](vload))
 * Log in with isql-v and call the `rdfs_rule_set ('sample', 'rule_graph');` function to associate the graph named (e.g.) `http://example.com/2/owl` with a "rule set logical name", which can just be the same string (e.g.) `http://example.com/2/owl`.
