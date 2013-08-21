@@ -12,6 +12,23 @@ This page describes how to use and create triggers in csv2rdf4lod-automation. Tr
 
 Retrieval triggers generate files in a [[conversion cockpit]]'s `source/` directory.
 
+```
+#!/bin/bash
+#
+#3> @prefix doap:    <http://usefulinc.com/ns/doap#> .
+#3> @prefix dcterms: <http://purl.org/dc/terms/> .
+#3> @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+#3> 
+#3> <#>
+#3>    a doap:Project; 
+#3>    dcterms:description 
+#3>      "Script to retrieve and convert a new version of the dataset.";
+#3>    rdfs:seeAlso 
+#3>      <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>,
+#3>      <https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments>;
+#3> .
+```
+
 ##### Global retrieval trigger
 
 A retrieval trigger may be global, i.e. cross-version. In this case, the retrieval trigger also creates the [[conversion cockpit]] directory. It also includes the logic to determine if a new versions should or should not be created. In the former case, calling the retrieval trigger multiple times has no effect.
