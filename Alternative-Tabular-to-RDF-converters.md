@@ -149,6 +149,22 @@ Cheers,
 * <https://github.com/cgutteridge/Grinder>
 * Christopher Gutteridge's <http://graphite.ecs.soton.ac.uk/stuff2rdf/>
 
+### RightField
+
+* Homepage: http://rightfield.org.uk
+
+RightField allows the creation of spreadsheets that have ontology terms embedded within them for data validation. -Simon Jupp RightField (http://www.rightfield.org.uk), allows you to embed ontology term selection into spreadsheets, and to extract these selections as RDF. It is designed more for assisting in the data collection process (i.e. when users fill in a spreadsheet that has been marked-up using RightField, they are automatically collecting semantically enriched data). Their paper RDF extraction in more detail: 
+
+Wolstencroft, Katherine; Owen, Stuart; Goble, Carole; Nguyen, Quyen; Krebs, Olga; Muller, Wolfgang; , "RightField: Semantic enrichment of Systems Biology data using spreadsheets," E-Science (e-Science), 2012 IEEE 8th International Conference on , vol., no., pp.1-8, 8-12 Oct. 2012
+
+doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.7080908@manchester.ac.uk))
+
+Populous is a spawn of RightField
+
+### Populous
+
+* Populous is a spawn of RightField. Populous (http://populous.org.uk) uses the ontology pre-processing language (OPPL) to convert spreadsheet data in OWL/RDF. It also supports validating spreadsheet content against existing ontologies. Populous is a spawn of RightField (http://rightfield.org.uk).
+
 ### IO Informatics’ Knowledge Explorer
 
 * IO informatics Knowledge Explorer, a good tool. I used Google Refine+ RDF plugin and faced some problem with large datasets but KE worked perfectly well. -Abdul Mateen Rajput
@@ -252,8 +268,6 @@ GUI version of [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
 * [Linked Data Integration Framework](http://www4.wiwiss.fu-berlin.de/bizer/ldif/) (uses R2R Mapping and SILK)
 * [Spotfire](http://spotfire.tibco.com/) "[Spreadsheets in Spotfire as Linked Open Data](http://semanticommunity.info/@api/deki/files/13040/=BrandNiemann07282011.pptx)"
 * Pentaho Data Integration suite (http://kettle.pentaho.com/) for converting from relational DBs to RDF. They also used it to translate from XML to RDF.
-* Populous (http://populous.org.uk) uses the ontology pre-processing language (OPPL) to convert spreadsheet data in OWL/RDF. It also supports validating spreadsheet content against existing ontologies. Populous is a spawn of RightField (http://rightfield.org.uk). RightField allows the creation of spreadsheets that have ontology terms embedded within them for data validation. -Simon Jupp RightField (http://www.rightfield.org.uk), allows you to embed ontology term selection into spreadsheets, and to extract these selections as RDF. It is designed more for assisting in the data collection process (i.e. when users fill in a spreadsheet that has been marked-up using RightField, they are automatically collecting semantically enriched data). Our paper from last year's eScience conference describes the RDF extraction in more detail: Wolstencroft, Katherine; Owen, Stuart; Goble, Carole; Nguyen, Quyen; Krebs, Olga; Muller, Wolfgang; , "RightField: Semantic enrichment of Systems Biology data using spreadsheets," E-Science (e-Science), 2012 IEEE 8th International Conference on , vol., no., pp.1-8, 8-12 Oct. 2012
-doi: 10.1109/eScience.2012.6404412 ([Katy](http://www.w3.org/mid/50FD3723.7080908@manchester.ac.uk))
 * ALOE - Assisted Linked Data Consumption framework http://aksw.org/projects/aloe
 * Information Workbench6 [5] developed by fluid Operations Haase, P., Schmidt, M., Schwarte, A.: The Information Workbench as a Self-Service Platform for Linked Data Applications. 2nd International Workshop on Consuming Linked Data (COLD 2011), Bonn, Oktober 2011. http://www.fluidops.com/information-workbench/
 * http://arxiv.org/abs/1202.3667
