@@ -7,10 +7,13 @@
 
 ### Let's get to it!
 
+Monotonicity / Idempotency.
+
 annealed during twc-healthdata:
 
 * vcard address -> lat/long
 * raw analysis
+* SPARQL constructs ala WCL property chain use case.
 
 
 ### What is next
