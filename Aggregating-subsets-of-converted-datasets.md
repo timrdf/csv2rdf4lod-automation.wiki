@@ -391,8 +391,8 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 * [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) ++ (uses `# - - - -` to delineate the source/* linking; links into source/ via "sdv".ttl)
 * bin/cr-publish-isdefinedby-to-endpoint.py ++++
 * bin/cr-publish-isdefinedby-to-endpoint.sh ++++
-* bin/cr-publish-params-to-endpoint.sh ++++
-* bin/cr-publish-sameas-to-endpoint.sh ++++
+* bin/cr-publish-params-to-endpoint.sh ++++ (uses aggregate-source-rdf.sh `--link-as-latest`)
+* bin/cr-publish-sameas-to-endpoint.sh ++++ (still did its own graph loading with vload; should use aggregate-source-rdf.sh)
 * [bin/cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh) +++ (links into source/ by for loop tally; processes source into automatic)
 * bin/cr-publish-void-to-endpoint.sh +++
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) (avoids using aggregate-source-rdf.sh) +
