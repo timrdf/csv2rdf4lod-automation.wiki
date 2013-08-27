@@ -392,10 +392,10 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 * bin/cr-publish-isdefinedby-to-endpoint.py ++++
 * bin/cr-publish-isdefinedby-to-endpoint.sh ++++ (checks for $CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT; wraps python; uses aggregate-source-rdf.sh `--link-as-latest`; works from `cr:data-root cr:source cr:dataset cr:directory-of-versions` not just `cr:data-root cr:source`)
 * bin/cr-publish-params-to-endpoint.sh ++++ (uses aggregate-source-rdf.sh `--link-as-latest`)
-* bin/cr-publish-sameas-to-endpoint.sh ++++ (still did its own graph loading with vload; should use aggregate-source-rdf.sh)
 * [bin/cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh) +++ (links into source/ by for loop tally; processes source into automatic)
 * bin/cr-publish-void-to-endpoint.sh +++ (uses `--link-as-latest`)
 * bin/cr-publish-dcat-to-endpoint.sh +++ (uses publish/bin to load/delete graph; uses dryrun.sh $dryrun ending; uses aggregate-source-rdf.sh  (not link latest); links into source/"$sdv".ttl with a for loop)
+* bin/cr-publish-sameas-to-endpoint.sh ++++ (still did its own graph loading with vload; should use aggregate-source-rdf.sh)
 
 The pattern for all of these scripts is:
 
