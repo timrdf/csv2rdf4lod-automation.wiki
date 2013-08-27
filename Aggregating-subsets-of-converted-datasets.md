@@ -387,7 +387,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 
 * [bin/cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) * (does not depend on `CSV2RDF4LOD_HOME`; can run from source directory; runs without "cr:auto" argument; CUT a lot of the file aggregation stuff; bails if run within last week -- see cr-publish-droid-to-endpoint.sh or older)
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) (avoids using aggregate-source-rdf.sh) +
-* bin/cr-publish-cockpit.sh ++++
+* bin/cr-publish-cockpit.sh ++++ (just hops into cockpit and runs `convert-aggregate.sh`)
 * [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) ++ (uses `# - - - -` to delineate the source/* linking; links into source/ via "sdv".ttl)
 * bin/cr-publish-isdefinedby-to-endpoint.py ++++
 * bin/cr-publish-isdefinedby-to-endpoint.sh ++++ (checks for $CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT; wraps python; uses aggregate-source-rdf.sh `--link-as-latest`; works from `cr:data-root cr:source cr:dataset cr:directory-of-versions` not just `cr:data-root cr:source`)
