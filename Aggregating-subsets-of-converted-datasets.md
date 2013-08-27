@@ -71,6 +71,8 @@ drwxr-xr-x  5 lebot  staff     170 Sep 17 23:54 bin
 
 ### Aggregation 2/6: DROID
 
+[PRONOM](https://github.com/timrdf/prizms/wiki/PRONOM)
+
 ### Aggregation 3/6: Dataset Conversion Metadata (PROV-O, DCTerms, VoID)
 
 [cr-publish-void-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-void-to-endpoint.sh) creates a new [version](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version) of the [abstract dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version):
