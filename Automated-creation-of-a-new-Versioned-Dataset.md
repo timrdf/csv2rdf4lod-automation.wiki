@@ -4,6 +4,7 @@
 
 * (for distinction among Abstract Dataset, Versioned Dataset, and Layer Dataset, see Springer LOGD book chapter ([in press](Publications))).
 * Directory structure as described in [[Conversion process phase: retrieve]].
+* [[Triggers]] are used to automatically create new datasets.
 
 ### What we will cover
 
