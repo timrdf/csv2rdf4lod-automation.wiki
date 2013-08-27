@@ -1,7 +1,7 @@
 ### What is first
 
 * [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh) automates much of the construction of secondary derived datasets.
-* [[Aggregating subsets of converted datasets]] is a less-informative sibling to producing secondary derivative datasets, since that just repackages existing data/metadata instead of deriving novel information.
+* [[Aggregating subsets of converted datasets]] is a less-informative sibling to producing secondary derivative datasets, since that just repackages existing data/metadata instead of deriving novel information from the existing data.
 * The need and broad applicability of secondary derived datasets was annealed during [twc-healthdata](https://github.com/jimmccusker/twc-healthdata/wiki):
 
 ### What we will cover
