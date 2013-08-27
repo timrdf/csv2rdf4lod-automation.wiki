@@ -17,5 +17,8 @@ Monotonicity / Idempotency.
 * raw analysis
 * SPARQL constructs ala WCL property chain use case.
 
+#### Deriving Linksets
+
+[cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
 
 ### What is next
