@@ -400,3 +400,4 @@ Each type of aggregation is described below and is performed by `$CSV2RDF4LOD_HO
 
 * Queries using non-subsets of data are at [[Querying datasets created by csv2rdf4lod]].
 * [[Namespace prefix handling]]
+* [[Secondary Derivative Datasets]] is a more informative sibling of aggregating subsets of converted datasets.
