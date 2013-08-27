@@ -19,9 +19,9 @@ All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql
 * [Sitemap]() - robots.txt
 * [Aggregating owl:sameAs links](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-59-owlsameas-links) - All owl:sameAs triples.
 * [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-69-metadatasets) - Datasets that describe datasets.
-* [Aggregating rdfs:isDefinedBy](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#68-aggregating-rdfsisdefinedby) - Associating every property and class to it's vocabulary namespace.
+* [Aggregating rdfs:isDefinedBy](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#79-aggregating-rdfsisdefinedby) - Associating every property and class to it's vocabulary namespace.
 * [Aggregating Turtle-in-comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#89-turtle-in-comments) - metadata embedded in comments of other files.
-* [Aggregating full dump](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#88-aggregating-a-full-dump) - everything.
+* [Aggregating full dump](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#99-aggregating-a-full-dump) - everything.
 * (Deriving datasets from existing datasets is discussed at [[Secondary Derivative Datasets]]))
 
 ### Design Pattern: Aggregations are versioned datasets
