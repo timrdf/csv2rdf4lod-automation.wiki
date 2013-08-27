@@ -20,7 +20,7 @@ All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql
 * [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-58-metadatasets) - Datasets that describe datasets.
 * [Aggregating rdfs:isDefinedBy](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#68-aggregating-rdfsisdefinedby) - Associating every property and class to it's vocabulary namespace.
 * [Aggregating Turtle-in-comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#78-turtle-in-comments) - metadata embedded in comments of other files.
-* [Aggregating full dump]() - everything.
+* [Aggregating full dump](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#88-aggregating-a-full-dump) - everything.
 
 ### Design Pattern: Aggregations are versioned datasets
 
