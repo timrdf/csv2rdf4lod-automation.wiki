@@ -49,6 +49,8 @@ A retrieval trigger may apply only to a specific dataset version. This can apply
 * cr-retrieve.sh will defer to a custom retrieve.sh trigger if it's present.
 * cr-create-versioned-dataset-dir.sh will perform file-specific handling on anything that is retrieved (e.g. unzipping zips, csv-ifying XLS, tidying HTML to valid XML, etc.); cr-retrieve.sh does not.
 
+If the retrieval involves querying other SPARQL endpoints, consider using [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh) so that you can capture the provenance of the query.
+
 #### 2) Preparation triggers
 
 A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermediate tweaks that may be required before conversion. Preparation triggers use files in `source/` and generate files in `manual/`.
