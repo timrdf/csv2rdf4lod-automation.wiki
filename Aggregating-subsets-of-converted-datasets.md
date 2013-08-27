@@ -16,8 +16,8 @@ All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql
 * [Aggregating DCAT metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-15-dcat) - descriptions for how to access the data files.
 * [Aggregating DROID file metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-26-droid) - Filetypes of any retrieved files.
 * [Aggregating Datasets' Conversion Metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-25-dataset-conversion-metadata-prov-o-dcterms-void) - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
-* [Aggregating owl:sameAs links](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-35-owlsameas-links) - All owl:sameAs triples
-* [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-45-metadatasets) - Datasets that describe datasets
+* [Aggregating owl:sameAs links](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-35-owlsameas-links) - All owl:sameAs triples.
+* [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-45-metadatasets) - Datasets that describe datasets.
 * [Aggregating Turtle-in-comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#55-turtle-in-comments) - metadata embedded in comments of other files.
 
 ### Design Pattern: Aggregations are versioned datasets
