@@ -13,13 +13,14 @@ This page describes how to select different subsets of the all RDF produced duri
 Five types of aggregations are placed in different named graphs for easy access.
 All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql>. See also [[Querying datasets created by csv2rdf4lod]].
 
-* [Aggregating DCAT metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-18-dcat) - descriptions for how to access the data files.
-* [Aggregating DROID file metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-28-droid) - Filetypes of any retrieved files.
-* [Aggregating Datasets' Conversion Metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-38-dataset-conversion-metadata-prov-o-dcterms-void) - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
-* [Aggregating owl:sameAs links](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-48-owlsameas-links) - All owl:sameAs triples.
-* [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-58-metadatasets) - Datasets that describe datasets.
+* [Aggregating DCAT metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-19-dcat) - descriptions for how to access the data files.
+* [Aggregating DROID file metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-29-droid) - Filetypes of any retrieved files.
+* [Aggregating Datasets' Conversion Metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-39-dataset-conversion-metadata-prov-o-dcterms-void) - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
+* [Sitemap]() - robots.txt
+* [Aggregating owl:sameAs links](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-59-owlsameas-links) - All owl:sameAs triples.
+* [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-69-metadatasets) - Datasets that describe datasets.
 * [Aggregating rdfs:isDefinedBy](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#68-aggregating-rdfsisdefinedby) - Associating every property and class to it's vocabulary namespace.
-* [Aggregating Turtle-in-comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#78-turtle-in-comments) - metadata embedded in comments of other files.
+* [Aggregating Turtle-in-comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#89-turtle-in-comments) - metadata embedded in comments of other files.
 * [Aggregating full dump](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#88-aggregating-a-full-dump) - everything.
 * (Deriving datasets from existing datasets is discussed at [[Secondary Derivative Datasets]]))
 
@@ -145,7 +146,9 @@ Superproperties referenced:
 
 TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
 
-### Aggregation 4/8: owl:sameAs links
+### Aggregation 4/8: Sitemap
+
+### Aggregation 5/9: owl:sameAs links
 
 loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-sameas-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-sameas-to-endpoint.sh).
 
@@ -196,7 +199,7 @@ where {
 } order by ?dataset
 ```
 
-### Aggregation 5/8: MetaDatasets
+### Aggregation 6/9: MetaDatasets
 
 Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded (by `$CSV2RDF4LOD/`[bin/util/cr-virtuoso-load-metadataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadataset.sh)) into a special named graph so they can be accessed to augment dataset descriptions. 
 
@@ -304,9 +307,9 @@ WHERE {
 }ORDER BY ?sourceID
 ```
 
-### 6/8 Aggregating rdfs:isDefinedBy
+### 7/9 Aggregating rdfs:isDefinedBy
 
-### 7/8 Turtle-in-comments
+### 8/9 Turtle-in-comments
 
 [cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh)
 
@@ -363,7 +366,7 @@ tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/publish/tw-rpi-edu-cr-
 tw-rpi-edu/cr-publish-tic-to-endpoint/version/2012-Sep-27/publish/tw-rpi-edu-cr-publish-tic-to-endpoint-latest.ttl
 ```
 
-### 8/8 Aggregating a Full Dump
+### 9/9 Aggregating a Full Dump
 
 See [[One click data dump]]
 
