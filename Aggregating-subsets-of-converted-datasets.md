@@ -13,8 +13,8 @@ This page describes how to select different subsets of the all RDF produced duri
 Five types of aggregations are placed in different named graphs for easy access.
 All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql>. See also [[Querying datasets created by csv2rdf4lod]].
 
-* [DCAT metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-14-dcat) - descriptions for how to access the data files.
-* Datasets' Conversion Metadata - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
+* [Aggregating DCAT metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-14-dcat) - descriptions for how to access the data files.
+* [Aggregating Datasets' Conversion Metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-24-dataset-conversion-metadata-prov-o-dcterms-void) - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
 * owl:sameAs links - All owl:sameAs triples
 * MetaDatasets - Datasets that describe datasets
 * Turtle-in-comments - metadata embedded in comments of other files.
