@@ -1,6 +1,7 @@
 ### What is first
 
 * [[Automated creation of a new Versioned Dataset]] is a predecessor to the generalized trigger pattern described here.
+* Triggers are a central part to producing [[Secondary Derivative Datasets]].
 
 ### What we will cover
 
@@ -76,3 +77,5 @@ A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermedia
 
 
 ### What is next
+
+* Triggers are a central part to producing [[Secondary Derivative Datasets]].
