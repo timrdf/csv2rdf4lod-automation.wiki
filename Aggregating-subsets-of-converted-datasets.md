@@ -388,7 +388,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 * [bin/cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) * (does not depend on `CSV2RDF4LOD_HOME`; can run from source directory; runs without "cr:auto" argument; CUT a lot of the file aggregation stuff; bails if run within last week -- see cr-publish-droid-to-endpoint.sh or older)
 * bin/cr-publish-cockpit.sh ++++
 * bin/cr-publish-dcat-to-endpoint.sh +++
-* [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) ++ (uses `# - - - -` to delineate the source/* linking)
+* [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) ++ (uses `# - - - -` to delineate the source/* linking; links into source/ via "sdv".ttl)
 * bin/cr-publish-isdefinedby-to-endpoint.py ++++
 * bin/cr-publish-isdefinedby-to-endpoint.sh ++++
 * bin/cr-publish-params-to-endpoint.sh ++++
