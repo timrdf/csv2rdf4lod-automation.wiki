@@ -68,7 +68,9 @@ drwxr-xr-x  5 lebot  staff     170 Sep 17 23:54 bin
 -rw-r--r--  1 lebot  staff      97 Sep 17 23:54 tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.sd_name
 ```
 
-### Aggregation 2/5: Dataset Conversion Metadata (PROV-O, DCTerms, VoID)
+### Aggregation 2/6: DROID
+
+### Aggregation 3/6: Dataset Conversion Metadata (PROV-O, DCTerms, VoID)
 
 [cr-publish-void-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-void-to-endpoint.sh) creates a new [version](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version) of the [abstract dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version):
 * `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-void-to-endpoint` 
@@ -137,7 +139,7 @@ Superproperties referenced:
 
 TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
 
-### Aggregation 3/5: owl:sameAs links
+### Aggregation 4/6: owl:sameAs links
 
 loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-sameas-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-sameas-to-endpoint.sh).
 
@@ -188,7 +190,7 @@ where {
 } order by ?dataset
 ```
 
-### Aggregation 4/5: MetaDatasets
+### Aggregation 5/6: MetaDatasets
 
 Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded (by `$CSV2RDF4LOD/`[bin/util/cr-virtuoso-load-metadataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadataset.sh)) into a special named graph so they can be accessed to augment dataset descriptions. 
 
@@ -296,7 +298,7 @@ WHERE {
 }ORDER BY ?sourceID
 ```
 
-### 5/5 Turtle-in-comments
+### 6/6 Turtle-in-comments
 
 [cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh)
 
