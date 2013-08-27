@@ -13,12 +13,13 @@ This page describes how to select different subsets of the all RDF produced duri
 Five types of aggregations are placed in different named graphs for easy access.
 All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql>. See also [[Querying datasets created by csv2rdf4lod]].
 
-* [Aggregating DCAT metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-15-dcat) - descriptions for how to access the data files.
-* [Aggregating DROID file metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-26-droid) - Filetypes of any retrieved files.
-* [Aggregating Datasets' Conversion Metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-25-dataset-conversion-metadata-prov-o-dcterms-void) - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
-* [Aggregating owl:sameAs links](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-35-owlsameas-links) - All owl:sameAs triples.
-* [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-45-metadatasets) - Datasets that describe datasets.
-* [Aggregating Turtle-in-comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#55-turtle-in-comments) - metadata embedded in comments of other files.
+* [Aggregating DCAT metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-17-dcat) - descriptions for how to access the data files.
+* [Aggregating DROID file metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-27-droid) - Filetypes of any retrieved files.
+* [Aggregating Datasets' Conversion Metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-37-dataset-conversion-metadata-prov-o-dcterms-void) - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
+* [Aggregating owl:sameAs links](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-47-owlsameas-links) - All owl:sameAs triples.
+* [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-57-metadatasets) - Datasets that describe datasets.
+* [Aggregating rdfs:isDefinedBy] - Associating every property and class to it's vocabulary namespace.
+* [Aggregating Turtle-in-comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#77-turtle-in-comments) - metadata embedded in comments of other files.
 
 ### Design Pattern: Aggregations are versioned datasets
 
@@ -28,7 +29,7 @@ All aggregations described on this page follow the convention that their results
 
 where `XXX` is expanded for the script name and `TODAY` is the current date in the form `YYYY-Mon-DD`. A sibling `publish/` directory is created to hold the aggregation of the files collected in `source/`, and scripts in `publish/bin/` are created and used to load the aggregation into the triple store. This pattern follows that of the conventions for the [[conversion cockpit]].
 
-### Aggregation 1/5: DCAT 
+### Aggregation 1/7: DCAT 
 
 [cr-publish-dcat-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-dcat-to-endpoint.sh) creates a new [version](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version) of the [abstract dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version):
 * `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-dcat-to-endpoint` 
@@ -69,11 +70,11 @@ drwxr-xr-x  5 lebot  staff     170 Sep 17 23:54 bin
 -rw-r--r--  1 lebot  staff      97 Sep 17 23:54 tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.sd_name
 ```
 
-### Aggregation 2/6: DROID
+### Aggregation 2/7: DROID
 
 [PRONOM](https://github.com/timrdf/prizms/wiki/PRONOM)
 
-### Aggregation 3/6: Dataset Conversion Metadata (PROV-O, DCTerms, VoID)
+### Aggregation 3/7: Dataset Conversion Metadata (PROV-O, DCTerms, VoID)
 
 [cr-publish-void-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-void-to-endpoint.sh) creates a new [version](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version) of the [abstract dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version):
 * `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-void-to-endpoint` 
@@ -142,7 +143,7 @@ Superproperties referenced:
 
 TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
 
-### Aggregation 4/6: owl:sameAs links
+### Aggregation 4/7: owl:sameAs links
 
 loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-sameas-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-sameas-to-endpoint.sh).
 
@@ -193,7 +194,7 @@ where {
 } order by ?dataset
 ```
 
-### Aggregation 5/6: MetaDatasets
+### Aggregation 5/7: MetaDatasets
 
 Some datasets are actually describing other datasets. For example, data.gov's 92 describes all of data.gov's other "raw" datasets. All Metadata datasets are loaded (by `$CSV2RDF4LOD/`[bin/util/cr-virtuoso-load-metadataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-virtuoso-load-metadataset.sh)) into a special named graph so they can be accessed to augment dataset descriptions. 
 
@@ -301,7 +302,9 @@ WHERE {
 }ORDER BY ?sourceID
 ```
 
-### 6/6 Turtle-in-comments
+### 6/7 Aggregating rdfs:isDefinedBy
+
+### 7/7 Turtle-in-comments
 
 [cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh)
 
