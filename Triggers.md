@@ -40,6 +40,8 @@ A retrieval trigger may apply only to a specific dataset version. This can apply
 
 [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) and [cr-create-versioned-dataset-dir.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh) perform similar things, and both can be used as a template for creating a retrieval trigger. cr-retrieve.sh is newer than cr-create-versioned-dataset-dir.sh.
 
+* cr-create-versioned-dataset-dir.sh is run from cr:directory-of-versions or cr:conversion-cockpit directories, where cr-retrieve.sh runs from any within a data root (`cr:data-root cr:source cr:dataset cr:directory-of-versions cr:conversion-cockpit`)
+
 #### 2) Preparation triggers
 
 A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermediate tweaks that may be required before conversion. Preparation triggers use files in `source/` and generate files in `manual/`.
