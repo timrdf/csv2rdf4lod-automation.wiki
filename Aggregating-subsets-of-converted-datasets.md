@@ -393,7 +393,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 * bin/cr-publish-isdefinedby-to-endpoint.sh ++++
 * bin/cr-publish-params-to-endpoint.sh ++++
 * bin/cr-publish-sameas-to-endpoint.sh ++++
-* bin/cr-publish-tic-to-endpoint.sh +++
+* [bin/cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh) +++ (links into source/ by for loop tally; processes source into automatic)
 * bin/cr-publish-void-to-endpoint.sh +++
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) (avoids using aggregate-source-rdf.sh) +
 
