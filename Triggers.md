@@ -51,6 +51,8 @@ A retrieval trigger may apply only to a specific dataset version. This can apply
 
 If the retrieval involves querying other SPARQL endpoints, consider using [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh) so that you can capture the provenance of the query.
 
+Should the system-defined derived secondary datasets be *enabled* by creating their corresponding dataset directory in the data root (or, `enabled.txt` exist, since git won't commit empty directories)? This would be much simpler than editing the cron job, and they cron job would be able to attempt everything and skip if the directory does not exist. This will require a lot of revisiting for the existing derived secondary datasets.
+
 #### 2) Preparation triggers
 
 A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermediate tweaks that may be required before conversion. Preparation triggers use files in `source/` and generate files in `manual/`.
