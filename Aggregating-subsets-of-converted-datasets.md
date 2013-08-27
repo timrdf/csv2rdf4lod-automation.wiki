@@ -18,7 +18,7 @@ All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql
 * [Aggregating Datasets' Conversion Metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-37-dataset-conversion-metadata-prov-o-dcterms-void) - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
 * [Aggregating owl:sameAs links](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-47-owlsameas-links) - All owl:sameAs triples.
 * [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-57-metadatasets) - Datasets that describe datasets.
-* [Aggregating rdfs:isDefinedBy] - Associating every property and class to it's vocabulary namespace.
+* [Aggregating rdfs:isDefinedBy](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#67-aggregating-rdfsisdefinedby) - Associating every property and class to it's vocabulary namespace.
 * [Aggregating Turtle-in-comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#77-turtle-in-comments) - metadata embedded in comments of other files.
 
 ### Design Pattern: Aggregations are versioned datasets
