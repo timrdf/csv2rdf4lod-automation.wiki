@@ -47,6 +47,7 @@ A retrieval trigger may apply only to a specific dataset version. This can apply
 * cr-retrieve.sh will leverage DCAT access metadata if it is present, cr-create-versioned-dataset-dir.sh requires the download URL as a command line argument.
 * cr-retrieve.sh will special handle Google Spreadsheet URLs, cr-create-versioned-dataset-dir.sh doesn't (and would require a whole new script for that handling [google2source.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-google2source.sh))
 * cr-retrieve.sh will defer to a custom retrieve.sh trigger if it's present.
+* cr-create-versioned-dataset-dir.sh will perform file-specific handling on anything that is retrieved (e.g. unzipping zips, csv-ifying XLS, tidying HTML to valid XML, etc.); cr-retrieve.sh does not.
 
 #### 2) Preparation triggers
 
