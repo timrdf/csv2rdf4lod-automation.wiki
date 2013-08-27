@@ -390,7 +390,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 * bin/cr-publish-dcat-to-endpoint.sh +++
 * [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) ++ (uses `# - - - -` to delineate the source/* linking; links into source/ via "sdv".ttl)
 * bin/cr-publish-isdefinedby-to-endpoint.py ++++
-* bin/cr-publish-isdefinedby-to-endpoint.sh ++++
+* bin/cr-publish-isdefinedby-to-endpoint.sh ++++ (checks for $CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT; wraps python; uses aggregate-source-rdf.sh `--link-as-latest`)
 * bin/cr-publish-params-to-endpoint.sh ++++ (uses aggregate-source-rdf.sh `--link-as-latest`)
 * bin/cr-publish-sameas-to-endpoint.sh ++++ (still did its own graph loading with vload; should use aggregate-source-rdf.sh)
 * [bin/cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh) +++ (links into source/ by for loop tally; processes source into automatic)
