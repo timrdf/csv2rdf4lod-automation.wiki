@@ -149,6 +149,8 @@ TODO: demonstrate query that accesses dataset's data based on it's enhancement p
 
 ### Aggregation 4/9: Sitemap
 
+See [[Ping the Semantic Web]]
+
 ### Aggregation 5/9: owl:sameAs links
 
 loaded into $[[CSV2RDF4LOD_PUBLISH_SUBSET_SAMEAS_NAMED_GRAPH]] (e.g. <http://purl.org/twc/vocab/conversion/SameAsDataset>) by `$CSV2RDF4LOD_HOME/`[bin/cr-publish-sameas-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-sameas-to-endpoint.sh).
