@@ -32,7 +32,7 @@ All aggregations described on this page follow the convention that their results
 
 where `XXX` is expanded for the script name and `TODAY` is the current date in the form `YYYY-Mon-DD`. A sibling `publish/` directory is created to hold the aggregation of the files collected in `source/`, and scripts in `publish/bin/` are created and used to load the aggregation into the triple store. This pattern follows that of the conventions for the [[conversion cockpit]].
 
-### Aggregation 1/8: DCAT 
+### Aggregation 1/9: DCAT 
 
 [cr-publish-dcat-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-dcat-to-endpoint.sh) creates a new [version](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version) of the [abstract dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version):
 * `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-dcat-to-endpoint` 
@@ -73,11 +73,11 @@ drwxr-xr-x  5 lebot  staff     170 Sep 17 23:54 bin
 -rw-r--r--  1 lebot  staff      97 Sep 17 23:54 tw-rpi-edu-cr-publish-dcat-to-endpoint-2012-Sep-17.sd_name
 ```
 
-### Aggregation 2/8: DROID
+### Aggregation 2/9: DROID
 
 [PRONOM](https://github.com/timrdf/prizms/wiki/PRONOM)
 
-### Aggregation 3/8: Dataset Conversion Metadata (PROV-O, DCTerms, VoID)
+### Aggregation 3/9: Dataset Conversion Metadata (PROV-O, DCTerms, VoID)
 
 [cr-publish-void-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-void-to-endpoint.sh) creates a new [version](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version) of the [abstract dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Dataset-composition-resulting-from-naming-by-source,-dataset,-and-version):
 * `CSV2RDF4LOD_BASE_URI/source/CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID/dataset/cr-publish-void-to-endpoint` 
@@ -146,7 +146,7 @@ Superproperties referenced:
 
 TODO: demonstrate query that accesses dataset's data based on it's enhancement params. Requires a conversion using latest build b/c the enhancement params URI was changed to the actual dataset URI for easier connection.
 
-### Aggregation 4/8: Sitemap
+### Aggregation 4/9: Sitemap
 
 ### Aggregation 5/9: owl:sameAs links
 
