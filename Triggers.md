@@ -38,6 +38,8 @@ A retrieval trigger may be global, i.e. cross-version. In this case, the retriev
 
 A retrieval trigger may apply only to a specific dataset version. This can apply when the source organization handles versioning themselves (e.g. [sociam](https://github.com/difrad/sociam-web-observatory/tree/master/data/source/snap-stanford-edu/raw-phrases/version/2008-Aug)). The global retrieval trigger is much more popular than local retrieval triggers.
 
+##### Templates for a retrieval trigger
+
 [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) and [cr-create-versioned-dataset-dir.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh) perform similar things, and both can be used as a template for creating a retrieval trigger. cr-retrieve.sh is newer than cr-create-versioned-dataset-dir.sh.
 
 * cr-create-versioned-dataset-dir.sh is run from `cr:directory-of-versions or cr:conversion-cockpit` [directories](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions), where cr-retrieve.sh runs from any within a [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root) (`cr:data-root cr:source cr:dataset cr:directory-of-versions cr:conversion-cockpit`)
