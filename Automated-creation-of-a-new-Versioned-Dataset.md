@@ -5,6 +5,7 @@
 * (for distinction among Abstract Dataset, Versioned Dataset, and Layer Dataset, see Springer LOGD book chapter ([in press](Publications))).
 * Directory structure as described in [[Conversion process phase: retrieve]].
 * [[Triggers]] are used to automatically create new datasets.
+* [[Secondary Derivative Datasets]] derive new datasets from existing, as opposed to just aggregating what already exists.
 
 ### What we will cover
 
