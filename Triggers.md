@@ -51,7 +51,7 @@ A retrieval trigger may apply only to a specific dataset version. This can apply
 
 If the retrieval involves querying other SPARQL endpoints, consider using [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh) so that you can capture the provenance of the query.
 
-Should the system-defined derived secondary datasets be *enabled* by creating their corresponding dataset directory in the data root (or, if `enabled.txt` exists in that directory, since git won't commit empty directories...)? This would be much simpler than editing the cron job, and they cron job would be able to attempt everything and skip if the directory does not exist. This will require a lot of revisiting for the existing derived secondary datasets. Then, the `--enable` (or `--force`?) flag could be used to create the dataset even if the directory doesn't exist.
+Should the system-defined derived secondary datasets be *enabled* by creating their corresponding dataset directory in the data root (or, if `enabled.txt` exists in that directory, since git won't commit empty directories...)? This would be much simpler than editing the cron job, and then the cron job would be able to attempt everything and each dataset would just skip if the directory does not exist. Then, the `--enable` (or `--force`?) flag could be used to create the dataset even if the directory doesn't exist. If we adopt this design, we'll need to do a lot of revisiting for the existing derived secondary datasets. 
 
 #### 2) Preparation triggers
 
