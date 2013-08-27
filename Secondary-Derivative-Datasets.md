@@ -21,4 +21,8 @@ Monotonicity / Idempotency.
 
 [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
 
+#### Deriving SPO Balance
+
+[pr-spobal-ng](https://github.com/timrdf/prizms/wiki/pr-spobal-ng)
+
 ### What is next
