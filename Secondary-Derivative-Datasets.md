@@ -11,8 +11,6 @@
 
 Monotonicity / Idempotency.
 
-
-
 * vcard address -> lat/long
 * raw analysis
 * SPARQL constructs ala WCL property chain use case.
@@ -25,5 +23,10 @@ Monotonicity / Idempotency.
 
 * [pr-spobal-ng](https://github.com/timrdf/prizms/wiki/pr-spobal-ng) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for every named graph in a Prizms node's SPARQL endpoint.
 * [pr-spobal-full-dump](https://github.com/timrdf/prizms/wiki/pr-spobal-full-dump) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for the Prizms node's full RDF dump.
+
+#### SPARQL CONSTRUCTs
+
+e.g. WCL use case
+
 
 ### What is next
