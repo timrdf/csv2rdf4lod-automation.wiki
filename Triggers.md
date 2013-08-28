@@ -21,7 +21,7 @@ Retrieval triggers generate files in a [[conversion cockpit]]'s `source/` direct
 #3> @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
 #3> 
 #3> <#>
-#3>    a doap:Project; 
+#3>    a conversion:PreparationTrigger, doap:Project;
 #3>    dcterms:description 
 #3>      "Script to retrieve and convert a new version of the dataset.";
 #3>    rdfs:seeAlso 
