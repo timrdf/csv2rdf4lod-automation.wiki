@@ -2,7 +2,9 @@
 
 This page describes how to configure and use [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki) to publish its RDF conversion results into a Virtuoso triple store. 
 
-We assume that the Virtuoso triple store is already installed. If not, see <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso>.
+We assume that the Virtuoso triple store is already installed. If not, see:
+* <http://tw.rpi.edu/web/inside/endpoints/installing-virtuoso> by TWC
+* [Setting up a local DBpedia mirror with Virtuoso](http://joernhees.de/blog/2010/10/31/setting-up-a-local-dbpedia-mirror-with-virtuoso/) by Jörn
 
 Note that our follow-on project [Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms) handles Virtuoso installation and configuration automatically now.
 
