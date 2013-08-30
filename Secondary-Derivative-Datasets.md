@@ -28,6 +28,12 @@ Monotonicity / Idempotency.
 
 e.g. WCL use case
 
+
+#### Deriving Between The Edge (BTE) Descriptions
+
+https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vocabulary
+
+
 ### Enabling
 
 
