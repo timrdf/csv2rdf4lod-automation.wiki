@@ -20,3 +20,5 @@ precedence of plugins:
 * cr-publish-droid
 
 ### What is next
+
+* cr-cron.sh depends upon the [[CSV2RDF4LOD environment variables]] to decide how it should operate.
