@@ -8,10 +8,11 @@
 
 ### What we will cover
 
+This page describes how the daemon script [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh) automates the process to retrieve, transform, publish, and self-analyze datasets within a Prizms node.
 
 ### Let's get to it
 
-[cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh)
+
 
 precedence of plugins:
 
