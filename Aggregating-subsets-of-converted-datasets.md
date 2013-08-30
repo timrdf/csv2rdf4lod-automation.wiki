@@ -387,6 +387,9 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 
 * [pr-spobal-ng.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh)
 * WCL's property-chains/retrieve.sh +
+    * retrieves with cache-queries.sh
+    * recursively generates versions until no triples returned
+    * cheats on loading (vload) - needs to be cleaned up.
 * [bin/cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) ++* 
     * does not depend on `CSV2RDF4LOD_HOME`; 
     * can run from source directory; 
