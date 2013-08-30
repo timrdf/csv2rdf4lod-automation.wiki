@@ -1,6 +1,6 @@
 ### What is first
 
-* A [data root](csv2rdf4lod automation data root) follows some [[Directory Conventions]] to organize the datasets according to [SDV naming convention](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)
+* A [data root](csv2rdf4lod automation data root) follows some [[Directory Conventions]] to organize datasets according to [SDV naming convention](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)
 
 ### What we will cover
 
