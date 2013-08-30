@@ -386,6 +386,8 @@ The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three s
 Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently. (When a new entry appears, add a `+` to every other existing entry).
 
 * [pr-spobal-ng.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh)
+    * removes retrieval attempt if it did not become worthwhile.
+    * should be extended to accept the sd:name to process.
 * WCL's asset-alchemyapi/retrieve.sh + 
     * accepts the URI to analyze, or uses cache-queries.sh to SPARQL query for those that need to be analyzed.
 * WCL's property-chains/retrieve.sh ++
