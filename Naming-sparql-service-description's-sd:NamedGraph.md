@@ -7,6 +7,7 @@ Implementations of the technique introduced on this page:
 * in XSL: sparql-service-descriptions.xsl (key function shown <a href="#xsl-implementation">below</a>).
 * in python: DataFAQs' [named-graphs.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/faqt/sparql-service-description/named-graphs.py) FAqT Service
 * in bash / perl: [resource-name.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/resource-name.sh) `--named-graph <endpoint> <graph-name>` ([this](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh) was a predecessor that got most of the way).
+    * "Clean / Short" abbreviations: implemented in [vsr-ting.sh](https://github.com/timrdf/vsr/blob/master/bin/vsr-ting.sh#L68) and [pr-spobal-ng.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh#L161)
 * in Java: implemented in [csv2rdf4lod.jar](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dup/csv2rdf4lod.jar)/`edu.rpi.tw.string.NameFactory#getSPARQLEndpointGraphName(String endpoint, String named_graph)`
 
 Example applications of naming a SPARQL service's named graph:
