@@ -387,6 +387,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 
 * [pr-spobal-ng.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh)
 * WCL's asset-alchemyapi/retrieve.sh + 
+    * accepts the URI to analyze, or uses cache-queries.sh to SPARQL query for those that need to be analyzed.
 * WCL's property-chains/retrieve.sh ++
     * retrieves with cache-queries.sh
     * recursively generates versions until no triples returned
