@@ -4,7 +4,7 @@
 * [[Triggers]] situated within the data root can be invoked to retrieve, transform, and publish new datasets. Triggers can be used to:
     * [[Automated creation of a new Versioned Dataset]]
     * [[Aggregating subsets of converted datasets]]
-    * [[Secondary Derivative Datasets]]
+    * create [[Secondary Derivative Datasets]]
 
 ### What we will cover
 
