@@ -2,7 +2,7 @@
 
 [up](Conversion process phases)
 
-(this should be renamed to "Conversion process phase: tweak source data")
+(The name "csv ify" was a bit too specific; this topic should be renamed to "Conversion process phase: prepare source data")
 
 ## What's first?
 
