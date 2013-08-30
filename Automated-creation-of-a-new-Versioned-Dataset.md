@@ -7,6 +7,7 @@
 * [[Triggers]] are used to automatically create new datasets.
 * [[Aggregating subsets of converted datasets]] uses the automation described here.
 * [[Secondary Derivative Datasets]] uses the automation described here.
+* The construction of a new dataset should conform to the [[Directory Conventions]].
 
 ### What we will cover
 
