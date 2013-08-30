@@ -7,7 +7,7 @@
 
 ### Let's get to it
 
-https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh
+[cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh)
 
 precedence of plugins:
 
