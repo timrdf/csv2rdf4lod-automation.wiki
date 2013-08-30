@@ -1,13 +1,16 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-[up](Conversion process phases)
+### What is first
 
-### What's first?
-
+* [[Conversion process phases]]
 * [[Installing csv2rdf4lod automation]]
 * Know of a dataset that you want to convert to RDF.
 
-### How do I name?
+### What we will cover
+
+This page describes the "SDV" naming convention that csv2rdf4lod-automation uses to organize datasets.
+
+### Let's get to it
 
 Consistent naming conventions makes working with others' data easier. Establishing identifiers for *source, dataset, and version* affects the naming of directories used to organize all of the aggregated data (see [[Directory Conventions]]), the [[Enhancement parameters]] given to the converter, the URI naming of the resulting RDF datasets, and the URI naming of instances within the RDF datasets. Therefore, **thought, care, and consideration** should be taken when establishing these identifiers. Keep in mind that any single URI created could end up in someone else's hands in isolation and it is incredibly useful to humans if they have a good guess as to what it is *before* dereferencing it and starting to crawl it as linked data.
 
