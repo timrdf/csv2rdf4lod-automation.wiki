@@ -148,7 +148,7 @@ We want:
 .
 ```
 
-The following hairball of a regex doesn't handle it:
+The following hairball of a regex doesn't handle it. Even if it *is* possible, it certainly requires too much expertise and time to work out.
 
 ```
       conversion:enhance [
