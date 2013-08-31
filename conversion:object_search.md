@@ -10,6 +10,7 @@
 This page describes how search a cell value to assert additional triples describing the table row subject(s).
 
 * [Reusing the cell value](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:object_search#usage-pattern-1-reusing-the-cells-value)
+* [Reusing a comma-delimited cell value](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:object_search#usage-pattern-2-reusing-a-comma-delimited-cell-value)
 
 #### Usage pattern 1: Reusing the cells value
 
