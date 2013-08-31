@@ -1,8 +1,68 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-See [[conversion:Enhancement]].
+### What is first
 
-### Example: Searching Tweets for mentions of Stocks.
+* conversion:object_search is one of many [[conversion:Enhancement]]s.
+* conversion:object_search is like [[conversion:SubjectAnnotation]] because it adds triples to describe the subject(s) of the table row, but instead of explicit predicate-object pairs, conversion:object_search searches the cell value to determine the predicate and/or object of the triple describing the row subject.
+
+### What we will cover
+
+This page describes how search a cell value to assert additional triples describing the table row subject(s).
+
+#### Reusing the cells value
+
+Take the entire value of the cell and construct a URL with it:
+
+```
+      conversion:enhance [
+         ov:csvCol          3;
+         ...
+         conversion:equivalent_property dcterms:identifier;
+         conversion:range               rdfs:Literal;
+         ...
+         conversion:object_search [
+            conversion:regex     "^(.*)$";
+            conversion:predicate foaf:homepage;
+            conversion:object    "http://www.ncbi.nlm.nih.gov/pubmed/[\\\\1]";
+         ];
+```
+
+Will produce:
+
+```
+<http://bio2rdf.org/pubmed:11587856>
+   dcterms:identifier "11587856" ;
+   foaf:homepage <http://www.ncbi.nlm.nih.gov/pubmed/11587856> ;
+```
+
+from the line in [gene2pubmed](ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz):
+
+```
+205920   3927647  11587856
+```
+
+#### Reusing a comma-delimited cell value
+
+NOTE: This should only be used in degenerate cases when you can't do it with [[conversion:delimits_object]] because for some odd reason you want to keep the unparsed value around in your enhancement. [[conversion:delimits_object]] is a much more eloquent way to parse the cell value.
+
+```
+      conversion:enhance [ 
+         ov:csvCol         14;
+         ...
+         conversion:object_search [
+            conversion:regex     "([^,]+), ";
+            conversion:predicate dcterms:subject;
+            conversion:object    "[\\\\1]";
+         ];
+         conversion:object_search [
+            conversion:regex     ", ([^,]+)$"; # If you have a single regex, feel free to email me.
+            conversion:predicate dcterms:subject;
+            conversion:object    "[\\\\1]";
+         ];
+```
+If you're wrestling around with spacing, try the `[>\\1<]` [template variable](Using template variables to construct new values).
+
+#### Example: Searching Tweets for mentions of Stocks.
 
 After some initial enhancements, [twapperkeeper](http://twapperkeeper.com/)'s CSV row (full input file [here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/doc/examples/source/twapperkeeper-com/stocks/version/2011-Mar-26/source/20602-4d84870120001-1)):
 
@@ -65,59 +125,6 @@ stocks:tweet_14522987982098432
 ```
 
 Note that the enhancements are [[Using template variables to construct new values]], with additional ```[\1]``` variables that result from captured groups in the regex.
-
-### Example: Reusing the cells value
-
-Take the entire value of the cell and construct a URL with it:
-
-```
-      conversion:enhance [
-         ov:csvCol          3;
-         ...
-         conversion:equivalent_property dcterms:identifier;
-         conversion:range               rdfs:Literal;
-         ...
-         conversion:object_search [
-            conversion:regex     "^(.*)$";
-            conversion:predicate foaf:homepage;
-            conversion:object    "http://www.ncbi.nlm.nih.gov/pubmed/[\\\\1]";
-         ];
-```
-
-Will produce:
-
-```
-<http://bio2rdf.org/pubmed:11587856>
-   dcterms:identifier "11587856" ;
-   foaf:homepage <http://www.ncbi.nlm.nih.gov/pubmed/11587856> ;
-```
-
-from the line in [gene2pubmed](ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz):
-
-```
-205920   3927647  11587856
-```
-
-### Example: Reusing a comma-delimited cell value
-
-NOTE: This should only be used in degenerate cases when you can't do it with [[conversion:delimits_object]] because for some odd reason you want to keep the unparsed value around in your enhancement. [[conversion:delimits_object]] is a much more eloquent way to parse the cell value.
-
-```
-      conversion:enhance [ 
-         ov:csvCol         14;
-         ...
-         conversion:object_search [
-            conversion:regex     "([^,]+), ";
-            conversion:predicate dcterms:subject;
-            conversion:object    "[\\\\1]";
-         ];
-         conversion:object_search [
-            conversion:regex     ", ([^,]+)$"; # If you have a single regex, feel free to email me.
-            conversion:predicate dcterms:subject;
-            conversion:object    "[\\\\1]";
-         ];
-```
-If you're wrestling around with spacing, try the `[>\\1<]` [template variable](Using template variables to construct new values).
 
 ### What is next
 
