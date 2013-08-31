@@ -15,9 +15,9 @@
             conversion:range_template "[/sd]tool/[.]";
             a conversion:DirectSameAsEnhancement;
             conversion:links_via <../../../../lod-tools/version/2013-Aug-05/automatic/lod-tools.csv.e1.ttl>; 
-                                         # e.g. "Protege" 
-                                         #         -> http://purl.org/twc/lodcloud/source/us/dataset/survey-1-results/tool/Protege
-                                         #            -> http://purl.org/twc/lodcloud/id/tool/Protege
+                    # e.g. "Protege" 
+                    #         -> http://purl.org/twc/lodcloud/source/us/dataset/survey-1-results/tool/Protege
+                    #            -> http://purl.org/twc/lodcloud/id/tool/Protege
          ];
       ];
 ```
