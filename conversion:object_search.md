@@ -172,9 +172,9 @@ So we combine conversion:object_search and [[conversion:delimits_object]] to fir
          ov:csvHeader       "lod 3 (tools)";
          conversion:object_search [
             conversion:regex           "^\\[([^,\\]]+)\\]]"; # [Tabels, D2R Server, Jena, Virtuoso]
-            conversion:delimits_object ",\\s*";              # "Tabels", "D2R Server", "Jena", and "Virtuoso"
+            conversion:delimits_object ",\\s*";            # "Tabels", "D2R Server", "Jena", and "Virtuoso"
             conversion:predicate dcterms:references;
-            conversion:object    "[/sd]org/[\\1]";           # <http://purl.org/twc/lodcloud/id/tool/Virtuoso> 
+            conversion:object    "[/sd]org/[\\1]";         # <http://purl.org/twc/lodcloud/id/tool/Virtuoso> 
          ];
       ]; 
 ```
