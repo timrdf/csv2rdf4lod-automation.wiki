@@ -143,6 +143,7 @@ We want:
 .
 ```
 
+The following hairball of a regex doesn't handle it:
 
 ```
       conversion:enhance [
@@ -157,6 +158,23 @@ We want:
          ];
       ]; 
 ```
+
+So we combine conversion:object_search and [[conversion:delimits_object]] to first select the cell value substring to process, then to parse that string with the given delimiter:
+
+```
+      conversion:enhance [
+         ov:csvCol          11;
+         ov:csvHeader       "lod 3 (tools)";
+         conversion:object_search [
+            conversion:regex           "^\\[([^,\\]]+)\\]]"; # [Tabels, D2R Server, Jena, Virtuoso]
+            conversion:delimits_object ",\\s*";              # "Tabels", "D2R Server", "Jena", and "Virtuoso"
+            conversion:predicate dcterms:references;
+            conversion:object    "[/sd]org/[\\1]";           # <http://purl.org/twc/lodcloud/id/tool/Virtuoso> 
+         ];
+      ]; 
+```
+
+Unfortunately, this doesn't allow us to leverage the full Resource handling (such as [[conversion:links_via]]).
 
 ### What is next
 
