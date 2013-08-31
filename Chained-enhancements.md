@@ -1,3 +1,14 @@
+With a cell value (newline and all...):
+
+```
+[Tabels, D2R Server, Jena, Virtuoso] * Tabels (Conversion XLS to RDF) [http://idi.fundacionctic.org/tabels/]
+* D2R Server
+* Other specific tools based on Jena
+* Virtuoso
+```
+
+We can enhance:
+
 ```
       conversion:enhance [
          ov:csvCol          11;
@@ -21,6 +32,8 @@
          ];
       ];
 ```
+
+To get:
 
 ```
 <http://purl.org/twc/lodcloud/source/us/dataset/survey-1-results/ctic-public-dataset/lod_3_tools>
