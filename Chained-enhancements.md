@@ -7,7 +7,7 @@ With a cell value (newline and all...):
 * Virtuoso
 ```
 
-We can enhance:
+We can chain enhancements:
 
 ```
       conversion:enhance [
