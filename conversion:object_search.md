@@ -128,7 +128,7 @@ Note that the enhancements are [[Using template variables to construct new value
 
 #### Processing an annotation.
 
-Given an "annotated cell value" that contains a long mess string prepended by a clean processable string:
+Given an "annotated cell value" that contains a long messy string prepended by a clean processable string:
 
 ```
 [Tabels, D2R Server, Jena, Virtuoso] * Tabels (Conversion XLS to RDF) [http://idi.fu...
