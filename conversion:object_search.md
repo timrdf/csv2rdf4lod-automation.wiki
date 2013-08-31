@@ -126,6 +126,38 @@ stocks:tweet_14522987982098432
 
 Note that the enhancements are [[Using template variables to construct new values]], with additional ```[\1]``` variables that result from captured groups in the regex.
 
+#### Processing an annotation.
+
+Given an "annotated cell value" that contains a long mess string prepended by a clean processable string:
+
+```
+[Tabels, D2R Server, Jena, Virtuoso] * Tabels (Conversion XLS to RDF) [http://idi.fu...
+```
+
+We want:
+
+```
+:row
+   dcterms:description "[Tabels, D2R Server, Jena, Virtuoso] * Tabels (Conversion XLS to RDF) [http://idi.fu...";
+   dcterms:references :Tabels, :D2R_Server, :Jena, :Virtuoso;
+.
+```
+
+
+```
+      conversion:enhance [
+         ov:csvCol          10;
+         ov:csvHeader       "lod 2 (org type)";
+         conversion:object_search [                      # [Tabels, D2R Server, Jena, Virtuoso]
+            conversion:regex     "^\\[([^,\\]]+)[,\\]]",
+                                 "[^\\]]+?, ([^,\\]]+),",
+                                 "^[^\\]]+, ([^,\\]]+)\\]", "^(academic)$";
+            conversion:predicate dcterms:yippie;
+            conversion:object    "[/sd]org/[\\1]";
+         ];
+      ]; 
+```
+
 ### What is next
 
 * [[conversion:interpret]] specifies how to "rewrite" the input before it is handled for conversion.
