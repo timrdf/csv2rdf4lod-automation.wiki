@@ -6,7 +6,7 @@
 
 Unfortunately, I don't have a mature enough unit test infrastructure, so I can't get any easy confidence that the latest converter will respond correctly to all previous enhancements. I try my best, but I might have missed something. And I'll continue to keep an eye out. Meanwhile...
 
-I went ahead and merged my local `issue-386` and `develop` branches into [master](https://github.com/timrdf/csv2rdf4lod-automation/tree/master), tagged with [v1.4](https://github.com/timrdf/csv2rdf4lod-automation/tree/v1.4). This way, you can always get back the converter that existed before chained enhancements:
+I went ahead and merged my local `issue-386` and `develop` branches into [master](https://github.com/timrdf/csv2rdf4lod-automation/tree/master), tagged with [v1.4](https://github.com/timrdf/csv2rdf4lod-automation/tree/v1.4). This way, you can always get back the converter that existed before chained enhancements. So, if you run into any unusual behavior from the converter, where you knew it was working beforehand, try reverting to v1.4 rerunning your conversion:
 
 ```
 cd csv2rdf4lod-automation
