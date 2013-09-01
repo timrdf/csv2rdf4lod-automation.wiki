@@ -6,8 +6,12 @@
 
 Unfortunately, I don't have a mature enough unit test infrastructure, so I can't get any easy confidence that the latest converter will respond correctly to all previous enhancements.
 
+I went ahead and merged my local `issue-386` and `develop` branches into [master](https://github.com/timrdf/csv2rdf4lod-automation/tree/master), tagged with [v1.4](https://github.com/timrdf/csv2rdf4lod-automation/tree/v1.4). This way, you can always get back the converter that existed before chained enhancements:
 
-
+```
+cd csv2rdf4lod-automation
+git checkout tags/v1.4
+```
 
 ### 2011 Sept 9 - added another java library dependency
 
