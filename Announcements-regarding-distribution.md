@@ -2,7 +2,7 @@
 
 ### 2013 Aug 31 - Implemented [[Chained enhancements]]
 
-[Issue 368](https://github.com/timrdf/csv2rdf4lod-automation/issues/368) was submitted to fulfill modeling of a [a lodcloud survey](https://github.com/timrdf/lodcloud/wiki/Survey-1-2013-Jun-22-methods), which required the use of [[Chained enhancements]]. This is a rather drastic change to the converter, and one that may break its response to enhancement parameters used in existing projects.
+[Issue 368](https://github.com/timrdf/csv2rdf4lod-automation/issues/368) was submitted to fulfill modeling of [a lodcloud survey](https://github.com/timrdf/lodcloud/wiki/Survey-1-2013-Jun-22-methods), which required the use of [[Chained enhancements]]. This is a rather drastic change to the converter, and one that may break its response to enhancement parameters used in existing projects.
 
 Unfortunately, I don't have a mature enough unit test infrastructure, so I can't get any easy confidence that the latest converter will respond correctly to all previous enhancements.
 
