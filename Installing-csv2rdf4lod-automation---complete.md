@@ -70,6 +70,7 @@ Not having the following dependencies available will cause varying degrees of fa
     * `install Text::CSV_XS` and `install Text::CSV`
 * SuRF and rdflib 3.x - used by pcurl.py and friends ([Jim McCusker](https://github.com/jimmccusker)'s contributions).
     * `easy_install -U surf surf.sesame2 surf.sparql_protocol surf.rdflib python-dateutil`
+    * [Installing a certain version](http://stackoverflow.com/questions/3833011/easy-install-force-a-version)
 * tdbloader / tdbquery
     * see https://github.com/timrdf/csv2rdf4lod-automation/wiki/Apache-Jena
     * see [install-csv2rdf4lod-dependencies.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/install-csv2rdf4lod-dependencies.sh)
