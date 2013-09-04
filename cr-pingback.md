@@ -9,7 +9,7 @@ How [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/maste
 
 ### Let's get to it!
 
-[add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) only processes instances of datafaqs:CKANDataset. `/void` is typed to [datafaqs](http://prefix.cc/datafaqs):CKANDataset as part of the processing in:
+[add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) only processes instances of [datafaqs](http://prefix.cc/datafaqs):CKANDataset. `/void` is typed to datafaqs:CKANDataset as part of the processing in:
 
 * [bin/secondary/cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/secondary/cr-linksets.sh#L179)
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L226)
