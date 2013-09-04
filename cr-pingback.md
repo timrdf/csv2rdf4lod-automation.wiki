@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-How [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) dereferences a Prizms node's /void and submits it to its datahub.io listing using DataFAQs' add-metadata.py.
+How [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) dereferences a Prizms node's `/void` and submits it to its datahub.io listing using DataFAQs' add-metadata.py.
 
 ### Let's get to it!
 
