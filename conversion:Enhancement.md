@@ -23,8 +23,11 @@ Although order does not matter for the predicates on a __conversion:Enhancement_
 Enhancements that affect the **subject** of the triple produced:
 
 * `a conversion:`{[Omitted](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Omitted), [Only_if_column](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:Only_if_column), [DataStartRow](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:DataStartRow)} - aborts the assertion of a triple 1) always or 2) if the cell in the current column is empty, respectively.
-* `a conversion:`{[ExampleResource](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:ExampleResource), [SubjectAnnotation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:SubjectAnnotation)} - flags a row as containing an exemplary resource that should become a void:exampleResource, TODO describe subject annotation.
 * [[conversion:bundled_by]] - changes the "location" from which to draw the subject of the triples instantiated by the current column.
+    * [[conversion:name_template]] - to name an implicit bundle.
+    * `a conversion:`[[conversion:name_template]] - to make the implicit bundle a bnode.
+    * [[conversion:type_name]] - to type the implicit bundle.
+* `a conversion:`{[ExampleResource](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:ExampleResource), [SubjectAnnotation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:SubjectAnnotation)} - flags a row as containing an exemplary resource that should become a void:exampleResource, TODO describe subject annotation.
 * [[conversion:domain_template]] - changes the URI used to name the subject (see [[DEPRECATING: conversion:domain_template]]).
 * [[conversion:domain_name]] - to specify a class name to type resources created for the rows of the table. A local class URI is constructed from this label.
 * [[conversion:subject]] - to specify triple patterns using [context-free templates](Using template variables to construct new values).
