@@ -1,4 +1,4 @@
-Typing a conversion:ImplicitBundle to conversion:Anonymous will cause the implicit bundle to be a bnode.
+Typing a conversion:ImplicitBundle to `conversion:Anonymous` will cause the implicit bundle to be a bnode.
 
 ```
 Person,Friend First,Friend Last,Place
