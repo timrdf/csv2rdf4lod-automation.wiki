@@ -25,7 +25,11 @@ with eparams:
 results in:
 
 ```
-_:node183ppoo0ux1 e1:friend_first "John" .
+:thing_2
+   foaf:name "Tim" ;
+   foaf:knows _:node183pq4b9fx1;
 
-_:node183ppoo0ux2 e1:friend_last "Smith" .
+_:node183ppoo0ux1 
+   e1:friend_first "John" .
+   e1:friend_last "Smith" .
 ```
