@@ -1,5 +1,7 @@
 Typing a conversion:ImplicitBundle to `conversion:Anonymous` will cause the implicit bundle to be a bnode.
 
+For example,
+
 ```
 Person,Friend First,Friend Last,Place
 Tim,John,Smith,New York
