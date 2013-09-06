@@ -1,3 +1,5 @@
+conversion:Anonymous is a [[conversion:Enhancement]].
+
 Typing a conversion:ImplicitBundle to `conversion:Anonymous` will cause the implicit bundle to be a bnode.
 
 For example,
