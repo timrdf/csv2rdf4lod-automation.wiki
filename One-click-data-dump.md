@@ -108,7 +108,10 @@ dbpedia:Montana void:inDataset <http://purl.org/twc/health/source/healthdata-tw-
 .
 ```
 
+#### Providing example resource metadata
 
+http://validator.lod-cloud.net/validate.php requires an example resource, which is asserted for the top-level `/void` at 
+https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L251
 
 ### What is next
 
