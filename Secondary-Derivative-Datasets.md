@@ -36,6 +36,15 @@ https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vo
 
 ### Enabling
 
+[pr-enable-dataset.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh) provides the ability to enable derived datasets. Running it from within the conversion [data root](csv2rdf4lod automation data root) without any parameters shows the status for all available derived datasets.
 
+```
+lebot@hub:~/prizms/hub/data/source$ cr-pwd.sh 
+source/
+
+lebot@hub:~/prizms/hub/data/source$ pr-enable-dataset.sh 
+Available datasets:
+   pr-spobal-ng   is *not* enabled at hub/pr-spobal-ng/version/retrieve.sh (/home/lebot/opt/prizms/bin/dataset/pr-spobal-ng.sh)
+```
 
 ### What is next
