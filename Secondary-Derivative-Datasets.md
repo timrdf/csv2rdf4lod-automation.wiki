@@ -29,6 +29,8 @@ Available datasets:
 
 ##### Avoiding redundant versions with the version "latest"
 
+Provide the argument, situate the trigger in the `version/latest` instead of just in `version/`.
+
 ##### Transporting enabled datasets across Prizms nodes
 
 If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates and becomes version controlled will likely break. Fortunately, Prizms will be able to recognize this inconsistency and use the naming convention to automatically fix the reference.
