@@ -6,6 +6,9 @@
 
 ### What we will cover
 
+* [Enabling]
+* [What's available]
+* [Implementing a derived dataset]
 
 ### Let's get to it!
 
