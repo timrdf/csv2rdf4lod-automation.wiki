@@ -9,32 +9,7 @@
 
 ### Let's get to it!
 
-Monotonicity / Idempotency.
-
-* vcard address -> lat/long
-* raw analysis
-* SPARQL constructs ala WCL property chain use case.
-
-#### Deriving Linksets
-
-[cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
-
-#### Deriving SPO Balance
-
-* [pr-spobal-ng](https://github.com/timrdf/prizms/wiki/pr-spobal-ng) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for every named graph in a Prizms node's SPARQL endpoint.
-* [pr-spobal-full-dump](https://github.com/timrdf/prizms/wiki/pr-spobal-full-dump) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for the Prizms node's full RDF dump.
-
-#### SPARQL CONSTRUCTs
-
-e.g. WCL use case
-
-
-#### Deriving Between The Edge (BTE) Descriptions
-
-https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vocabulary
-
-
-### Enabling
+#### Enabling
 
 [pr-enable-dataset.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh) provides the ability to enable any of of the built-in secondary derived datasets that come with [Prizms](https://github.com/timrdf/prizms/wiki). Running it from within the conversion [data root](csv2rdf4lod automation data root) without any parameters shows the status for all available derived datasets.
 
@@ -49,6 +24,38 @@ Available datasets:
 
 `pr-enable-dataset.sh` leverages csv2rdf4lod-automation's [[Triggers]] mechanism to derive secondary datasets using the same mechanisms that are used to process a single dataset. `pr-enable-dataset.sh ` enable a derived datasets by inserting a trigger within the appropriate "SDV" [[directory conventions]].
 
-#### Avoiding redundant versions with the version "latest"
+##### Avoiding redundant versions with the version "latest"
+
+#### Available derived datasets
+
+Monotonicity / Idempotency.
+
+* vcard address -> lat/long
+* raw analysis
+* SPARQL constructs ala WCL property chain use case.
+
+##### Deriving Linksets
+
+[cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
+
+##### Deriving SPO Balance
+
+* [pr-spobal-ng](https://github.com/timrdf/prizms/wiki/pr-spobal-ng) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for every named graph in a Prizms node's SPARQL endpoint.
+* [pr-spobal-full-dump](https://github.com/timrdf/prizms/wiki/pr-spobal-full-dump) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for the Prizms node's full RDF dump.
+
+##### SPARQL CONSTRUCTs
+
+e.g. WCL use case
+
+
+##### Deriving Between The Edge (BTE) Descriptions
+
+https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vocabulary
+
+
+#### Implementing a derived dataset
+
+[[Triggers]]
+
 
 ### What is next
