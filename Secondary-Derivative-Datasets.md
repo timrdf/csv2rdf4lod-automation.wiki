@@ -49,5 +49,6 @@ Available datasets:
 
 `pr-enable-dataset.sh` leverages csv2rdf4lod-automation's [[Triggers]] mechanism to derive secondary datasets using the same mechanisms that are used to process a single dataset. `pr-enable-dataset.sh ` enable a derived datasets by inserting a trigger within the appropriate "SDV" [[directory conventions]].
 
+#### Avoiding redundant versions with the version "latest"
 
 ### What is next
