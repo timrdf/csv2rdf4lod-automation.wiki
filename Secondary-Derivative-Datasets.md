@@ -31,7 +31,7 @@ Available datasets:
 
 ##### Transporting enabled datasets across Prizms nodes
 
-If you mirror a Prizms node, the soft link that is version controlled will likely break. Fortunately, Prizms will be able to recognize this inconsistency and use the naming convention to automatically fix the reference.
+If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates and becomes version controlled will likely break. Fortunately, Prizms will be able to recognize this inconsistency and use the naming convention to automatically fix the reference.
 
 #### Available derived datasets
 
