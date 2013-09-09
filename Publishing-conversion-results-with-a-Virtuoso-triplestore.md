@@ -14,6 +14,8 @@ Note that our follow-on project [Prizms](https://github.com/timrdf/prizms/wiki/I
 
 ### Paths you need to know about an installed instance of Virtuoso
 
+(update: [virtuoso-install-info.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/virtuoso-install-info.sh) can help provide the locations of the essential virtuoso installation components described here.) 
+
 When someone says, _"Hey! I just finished installing Virtuoso!"_, ask them the locations of the following:
 
 * 1) `/opt/virtuoso/` - the directory created when installing Virtuoso. It contains `bin/ lib/ share/ var/`.
@@ -119,6 +121,9 @@ See our documentation for the latest [[vload]].
 * ServerPort to the VM's IP?
 * An artifact of using our VMs. What's needed is to set the localhost IP to be the external IP and not 127.0.0.1. That IP is shared with the host server, and so everything connects to that rather than the VM.
 * Changing /etc/hosts for "localhost"...
+
+* [This stackoverflow](http://stackoverflow.com/questions/9321797/setting-the-connection-timeout-in-virtuoso-server-via-connection-string) points `ResultSetMaxRows`, `MaxQueryCostEstimationTime`, `MaxQueryExecutionTime`, and `DefaultQuery` as useful parameters to set in the .ini.
+
 
 ### Virtuoso support
 
