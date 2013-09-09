@@ -389,6 +389,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
     * pushd conversion root
     * more complete "SDV" naming logic
     * removed all graph naming/clearing clutter
+    * handles "$0" when is a soft link
 * [pr-spobal-ng.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh) +
     * removes retrieval attempt if it did not become worthwhile.
     * should be extended to accept the sd:name to process.
