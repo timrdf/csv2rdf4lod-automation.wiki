@@ -32,7 +32,11 @@ Available datasets:
 ```
 lebot@hub:~/prizms/hub/data/source$ pr-enable-dataset.sh --as-latest cr-aggregate-eparams
 Created hub/cr-aggregate-eparams/version/latest/retrieve.sh -> /home/lebot/opt/prizms/repos/csv2rdf4lod-automation/bin/secondary/cr-aggregate-eparams.sh
+```
 
+Rerunning the overview shows that `cr-aggregate-eparams` is now enabled.
+
+```
 lebot@hub:~/prizms/hub/data/source$ pr-enable-dataset.sh 
 Available datasets:
    pr-spobal-ng           is *not* enabled at hub/pr-spobal-ng/version/latest/retrieve.sh (/home/lebot/opt/prizms/bin/dataset/pr-spobal-ng.sh)
