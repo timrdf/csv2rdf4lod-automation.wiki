@@ -22,10 +22,22 @@ source/
 
 lebot@hub:~/prizms/hub/data/source$ pr-enable-dataset.sh 
 Available datasets:
-   pr-spobal-ng   is *not* enabled at hub/pr-spobal-ng/version/retrieve.sh (/home/lebot/opt/prizms/bin/dataset/pr-spobal-ng.sh)
+   pr-spobal-ng           is *not* enabled at hub/pr-spobal-ng/version/latest/retrieve.sh (/home/lebot/opt/prizms/bin/dataset/pr-spobal-ng.sh)
+   cr-aggregate-eparams   is *not* enabled at hub/cr-aggregate-eparams/version/latest/retrieve.sh (/home/lebot/opt/prizms/repos/csv2rdf4lod-automation/bin/secondary/cr-aggregate-eparams.sh)
 ```
 
 `pr-enable-dataset.sh` leverages csv2rdf4lod-automation's [[Triggers]] mechanism to derive secondary datasets using the same mechanisms that are used to process a single dataset. `pr-enable-dataset.sh ` enable a derived datasets by inserting a trigger within the appropriate "SDV" [[directory conventions]].
+
+
+```
+lebot@hub:~/prizms/hub/data/source$ pr-enable-dataset.sh --as-latest cr-aggregate-eparams
+Created hub/cr-aggregate-eparams/version/latest/retrieve.sh -> /home/lebot/opt/prizms/repos/csv2rdf4lod-automation/bin/secondary/cr-aggregate-eparams.sh
+
+lebot@hub:~/prizms/hub/data/source$ pr-enable-dataset.sh 
+Available datasets:
+   pr-spobal-ng           is *not* enabled at hub/pr-spobal-ng/version/latest/retrieve.sh (/home/lebot/opt/prizms/bin/dataset/pr-spobal-ng.sh)
+   cr-aggregate-eparams   is enabled at hub/cr-aggregate-eparams/version/latest/retrieve.sh (/home/lebot/opt/prizms/repos/csv2rdf4lod-automation/bin/secondary/cr-aggregate-eparams.sh)
+```
 
 ##### CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID 
 
