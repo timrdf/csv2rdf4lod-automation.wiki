@@ -63,7 +63,7 @@ Monotonicity / Idempotency.
 * raw analysis
 * SPARQL constructs ala WCL property chain use case.
 * https://github.com/timrdf/rdfstats/wiki
-* "neighborlod" <new> specOf <external>; dcterms:date a NotDereferencable; isReferencedBy [ a NeighborLod; void:Dataset ]
+* "neighborlod" :new prov:specOf :external; dcterms:date a NotDereferencable; isReferencedBy [ a NeighborLod; void:Dataset ]
 
 ##### Deriving Linksets
 
