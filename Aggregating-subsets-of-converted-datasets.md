@@ -391,7 +391,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
     * more complete "SDV" naming logic
     * removed all graph naming/clearing clutter
     * handles "$0" when is a soft link
-    * includes the `#3> <> a conversion:RetrievalTrigger;` that pr-enable-dataset.sh needs to list.
+    * includes the `#3> <> a conversion:RetrievalTrigger;` that [pr-enable-dataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#enabling) needs to list.
 * [pr-spobal-ng.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh) ++
     * removes retrieval attempt if it did not become worthwhile.
     * should be extended to accept the sd:name to process.
