@@ -385,8 +385,8 @@ The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three s
 
 Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently. (When a new entry appears, add a `+` to every other existing entry).
 
-* bin/dataset/pr-neighborlod.sh
-    * updated `$me` logic when is a soft link.
+* [bin/dataset/pr-neighborlod.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod.sh)
+    * updated `$this` and `$HOME` logic when is a soft link, augments `PATH` and `CLASSPATH` in-line.
 * [bin/secondary/cr-aggregate-eparams.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-aggregate-eparams.sh) +
     * pushd conversion root
     * more complete "SDV" naming logic
