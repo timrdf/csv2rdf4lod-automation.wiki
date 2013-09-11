@@ -217,6 +217,15 @@ Scripts that work from where they are:
 * [bin/pl-situate-classpath.sh](https://github.com/timrdf/plunk/blob/master/bin/pl-situate-classpath.sh) uses `$(cd ${0%/*} && echo ${PWD%/*})`
 * [bin/df-mirror-endpoint.sh](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh) uses [HOME](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh#L6)=`$(cd ${0%/*} && echo ${PWD%/*})` and [me](https://github.com/timrdf/DataFAQs/blob/master/bin/df-mirror-endpoint.sh#L7)<code>=$(cd ${0%/*} && echo ${PWD})/`basename $0`</code>
 
+
+[bin/dataset/pr-neighborlod.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod.sh) handles symlinks, builds in PATH and CLASSPATH:
+```
+[ -n "`readlink $0`" ] && this=`readlink $0` || this=$0
+HOME=$(cd ${this%/*/*/*} && pwd)
+export PATH=$PATH`$HOME/bin/install/paths.sh`
+export CLASSPATH=$CLASSPATH`$HOME/bin/install/classpaths.sh`
+```
+
 ```
 HOME=$(cd ${0%/*} && echo ${PWD%/*})
 me=$(cd ${0%/*} && echo ${PWD})/`basename $0`
