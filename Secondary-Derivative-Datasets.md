@@ -43,6 +43,13 @@ Available datasets:
    cr-aggregate-eparams   is enabled at hub/cr-aggregate-eparams/version/latest/retrieve.sh (/home/lebot/opt/prizms/repos/csv2rdf4lod-automation/bin/secondary/cr-aggregate-eparams.sh)
 ```
 
+Now commit the pointers, so that the production user can find them.
+
+```
+lebot@hub:~/prizms/hub/data/source/hub$ git add -f pr-neighborlod/src pr-neighborlod/version/retrieve.sh 
+lebot@hub:~/prizms/hub/data/source/hub$ git commit -m 'enabled pr-neighborlod'
+```
+
 ##### CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID 
 
 Derived datasets are created with a source identifier for "us".
