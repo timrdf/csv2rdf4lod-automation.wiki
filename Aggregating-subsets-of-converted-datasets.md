@@ -388,6 +388,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 * [bin/dataset/pr-neighborlod.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod.sh)
     * updated `$this` and `$HOME` logic when is a soft link, augments `PATH` and `CLASSPATH` in-line.
     * updated the "retrieve from local endpoint" pattern to a variable for the query file.
+    * removed check to prevent attempt to make worthwhile version (removes itself if not worthwhile)
 * [bin/secondary/cr-aggregate-eparams.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-aggregate-eparams.sh) +
     * pushd conversion root
     * more complete "SDV" naming logic
