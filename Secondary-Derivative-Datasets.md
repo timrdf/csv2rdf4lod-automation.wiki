@@ -82,6 +82,10 @@ cr-linksets gathers up all URIs in a Prizms node that are outside of its namespa
 
 * This dataset recalculates each time. If it is 'latest', a history will not be kept for how this Prizms node became a more integrated part of the rest of the LOD Cloud. If it is "versioned", you will be able to observe this growth.
 
+#### cr-sitemap
+
+[cr-sitemap.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-sitemap.sh)
+
 #### pr-spobal-ng
 
 Deriving SPO Balance
