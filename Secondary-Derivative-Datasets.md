@@ -66,6 +66,10 @@ Provide the argument, situate the trigger in the `version/latest` instead of jus
 
 If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates and becomes version controlled will likely break. Fortunately, Prizms will be able to recognize this inconsistency and use the naming convention to automatically fix the reference.
 
+#### Aggregated portions of other datasets
+
+Some of the automated datasets only aggregate useful subsets of existing datasets. See [[Aggregating subsets of converted datasets]] for a listing.
+
 #### cr-isdefinedby
 
 [cr-isdefinedby.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-isdefinedby.sh) gathers up all predicates and classes occurring in a Prizms node and asserts [rdfs:isDefinedBy](http://www.w3.org/TR/rdf-schema/#ch_isdefinedby) its namespace and [prov:wasAttributed](http://www.w3.org/TR/prov-o/#wasAttributedTo) its domain. This is used in the web site to organize terminology that occurs in the data.
