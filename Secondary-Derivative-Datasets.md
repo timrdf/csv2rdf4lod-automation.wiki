@@ -110,6 +110,7 @@ e.g. WCL use case
 
 * [[Triggers]]
 * Include the [tic](tic turtle in comments) `#3> <> a conversion:RetrievalTrigger;`
+* Arguments are `[-n] [version-identifier]`
 
 
 ### What is next
