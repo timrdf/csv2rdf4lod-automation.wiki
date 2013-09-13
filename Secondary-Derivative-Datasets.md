@@ -66,10 +66,6 @@ Provide the argument, situate the trigger in the `version/latest` instead of jus
 
 If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates and becomes version controlled will likely break. Fortunately, Prizms will be able to recognize this inconsistency and use the naming convention to automatically fix the reference.
 
-#### pr-neighborlod
-
-[pr-neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod) gathers up all URIs in a Prizms node that are outside of its namespaces, associates it to the URI's domain, and accumulates its Linked Data dereferenced RDF.
-
 #### cr-linksets
 
 cr-linksets gathers up all URIs in a Prizms node that are outside of its namespaces to find those that fall within a LOD Cloud Diagram bubble. See [[Finding Linksets among Linked Data Bubbles]]
@@ -81,25 +77,33 @@ Deriving SPO Balance
 * [pr-spobal-ng](https://github.com/timrdf/prizms/wiki/pr-spobal-ng) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for every named graph in a Prizms node's SPARQL endpoint.
 * [pr-spobal-full-dump](https://github.com/timrdf/prizms/wiki/pr-spobal-full-dump) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for the Prizms node's full RDF dump.
 
-#### SPARQL CONSTRUCTs
+#### pr-neighborlod
 
-e.g. WCL use case
+[pr-neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod) gathers up all URIs in a Prizms node that are outside of its namespaces, associates it to the URI's domain, and accumulates its Linked Data dereferenced RDF.
 
+A more elaborate analysis would record whether the external URI was dereferenceable as RDF:
+
+``
+:new prov:specOf :external; 
+     dcterms:date ""^^xsd:date;
+     a NotDereferencable .
+```
 
 #### Deriving Between The Edge (BTE) Descriptions
 
 https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vocabulary
 
+#### SPARQL CONSTRUCTs
+
+e.g. WCL use case
+
 #### Available derived datasets
-
-
 
 * those in [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
 * vcard address -> lat/long
 * raw analysis
 * SPARQL constructs ala WCL property chain use case.
 * https://github.com/timrdf/rdfstats/wiki
-* "[neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod)" :new prov:specOf :external; dcterms:date a NotDereferencable; isReferencedBy [ a NeighborLod; void:Dataset ]
 * alchemy of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides.
 
 #### Implementing a derived dataset
