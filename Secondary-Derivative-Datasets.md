@@ -122,7 +122,7 @@ e.g. WCL use case
 
 * [[Triggers]]
 * Include the [tic](tic turtle in comments) `#3> <> a conversion:RetrievalTrigger`
-* **IF** the trigger is smart enough not to repeat itself mindlessly, use `#3> <> a conversion:RetrievalTrigger, conversion:Idempotent;`
+* **IF** the trigger is smart enough to not repeat itself mindlessly if called repeatedly, use `#3> <> a conversion:RetrievalTrigger, conversion:Idempotent;`
 * Arguments are `[-n] [version-identifier]`
 
 
