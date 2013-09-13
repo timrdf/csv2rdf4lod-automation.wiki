@@ -108,6 +108,8 @@ e.g. WCL use case
 
 #### Implementing a derived dataset
 
-[[Triggers]]
+* [[Triggers]]
+* Include the [tic] `#3> <> a conversion:RetrievalTrigger;`
+
 
 ### What is next
