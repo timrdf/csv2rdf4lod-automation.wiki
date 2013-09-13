@@ -84,7 +84,7 @@ cr-linksets gathers up all URIs in a Prizms node that are outside of its namespa
 
 #### cr-sitemap
 
-[cr-sitemap.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-sitemap.sh)
+[cr-sitemap.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-sitemap.sh) produces a sitemap for robots.txt, so that automated agents can navigate the Prizms node data site. See [[Ping the Semantic Web]].
 
 #### pr-spobal-ng
 
