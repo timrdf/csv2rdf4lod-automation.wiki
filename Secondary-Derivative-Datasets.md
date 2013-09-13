@@ -83,7 +83,7 @@ Deriving SPO Balance
 
 A more elaborate analysis would record whether the external URI was dereferenceable as RDF:
 
-``
+```
 :new prov:specOf :external; 
      dcterms:date ""^^xsd:date;
      a NotDereferencable .
