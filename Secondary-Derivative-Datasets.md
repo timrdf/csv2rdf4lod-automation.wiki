@@ -70,23 +70,23 @@ If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates a
 
 [pr-neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod) gathers up all URIs in a Prizms node that are outside of its namespaces, associates it to the URI's domain, and accumulates its Linked Data dereferenced RDF.
 
-##### cr-linksets
+#### cr-linksets
 
 cr-linksets gathers up all URIs in a Prizms node that are outside of its namespaces to find those that fall within a LOD Cloud Diagram bubble. See [[Finding Linksets among Linked Data Bubbles]]
 
-##### pr-spobal-ng
+#### pr-spobal-ng
 
 Deriving SPO Balance
 
 * [pr-spobal-ng](https://github.com/timrdf/prizms/wiki/pr-spobal-ng) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for every named graph in a Prizms node's SPARQL endpoint.
 * [pr-spobal-full-dump](https://github.com/timrdf/prizms/wiki/pr-spobal-full-dump) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for the Prizms node's full RDF dump.
 
-##### SPARQL CONSTRUCTs
+#### SPARQL CONSTRUCTs
 
 e.g. WCL use case
 
 
-##### Deriving Between The Edge (BTE) Descriptions
+#### Deriving Between The Edge (BTE) Descriptions
 
 https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vocabulary
 
