@@ -295,6 +295,7 @@ GUI version of [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
 * http://www.niemanlab.org/2013/04/a-new-tool-for-extracting-tables-of-data-from-pdfs/
 * https://github.com/coolwanglu/pdf2htmlEX#readme
 * [Spreadsheet horror stories](http://www.eusprig.org/horror-stories.htm)
+* https://github.com/okfn/datapipes
 
 ### Triple Store Evaluation
 
