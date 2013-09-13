@@ -85,7 +85,7 @@ A more elaborate analysis would record whether the external URI was dereferencea
 
 ```
 :new prov:specOf :external; 
-     dcterms:date ""^^xsd:date;
+     dcterms:date "2013-09-13T12:28:31+00:00"^^xsd:date;
      a NotDereferencable .
 ```
 
