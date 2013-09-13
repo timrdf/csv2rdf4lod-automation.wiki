@@ -62,16 +62,9 @@ Provide the argument, situate the trigger in the `version/latest` instead of jus
 
 If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates and becomes version controlled will likely break. Fortunately, Prizms will be able to recognize this inconsistency and use the naming convention to automatically fix the reference.
 
-#### Available derived datasets
+#### pr-neighborlod
 
-Monotonicity / Idempotency.
-
-* vcard address -> lat/long
-* raw analysis
-* SPARQL constructs ala WCL property chain use case.
-* https://github.com/timrdf/rdfstats/wiki
-* "[neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod)" :new prov:specOf :external; dcterms:date a NotDereferencable; isReferencedBy [ a NeighborLod; void:Dataset ]
-* alchemy of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides.
+[pr-neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod) gathers up all URIs in a Prizms node that are outside of its namespaces, associates it to the URI's domain, and accumulates its Linked Data dereferenced RDF.
 
 ##### Deriving Linksets
 
@@ -91,10 +84,19 @@ e.g. WCL use case
 
 https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vocabulary
 
+#### Available derived datasets
+
+Monotonicity / Idempotency.
+
+* vcard address -> lat/long
+* raw analysis
+* SPARQL constructs ala WCL property chain use case.
+* https://github.com/timrdf/rdfstats/wiki
+* "[neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod)" :new prov:specOf :external; dcterms:date a NotDereferencable; isReferencedBy [ a NeighborLod; void:Dataset ]
+* alchemy of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides.
 
 #### Implementing a derived dataset
 
 [[Triggers]]
-
 
 ### What is next
