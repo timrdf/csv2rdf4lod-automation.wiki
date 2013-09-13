@@ -12,6 +12,10 @@
 
 ### Let's get to it!
 
+#### Design principles
+
+Monotonicity / Idempotency.
+
 #### Enabling
 
 [pr-enable-dataset.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh) provides the ability to enable any of of the built-in secondary derived datasets that come with [Prizms](https://github.com/timrdf/prizms/wiki). Running it from within the conversion [data root](csv2rdf4lod automation data root) without any parameters shows the status for all available derived datasets.
@@ -66,11 +70,13 @@ If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates a
 
 [pr-neighborlod](https://github.com/timrdf/prizms/wiki/pr-neighborlod) gathers up all URIs in a Prizms node that are outside of its namespaces, associates it to the URI's domain, and accumulates its Linked Data dereferenced RDF.
 
-##### Deriving Linksets
+##### cr-linksets
 
-[cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
+cr-linksets gathers up all URIs in a Prizms node that are outside of its namespaces to find those that fall within a LOD Cloud Diagram bubble. See [[Finding Linksets among Linked Data Bubbles]]
 
-##### Deriving SPO Balance
+##### pr-spobal-ng
+
+Deriving SPO Balance
 
 * [pr-spobal-ng](https://github.com/timrdf/prizms/wiki/pr-spobal-ng) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for every named graph in a Prizms node's SPARQL endpoint.
 * [pr-spobal-full-dump](https://github.com/timrdf/prizms/wiki/pr-spobal-full-dump) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for the Prizms node's full RDF dump.
@@ -86,8 +92,9 @@ https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vo
 
 #### Available derived datasets
 
-Monotonicity / Idempotency.
 
+
+* those in [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
 * vcard address -> lat/long
 * raw analysis
 * SPARQL constructs ala WCL property chain use case.
