@@ -76,6 +76,8 @@ If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates a
 
 cr-linksets gathers up all URIs in a Prizms node that are outside of its namespaces to find those that fall within a LOD Cloud Diagram bubble. See [[Finding Linksets among Linked Data Bubbles]]
 
+* This dataset recalculates each time. If it is 'latest', a history will not be kept for how this Prizms node became a more integrated part of the rest of the LOD Cloud. If it is "versioned", you will be able to observe this growth.
+
 #### pr-spobal-ng
 
 Deriving SPO Balance
