@@ -121,7 +121,8 @@ e.g. WCL use case
 #### Implementing a derived dataset
 
 * [[Triggers]]
-* Include the [tic](tic turtle in comments) `#3> <> a conversion:RetrievalTrigger;`
+* Include the [tic](tic turtle in comments) `#3> <> a conversion:RetrievalTrigger`
+* **IF** the trigger is smart enough not to repeat itself mindlessly, use `#3> <> a conversion:RetrievalTrigger, conversion:Idempotent;`
 * Arguments are `[-n] [version-identifier]`
 
 
