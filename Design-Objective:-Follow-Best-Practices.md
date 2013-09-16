@@ -40,8 +40,7 @@
 * http://www.cambridgesemantics.com/semantic-university/learn-semantic-web-design-patterns
 * http://kerfors.blogspot.se/p/uri-design.html?m=1
 * file path URIs: https://github.com/digital-preservation/droid/issues/4#issuecomment-19378109
-* [Study on Persistent URIs](http://philarcher.org/diary/2013/uripersistence/)
-__with identification of best practices and recommendations on the topic for the Member States and the European Commission __ by Phil Archer.
+* "[Study on Persistent URIs](http://philarcher.org/diary/2013/uripersistence/) with identification of best practices and recommendations on the topic for the Member States and the European Commission" by Phil Archer.
 
 ### 303 Redirects and HTML link
 
