@@ -41,7 +41,7 @@
 * http://kerfors.blogspot.se/p/uri-design.html?m=1
 * file path URIs: https://github.com/digital-preservation/droid/issues/4#issuecomment-19378109
 * [Study on Persistent URIs](http://philarcher.org/diary/2013/uripersistence/)
-_with identification of best practices and recommendations on the topic for the Member States and the European Commission _ by Phil Archer.
+__with identification of best practices and recommendations on the topic for the Member States and the European Commission __ by Phil Archer.
 
 ### 303 Redirects and HTML link
 
