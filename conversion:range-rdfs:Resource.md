@@ -62,5 +62,15 @@ e1:jurisdiction_name
 e1:jurisdiction_name <http://logd.tw.rpi.edu/us/zip/10001> ;
 ```
 
+### Typing the promoted resource to an external class
 
+The [[conversion:subclass_of]] enhancement is used to pair the locally-defined class with an class from another, external, vocabulary. For example:
 
+```
+conversion:conversion_process [
+   ...
+   conversion:enhance [
+      conversion:class_name "Zip Code";
+      conversion:subclass_of wgs:SpatialThing;
+   ];
+```
