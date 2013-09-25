@@ -271,3 +271,5 @@ with PROV, which I guess isn't surprising as it's also about "what has happened"
 [1] "lift" used here in the sense described by: R. V. Guha, Contexts: A Formalization and Some Applications, Ph.D. Thesis, Stanford University, 1995, linked from http://www-formal.stanford.edu/guha/.
 
 http://nanopub.org/wordpress/?page_id=57
+
+* Workflow 4ever's [Research Object Vocabulary](http://www.wf4ever-project.org/wiki/display/docs/Research+Object+Vocabulary+Specification+v0.2)
