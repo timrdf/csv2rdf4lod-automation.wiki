@@ -9,6 +9,14 @@ Vocabulary [[conversion:Enhancement]]s
 
 ----
 
+### What is first
+
+### What we will cover
+
+This page describes how to type converted instances to external classes using the `conversion:subclass_of` enhancement.
+
+### Let's get to it
+
 ### Example
 The URIs for classes created for during conversion are "internal" to the dataset's vocabulary. This is done to avoid premature collisions with other similar terms with different meanings and representation intentions. A Subclass enhancement types instances to classes from more popular ontologies in addition to the default typing to an internal class.
 
