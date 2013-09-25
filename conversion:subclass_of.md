@@ -11,7 +11,7 @@ Vocabulary [[conversion:Enhancement]]s
 
 ### What is first
 
-* The `conversion:subclass_of` enhancement applies when the [conversion:range](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Arange-rdfs%3AResource) is `rdfs:Resource`.
+* The `conversion:subclass_of` enhancement applies when the [conversion:range](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion%3Arange-rdfs%3AResource) is `rdfs:Resource`, since the cell value most be a URI before it can be typed to a class.
 
 ### What we will cover
 
