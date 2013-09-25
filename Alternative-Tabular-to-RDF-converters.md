@@ -296,6 +296,7 @@ GUI version of [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
 * https://github.com/coolwanglu/pdf2htmlEX#readme
 * [Spreadsheet horror stories](http://www.eusprig.org/horror-stories.htm)
 * https://github.com/okfn/datapipes
+* [URI Fragment Identifiers for the text/csv Media Type](http://tools.ietf.org/html/draft-hausenblas-csv-fragment-03)
 
 ### Triple Store Evaluation
 
