@@ -11,6 +11,8 @@ Vocabulary [[conversion:Enhancement]]s
 
 ### What is first
 
+* The `conversion:subclass_of` enhancement applies when the [conversion:range](conversion:range rdfs:Resource) is `rdfs:Resource`.
+
 ### What we will cover
 
 This page describes how to type converted instances to external classes using the `conversion:subclass_of` enhancement.
