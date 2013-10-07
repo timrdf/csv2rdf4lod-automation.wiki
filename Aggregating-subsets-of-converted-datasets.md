@@ -385,6 +385,8 @@ The <a href="http://logd.tw.rpi.edu/sparql">LOGD SPARQL endpoint</a> has three s
 
 Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently. (When a new entry appears, add a `+` to every other existing entry).
 
+(See [this list](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions#directory-type-sensitive-processing), too)
+
 * [bin/dataset/cr-aggregate-dcat.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-aggregate-dcat.sh)
     * reused softlink-safe `$this` logic
     * reused dryrun conditional
