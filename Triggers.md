@@ -99,7 +99,7 @@ A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermedia
 
 Types of computation:
 
-* transformation via csv2rdf4lod
+* Transformation via csv2rdf4lod
 * Invoking a local SADI service (e.g. from [DataFAQs](https://github.com/timrdf/DataFAQs/wiki/FAqT-Service))
 
 ### What is next
