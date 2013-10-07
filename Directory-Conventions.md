@@ -136,6 +136,8 @@ Note that the shell scripts provided in csv2rdf4lod-automation are not required 
 
 #### Directory-type sensitive processing
 
+(See [this list](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#development-notes), too.)
+
 * [bin/cr-create-versioned-dataset-dir.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-create-versioned-dataset-dir.sh)
 * [bin/cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-dataset-uri.sh)
 * [bin/cr-publish-cockpit.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/cr-publish-cockpit.sh)
@@ -166,6 +168,8 @@ Parts of the pattern:
 #### Recursive processing
 
 Recursive automation scripts are directory-type sensitive, but also call themselves when at a particular directory type. (starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` means developed more recently).
+
+(See [this list](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#development-notes), too.)
 
 * [bin/util/cr-sdv.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-sdv.sh)
 * [bin/util/cr-list-versioned-dataset-dumps.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-list-versioned-dataset-dumps.sh) +* (handles for `directories.sh` in one condition, prepared for issue 311)
