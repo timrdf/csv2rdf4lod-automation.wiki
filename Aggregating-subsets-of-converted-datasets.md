@@ -387,10 +387,10 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 
 (See [this list](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions#directory-type-sensitive-processing), too)
 
-* [bin/dataset/cr-aggregate-dcat.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-aggregate-dcat.sh)
+* [bin/dataset/cr-aggregate-dcat.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-aggregate-dcat.sh) (Aggregation exemplar)
     * reused softlink-safe `$this` logic
     * reused dryrun conditional
-* [bin/dataset/pr-neighborlod.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod.sh)
+* [bin/dataset/pr-neighborlod.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod.sh) (New dataset exemplar)
     * updated `$this` and `$HOME` logic when is a soft link, augments `PATH` and `CLASSPATH` in-line.
     * updated the "retrieve from local endpoint" pattern to a variable for the query file.
     * removed check to prevent attempt to make worthwhile version (removes itself if not worthwhile)
