@@ -20,3 +20,13 @@ The following pages describe how other systems benefit from using SDV organizati
 * [Situating a FAqT Brick into csv2rdf4lod automation](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation)
 * [Situating a visual strategy into csv2rdf4lod automation](https://github.com/timrdf/vsr/wiki/Situating-a-visual-strategy-into-csv2rdf4lod-automation)
 * Situating a data carver session into csv2rdf4lod automation
+    * `--cr-base-uri=http://ieeevis.tw.rpi.edu`
+    * `--cr-conversion-root=/Users/me/projects/twc-ieeevis/data/source`
+    * `--cr-source-id=ieeevis-tw-rpi-edu`
+    * `--cr-dataset-id=data-carves`
+    * `--cr-version-id=experiment-1` (optional, if omitted the called system should provide a default)
+    * Or, `--cr-source-id`, `--cr-dataset-id`, and --cr-version-id can be packed into the param:
+    * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu`
+    * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves`
+    * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves/version`
+    * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves/version/experiment-1`
