@@ -24,7 +24,7 @@ The following pages describe how other systems benefit from using SDV organizati
     * `--cr-conversion-root=/Users/me/projects/twc-ieeevis/data/source`
     * `--cr-source-id=ieeevis-tw-rpi-edu`
     * `--cr-dataset-id=data-carves`
-    * `--cr-version-id=experiment-1` (optional, if omitted the called system should provide a default)
+    * `--cr-version-id=experiment-1` *(optional, if omitted the called system should provide a default)*
     * Or, `--cr-source-id`, `--cr-dataset-id`, and --cr-version-id can be packed into the param:
     * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu`
     * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves`
