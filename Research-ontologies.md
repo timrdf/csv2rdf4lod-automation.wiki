@@ -1,6 +1,6 @@
 basic model for representing the links between "studies", research papers they produce, and the datasets that support the claims made in the research papers?
 
-DCTerms?
+* [DCTerms](http://dublincore.org/documents/dcmi-terms/)
 * VIVO[.owl](http://vivoweb.org/ontology/core)
     * http://vivoweb.org/download
     * wiki: http://sourceforge.net/apps/mediawiki/vivo/index.php?title=Ontology
