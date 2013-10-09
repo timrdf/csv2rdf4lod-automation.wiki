@@ -17,6 +17,7 @@ The following pages describe how SDV organization is used to automatically creat
 
 The following pages describe how other systems benefit from using SDV organization.
 
+* Invoking csv2rdf4lod
 * [Situating a FAqT Brick into csv2rdf4lod automation](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation)
 * [Situating a visual strategy into csv2rdf4lod automation](https://github.com/timrdf/vsr/wiki/Situating-a-visual-strategy-into-csv2rdf4lod-automation)
 * **Situating a data carver session into csv2rdf4lod automation** uses the following input arguments
