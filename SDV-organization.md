@@ -16,3 +16,5 @@ The following pages describe how the SDV organization is used to automatically c
 The following pages describe how other systems can benefit from using SDV organization.
 
 * [Situating a FAqT Brick into csv2rdf4lod automation](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation)
+* Applying a visual strategy
+* A data carver session
