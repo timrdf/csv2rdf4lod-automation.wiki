@@ -8,7 +8,7 @@ The following pages describe the basics of "SDV" organization.
 * [Conversion process phase: retrieve](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-retrieve)
 * [[Directory Conventions]]
 
-The following pages describe how the SDV organization is used to automatically create new dataset versions.
+The following pages describe how SDV organization is used to automatically create new dataset versions.
 
 * [[Automated creation of a new Versioned Dataset]]
 * [[Aggregating subsets of converted datasets]]
