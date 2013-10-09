@@ -18,6 +18,7 @@ The following pages describe how SDV organization is used to automatically creat
 The following pages describe how other systems benefit from using SDV organization.
 
 * **Invoking csv2rdf4lod** was the original "SDV situated" process.
+    * Uses shell variable to determine converter, defaults to `edu.rpi.tw.data.csv.CSVtoRDF` ([here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert.sh#L274))
 * [Situating a FAqT Brick into csv2rdf4lod automation](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation)
 * [Situating a visual strategy into csv2rdf4lod automation](https://github.com/timrdf/vsr/wiki/Situating-a-visual-strategy-into-csv2rdf4lod-automation)
     * `visual-artifact-uri=` with value from "[cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) --uri"
