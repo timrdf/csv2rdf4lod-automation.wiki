@@ -35,6 +35,6 @@ The following pages describe how other systems benefit from using SDV organizati
     * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves/version/experiment-1/automatic`
     * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves/version/experiment-1/source/part-1`
 
-#### Recognizing that the process is "SDV situated"
+#### Recognizing that a process is "SDV situated"
 
 ### What is next
