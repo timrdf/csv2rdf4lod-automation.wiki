@@ -1,7 +1,18 @@
 SDV organization uses the "source", "dataset", and "version" aspects of a dataset to organize the many datasets that a source may have, and the many versions that a source may issue for a particular dataset.
 
-See:
+The following pages describe the basics of "SDV" organization.
 
 * [Conversion process phase: name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)
 * [Conversion process phase: retrieve](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-retrieve)
 * [[Directory Conventions]]
+
+The following pages describe how the SDV organization is used to automatically create new dataset versions.
+
+* [[Automated creation of a new Versioned Dataset]]
+* [[Aggregating subsets of converted datasets]]
+* [[Secondary Derivative Datasets]]
+* [[Triggers]]
+
+The following pages describe how other systems can benefit from using SDV organization.
+
+* [Situating a FAqT Brick into csv2rdf4lod automation](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation)
