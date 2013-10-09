@@ -13,7 +13,7 @@ The following pages describe how the SDV organization is used to automatically c
 * [[Secondary Derivative Datasets]]
 * [[Triggers]]
 
-The following pages describe how other systems can benefit from using SDV organization.
+The following pages describe how other systems benefit from using SDV organization.
 
 * [Situating a FAqT Brick into csv2rdf4lod automation](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation)
 * [Situating a visual strategy into csv2rdf4lod automation](https://github.com/timrdf/vsr/wiki/Situating-a-visual-strategy-into-csv2rdf4lod-automation)
