@@ -1,9 +1,3 @@
-### What is first
-
-### What we will cover
-
-### Let's get to it
-
 SDV organization uses three aspects of a dataset ("source", "dataset", and "version") to organize:
 * ... the many *datasets* that a *source* may have, and 
 * ... the many *versions* that a *source* may issue for a particular *dataset*.
