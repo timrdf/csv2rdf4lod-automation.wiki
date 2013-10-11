@@ -175,3 +175,8 @@ ns1:fake_instance	rdf:type	ns2:TrustworthinessGradeC .
 [How to exploit RDF Schema and OWL Inference Rules with minimal effort?](http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuideRDFSchemaOWLInferenceRules)
 
 [This Aug 2013 thread](http://sourceforge.net/mailarchive/message.php?msg_id=31236551) indicates that property chains are not supported.
+
+
+### Modifying the SPARQL Service Description
+
+Virtuoso returns the RDF in graph named `http://localhost:8890/sparql` when the endpoint URL (e.g. http://ieeevis.tw.rpi.edu/sparql) is dereferenced. So, update that named graph to change what RDF is returned when the endpoint URL is dereferenced. See [this email](http://sourceforge.net/mailarchive/forum.php?thread_name=DB0DD5F4-B67B-48DE-A66B-B7E685D3EE01%40rpi.edu&forum_name=virtuoso-user).
