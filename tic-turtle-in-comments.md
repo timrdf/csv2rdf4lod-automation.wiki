@@ -1,6 +1,6 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-tic is "turtle in comments", a markup convention `^#3>` that indicates the line of a file contains turtle. Run any file with that markup through [tic.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/tic.sh), and you'll get the Turtle that was embedded in the comments. For example, since tic.sh is annotated with tic, it can be run through itself to get a description about it:
+tic is "turtle in comments", a markup convention `^#3>` that indicates the line of a file contains turtle. Run any file with that markup through [tic.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/tic.sh) or `edu.rpi.tw.data.rdf.tic.TurtleInComments`, and you'll get the Turtle that was embedded in the comments. For example, since tic.sh is annotated with tic, it can be run through itself to get a description about it:
 
 ```
 #/bin/bash
