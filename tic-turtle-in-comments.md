@@ -36,3 +36,7 @@ bash-3.2$ tic.sh `which tic.sh`
 ```
 
 TODO: https://github.com/timrdf/csv2rdf4lod-automation/issues/313
+
+See also:
+
+* VSR's [Recovering Data from View](https://github.com/timrdf/vsr/wiki/Recovering-Data-from-View)
