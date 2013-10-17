@@ -23,6 +23,7 @@ The following pages describe how other systems benefit from using SDV organizati
 * [Situating a FAqT Brick into csv2rdf4lod automation](https://github.com/timrdf/DataFAQs/wiki/Situating-a-FAqT-Brick-into-csv2rdf4lod-automation)
 * [Situating a visual strategy into csv2rdf4lod automation](https://github.com/timrdf/vsr/wiki/Situating-a-visual-strategy-into-csv2rdf4lod-automation)
     * `visual-artifact-uri=` with value from "[cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) --uri"
+* VSR's Content augmentation
 * **Situating a data carver session into csv2rdf4lod automation** uses the following input arguments
     * `--cr-base-uri=http://ieeevis.tw.rpi.edu`
     * `--cr-conversion-root=/Users/me/projects/twc-ieeevis/data/source`
