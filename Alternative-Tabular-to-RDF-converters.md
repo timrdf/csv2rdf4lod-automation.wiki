@@ -249,6 +249,8 @@ http://www.w3.org/TR/r2rml/
 
 http://d2rq.org/
 
+http://www.w3.org/2001/sw/wiki/D2RQ
+
 ### Others
 
 * http://dataincubator.org ([google group](https://groups.google.com/forum/?fromgroups#!forum/dataincubator) active April 2009 to August 2011)
