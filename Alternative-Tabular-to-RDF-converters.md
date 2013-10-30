@@ -237,6 +237,18 @@ GUI version of [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
 * [Excel2RDF](http://www.mindswap.org/~rreck/excel2rdf.shtml) by University of Maryland's Mindswap.
 * Defers to [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
 
+### R2RML
+
+* R2RML tutorial (circa April 2013) http://rdb2rdf.org/  
+
+http://www.w3.org/TR/r2rml/
+
+* Dave Reynolds' talk (esp slide 26) http://www.slideshare.net/der42/industrialized-linked-data 
+
+### D2RQ 
+
+http://d2rq.org/
+
 ### Others
 
 * http://dataincubator.org ([google group](https://groups.google.com/forum/?fromgroups#!forum/dataincubator) active April 2009 to August 2011)
@@ -278,7 +290,6 @@ GUI version of [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
 * http://www.data2semantics.org/2012/11/09/update-tablinker-untablinker/
 * Tomas Knap presented a poster on [ODCleanStore](http://sourceforge.net/p/odcleanstore) at ISWC 2012. Some more documentation is [here](http://www.ksi.mff.cuni.cz/~knap/odcs/sections/odcs.html).
 * revelytix makes a tool called Spyder, which is not open-source, but is free - http://www.revelytix.com/content/spyder.  It will let you use R2RML over a CVS file directly to convert to RDF (or query with SPARQL without converting).
-* R2RML tutorial (circa April 2013) http://rdb2rdf.org/ 
 * OpenRefine (formerly Google Refine): http://github.com/OpenRefine/OpenRefine/wiki
 * [NOR2O](http://oeg-dev.dia.fi.upm.es/nor2o/) a Library for Transforming Non-Ontological Resources to Ontologies
 * Data Shapes and data transformations http://www.slideshare.net/boricles/data-shapes-and-data-transformations  http://arxiv.org/abs/1211.1565
