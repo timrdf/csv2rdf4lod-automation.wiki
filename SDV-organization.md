@@ -40,10 +40,10 @@ The following pages describe how other systems benefit from using SDV organizati
     * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves/version/experiment-1/automatic`
     * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves/version/experiment-1/source/part-1`
 * Accepting SDV params via XSL
-    ** `<xsl:param name="cr-base-uri"   select="'http://my.com'"/>`
-    ** `<xsl:param name="cr-source-id"  select="'epa-gov'"/>`
-    ** `<xsl:param name="cr-dataset-id" select="'some-dataset'/>`
-    ** `<xsl:param name="cr-version-id" select="'latest'"/>`
+    * `<xsl:param name="cr-base-uri"   select="'http://my.com'"/>`
+    * `<xsl:param name="cr-source-id"  select="'epa-gov'"/>`
+    * `<xsl:param name="cr-dataset-id" select="'some-dataset'/>`
+    * `<xsl:param name="cr-version-id" select="'latest'"/>`
 
 #### Recognizing that a process is "SDV situated"
 
