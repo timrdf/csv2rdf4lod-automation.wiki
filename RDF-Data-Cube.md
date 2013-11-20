@@ -2,6 +2,10 @@
 
 email list:  [publishing-statistical-data@googlegroups.com](https://groups.google.com/forum/?fromgroups#!forum/publishing-statistical-data)
 
+### June 2013
+
+W3C Candidacy: http://www.w3.org/TR/vocab-data-cube/
+
 ### May 2013
 
 Data Documentation Initiative (DDI): http://events.linkeddata.org/ldow2013/papers/ldow2013-paper-12.pdf
