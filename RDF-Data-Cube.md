@@ -4,7 +4,7 @@ email list:  [publishing-statistical-data@googlegroups.com](https://groups.googl
 
 ### June 2013
 
-W3C Candidacy: http://www.w3.org/TR/vocab-data-cube/
+W3C Candidacy: http://www.w3.org/TR/2013/CR-vocab-data-cube-20130625/
 
 ### May 2013
 
