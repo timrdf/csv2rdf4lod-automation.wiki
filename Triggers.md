@@ -60,6 +60,16 @@ If the retrieval involves querying other SPARQL endpoints, consider using [cache
 
 Should the system-defined derived secondary datasets be *enabled* by creating their corresponding dataset directory in the data root (or, if `enabled.txt` exists in that directory, since git won't commit empty directories...)? This would be much simpler than editing the cron job, and then the cron job would be able to attempt everything and each dataset would just skip if the directory does not exist. Then, the `--enable` (or `--force`?) flag could be used to create the dataset even if the directory doesn't exist. If we adopt this design, we'll need to do a lot of revisiting for the existing derived secondary datasets. 
 
+Remember to be polite when requesting:
+
+```
+#!/bin/bash
+
+sec=$(($RANDOM%15))
+# Make request
+sleep $sec
+```
+
 #### 2) Preparation triggers
 
 A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermediate tweaks that may be required before conversion. Preparation triggers use files in `source/` and generate files in `manual/`.
