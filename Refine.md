@@ -1,0 +1,1 @@
+Thanks to [this](https://docs.google.com/document/d/137RPfSSMfi0IzRK4NXG3088rHIFnEh40pU68mUhuCUA/edit?hl=en_US) for pointing out that extensions are installed on the Mac at `~/Library/Application Support/Google/Refine/extensions/`.
