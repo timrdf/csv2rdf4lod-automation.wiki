@@ -1,0 +1,1 @@
+accepts a template to use to label the object of a resource-promoted column.
