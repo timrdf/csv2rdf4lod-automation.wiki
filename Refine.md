@@ -1,6 +1,6 @@
 ### Installing
 
-[issue 590](https://github.com/OpenRefine/OpenRefine/issues/590#issuecomment-24573085)'s `xattr -rd com.apple.quarantine Google\ Refine.app/` worked for me.
+Regarding the error "damaged and can't be opened. You should move it to the Trash.", [issue 590](https://github.com/OpenRefine/OpenRefine/issues/590#issuecomment-24573085)'s `xattr -rd com.apple.quarantine Google\ Refine.app/` worked for me.
 
 ### Installing extensions 
 
