@@ -1,0 +1,4 @@
+I've used Sesame for 5+ years, but some recent changes lead me to jot down some notes...
+
+
+* Jars named with "sdk" (e.g. [openrdf-sesame-2.7.9-sdk.tar.gz](http://sourceforge.net/projects/sesame/files/Sesame%202/2.7.9/)) include all lib dependencies.
