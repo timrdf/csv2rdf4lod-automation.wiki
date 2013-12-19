@@ -129,6 +129,8 @@ See our documentation for the latest [[vload]].
 
 (Jul 2013, Hugh Williams) You can post questions on the support forum or in the Virtuoso open source mailing list at http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VOSMailingLists
 
+(Dec 2013) mail archives: http://sourceforge.net/mailarchive/forum.php?forum_name=virtuoso-users
+
 
 ### Enabling reasoning in Virtuoso
 
