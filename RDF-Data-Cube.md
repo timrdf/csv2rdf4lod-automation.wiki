@@ -111,3 +111,19 @@ Benedikt
 [1] <http://www.aifb.kit.edu/web/Inproceedings3211>
 [2] <http://www.olap4j.org/>
 [3] <http://analytical-labs.com/>
+
+### Semantaqua's approach
+
+"Tim weighed 10 kilograms on 8 Nov 2013"
+
+```
+tw:TimLebo pol:hasMeasurement <#measure_1> .
+
+<#measure_1> 
+   a pol:Measurement;
+   <http://sweet.jpl.nasa.gov/2.1/reprSciUnits.owl#hasUnit> unit:kilogram ;
+   pol:hasValue "10"^^xsd:decimal ;
+   pol:hasCharacteristic pol:Weight ; # for example... this doesn't exist in the pollution ontology.
+   time:inXSDDateTime "2013-11-08T20:05:00-0500"^^xsd:dateTime ;
+.
+```
