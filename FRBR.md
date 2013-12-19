@@ -22,3 +22,7 @@ See [[frbr:mccusker2012parallel]] to see how we combined FRBR and cryptographic 
 *  Who to follow
     * @LibrarianLite
     * @paradoxstar
+
+#### Related tools
+
+* Given two sets of RDF facts, [rdfDiff](https://github.com/paulhoule/infovore/wiki/rdfDiff) will output the difference between them in the RDF Patch format.
