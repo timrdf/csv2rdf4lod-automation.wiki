@@ -45,7 +45,7 @@ The following pages describe how other systems benefit from using SDV organizati
     * `<xsl:param name="cr-dataset-id" select="'some-dataset'"/>`
     * `<xsl:param name="cr-version-id" select="'latest'"/>`
 * Passing SDV params to XSL:
-    * `saxon.sh ../../src/grddl.xsl xml ttl -v \`cr-sdv.sh --attribute-value\` -in manual/tags.log`
+    * `cr-sdv.sh --attribute-value`
 
 #### Recognizing that a process is "SDV situated"
 
