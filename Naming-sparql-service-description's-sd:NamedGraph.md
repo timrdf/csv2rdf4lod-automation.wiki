@@ -2,6 +2,8 @@
 
 ### What is first
 
+VoID finally [discusses using SD](http://www.w3.org/TR/void/#sparql-sd).
+
 Implementations of the technique introduced on this page:
 
 * in XSL: sparql-service-descriptions.xsl (key function shown <a href="#xsl-implementation">below</a>).
