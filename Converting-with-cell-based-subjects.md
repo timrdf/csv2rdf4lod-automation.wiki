@@ -154,3 +154,8 @@ Source code for example reproducing [RDF Data Cube's example](http://publishing-
 ### Historical note
 
 * This topic was previously discussed at <http://data-gov.tw.rpi.edu/wiki/Row-based_vs_Cell-based_csv2rdf4lod_conversions>.
+
+
+### What is next
+
+* http://www.w3.org/TR/vocab-data-cube/
