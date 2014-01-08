@@ -190,3 +190,7 @@ http://www.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtRDFDumpNQuad
 ### SPARQL 1.1 (and 1.1ish)
 
 http://answers.semanticweb.com/questions/11843/does-virtuoso-versions-60-support-sparql-11
+
+### Installing Virtuoso
+
+* http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VOSIndex gives an overview of versions
