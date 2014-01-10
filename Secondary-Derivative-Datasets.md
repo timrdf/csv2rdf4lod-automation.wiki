@@ -113,6 +113,11 @@ https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vo
 
 e.g. WCL use case
 
+
+#### pr-sparql-log
+
+An RDF dataset derived from `grep 'GET /sparql' /var/log/apache2/access.log`. This isn't implemented yet, but inspired by [Mariano Rico's email to dbpedia](http://sourceforge.net/mailarchive/message.php?msg_id=31831303). Some privacy concerns here...
+
 #### Available derived datasets
 
 * those in [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
@@ -121,6 +126,9 @@ e.g. WCL use case
 * SPARQL constructs ala WCL property chain use case.
 * https://github.com/timrdf/rdfstats/wiki
 * alchemy of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides.
+
+
+
 
 #### Implementing a derived dataset
 
