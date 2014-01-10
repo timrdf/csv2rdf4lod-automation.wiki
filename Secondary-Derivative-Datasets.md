@@ -121,13 +121,12 @@ An RDF dataset derived from `grep 'GET /sparql' /var/log/apache2/access.log`. Th
 Questions we could answer:
 * What clients are accessing my endpoint? (e.g. LODSPeaKr version 20130612, http://sparqles.okfn.org/, sindice?)
 
-I'm really not in the mood to dig into parsing apache logs.
+I'm *really* not in the mood to dig into parsing apache logs...
 
 * http://www.leancrew.com/all-this/2013/07/parsing-my-apache-logs/ provides some python
 
-What is the access.log pattern? My directive is `CustomLog /var/log/apache2/access.log combined` which [follows log pattern](http://httpd.apache.org/docs/2.2/mod/mod_log_config.html#customlog)
+What is the access.log pattern? My directive is `CustomLog /var/log/apache2/access.log combined` which [follows log pattern](http://httpd.apache.org/docs/2.2/mod/mod_log_config.html#customlog) `"%h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-agent}i\""`, with [meanings](http://httpd.apache.org/docs/2.2/mod/mod_log_config.html#page-header):
 
-`"%h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-agent}i\""`
 * `%h` Remote host
 * `%l` Remote logname (from identd, if supplied). This will return a dash unless mod_ident is present and IdentityCheck is set On.
 * `%u` Remote user (from auth; may be bogus if return status (%s) is 401)
