@@ -125,7 +125,19 @@ I'm really not in the mood to dig into parsing apache logs.
 
 * http://www.leancrew.com/all-this/2013/07/parsing-my-apache-logs/ provides some python
 
-What is the access.log pattern? My directive is `CustomLog /var/log/apache2/access.log combined` which [follows log pattern](http://httpd.apache.org/docs/2.2/mod/mod_log_config.html#customlog) `"%h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-agent}i\""`
+What is the access.log pattern? My directive is `CustomLog /var/log/apache2/access.log combined` which [follows log pattern](http://httpd.apache.org/docs/2.2/mod/mod_log_config.html#customlog)
+
+`"%h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-agent}i\""`
+* `%h` Remote host
+* `%l` Remote logname (from identd, if supplied). This will return a dash unless mod_ident is present and IdentityCheck is set On.
+* `%u` Remote user (from auth; may be bogus if return status (%s) is 401)
+* `%t` Time the request was received (standard english format)
+* `\"%r\"` First line of request
+* `%>s` Status. For requests that got internally redirected, this is the status of the *original* request --- %>s for the last.
+* `%b` Size of response in bytes, excluding HTTP headers. In CLF format, i.e. a '-' rather than a 0 when no bytes are sent.
+* `\"%{Referer}i\"` The contents of Foobar: header line(s) in the request sent to the server. 
+* `\"%{User-agent}i\"` The contents of Foobar: header line(s) in the request sent to the server. 
+
 
 An example log message:
 
