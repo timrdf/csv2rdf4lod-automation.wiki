@@ -130,7 +130,7 @@ What is the access.log pattern? My directive is `CustomLog /var/log/apache2/acce
 An example log message:
 
 ```
-192.168.1.62 - - [10/Jan/2014:02:33:11 +0000] "GET /sparql?show_inline=0&named_graph=&output=rdf&query=PREFIX+dcterms%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0APREFIX+void%3A+%3Chttp%3A%2F%2Frdfs.org%2Fns%2Fvoid%23%3E%0APREFIX+dcterms%3A++++%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0APREFIX+void%3A+++++++%3Chttp%3A%2F%2Frdfs.org%2Fns%2Fvoid%23%3E%0APREFIX+conversion%3A+%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fvocab%2Fconversion%2F%3E%0APREFIX+health%3A+++++%3Chttp%3A%2F%2Fpurl.org%2Ftwc%2Fhealth%2Fvocab%2F%3E%0A%0ACONSTRUCT+%7B%3Fdataset+%3Chttp%3A%2F%2Frdfs.org%2Fns%2Fvoid%23subset%3E+%3Fversioned+.%0A%3Fdataset+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2Fidentifier%3E+%3Fid+.%0A%7D+WHERE%7B%0A+%3Fdataset+void%3Asubset+%3Fversioned+.%0A+%3Fversioned+void%3Asubset+%3Flayer+.%0A++%3Chttp%3A%2F%2Fopendap.tw.rpi.edu%2Fsource%2Fus%2Fdataset%2Fcr-linksets%2Fversion%2F2014-Jan-10%3E+void%3Asubset+%3FthisVersioned+.%0A++%3FthisVersioned+void%3Asubset+%3FthisLayer+.%0A++%7B%0A+++%3Flayer+health%3AsharesCellValuesWith+%3FthisLayer+.%0A++%7Dunion%7B%0A+++%3FthisLayer+health%3AsharesCellValuesWith+%3Flayer+.%0A++%7D%0A++optional+%7B+%3Fdataset+dcterms%3Aidentifier+%3Fid+%7D%0A%7D%0A HTTP/1.1" 200 468 "-" "LODSPeaKr version 20130612"
+192.168.1.62 - - [10/Jan/2014:02:33:11 +0000] "GET /sparql?show_inline=0&named_graph=&output=rdf&query=... HTTP/1.1" 200 468 "-" "LODSPeaKr version 20130612"
 ```
 
 
