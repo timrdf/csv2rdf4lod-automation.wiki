@@ -195,3 +195,9 @@ http://answers.semanticweb.com/questions/11843/does-virtuoso-versions-60-support
 
 * http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VOSIndex gives an overview of versions
 * http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/UpgradingToVOS610 
+
+Moving from an aptitude-installed to installed-from-source:
+
+* `sudo aptitude remove virtuoso-opensource`
+* `sudo apt-get remove virtuoso-opensource`
+* `sudo apt-get autoremove`
