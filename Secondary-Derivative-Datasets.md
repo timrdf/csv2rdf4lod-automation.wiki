@@ -76,7 +76,7 @@ Some of the automated datasets only aggregate useful subsets of existing dataset
 * Aggregating DROID file metadata,
 * Aggregating Datasets' Conversion Metadata, 
 * Aggregating owl:sameAs links, 
-* Aggregating MetaDatasets - Datasets that describe datasets, 
+* Aggregating MetaDatasets,
 * Aggregating rdfs:isDefinedBy, 
 * Aggregating Turtle-in-comments, 
 * Aggregating a full dump,
