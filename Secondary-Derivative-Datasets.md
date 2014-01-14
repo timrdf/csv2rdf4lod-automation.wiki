@@ -115,8 +115,8 @@ The following datasets have been created for special applications and need to be
 * those in [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
     * [cr-mirror-ckan.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-mirror-ckan.py)
     * [cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh) ([needs a more efficient grep](https://github.com/timrdf/csv2rdf4lod-automation/issues/313))
-    * https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh
-    * https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh
+    * [cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh)
+    * [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh)
 * vcard address -> lat/long [cr-address-coordinates.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-address-coordinates.sh)
 * raw analysis
 * https://github.com/timrdf/rdfstats/wiki
