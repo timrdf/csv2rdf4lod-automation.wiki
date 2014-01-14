@@ -203,3 +203,9 @@ Moving from an aptitude-installed to installed-from-source:
 * `sudo apt-get autoremove`
 
 http://www.linuxfromscratch.org/blfs/view/svn/server/virtuoso.html looks very nice.
+
+### Changing the dba password through isql-v
+
+* http://docs.openlinksw.com/virtuoso/newadminui.html
+* http://symbolicdata.org/wiki/LocalSparqlEndpoint
+
