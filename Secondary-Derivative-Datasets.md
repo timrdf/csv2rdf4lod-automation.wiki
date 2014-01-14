@@ -66,6 +66,8 @@ Provide the argument, situate the trigger in the `version/latest` instead of jus
 
 If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates and becomes version controlled will likely break. Fortunately, Prizms will be able to recognize this inconsistency and use the naming convention to automatically fix the reference.
 
+### What's available
+
 #### Aggregated portions of other datasets
 
 Some of the automated datasets only aggregate useful subsets of existing datasets. See [[Aggregating subsets of converted datasets]] for a listing.
@@ -104,6 +106,8 @@ A more elaborate analysis would record whether the external URI was dereferencea
      dcterms:date "2013-09-13T12:28:31+00:00"^^xsd:date;
      a NotDereferencable .
 ```
+
+### In the works
 
 #### Deriving Between The Edge (BTE) Descriptions
 
