@@ -79,6 +79,8 @@ http://sindice.com/developers/publishing
 
 cr-pingback.sh will only collect the VoID and POST it to datahub.io [once per week](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh#L118).
 
+NOTE: cr-pingback.sh avoids overwriting any CKAN metadata, to be cautious. However, this prevents updates to the "links:" attribute fields to express connections to other lodcloud datasets. This could be relaxed to ensure regular updates of those links.
+
 ### What is next
 
 * cr-pingback.sh is listed among the [Secondary Derivative Datasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#cr-pingback).
