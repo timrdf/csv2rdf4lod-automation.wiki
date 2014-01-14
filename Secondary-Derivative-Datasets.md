@@ -53,7 +53,7 @@ lebot@hub:~/prizms/hub/data/source/hub$ git commit -m 'enabled pr-neighborlod'
 
 ##### CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID 
 
-Derived datasets are created with a source identifier for "us".
+Derived datasets are created with a source identifier for "us". `CSV2RDF4LOD_PUBLISH_OUR_SOURCE_ID ` is a [CSV2RDF4LOD environment variable](CSV2RDF4LOD environment variables) used to indicate our source identifier.
 
 ##### Avoiding redundant versions with the version "latest"
 
