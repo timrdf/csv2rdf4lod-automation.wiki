@@ -113,7 +113,7 @@ A more elaborate analysis would record whether the external URI was dereferencea
 The following datasets have been created for special applications and need to be generalized to suit any Prizms node.
 
 * those in [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
-    * [cr-mirror-ckan.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-mirror-ckan.py) (hasn't been exercised beyond healthdata use case; haven't had much need for it since)
+    * [cr-mirror-ckan.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-mirror-ckan.py) (hasn't been exercised beyond [healthdata use case](https://github.com/jimmccusker/twc-healthdata/wiki); haven't had much need for it since)
     * [cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh) ([needs a more efficient grep](https://github.com/timrdf/csv2rdf4lod-automation/issues/313))
     * [cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh) (works fine within cron; don't fix what's not broken)
     * [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) (works fine within cron; don't fix what's not broken)
