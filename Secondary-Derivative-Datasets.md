@@ -172,11 +172,10 @@ An example log message:
 * [a folder with name starting with "pr-" situated in the same directory as pr-enable-dataset.sh itself](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh#L60).
 * [any file annotated](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh#L62) as being a `#3> <> a conversion:RetrievalTrigger`.
 
-
-* [[Triggers]]
-* Include the [tic](tic turtle in comments) `#3> <> a conversion:RetrievalTrigger`
+To add your own secondary dataset,
+* Create a retrieval trigger according to the [[Triggers]] and [[SDV organization]] conventions.
+    * Accept arguments `[-n] [version-identifier]` for dry run and dataset version to use, respectively.
+* Include the [tic](tic turtle in comments) metadata `#3> <> a conversion:RetrievalTrigger` in your retrieval trigger.
 * **IF** the trigger is smart enough to not repeat itself mindlessly if called repeatedly, use `#3> <> a conversion:RetrievalTrigger, conversion:Idempotent;`
-* Arguments are `[-n] [version-identifier]`
-
 
 ### What is next
