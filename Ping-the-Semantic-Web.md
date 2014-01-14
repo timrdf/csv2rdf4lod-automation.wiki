@@ -73,6 +73,10 @@ See what they index in the last week:
 
 http://sindice.com/developers/publishing
 
+#### cr-pingback
+
+[cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) can be run from a csv2rdf4lod data root or a specific source organization directory (e.g. `data/source`, `data/source/us`, respectively). It dereferences the "/void" path of the data domain (e.g. http://opendap.tw.rpi.edu/void) and POSTs it to update datahub.io's dataset, which is determined by the [environment variable](CSV2RDF4LOD environment variables) `CSV2RDF4LOD_PUBLISH_DATAHUB_METADATA_OUR_BUBBLE_ID` (e.g. `twc-ieeevis` for http://datahub.io/dataset/twc-ieeevis). 
+
 ### What is next
 
 * csv2rdf4lod-automation does not announce new datasets by default; it must be setting the [[CSV2RDF4LOD environment variables]] `CSV2RDF4LOD_PUBLISH_ANNOUNCE_TO_SINDICE=true` and/or `CSV2RDF4LOD_PUBLISH_ANNOUNCE_TO_PTSW=true`.
