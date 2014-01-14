@@ -75,13 +75,13 @@ Some of the automated datasets only aggregate useful subsets of existing dataset
 * Aggregating DCAT metadata, 
 * Aggregating DROID file metadata,
 * Aggregating Datasets' Conversion Metadata, 
-* Provenance and metadata created from retrieval, tweaking, conversion, and aggregation, 
-* Sitemap, 
 * Aggregating owl:sameAs links, 
 * Aggregating MetaDatasets - Datasets that describe datasets, 
 * Aggregating rdfs:isDefinedBy, 
-* Aggregating Turtle-in-comments, and 
-* Aggregating a full dump.
+* Aggregating Turtle-in-comments, 
+* Aggregating a full dump,
+* Provenance and metadata created from retrieval, tweaking, conversion, and aggregation, and
+* Sitemaps.
 
 #### cr-isdefinedby
 
