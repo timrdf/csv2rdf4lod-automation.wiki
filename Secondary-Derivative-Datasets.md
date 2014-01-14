@@ -108,6 +108,10 @@ A more elaborate analysis would record whether the external URI was dereferencea
      a NotDereferencable .
 ```
 
+#### cr-pingback
+
+[cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh)
+
 ### In the works
 
 The following datasets have been created for special applications and need to be generalized to suit any Prizms node.
