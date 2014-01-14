@@ -70,6 +70,8 @@ sec=$(($RANDOM%15))
 sleep $sec
 ```
 
+Trigger crib sheets are [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#development-notes).
+
 #### 2) Preparation triggers
 
 A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermediate tweaks that may be required before conversion. Preparation triggers use files in `source/` and generate files in `manual/`.
