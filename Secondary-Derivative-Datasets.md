@@ -65,7 +65,7 @@ If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates a
 
 ##### Adding a secondary derived dataset
 
-See [below](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#implementing-a-derived-dataset).
+See [below](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#implementing-a-derived-dataset) for coverage on Aggregating DCAT metadata, Aggregating DROID file metadata, Aggregating Datasets' Conversion Metadata, Provenance and metadata created from retrieval, tweaking, conversion, and aggregation, Sitemap, Aggregating owl:sameAs links, Aggregating MetaDatasets - Datasets that describe datasets, Aggregating rdfs:isDefinedBy, Aggregating Turtle-in-comments, and Aggregating a full dump.
 
 ### What's available
 
