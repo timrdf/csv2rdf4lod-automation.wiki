@@ -124,7 +124,7 @@ A more elaborate analysis would record whether the external URI was dereferencea
 
 #### cr-sparql-sd
 
-* [fixing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Publishing-conversion-results-with-a-Virtuoso-triplestore#modifying-the-sparql-service-description) the /sparql localhost problem
+[cr-sparql-sd.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-sparql-sd.sh) fixes the ["http://localhost:8890/sparql" problem](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Publishing-conversion-results-with-a-Virtuoso-triplestore#modifying-the-sparql-service-description) when requesting /sparql.
 
 ```
 curl -H "Accept: application/rdf+xml" -L $CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT | \
