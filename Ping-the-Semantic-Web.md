@@ -81,4 +81,5 @@ cr-pingback.sh will only collect the VoID and POST it to datahub.io [once per we
 
 ### What is next
 
+* cr-pingback.sh is listed among the [Secondary Derivative Datasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#cr-pingback)
 * csv2rdf4lod-automation does not announce new datasets by default; it must be setting the [[CSV2RDF4LOD environment variables]] `CSV2RDF4LOD_PUBLISH_ANNOUNCE_TO_SINDICE=true` and/or `CSV2RDF4LOD_PUBLISH_ANNOUNCE_TO_PTSW=true`.
