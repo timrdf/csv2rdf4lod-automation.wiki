@@ -7,7 +7,7 @@
 ### What we will cover
 
 * [Enabling](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#enabling)
-* [What's available](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#available-derived-datasets)
+* [What's available](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#aggregated-portions-of-other-datasets)
 * [Implementing a derived dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#implementing-a-derived-dataset)
 
 ### Let's get to it!
