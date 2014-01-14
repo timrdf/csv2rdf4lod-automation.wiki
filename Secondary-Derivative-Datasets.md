@@ -181,7 +181,7 @@ This is done for specifically SVN paths [in opendap.tw](https://github.com/tethe
 
 * SPARQL constructs ala WCL property chain use case.
 
-[pr-neighborlod.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod.sh) sits on a SPARQL query that it edits in line. See notes about it [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#development-notes).
+[pr-neighborlod.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod.sh#L127) sits on a SPARQL query that it edits in line. See notes about it [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#development-notes).
 
 #### pr-sparql-log
 
