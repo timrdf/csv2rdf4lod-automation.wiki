@@ -122,6 +122,42 @@ A more elaborate analysis would record whether the external URI was dereferencea
 
 [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) See [[Ping the Semantic Web]].
 
+#### cr-sparql-sd
+
+* [fixing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Publishing-conversion-results-with-a-Virtuoso-triplestore#modifying-the-sparql-service-description) the /sparql localhost problem
+
+```
+curl -H "Accept: application/rdf+xml" -L $CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT | \
+   perl -pi -e "s|http://localhost:8890/sparql|$CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT|" > sparql.rdf
+```
+
+returns 
+
+```
+<?xml version="1.0" encoding="utf-8" ?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:sd="http://www.w3.org/ns/sparql-service-description#" >
+  <rdf:Description rdf:about="http://localhost:8890/sparql">
+    <rdf:type rdf:resource="http://www.w3.org/ns/sparql-service-description#Service" />
+    <sd:endpoint rdf:resource="http://localhost:8890/sparql" />
+    <sd:feature rdf:resource="http://www.w3.org/ns/sparql-service-description#UnionDefaultGraph" />
+    <sd:feature rdf:resource="http://www.w3.org/ns/sparql-service-description#DereferencesURIs" />
+    <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/SPARQL_Results_CSV" />
+    <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/N-Triples" />
+    <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/RDF_XML" />
+    <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/Turtle" />
+    <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/RDFa" />
+    <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/SPARQL_Results_XML" />
+    <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/N3" />
+    <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/SPARQL_Results_JSON" />
+    <sd:supportedLanguage rdf:resource="http://www.w3.org/ns/sparql-service-description#SPARQL10Query" />
+    <sd:url rdf:resource="http://localhost:8890/sparql" />
+  </rdf:Description>
+</rdf:RDF>
+```
+
 ### In the works
 
 The following datasets have been created for special applications and need to be generalized to suit any Prizms node.
@@ -135,7 +171,6 @@ The following datasets have been created for special applications and need to be
 * raw analysis
 * https://github.com/timrdf/rdfstats/wiki
 * [AlchemyAPI](https://github.com/timrdf/prizms/wiki/AlchemyAPI) of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides. (these need attribution to alchemy)
-* [fixing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Publishing-conversion-results-with-a-Virtuoso-triplestore#modifying-the-sparql-service-description) the /sparql localhost problem
 
 #### Deriving Between The Edge (BTE) Descriptions
 
