@@ -391,6 +391,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 
 * [bin/dataset/cr-sparql-sd.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-sparql-sd.sh)
     * Adopted trimmed version of Aggregation exemplar.
+    * Removed idempotency; we only want it to be run once.
 * data-carved-graphs-btes +
 * [bin/dataset/cr-aggregate-dcat.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-aggregate-dcat.sh) (Aggregation exemplar)+
     * reused softlink-safe `$this` logic
