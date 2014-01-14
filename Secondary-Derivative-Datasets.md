@@ -117,7 +117,7 @@ The following datasets have been created for special applications and need to be
     * cr-publish-tic-to-endpoint.sh (needs a more efficient grep)
     * https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh
     * https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh
-* vcard address -> lat/long
+* vcard address -> lat/long [cr-address-coordinates.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-address-coordinates.sh)
 * raw analysis
 * https://github.com/timrdf/rdfstats/wiki
 * alchemy of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides. (these need attribution to alchemy)
