@@ -110,7 +110,7 @@ A more elaborate analysis would record whether the external URI was dereferencea
 
 #### cr-pingback
 
-[cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh)
+[cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) See [[Ping the Semantic Web]].
 
 ### In the works
 
