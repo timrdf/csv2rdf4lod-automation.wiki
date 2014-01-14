@@ -191,6 +191,8 @@ To add your own secondary dataset,
 * Include the [tic](tic turtle in comments) metadata `#3> <> a conversion:RetrievalTrigger` in your retrieval trigger.
 * **IF** the trigger is smart enough to not repeat itself mindlessly if called repeatedly, use `#3> <> a conversion:RetrievalTrigger, conversion:Idempotent;`
 
+Once a dataset is enabled, [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L142) uses [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) to pull any retrieval [[triggers]] that are in the data root.
+
 Design principles: Monotonicity / Idempotency.
 
 ### What is next
