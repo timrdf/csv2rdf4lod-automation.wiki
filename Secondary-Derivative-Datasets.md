@@ -169,7 +169,7 @@ An example log message:
 #### Implementing a derived dataset
 
 [pr-enable-dataset.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh) offers to install any retrieval trigger that it finds by either of the following two methods:
-* [a folder named "pr-*" situated in the same directory as pr-enable-dataset.sh itself](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh#L60). These are the secondary datasets that are bundled with Prizms itself.
+* [a folder named "pr-*" situated in the same directory as pr-enable-dataset.sh itself](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh#L60). These are the secondary datasets that are bundled with Prizms itself, which are maintained on GitHub [here](https://github.com/timrdf/prizms/tree/master/bin/dataset).
 * [any file annotated](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh#L62) as being a `#3> <> a conversion:RetrievalTrigger`.
 
 To add your own secondary dataset,
