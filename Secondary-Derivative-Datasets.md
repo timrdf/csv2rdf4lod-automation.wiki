@@ -110,14 +110,21 @@ A more elaborate analysis would record whether the external URI was dereferencea
 
 ### In the works
 
+The following datasets have been created for special applications and need to be generalized to suit any Prizms node.
+
+* those in [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
+* vcard address -> lat/long
+* raw analysis
+* https://github.com/timrdf/rdfstats/wiki
+* alchemy of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides. (these need attribution to alchemy)
+
 #### Deriving Between The Edge (BTE) Descriptions
 
 https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vocabulary
 
 #### SPARQL CONSTRUCTs
 
-e.g. WCL use case
-
+* SPARQL constructs ala WCL property chain use case.
 
 #### pr-sparql-log
 
@@ -148,19 +155,6 @@ An example log message:
 ```
 192.168.1.62 - - [10/Jan/2014:02:33:11 +0000] "GET /sparql?show_inline=0&named_graph=&output=rdf&query=... HTTP/1.1" 200 468 "-" "LODSPeaKr version 20130612"
 ```
-
-
-#### Available derived datasets
-
-* those in [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
-* vcard address -> lat/long
-* raw analysis
-* SPARQL constructs ala WCL property chain use case.
-* https://github.com/timrdf/rdfstats/wiki
-* alchemy of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides.
-
-
-
 
 #### Implementing a derived dataset
 
