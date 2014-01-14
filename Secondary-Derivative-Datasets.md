@@ -189,7 +189,7 @@ To add your own secondary dataset,
 * Create a retrieval trigger according to the [[Triggers]] and [[SDV organization]] conventions.
     * Accept arguments `[-n] [version-identifier]` for dry run and dataset version to use, respectively.
 * Include the [tic](tic turtle in comments) metadata `#3> <> a conversion:RetrievalTrigger` in your retrieval trigger.
-* **IF** the trigger is smart enough to not repeat itself mindlessly if called repeatedly, use `#3> <> a conversion:RetrievalTrigger, conversion:Idempotent;`
+* **IF** the trigger is smart enough to not repeat itself mindlessly if called repeatedly, use `#3> <> a conversion:RetrievalTrigger, conversion:Idempotent;` The script [cr-idempotent.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-idempotent.sh) can be used to determine if a trigger is idempotent.
 
 Once a dataset is enabled, [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L142) uses [cr-retrieve.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-retrieve.sh) to pull any retrieval [[triggers]] that are in the data root (with arguments `cr-retrieve.sh -w --skip-if-exists`) .
 
