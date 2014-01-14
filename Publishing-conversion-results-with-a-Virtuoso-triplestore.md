@@ -183,7 +183,7 @@ ns1:fake_instance	rdf:type	ns2:TrustworthinessGradeC .
 
 Virtuoso returns the RDF in graph named `http://localhost:8890/sparql` when the endpoint URL (e.g. http://ieeevis.tw.rpi.edu/sparql) is dereferenced. So, update that named graph to change what RDF is returned when the endpoint URL is dereferenced. See [this email](http://sourceforge.net/mailarchive/message.php?msg_id=31507723).
 
-Fixable using one of the provided [Secondary Derivative Datasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets).
+Fixable using one of the provided [Secondary Derivative Datasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets): [cr-sparql-sd](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#cr-sparql-sd).
 
 ### Dumping N-Quads
 
