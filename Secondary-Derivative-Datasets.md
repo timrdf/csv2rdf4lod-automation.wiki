@@ -136,12 +136,12 @@ returns
 ```
 <?xml version="1.0" encoding="utf-8" ?>
 <rdf:RDF
-    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-    xmlns:sd="http://www.w3.org/ns/sparql-service-description#" >
-  <rdf:Description rdf:about="http://localhost:8890/sparql">
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+	xmlns:sd="http://www.w3.org/ns/sparql-service-description#" >
+  <rdf:Description rdf:about="http://opendap.tw.rpi.edu/sparql">
     <rdf:type rdf:resource="http://www.w3.org/ns/sparql-service-description#Service" />
-    <sd:endpoint rdf:resource="http://localhost:8890/sparql" />
+    <sd:endpoint rdf:resource="http://opendap.tw.rpi.edu/sparql" />
     <sd:feature rdf:resource="http://www.w3.org/ns/sparql-service-description#UnionDefaultGraph" />
     <sd:feature rdf:resource="http://www.w3.org/ns/sparql-service-description#DereferencesURIs" />
     <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/SPARQL_Results_CSV" />
@@ -153,9 +153,8 @@ returns
     <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/N3" />
     <sd:resultFormat rdf:resource="http://www.w3.org/ns/formats/SPARQL_Results_JSON" />
     <sd:supportedLanguage rdf:resource="http://www.w3.org/ns/sparql-service-description#SPARQL10Query" />
-    <sd:url rdf:resource="http://localhost:8890/sparql" />
+    <sd:url rdf:resource="http://opendap.tw.rpi.edu/sparql" />
   </rdf:Description>
-</rdf:RDF>
 ```
 
 ### In the works
