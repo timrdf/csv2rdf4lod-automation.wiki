@@ -127,6 +127,8 @@ The following datasets have been created for special applications and need to be
 
 https://github.com/timrdf/vsr/wiki/Characterizing-a-list-of-RDF-node-URIs#bte-vocabulary
 
+This is done for specifically SVN paths [in opendap.tw](https://github.com/tetherless-world/opendap/tree/master/data/source/us/opendap-svn-file-hierarchy/version/2014-Jan-07). It doesn't make sense to explode the BTE for the entire Prizms node, so we need to figure out a good general case subset of URIs to process.
+
 #### SPARQL CONSTRUCTs
 
 * SPARQL constructs ala WCL property chain use case.
