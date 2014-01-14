@@ -67,6 +67,10 @@ Provide the argument, situate the trigger in the `version/latest` instead of jus
 
 If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates and becomes version controlled will likely break. Fortunately, Prizms will be able to recognize this inconsistency and use the naming convention to automatically fix the reference.
 
+##### Adding a secondary derived dataset
+
+See [below](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#implementing-a-derived-dataset).
+
 ### What's available
 
 #### Aggregated portions of other datasets
