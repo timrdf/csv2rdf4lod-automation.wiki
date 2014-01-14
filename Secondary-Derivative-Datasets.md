@@ -71,7 +71,17 @@ See [below](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Deri
 
 #### Aggregated portions of other datasets
 
-Some of the automated datasets only aggregate useful subsets of existing datasets -- they don't derive new information but simply repackage what exists. See [[Aggregating subsets of converted datasets]] for a coverage on Aggregating DCAT metadata, Aggregating DROID file metadata, Aggregating Datasets' Conversion Metadata, Provenance and metadata created from retrieval, tweaking, conversion, and aggregation, Sitemap, Aggregating owl:sameAs links, Aggregating MetaDatasets - Datasets that describe datasets, Aggregating rdfs:isDefinedBy, Aggregating Turtle-in-comments, and Aggregating a full dump.
+Some of the automated datasets only aggregate useful subsets of existing datasets -- they don't derive new information but simply repackage what exists. See [[Aggregating subsets of converted datasets]] for coverage on:
+* Aggregating DCAT metadata, 
+* Aggregating DROID file metadata,
+* Aggregating Datasets' Conversion Metadata, 
+* Provenance and metadata created from retrieval, tweaking, conversion, and aggregation, 
+* Sitemap, 
+* Aggregating owl:sameAs links, 
+* Aggregating MetaDatasets - Datasets that describe datasets, 
+* Aggregating rdfs:isDefinedBy, 
+* Aggregating Turtle-in-comments, and 
+* Aggregating a full dump.
 
 #### cr-isdefinedby
 
