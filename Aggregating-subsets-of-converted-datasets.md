@@ -389,63 +389,65 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 
 (See [this list](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions#directory-type-sensitive-processing), too)
 
-* data-carved-graphs-btes
-* [bin/dataset/cr-aggregate-dcat.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-aggregate-dcat.sh) (Aggregation exemplar)
+* [bin/dataset/cr-sparql-sd.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-sparql-sd.sh) (New dataset exemplar)
+    * ?
+* data-carved-graphs-btes +
+* [bin/dataset/cr-aggregate-dcat.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-aggregate-dcat.sh) (Aggregation exemplar)+
     * reused softlink-safe `$this` logic
     * reused dryrun conditional
-* [bin/dataset/pr-neighborlod.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod.sh) (New dataset exemplar)
+* [bin/dataset/pr-neighborlod.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod.sh) (New dataset exemplar)+
     * updated `$this` and `$HOME` logic when is a soft link, augments `PATH` and `CLASSPATH` in-line.
     * updated the "retrieve from local endpoint" pattern to a variable for the query file.
     * removed check to prevent attempt to make worthwhile version (removes itself if not worthwhile)
     * modifies SPARQL template before execution
     * swaps SPARQL query from subject-based to object-based when the former runs dry.
-* [bin/secondary/cr-aggregate-eparams.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-aggregate-eparams.sh) +
+* [bin/secondary/cr-aggregate-eparams.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-aggregate-eparams.sh) ++
     * pushd conversion root
     * more complete "SDV" naming logic
     * removed all graph naming/clearing clutter
     * handles "$0" when is a soft link
     * includes the `#3> <> a conversion:RetrievalTrigger;` that [pr-enable-dataset.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#enabling) needs to list.
-* [pr-spobal-ng.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh) ++
+* [pr-spobal-ng.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh) +++
     * removes retrieval attempt if it did not become worthwhile.
     * should be extended to accept the sd:name to process.
-* WCL's asset-alchemyapi/retrieve.sh +++ 
+* WCL's asset-alchemyapi/retrieve.sh ++++
     * accepts the URI to analyze, or uses cache-queries.sh to SPARQL query for those that need to be analyzed.
-* WCL's property-chains/retrieve.sh ++++
+* WCL's property-chains/retrieve.sh +++++
     * retrieves with cache-queries.sh
     * recursively generates versions until no triples returned
     * cheats on loading (vload) - needs to be cleaned up.
-* [bin/cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) +++++* 
+* [bin/cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-pingback.sh) ++++++* 
     * does not depend on `CSV2RDF4LOD_HOME`; 
     * can run from source directory; 
     * runs without "cr:auto" argument; 
     * CUT a lot of the file aggregation stuff; 
     * bails if run within last week -- see cr-publish-droid-to-endpoint.sh or older
-* [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) ++++++
+* [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh) +++++++
     * avoids using aggregate-source-rdf.sh
-* [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) +++++++
+* [bin/cr-publish-droid-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-droid-to-endpoint.sh) ++++++++
     * uses `# - - - -` to delineate the source/* linking; 
     * links into source/ via "sdv".ttl
-* bin/cr-publish-isdefinedby-to-endpoint.py +++++++++
-* bin/cr-publish-isdefinedby-to-endpoint.sh +++++++++
+* bin/cr-publish-isdefinedby-to-endpoint.py ++++++++++
+* bin/cr-publish-isdefinedby-to-endpoint.sh ++++++++++
     * checks for $CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT; 
     * wraps python; 
     * uses aggregate-source-rdf.sh `--link-as-latest`; 
     * works from `cr:data-root cr:source cr:dataset cr:directory-of-versions` not just `cr:data-root cr:source`
-* bin/cr-publish-cockpit.sh +++++++++ 
+* bin/cr-publish-cockpit.sh ++++++++++ 
     * just hops into cockpit and runs `convert-aggregate.sh`
-* bin/cr-publish-params-to-endpoint.sh +++++++ 
+* bin/cr-publish-params-to-endpoint.sh ++++++++ 
     * uses aggregate-source-rdf.sh `--link-as-latest`
-* [bin/cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh) ++++++++ 
+* [bin/cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh) +++++++++ 
     * links into source/ by for loop tally; 
     * processes source into automatic
-* bin/cr-publish-void-to-endpoint.sh ++++++++ 
+* bin/cr-publish-void-to-endpoint.sh +++++++++ 
     * uses `--link-as-latest`
-* bin/cr-publish-dcat-to-endpoint.sh ++++++++ 
+* bin/cr-publish-dcat-to-endpoint.sh +++++++++ 
     * uses publish/bin to load/delete graph; 
     * uses dryrun.sh $dryrun ending; 
     * uses aggregate-source-rdf.sh  (not link latest); 
     * links into source/"$sdv".ttl with a for loop
-* bin/cr-publish-sameas-to-endpoint.sh +++++++++ 
+* bin/cr-publish-sameas-to-endpoint.sh ++++++++++ 
     * still did its own graph loading with vload; 
     * should use aggregate-source-rdf.sh
 
