@@ -312,6 +312,8 @@ WHERE {
 
 ### 7/9 Aggregating rdfs:isDefinedBy
 
+See [cr-isdefinedby](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#cr-isdefinedby).
+
 ### 8/9 Turtle-in-comments
 
 [cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh)
