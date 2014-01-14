@@ -120,7 +120,7 @@ The following datasets have been created for special applications and need to be
 * vcard address -> lat/long [cr-address-coordinates.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-address-coordinates.sh)
 * raw analysis
 * https://github.com/timrdf/rdfstats/wiki
-* alchemy of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides. (these need attribution to alchemy)
+* [AlchemyAPI](https://github.com/timrdf/prizms/wiki/AlchemyAPI) of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides. (these need attribution to alchemy)
 * [fixing](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Publishing-conversion-results-with-a-Virtuoso-triplestore#modifying-the-sparql-service-description) the /sparql localhost problem
 
 #### Deriving Between The Edge (BTE) Descriptions
