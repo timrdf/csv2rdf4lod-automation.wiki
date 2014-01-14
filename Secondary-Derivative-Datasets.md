@@ -211,7 +211,7 @@ An example log message:
 192.168.1.62 - - [10/Jan/2014:02:33:11 +0000] "GET /sparql?show_inline=0&named_graph=&output=rdf&query=... HTTP/1.1" 200 468 "-" "LODSPeaKr version 20130612"
 ```
 
-#### Implementing a derived dataset
+### Implementing a derived dataset
 
 [pr-enable-dataset.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh) offers to install any retrieval trigger that it finds by either of the following two methods:
 * [Any file named "pr-*" situated in the same directory as pr-enable-dataset.sh itself](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh#L60). These are the secondary datasets that are bundled with Prizms itself, which are maintained on GitHub [here](https://github.com/timrdf/prizms/tree/master/bin/dataset).
