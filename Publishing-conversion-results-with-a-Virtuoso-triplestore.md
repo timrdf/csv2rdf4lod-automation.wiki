@@ -209,3 +209,9 @@ http://www.linuxfromscratch.org/blfs/view/svn/server/virtuoso.html looks very ni
 * http://docs.openlinksw.com/virtuoso/newadminui.html
 * http://symbolicdata.org/wiki/LocalSparqlEndpoint
 
+```
+/usr/local/bin/isql-v 1111 dba dba
+set password dba SOMEOTHERPASSWORD;
+exit;
+```
+
