@@ -3,6 +3,7 @@
 * [CKAN](https://github.com/timrdf/DataFAQs/wiki/CKAN) - a walk through of how to add and annotate dataset entries (and the extra requirements to suit the lodcloud group).
 * [[One click data dump]] - easy access to the list of all URIs in a csv2rdf4lod node.
 * https://github.com/jimmccusker/twc-healthdata/wiki/Listing-twc-healthdata-as-a-LOD-Cloud-Bubble
+* The analysis described in this page can be enabled as part of csv2rdf4lod's [[Secondary Derivative Datasets]] framework.
 
 ### What we will cover
 
