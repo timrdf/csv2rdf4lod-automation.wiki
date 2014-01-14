@@ -168,6 +168,11 @@ An example log message:
 
 #### Implementing a derived dataset
 
+[pr-enable-dataset.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh) offers to install any retrieval trigger that it finds by either of the following two methods:
+* [a folder with name starting with "pr-" situated in the same directory as pr-enable-dataset.sh itself](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh#L60).
+* [any file annotated](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh#L62) as being a `#3> <> a conversion:RetrievalTrigger`.
+
+
 * [[Triggers]]
 * Include the [tic](tic turtle in comments) `#3> <> a conversion:RetrievalTrigger`
 * **IF** the trigger is smart enough to not repeat itself mindlessly if called repeatedly, use `#3> <> a conversion:RetrievalTrigger, conversion:Idempotent;`
