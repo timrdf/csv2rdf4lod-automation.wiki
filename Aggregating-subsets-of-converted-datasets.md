@@ -398,6 +398,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
     * updated the "retrieve from local endpoint" pattern to a variable for the query file.
     * removed check to prevent attempt to make worthwhile version (removes itself if not worthwhile)
     * modifies SPARQL template before execution
+    * swaps SPARQL query from subject-based to object-based when the former runs dry.
 * [bin/secondary/cr-aggregate-eparams.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-aggregate-eparams.sh) +
     * pushd conversion root
     * more complete "SDV" naming logic
