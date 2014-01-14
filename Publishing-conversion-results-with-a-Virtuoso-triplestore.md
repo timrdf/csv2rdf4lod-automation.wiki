@@ -201,3 +201,5 @@ Moving from an aptitude-installed to installed-from-source:
 * `sudo aptitude remove virtuoso-opensource`
 * `sudo apt-get remove virtuoso-opensource`
 * `sudo apt-get autoremove`
+
+http://www.linuxfromscratch.org/blfs/view/svn/server/virtuoso.html looks very nice.
