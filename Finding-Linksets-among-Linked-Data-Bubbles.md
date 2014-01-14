@@ -71,6 +71,11 @@ md5.sh -qs http://datahub.io/dataset/twc-healthdata`date +%s`http://datahub.io/d
 2000c93158fafa9776550172052af7dc
 ```
 
+#### Where this has been applied
+
+* http://ieeevis.tw.rpi.edu/instances/void:Linkset
+* http://healthdata.tw.rpi.edu/instances/void:Linkset
+
 #### Limitations of this approach
 
 This is cheaper to calculate because we don't need to go through the hassle of finding and retrieving the full data dump of each bubble, and we don't have as much instance data to process. However, this will miss connections between our bubble and others' when they mention the same URIs that we do, but are not in their own namespace.
