@@ -171,7 +171,7 @@ An example log message:
 [pr-enable-dataset.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh) offers to install any retrieval trigger that it finds by either of the following two methods:
 * [a folder named "pr-*" situated in the same directory as pr-enable-dataset.sh itself](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh#L60). These are the secondary datasets that are bundled with Prizms itself, which are maintained on GitHub [here](https://github.com/timrdf/prizms/tree/master/bin/dataset).
 * [any file annotated](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-enable-dataset.sh#L62) as being a `#3> <> a conversion:RetrievalTrigger`. This allows any Prizms node instance to add their own secondary derived datasets, which could be in turn used by other Prizms nodes.
-    * csv2rdf4lod follows the [bin/dataset/<script>](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/dataset) convention for several of its secondary derived dataset triggers.
+    * csv2rdf4lod follows the [bin/dataset/*script*](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/dataset) convention for several of its secondary derived dataset triggers.
 
 To add your own secondary dataset,
 * Create a retrieval trigger according to the [[Triggers]] and [[SDV organization]] conventions.
