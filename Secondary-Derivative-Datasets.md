@@ -13,10 +13,6 @@
 
 ### Let's get to it!
 
-#### Design principles
-
-Monotonicity / Idempotency.
-
 #### Enabling
 
 [pr-enable-dataset.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-spobal-ng.sh) provides the ability to enable any of of the built-in secondary derived datasets that come with [Prizms](https://github.com/timrdf/prizms/wiki). Running it from within the conversion [data root](csv2rdf4lod automation data root) without any parameters shows the status for all available derived datasets.
@@ -178,5 +174,7 @@ To add your own secondary dataset,
     * Accept arguments `[-n] [version-identifier]` for dry run and dataset version to use, respectively.
 * Include the [tic](tic turtle in comments) metadata `#3> <> a conversion:RetrievalTrigger` in your retrieval trigger.
 * **IF** the trigger is smart enough to not repeat itself mindlessly if called repeatedly, use `#3> <> a conversion:RetrievalTrigger, conversion:Idempotent;`
+
+Design principles: Monotonicity / Idempotency.
 
 ### What is next
