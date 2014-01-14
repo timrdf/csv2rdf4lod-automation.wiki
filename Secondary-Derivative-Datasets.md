@@ -181,6 +181,8 @@ This is done for specifically SVN paths [in opendap.tw](https://github.com/tethe
 
 * SPARQL constructs ala WCL property chain use case.
 
+pr-neighborlod.sh sits on a SPARQL query that it edits in line. See [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#development-notes).
+
 #### pr-sparql-log
 
 An RDF dataset derived from `grep 'GET /sparql' /var/log/apache2/access.log`. This isn't implemented yet, but inspired by [Mariano Rico's email to dbpedia](http://sourceforge.net/mailarchive/message.php?msg_id=31831303). Some privacy concerns here... 
