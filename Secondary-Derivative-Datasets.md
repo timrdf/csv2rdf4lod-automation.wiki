@@ -67,6 +67,28 @@ If you mirror a Prizms node, the soft link that `pr-enable-dataset.sh` creates a
 
 See [below](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#implementing-a-derived-dataset).
 
+##### Disabling
+
+(yes, we need to wrap this)
+
+```
+lebot@opendap:~/prizms/opendap/data/source$ pr-enable-dataset.sh 
+Available datasets:
+   ...
+   cr-isdefinedby   is enabled at us/cr-isdefinedby/version/retrieve.sh (/home/lebot/opt/prizms/repos/csv2rdf4lod-automation/bin/dataset/cr-isdefinedby.sh)
+```
+
+we see it's just a soft link:
+
+```
+ls -lt us/cr-isdefinedby/version/latest/retrieve.sh 
+
+us/cr-isdefinedby/version/latest/retrieve.sh -> /home/lebot/opt/prizms/repos/csv2rdf4lod-automation/bin/dataset/cr-isdefinedby.sh
+```
+
+So, it's save to remove it with `git rm us/cr-isdefinedby/version/latest/retrieve.sh`
+
+
 ### What's available
 
 #### Aggregated portions of other datasets
