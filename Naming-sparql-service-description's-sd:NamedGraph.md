@@ -2,7 +2,8 @@
 
 ### What is first
 
-VoID finally [discusses using SD](http://www.w3.org/TR/void/#sparql-sd).
+* VoID finally [discusses using SD](http://www.w3.org/TR/void/#sparql-sd).
+* LODSPeaKr uses a named graph naming convention, e.g. NGs with sd:name `http://opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn` use ["graph/" in the URI](http://opendap.tw.rpi.edu/graph/http/opendap.tw.rpi.edu/source/opendap-org/dataset/opendap/version/svn).
 
 Implementations of the technique introduced on this page:
 
