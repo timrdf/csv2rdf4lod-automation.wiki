@@ -106,10 +106,16 @@ Deriving SPO Balance
 * [pr-spobal-ng](https://github.com/timrdf/prizms/wiki/pr-spobal-ng) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for every named graph in a Prizms node's SPARQL endpoint.
 * [pr-spobal-full-dump](https://github.com/timrdf/prizms/wiki/pr-spobal-full-dump) calculates [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) for the Prizms node's full RDF dump.
 
-pr-spobal-ng does incremental analysis to new named graphs that appear and are not yet summarized, so do not enable it as a "latest":
+pr-spobal-ng does incremental analysis to new named graphs that appear and are not yet summarized, so **do not** enable it as a "latest":
 
 ```
 Q: Enable derived dataset 'pr-spobal-ng' as 'latest version only'? [y/n] n
+```
+
+pr-spobal-full-dump analyzes the ENTIRE Prizms endpoint, so it's probably best only to **enable it as a "latest"**:
+
+```
+Q: Enable derived dataset 'pr-spobal-full-dump' as 'latest version only'? [y/n] y
 ```
 
 #### pr-neighborlod
