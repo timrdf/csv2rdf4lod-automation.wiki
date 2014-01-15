@@ -161,6 +161,7 @@ returns
 
 The following datasets have been created for special applications and need to be generalized to suit any Prizms node.
 
+* triple counts on named graphs loaded. By either SELECT COUNT or walking the provenance (or both, and looking for inconsistencies). e.g. http://opendap.tw.rpi.edu/namedGraphs; the void:Datasets mentioned don't have void:triples.
 * those in [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
     * [cr-mirror-ckan.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-mirror-ckan.py) (hasn't been exercised beyond [healthdata use case](https://github.com/jimmccusker/twc-healthdata/wiki); haven't had much need for it since)
     * [cr-publish-tic-to-endpoint.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-tic-to-endpoint.sh) ([needs a more efficient grep](https://github.com/timrdf/csv2rdf4lod-automation/issues/313))
