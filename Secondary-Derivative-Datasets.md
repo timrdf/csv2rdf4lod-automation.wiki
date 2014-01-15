@@ -109,7 +109,8 @@ Some of the automated datasets only aggregate useful subsets of existing dataset
 
 [cr-isdefinedby.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-isdefinedby.sh) gathers up all predicates and classes occurring in a Prizms node and asserts [rdfs:isDefinedBy](http://www.w3.org/TR/rdf-schema/#ch_isdefinedby) its namespace and [prov:wasAttributedTo](http://www.w3.org/TR/prov-o/#wasAttributedTo) its domain. This is used in the web site to organize terminology that occurs in the data. Find all asserted properties and classes, and assert rdfs:isDefinedBy to their namespace.
 
-* This dataset is incremental, and thus should be enabled at the version level (not as a "latest").
+* This dataset is incremental, so **do not** enable it as a "latest version only":
+* `Q: Enable derived dataset 'pr-spobal-full-dump' as 'latest version only'? [y/n] n`
 
 #### cr-linksets
 
