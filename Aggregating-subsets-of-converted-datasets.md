@@ -390,7 +390,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 (See [this list](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions#directory-type-sensitive-processing), too)
 
 * [opendap-svn-file-hierarchy](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-svn-file-hierarchy/version/retrieve.sh)
-    * Adapted from pr-neighborlod.sh
+    * Adapted from pr-neighborlod.sh; took out $rq2 handling, soft link PATH handling.
 * [bin/dataset/cr-sparql-sd.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-sparql-sd.sh) +
     * Adopted trimmed version of Aggregation exemplar.
     * Removed idempotency; we only want it to be run once.
