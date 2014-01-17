@@ -219,6 +219,8 @@ exit;
 
 ### Timeouts
 
+`Virtuoso S1T00 Error SR171: Transaction timed out`
+
 * http://boards.openlinksw.com/phpBB3/viewtopic.php?f=12&t=436
 * http://docs.openlinksw.com/virtuoso/anytimequeries.html
     * "A request to SPARQL web service endpoint may specify the timeout as an additoional &timeout=<milliseconds> parameter. The parameter value should be equal to or greater than 1000, otherwise it will be ignored. If SPARQL Virtuoso configuration file contains MaxQueryExecutionTime parameter and its value is greater than or equal to 1000 then the actual "anytime" timeout is the minimum of the requested value and the value in the configuration file."
