@@ -217,3 +217,27 @@ set password dba SOMEOTHERPASSWORD;
 exit;
 ```
 
+### Timeouts
+
+* http://boards.openlinksw.com/phpBB3/viewtopic.php?f=12&t=436
+* http://docs.openlinksw.com/virtuoso/anytimequeries.html
+* http://docs.openlinksw.com/virtuoso/dbadm.html#ini_SPARQL
+
+[virtuoso-install-info.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/virtuoso-install-info.sh)
+
+```
+virtuoso-install-info.sh --help
+...
+method: upstream-source
+virtuoso_t: /usr/local/bin/virtuoso-t
+isql:       /usr/local/bin/isql-v
+ini:        /usr/local/var/lib/virtuoso/db/virtuoso.ini
+log:        /usr/local/var/lib/virtuoso/db/virtuoso.log
+init_d:     /etc/init.d/virtuoso-opensource
+
+sudo vi /usr/local/var/lib/virtuoso/db/virtuoso.ini
+     MaxQueryExecutionTime       = 400   ; in seconds
+
+sudo /etc/init.d/virtuoso-opensource stop
+sudo /etc/init.d/virtuoso-opensource start
+```
