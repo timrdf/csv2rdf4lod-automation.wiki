@@ -221,6 +221,7 @@ exit;
 
 * http://boards.openlinksw.com/phpBB3/viewtopic.php?f=12&t=436
 * http://docs.openlinksw.com/virtuoso/anytimequeries.html
+    * "A request to SPARQL web service endpoint may specify the timeout as an additoional &timeout=<milliseconds> parameter. The parameter value should be equal to or greater than 1000, otherwise it will be ignored. If SPARQL Virtuoso configuration file contains MaxQueryExecutionTime parameter and its value is greater than or equal to 1000 then the actual "anytime" timeout is the minimum of the requested value and the value in the configuration file."
 * http://docs.openlinksw.com/virtuoso/dbadm.html#ini_SPARQL
 
 [virtuoso-install-info.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/virtuoso-install-info.sh)
@@ -241,3 +242,5 @@ sudo vi /usr/local/var/lib/virtuoso/db/virtuoso.ini
 sudo /etc/init.d/virtuoso-opensource stop
 sudo /etc/init.d/virtuoso-opensource start
 ```
+
+[cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh) could be modified to set `&timeout=<milliseconds>` parameter
