@@ -150,6 +150,32 @@ WHERE {
 
 #### --limit-offset
 
-The `--limit-offset` argument will 
+The `--limit-offset` argument will cause `cache-queries.sh` to iterate the given query with the `OFFSET` keyword until no useful results are returned.
+
+For example, with a SPARQL query file `svn-files.rq` already containing at `LIMIT`:
+
+```
+construct {
+   ?svn a rdfs:Resource;
+      prov:wasAttributedTo ?developer .
+}
+where {
+...
+}
+limit 1000000
+```
+
+We can run the query with the argument `--limit-offset` to get the one result:
+
+```
+data/source/us/opendap-svn-file-hierarchy/version/blah$ 
+ cache-queries.sh http://opendap.tw.rpi.edu/sparql -o ttl -q ../../src/svn-files.rq -od source
+
+data/source/us/opendap-svn-file-hierarchy/version/blah$ 
+ ls -ln source/
+
+-rw-r--r-- 1 528 301 221661 2014-01-19 16:30 svn-files.rq.ttl
+-rw-r--r-- 1 528 301   7719 2014-01-19 16:30 svn-files.rq.ttl.prov.ttl
+```
 
 ### What is next?
