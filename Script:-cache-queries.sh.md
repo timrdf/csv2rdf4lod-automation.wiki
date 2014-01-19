@@ -6,6 +6,8 @@
 
 ### What we will cover
 
+This page describes how to use [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh) to query a SPARQL endpoint and capturing the provenance of your query.
+
 ### Let's get to it!
 
 __Path:__ `$CSV2RDF4LOD_HOME/bin/util/cache-queries.sh`
