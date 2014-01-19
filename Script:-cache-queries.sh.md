@@ -152,7 +152,7 @@ WHERE {
 
 The `--limit-offset` argument will cause `cache-queries.sh` to iterate the given query with the `OFFSET` keyword until no useful results are returned.
 
-For example, with a SPARQL query file `svn-files.rq` already containing at `LIMIT`:
+For example, with a SPARQL query file [svn-files.rq](https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-svn-file-hierarchy/src/svn-files.rq) already containing at `LIMIT`:
 
 ```
 construct {
