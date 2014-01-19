@@ -190,4 +190,6 @@ data/source/us/opendap-svn-file-hierarchy/version/blah$
 ???
 ```
 
+If `--limit-offset` is specified, but no `LIMIT` is found in the original query, then a default `LIMIT` of 10,000 will be used. Or, the LIMIT to use can be defined as `--limit-offset 100000`
+
 ### What is next?
