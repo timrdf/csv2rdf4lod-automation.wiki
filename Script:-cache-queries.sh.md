@@ -165,7 +165,7 @@ where {
 limit 1000000
 ```
 
-We can run the query with the argument `--limit-offset` to get the one result:
+We can run the query **without** the argument `--limit-offset` to get the *one* result that follows from submitting the query exactly as-is:
 
 ```
 data/source/us/opendap-svn-file-hierarchy/version/blah$ 
@@ -176,6 +176,18 @@ data/source/us/opendap-svn-file-hierarchy/version/blah$
 
 -rw-r--r-- 1 528 301 221661 2014-01-19 16:30 svn-files.rq.ttl
 -rw-r--r-- 1 528 301   7719 2014-01-19 16:30 svn-files.rq.ttl.prov.ttl
+```
+
+But, if we want to get all results, we can **add** the argument `--limit-offset` to get all results, in chunks of the `LIMIT` defined in the original query:
+
+```
+data/source/us/opendap-svn-file-hierarchy/version/blah$ 
+ cache-queries.sh http://opendap.tw.rpi.edu/sparql -o ttl -q ../../src/svn-files.rq --limit-offset -od source
+
+data/source/us/opendap-svn-file-hierarchy/version/blah$ 
+ ls -ln source/
+
+???
 ```
 
 ### What is next?
