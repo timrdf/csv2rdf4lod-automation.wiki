@@ -1,10 +1,16 @@
 <center>csv2rdf4lod-automation is licensed under the [Apache License, Version 2.0](https://github.com/timrdf/csv2rdf4lod-automation/wiki/License)</center>
 
-See [[Querying datasets created by csv2rdf4lod]].
+### What is first
+
+* See [[Querying datasets created by csv2rdf4lod]].
+
+### What we will cover
+
+### Let's get to it!
 
 __Path:__ `$CSV2RDF4LOD_HOME/bin/util/cache-queries.sh`
 
-### Usage:
+#### Usage:
 
     usage: cache-queries.sh <endpoint> [-p {output,format}] [-o {sparql,gvds,xml,exhibit,csv}+] [-q a.sparql b.sparql ...]*
         execute SPARQL queries against an endpoint requesting the given output formats
@@ -14,11 +20,11 @@ __Path:__ `$CSV2RDF4LOD_HOME/bin/util/cache-queries.sh`
         default -o : sparql xml
         default -q : *.sparql *.rq
 
-### Description
+#### Description
 
 Generalized to handle LOGD's SparqlProxy and DBpedia (they use different att-vars to control output).
 
-### Example Usage
+#### Example Usage
 
 Have a SPARQL query in a file:
 ```
@@ -139,3 +145,9 @@ WHERE {
 } order by ?type""";
 .
 ```
+
+#### --limit-offset
+
+The `--limit-offset` argument will 
+
+### What is next?
