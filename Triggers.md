@@ -25,8 +25,7 @@ Retrieval triggers generate files in a [[conversion cockpit]]'s `source/` direct
 #3> @prefix dcterms: <http://purl.org/dc/terms/> .
 #3> @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
 #3> 
-#3> <#>
-#3>    a conversion:RetrievalTrigger, doap:Project;
+#3> <> a conversion:RetrievalTrigger, doap:Project; # Could also be conversion:Idempotent;
 #3>    dcterms:description 
 #3>      "Script to retrieve and convert a new version of the dataset.";
 #3>    rdfs:seeAlso 
@@ -80,13 +79,13 @@ A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermedia
 ```
 #!/bin/bash
 #
-#3> <> a conversion:PreparationTrigger;
+#3> <> a conversion:PreparationTrigger; # Could also be conversion:Idempotent;
 #3>    foaf:name "2manual.sh";
-#3> rdfs:seeAlso
-#3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>,
-#3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers>,
-#3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-trigger>,
-#3>  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit>;
+#3>    rdfs:seeAlso
+#3>     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>,
+#3>     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers>,
+#3>     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-trigger>,
+#3>     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-cockpit>;
 #3> .
 #
 # This script is responsible for processing files in source/ and storing their modified forms
