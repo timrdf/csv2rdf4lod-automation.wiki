@@ -114,6 +114,8 @@ Types of computation:
 * Transformation via csv2rdf4lod
 * Invoking a local SADI service (e.g. from [DataFAQs](https://github.com/timrdf/DataFAQs/wiki/FAqT-Service))
 
+#### 4) Publication triggers
+
 ### What is next
 
 * Triggers are a central part to producing [[Secondary Derivative Datasets]].
