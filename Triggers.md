@@ -8,8 +8,9 @@
 This page describes how to use and create triggers in csv2rdf4lod-automation. Triggers are used to encapsulate the replication/reproduction of a stage of conversion: 
 
 * [retrieval](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#1-retrieval-triggers), 
-* [preparation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#2-preparation-triggers), or 
-* [conversion](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#3-computation-triggers).
+* [preparation](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#2-preparation-triggers), 
+* [conversion](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#3-computation-triggers), or
+* [publication](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#4-publication-triggers).
 
 ### Let's get to it
 
