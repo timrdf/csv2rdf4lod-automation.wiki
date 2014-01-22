@@ -117,6 +117,16 @@ Types of computation:
 
 #### 4) Publication triggers
 
+```
+#!/bin/bash
+#
+#3> <> a conversion:PublicationTrigger, conversion:Idempotent;
+#3>    foaf:name    "publish.sh";
+#3>    rdfs:seeAlso <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#4-publication-triggers>;
+#3> .
+#
+```
+
 ### What is next
 
 * Triggers are a central part to producing [[Secondary Derivative Datasets]].
