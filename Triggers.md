@@ -120,12 +120,16 @@ Types of computation:
 ```
 #!/bin/bash
 #
-#3> <> a conversion:PublicationTrigger, conversion:Idempotent;
+#3> <> a conversion:PublicationTrigger; # Could also be conversion:Idempotent;
 #3>    foaf:name    "publish.sh";
 #3>    rdfs:seeAlso <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#4-publication-triggers>;
 #3> .
 #
 ```
+
+[cr-publish.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish.sh) can be used to find and pull all publication triggers. It can be dryrun with argument `-n`, and it can be told to only pull triggers that promise to be idempotent with argument `--idempotent`.
+
+`data/source$ cr-publish.sh -n --idempotent`
 
 ### What is next
 
