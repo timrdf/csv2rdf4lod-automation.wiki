@@ -25,7 +25,7 @@ The following pages describe how other systems benefit from using SDV organizati
     * `visual-artifact-uri=` with value from "[cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) --uri"
 * VSR's Content augmentation
 * **Situating a data carver session into csv2rdf4lod automation** uses the following input arguments
-    * `--cr-base-uri=http://ieeevis.tw.rpi.edu` (== [[https://github.com/timrdf/csv2rdf4lod-automation/wiki/CSV2RDF4LOD_BASE_URI]])
+    * `--cr-base-uri=http://ieeevis.tw.rpi.edu` (== [[CSV2RDF4LOD_BASE_URI]])
     * `--cr-conversion-root=/Users/me/projects/twc-ieeevis/data/source`
     * `--cr-source-id=ieeevis-tw-rpi-edu`
     * `--cr-dataset-id=data-carves`
