@@ -26,7 +26,7 @@ The following pages describe how other systems benefit from using SDV organizati
 * VSR's Content augmentation
 * **Situating a data carver session into csv2rdf4lod automation** uses the following input arguments
     * `--cr-base-uri=http://ieeevis.tw.rpi.edu` (== [[CSV2RDF4LOD_BASE_URI]])
-    * `--cr-conversion-root=/Users/me/projects/twc-ieeevis/data/source`
+    * `--cr-conversion-root=/Users/me/projects/twc-ieeevis/data/source` (`--cr-data-root` is a synonym.)
     * `--cr-source-id=ieeevis-tw-rpi-edu`
     * `--cr-dataset-id=data-carves`
     * `--cr-version-id=experiment-1` *(optional, if omitted the called system should provide a default)*
