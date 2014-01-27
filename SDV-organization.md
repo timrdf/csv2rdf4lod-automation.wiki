@@ -49,6 +49,7 @@ The following pages describe how other systems benefit from using SDV organizati
 * OPeNDAP += PROV [pingback]
     * https://github.com/tetherless-world/opendap/wiki/Use-case:-mockup-tracer#wiki-processing-data-from-opendap-using-http
     * https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module#wiki-configuration
+    * Has need to specify a [version-naming template](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module#wiki-request-name-template). 
 
 #### Recognizing that a process is "SDV situated"
 
