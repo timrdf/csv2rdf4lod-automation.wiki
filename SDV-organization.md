@@ -46,6 +46,9 @@ The following pages describe how other systems benefit from using SDV organizati
     * `<xsl:param name="cr-version-id" select="'latest'"/>`
 * Passing SDV params to XSL:
     * `cr-sdv.sh --attribute-value`
+* OPeNDAP += PROV [pingback]
+    * https://github.com/tetherless-world/opendap/wiki/Use-case:-mockup-tracer#wiki-processing-data-from-opendap-using-http
+    * https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module#wiki-configuration
 
 #### Recognizing that a process is "SDV situated"
 
