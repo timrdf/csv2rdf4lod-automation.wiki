@@ -21,6 +21,7 @@ Structured Sources](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 * The Open Data Institute's [open data tech review](https://github.com/theodi/open-data-tech-review/wiki)
 * Linked University's [Converting Legacy Data to RDF](http://linkeduniversities.org/lu/index.php/tools/)
 * (broken) [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
+* [VIVO's listing](https://wiki.duraspace.org/display/VIVO/Alternative+converters+from+tabular+data+to+RDF)
 
 ### KARMA
 
