@@ -22,6 +22,7 @@ Structured Sources](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 * Linked University's [Converting Legacy Data to RDF](http://linkeduniversities.org/lu/index.php/tools/)
 * (broken) [http://www.opendataday.org/wiki/Tools](http://www.opendataday.org/wiki/Tools)
 * [VIVO's listing](https://wiki.duraspace.org/display/VIVO/Alternative+converters+from+tabular+data+to+RDF)
+* [stackexchange.com](http://opendata.stackexchange.com/questions/133/tools-for-merging-similar-datasets-continuously)
 
 ### KARMA
 
