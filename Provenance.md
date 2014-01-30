@@ -273,4 +273,6 @@ with PROV, which I guess isn't surprising as it's also about "what has happened"
 
 http://nanopub.org/wordpress/?page_id=57
 
+http://www.sciencedirect.com/science/article/pii/S0304397512006020
+
 * Workflow 4ever's [Research Object Vocabulary](http://www.wf4ever-project.org/wiki/display/docs/Research+Object+Vocabulary+Specification+v0.2)
