@@ -37,6 +37,28 @@ pvload.sh http://purl.org/twc/eg/sames -ng http://example.org/pvload-test
 
 When this is done on *opendap.tw.rpi.edu*, a summary of the named graph can be found at http://opendap.tw.rpi.edu/graph/http/example.org/pvload-test. Because the graph that we loaded only had 1 triple, and the named graph ends up with [128](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=SELECT+count%28*%29%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Fexample.org%2Fpvload-test%3E+%7B+%0D%0A++++%3Fs+%3Fp+%3Fo%0D%0A++%7D%0D%0A%7D++&format=text%2Fhtml&timeout=0&debug=on), pvload.sh added 127 triples of provenance.
 
+#### Loading the provenance of the load into a separate named graph, specific to the graph loaded
+
+```
+pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test --separate-provenance
+```
+
+#### Loading the provenance of the load into a separate named graph, specific to the graph loaded
+
+Adding the `--into <prov_graph>` argument lets you control which graph to put the provenance into.
+
+```
+pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test --separate-provenance --into http://example.org/put-my-provenance-here
+```
+
+#### Loading the provenance of the load into a separate named graph
+
+If you don't want to specify the name of the separate provenance graph, use the keyword `one`.
+
+```
+pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test --separate-provenance --into one
+```
+
 ### What is next
 
 * [[Script: cache-queries.sh]] can be used to capture the provenance of querying a SPARQL endpoint.
