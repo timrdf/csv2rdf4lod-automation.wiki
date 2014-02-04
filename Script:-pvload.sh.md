@@ -10,6 +10,8 @@ This page describes how to use [pvload.sh](https://github.com/timrdf/csv2rdf4lod
 
 ### Let's get to it!
 
+#### Usage
+
 ```
 $ pvload.sh --help
 usage: pvload.sh [--help] [-n] url [-ng named_graph]
@@ -19,6 +21,13 @@ usage: pvload.sh [--help] [-n] url [-ng named_graph]
 
   (Setting envvar CSV2RDF4LOD_CONVERT_DEBUG_LEVEL=finest will leave temporary files after invocation.)
 ```
+
+#### Environment variables that matter
+
+* [[CSV2RDF4LOD_BASE_URI]] is used to create URIs for instances of provenance.
+* [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]] is the public-facing URL for the SPARQL endpoint, e.g. http://opendap.tw.rpi.edu/sparql
+
+#### Loading a URL and the provenance of the load into the same named graph
 
 Let's load [one triple](https://raw.github.com/timrdf/csv2rdf4lod-automation/master/test/source/lebot/pvload-chain/version/2014-Feb-04/source/same.ttl) into the graph named http://example.org/pvload-test:
 
