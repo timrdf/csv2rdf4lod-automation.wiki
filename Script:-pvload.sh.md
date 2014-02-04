@@ -52,7 +52,10 @@ When this is done on *opendap.tw.rpi.edu*, a summary of the named graph can be f
 #### Loading the provenance of the load into a separate named graph, specific to the graph loaded
 
 ```
-pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test --separate-provenance
+$ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test --separate-provenance
+INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
+                   --> (Named Graph) http://example.org/pvload-test
+                   --> (PROV Graph)  http://provenanceweb.org/graph-prov/example.org/pvload-test
 ```
 
 #### Loading the provenance of the load into a separate named graph, specific to the graph loaded
@@ -60,7 +63,10 @@ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload
 Adding the `--into <prov_graph>` argument lets you control which graph to put the provenance into.
 
 ```
-pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test --separate-provenance --into http://example.org/put-my-provenance-here
+$ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test --separate-provenance --into http://example.org/put-my-provenance-here
+INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
+                   --> (Named Graph) http://example.org/pvload-test
+                   --> (PROV Graph)  http://example.org/put-my-provenance-here
 ```
 
 #### Loading the provenance of the load into a separate named graph
