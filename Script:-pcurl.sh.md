@@ -226,4 +226,5 @@ and captures the POST fields and values at pmlj:hasVariableMapping:
 ### What is next
 
 * [bin/util/punzip.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/punzip.sh) will extract files from a compressed file and include provenance for each file extracted.
+* [[Script: pvload.sh]] uses pcurl.sh when it retrieves a URL to load into a SPARQL endpoint.
 * [[Conversion process phase: csv ify]] describes how to use justify.sh to add provenance assertions for manual edits of a file.
