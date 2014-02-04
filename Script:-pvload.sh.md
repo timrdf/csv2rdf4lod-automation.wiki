@@ -23,7 +23,7 @@ usage: pvload.sh [--help] [-n] url [-ng named_graph]
 Let's load [one triple](https://raw.github.com/timrdf/csv2rdf4lod-automation/master/test/source/lebot/pvload-chain/version/2014-Feb-04/source/same.ttl) into the graph named http://example.org/pvload-test:
 
 ```
-pvload.sh https://raw.github.com/timrdf/csv2rdf4lod-automation/master/test/source/lebot/pvload-chain/version/2014-Feb-04/source/same.ttl -ng http://example.org/pvload-test
+pvload.sh http://purl.org/twc/eg/sames -ng http://example.org/pvload-test
 ```
 
 ### What is next
