@@ -26,6 +26,8 @@ Let's load [one triple](https://raw.github.com/timrdf/csv2rdf4lod-automation/mas
 pvload.sh http://purl.org/twc/eg/sames -ng http://example.org/pvload-test
 ```
 
+When this is done on opendap.tw.rpi.edu, a summary of the named graph can be found at http://opendap.tw.rpi.edu/graph/http/example.org/pvload-test.
+
 ### What is next
 
 * [[Script: cache-queries.sh]] can be used to capture the provenance of querying a SPARQL endpoint.
