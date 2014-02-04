@@ -74,7 +74,10 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
 If you don't want to specify the name of the separate provenance graph, use the keyword `one`.
 
 ```
-pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test-5 --separate-provenance --into one
+$ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test-5 --separate-provenance --into one
+INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
+                   --> (Named Graph) http://example.org/pvload-test-5
+                   --> (PROV Graph)  http://provenanceweb.org/graph-prov
 ```
 
 ### What is next
