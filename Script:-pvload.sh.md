@@ -41,10 +41,10 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
 Let's load [one triple](https://raw.github.com/timrdf/csv2rdf4lod-automation/master/test/source/lebot/pvload-chain/version/2014-Feb-04/source/same.ttl) into the graph named http://example.org/pvload-test:
 
 ```
-$ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test
+$ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test-2
 INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
-                   --> (Named Graph) http://example.org/pvload-test
-                   --> (PROV Graph)  http://example.org/pvload-test
+                   --> (Named Graph) http://example.org/pvload-test-2
+                   --> (PROV Graph)  http://example.org/pvload-test-2
 ```
 
 When this is done on *opendap.tw.rpi.edu*, a summary of the named graph can be found at http://opendap.tw.rpi.edu/graph/http/example.org/pvload-test. Because the graph that we loaded only had 1 triple, and the named graph ends up with [128](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=SELECT+count%28*%29%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Fexample.org%2Fpvload-test%3E+%7B+%0D%0A++++%3Fs+%3Fp+%3Fo%0D%0A++%7D%0D%0A%7D++&format=text%2Fhtml&timeout=0&debug=on), pvload.sh added 127 triples of provenance.
@@ -52,10 +52,10 @@ When this is done on *opendap.tw.rpi.edu*, a summary of the named graph can be f
 #### Loading the provenance of the load into a separate named graph, specific to the graph loaded
 
 ```
-$ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test --separate-provenance
+$ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test-3 --separate-provenance
 INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
-                   --> (Named Graph) http://example.org/pvload-test
-                   --> (PROV Graph)  http://provenanceweb.org/graph-prov/example.org/pvload-test
+                   --> (Named Graph) http://example.org/pvload-test-3
+                   --> (PROV Graph)  http://provenanceweb.org/graph-prov/example.org/pvload-test-3
 ```
 
 #### Loading the provenance of the load into a separate named graph, with a different name
@@ -63,9 +63,9 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
 Adding the `--into <prov_graph>` argument lets you control which graph to put the provenance into.
 
 ```
-$ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test --separate-provenance --into http://example.org/put-my-provenance-here
+$ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test-4 --separate-provenance --into http://example.org/put-my-provenance-here
 INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
-                   --> (Named Graph) http://example.org/pvload-test
+                   --> (Named Graph) http://example.org/pvload-test-4
                    --> (PROV Graph)  http://example.org/put-my-provenance-here
 ```
 
@@ -74,7 +74,7 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
 If you don't want to specify the name of the separate provenance graph, use the keyword `one`.
 
 ```
-pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test --separate-provenance --into one
+pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test-5 --separate-provenance --into one
 ```
 
 ### What is next
