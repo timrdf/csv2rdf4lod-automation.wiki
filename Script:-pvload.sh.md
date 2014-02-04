@@ -58,7 +58,7 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
                    --> (PROV Graph)  http://provenanceweb.org/graph-prov/example.org/pvload-test
 ```
 
-#### Loading the provenance of the load into a separate named graph, specific to the graph loaded
+#### Loading the provenance of the load into a separate named graph, with a different name
 
 Adding the `--into <prov_graph>` argument lets you control which graph to put the provenance into.
 
