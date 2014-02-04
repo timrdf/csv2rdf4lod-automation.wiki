@@ -69,6 +69,22 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
                    --> (PROV Graph)  http://example.org/put-my-provenance-here
 ```
 
+results in [one](http://provenanceweb.org/sparql?default-graph-uri=&query=select+distinct+count%28*%29%0D%0Awhere+%7B+%0D%0A++graph+%3Chttp%3A%2F%2Fexample.org%2Fpvload-test-4%3E+%7B%3Fs+%3Fp+%3Fo%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) triple from:
+```
+select distinct count(*)
+where { 
+  graph <http://example.org/pvload-test-4> {?s ?p ?o}
+}
+```
+
+and [129](http://provenanceweb.org/sparql?default-graph-uri=&query=select+distinct+count%28*%29%0D%0Awhere+%7B+%0D%0A++graph+%3Chttp%3A%2F%2Fexample.org%2Fput-my-provenance-here%3E+%7B%3Fs+%3Fp+%3Fo%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) triples from:
+```
+select distinct count(*)
+where { 
+  graph <http://example.org/put-my-provenance-here> {?s ?p ?o}
+}
+```
+
 #### Loading the provenance of the load into a separate, shared, named graph
 
 If you don't want to specify the name of the separate provenance graph, use the keyword `one` and the path `/graph-prov` will be used.
