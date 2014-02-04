@@ -26,7 +26,7 @@ Let's load [one triple](https://raw.github.com/timrdf/csv2rdf4lod-automation/mas
 pvload.sh http://purl.org/twc/eg/sames -ng http://example.org/pvload-test
 ```
 
-When this is done on opendap.tw.rpi.edu, a summary of the named graph (with [128](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=SELECT+count%28*%29%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Fexample.org%2Fpvload-test%3E+%7B+%0D%0A++++%3Fs+%3Fp+%3Fo%0D%0A++%7D%0D%0A%7D++&format=text%2Fhtml&timeout=0&debug=on) triples) can be found at http://opendap.tw.rpi.edu/graph/http/example.org/pvload-test.
+When this is done on opendap.tw.rpi.edu, a summary of the named graph can be found at http://opendap.tw.rpi.edu/graph/http/example.org/pvload-test. Because the original graph only had 1 triple, and the named graph has [128](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=SELECT+count%28*%29%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Fexample.org%2Fpvload-test%3E+%7B+%0D%0A++++%3Fs+%3Fp+%3Fo%0D%0A++%7D%0D%0A%7D++&format=text%2Fhtml&timeout=0&debug=on), pvload.sh added 127 triples of provenance.
 
 ### What is next
 
