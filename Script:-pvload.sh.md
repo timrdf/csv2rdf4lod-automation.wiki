@@ -20,6 +20,11 @@ usage: pvload.sh [--help] [-n] url [-ng named_graph]
   (Setting envvar CSV2RDF4LOD_CONVERT_DEBUG_LEVEL=finest will leave temporary files after invocation.)
 ```
 
+Let's load [one triple](https://raw.github.com/timrdf/csv2rdf4lod-automation/master/test/source/lebot/pvload-chain/version/2014-Feb-04/source/same.ttl) into the graph named http://example.org/pvload-test:
+
+```
+pvload.sh https://raw.github.com/timrdf/csv2rdf4lod-automation/master/test/source/lebot/pvload-chain/version/2014-Feb-04/source/same.ttl -ng http://example.org/pvload-test
+```
 
 ### What is next
 
