@@ -27,6 +27,15 @@ usage: pvload.sh [--help] [-n] url [-ng named_graph]
 * [[CSV2RDF4LOD_BASE_URI]] is used to create URIs for instances of provenance.
 * [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]] is the forward-facing URL for the SPARQL endpoint, e.g. http://opendap.tw.rpi.edu/sparql.
 
+#### Loading a URL
+
+```
+$ pvload.sh http://provenanceweb.org/source/same.ttl
+INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
+                   --> (Named Graph) http://provenanceweb.org/source/same.ttl
+                   --> (PROV Graph)  http://provenanceweb.org/source/same.ttl
+```
+
 #### Loading a URL and the provenance of the load into the same named graph
 
 Let's load [one triple](https://raw.github.com/timrdf/csv2rdf4lod-automation/master/test/source/lebot/pvload-chain/version/2014-Feb-04/source/same.ttl) into the graph named http://example.org/pvload-test:
