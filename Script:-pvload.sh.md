@@ -69,7 +69,7 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
                    --> (PROV Graph)  http://example.org/put-my-provenance-here
 ```
 
-#### Loading the provenance of the load into a separate named graph
+#### Loading the provenance of the load into a separate, shared, named graph
 
 If you don't want to specify the name of the separate provenance graph, use the keyword `one`.
 
