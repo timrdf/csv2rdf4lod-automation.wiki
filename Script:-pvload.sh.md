@@ -71,7 +71,7 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
 
 #### Loading the provenance of the load into a separate, shared, named graph
 
-If you don't want to specify the name of the separate provenance graph, use the keyword `one`.
+If you don't want to specify the name of the separate provenance graph, use the keyword `one` and the path `/graph-prov` will be used.
 
 ```
 $ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test-5 --separate-provenance --into one
