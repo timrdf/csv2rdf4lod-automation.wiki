@@ -10,6 +10,16 @@ This page describes how to use [pvload.sh](https://github.com/timrdf/csv2rdf4lod
 
 ### Let's get to it!
 
+```
+$ pvload.sh --help
+usage: pvload.sh [--help] [-n] url [-ng named_graph]
+  -n  : dry run - do not download or load into named graph.
+  url : the URL to retrieve and load into a named graph.
+  -ng : the named graph to place 'url'. (if not provided, -ng == 'url').
+
+  (Setting envvar CSV2RDF4LOD_CONVERT_DEBUG_LEVEL=finest will leave temporary files after invocation.)
+```
+
 
 ### What is next
 
