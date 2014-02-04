@@ -36,7 +36,7 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
                    --> (PROV Graph)  http://provenanceweb.org/source/same.ttl
 ```
 
-#### Loading a URL and the provenance of the load into the same named graph
+#### Loading a URL into a graph with a different name
 
 Let's load [one triple](https://raw.github.com/timrdf/csv2rdf4lod-automation/master/test/source/lebot/pvload-chain/version/2014-Feb-04/source/same.ttl) into the graph named http://example.org/pvload-test:
 
