@@ -47,7 +47,13 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
                    --> (PROV Graph)  http://example.org/pvload-test-2
 ```
 
-When this is done on *opendap.tw.rpi.edu*, a summary of the named graph can be found at http://opendap.tw.rpi.edu/graph/http/example.org/pvload-test. Because the graph that we loaded only had 1 triple, and the named graph ends up with [128](http://opendap.tw.rpi.edu/sparql?default-graph-uri=&query=SELECT+count%28*%29%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Fexample.org%2Fpvload-test%3E+%7B+%0D%0A++++%3Fs+%3Fp+%3Fo%0D%0A++%7D%0D%0A%7D++&format=text%2Fhtml&timeout=0&debug=on), pvload.sh added 127 triples of provenance.
+results in [130](http://provenanceweb.org/sparql?default-graph-uri=&query=select+distinct+count%28*%29%0D%0Awhere+%7B+%0D%0A++graph+%3Chttp%3A%2F%2Fexample.org%2Fpvload-test-2%3E+%7B%3Fs+%3Fp+%3Fo%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) triple from:
+```
+select distinct count(*)
+where { 
+  graph <http://example.org/pvload-test-2> {?s ?p ?o}
+}
+```
 
 #### Loading the provenance of the load into a separate named graph, specific to the graph loaded
 
@@ -58,11 +64,11 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
                    --> (PROV Graph)  http://provenanceweb.org/graph-prov/example.org/pvload-test-3
 ```
 
-results in [one](http://provenanceweb.org/sparql?default-graph-uri=&query=select+distinct+count%28*%29%0D%0Awhere+%7B+%0D%0A++graph+%3Chttp%3A%2F%2Fexample.org%2Fpvload-test-4%3E+%7B%3Fs+%3Fp+%3Fo%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) triple from:
+results in [one](http://provenanceweb.org/sparql?default-graph-uri=&query=select+distinct+count%28*%29%0D%0Awhere+%7B+%0D%0A++graph+%3Chttp%3A%2F%2Fexample.org%2Fpvload-test-3%3E+%7B%3Fs+%3Fp+%3Fo%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) triple from:
 ```
 select distinct count(*)
 where { 
-  graph <http://example.org/pvload-test-4> {?s ?p ?o}
+  graph <http://example.org/pvload-test-3> {?s ?p ?o}
 }
 ```
 
