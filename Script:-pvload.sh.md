@@ -24,8 +24,8 @@ usage: pvload.sh [--help] [-n] url [-ng named_graph]
 
 #### Environment variables that matter
 
-* [[CSV2RDF4LOD_BASE_URI]] is used to create URIs for instances of provenance.
-* [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]] is the forward-facing URL for the SPARQL endpoint, e.g. http://opendap.tw.rpi.edu/sparql.
+* [[CSV2RDF4LOD_BASE_URI]] is used to create URIs for instances of provenance. In the examples below, this is set to `http://provenanceweb.org`.
+* [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]] is the forward-facing URL for the SPARQL endpoint, e.g. http://provenanceweb.org/sparql.
 
 #### Loading a URL into a graph with the same name
 
