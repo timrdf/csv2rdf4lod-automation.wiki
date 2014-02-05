@@ -29,6 +29,8 @@ usage: pvload.sh [--help] [-n] url [-ng named_graph]
 
 #### Loading a URL into a graph with the same name
 
+When http://provenanceweb.org/source/same.ttl contains one triple,
+
 ```
 $ pvload.sh http://provenanceweb.org/source/same.ttl
 INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
@@ -46,7 +48,7 @@ where {
 
 #### Loading a URL into a graph with a different name
 
-Let's load [one triple](http://provenanceweb.org/source/same.ttl) into the graph named http://example.org/pvload-test-2:
+When http://provenanceweb.org/source/same.ttl contains one triple, it can be loaded into a graph named http://example.org/pvload-test-2:
 
 ```
 $ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test-2
@@ -64,6 +66,8 @@ where {
 ```
 
 #### Loading the provenance of the load into a separate named graph, specific to the graph loaded
+
+When http://provenanceweb.org/source/same.ttl contains one triple,
 
 ```
 $ pvload.sh http://provenanceweb.org/source/same.ttl -ng http://example.org/pvload-test-3 --separate-provenance
