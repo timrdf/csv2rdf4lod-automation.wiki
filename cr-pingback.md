@@ -16,6 +16,6 @@ This page describes how [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-a
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L226)
 
 
-add-metadata.py [only processes instances of datafaqs:CKANDataset](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py#L83)
+add-metadata.py [only processes instances of datafaqs:CKANDataset](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py#L83), which isn't asserted until [cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L228) has a pass.
 
 ### What is next
