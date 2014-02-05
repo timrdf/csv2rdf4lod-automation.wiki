@@ -2,6 +2,7 @@
 
 * It's useful to report [[Finding Linksets among Linked Data Bubbles]] back to datahub.io.
 * cr pingback requires [CSV2RDF4LOD_PUBLISH_DATAHUB_METADATA_OUR_BUBBLE_ID](CSV2RDF4LOD environment variables) to know what datahub.io dataset to update.
+* cr-pingback gets hung up by https://github.com/timrdf/DataFAQs/issues/125, it's currently a manual one-time fix.
 
 ### What we will cover
 
