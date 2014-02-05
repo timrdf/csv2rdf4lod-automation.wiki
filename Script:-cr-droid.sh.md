@@ -1,1 +1,1 @@
-cr-droid.sh came out of the work at https://github.com/timrdf/prizms/wiki/PRONOM
+[cr-droid.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-droid.sh) came out of the work at https://github.com/timrdf/prizms/wiki/PRONOM
