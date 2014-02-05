@@ -184,6 +184,12 @@ returns
   </rdf:Description>
 ```
 
+#### pr-aggregate-pingbacks
+
+pr-aggregate-pingbacks is incremental, where each version contains those pingbacks that have not yet been aggregated. To keep all pingbacks, answer **no*; to keep only the pingbacks since the last time they were aggregated (and thus losing the previous), answer *yes*.
+
+* `Q: Enable derived dataset 'pr-aggregate-pingbacks' as 'latest version only'? [y/n] n`
+
 ### In the works
 
 The following datasets have been created for special applications and need to be generalized to suit any Prizms node.
