@@ -95,7 +95,7 @@ So, it's save to remove it with `git rm us/cr-isdefinedby/version/latest/retriev
 
 Some of the automated datasets only aggregate useful subsets of existing datasets -- they don't derive new information but simply repackage what exists. See [[Aggregating subsets of converted datasets]] for coverage on:
 * Aggregating DCAT metadata, 
-* Aggregating DROID file metadata,
+* Aggregating DROID file metadata, (gathers *all* every version, so enable as **latest only**)
 * Aggregating Datasets' Conversion Metadata, 
 * Aggregating owl:sameAs links, 
 * Aggregating MetaDatasets,
