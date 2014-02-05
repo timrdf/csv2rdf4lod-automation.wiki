@@ -36,6 +36,14 @@ INFO: pvload.sh: (URL) http://provenanceweb.org/source/same.ttl
                    --> (PROV Graph)  http://provenanceweb.org/source/same.ttl
 ```
 
+results in [130](http://provenanceweb.org/sparql?default-graph-uri=&query=select+distinct+count%28*%29%0D%0Awhere+%7B+%0D%0A++graph+%3Chttp%3A%2F%2Fprovenanceweb.org%2Fsource%2Fsame.ttl%3E+%7B%3Fs+%3Fp+%3Fo%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on) triples from:
+```
+select distinct count(*)
+where { 
+  graph <http://provenanceweb.org/source/same.ttl> {?s ?p ?o}
+}
+```
+
 #### Loading a URL into a graph with a different name
 
 Let's load [one triple](http://provenanceweb.org/source/same.ttl) into the graph named http://example.org/pvload-test-2:
