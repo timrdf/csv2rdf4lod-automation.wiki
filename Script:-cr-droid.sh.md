@@ -1,0 +1,1 @@
+cr-droid.sh came out of the work at https://github.com/timrdf/prizms/wiki/PRONOM
