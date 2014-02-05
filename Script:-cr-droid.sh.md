@@ -2,5 +2,5 @@
 
 It is used within csv2rdf4lod by:
 
-* [bin/cr-create-versioned-dataset-dir.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh#L161) runs cr-droid.sh when it retrieves a file.
+* [bin/cr-create-versioned-dataset-dir.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-create-versioned-dataset-dir.sh#L161) runs cr-droid.sh when it retrieves a file for a new version of a dataset.
 * [bin/dataset/cr-aggregate-droid.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-aggregate-droid.sh#L67) runs cr-droid.sh for any retrievals that haven't had it done, so that it can aggregate them.
