@@ -1,1 +1,1 @@
-The generalization of
+The generalization of [[CSV2RDF4LOD_PUBLISH_VIRTUOSO_SPARQL_ENDPOINT]].
