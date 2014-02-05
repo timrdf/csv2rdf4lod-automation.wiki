@@ -15,4 +15,7 @@ This page describes how [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-a
 * [bin/secondary/cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/secondary/cr-linksets.sh#L179)
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L226)
 
+
+add-metadata.py [only processes instances of datafaqs:CKANDataset](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py#L83)
+
 ### What is next
