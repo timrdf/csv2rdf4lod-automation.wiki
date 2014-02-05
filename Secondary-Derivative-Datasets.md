@@ -184,6 +184,10 @@ returns
   </rdf:Description>
 ```
 
+This only needs to be done once, so answer **yes** to the question:
+
+* ` Q: Enable derived dataset 'cr-sparql-sd' as 'latest version only'? [y/n] y`
+
 #### pr-aggregate-pingbacks
 
 pr-aggregate-pingbacks is incremental, where each version contains those pingbacks that have not yet been aggregated. To keep all pingbacks, answer **no*; to keep only the pingbacks since the last time they were aggregated (and thus losing the previous), answer *yes*.
