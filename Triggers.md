@@ -80,7 +80,7 @@ A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermedia
 #!/bin/bash
 #
 #3> <> a conversion:PreparationTrigger; # Could also be conversion:Idempotent;
-#3>    foaf:name "2manual.sh";
+#3>    foaf:name "prepare.sh";
 #3>    rdfs:seeAlso
 #3>     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Automated-creation-of-a-new-Versioned-Dataset>,
 #3>     <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers>,
