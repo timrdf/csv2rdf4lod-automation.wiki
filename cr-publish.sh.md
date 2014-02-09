@@ -1,3 +1,3 @@
-
 * The original need was to step into each conversion cockpit to invoke the extant publication trigger.
-* The newer need is to handle custom publication triggers anywhere within the dataset abstraction hierarchy. e.g. https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/retrieve.sh#L77 for https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance
+* A newer need is to handle custom publication triggers anywhere within the dataset abstraction hierarchy. e.g. https://github.com/tetherless-world/opendap/blob/master/data/source/us/opendap-prov/version/retrieve.sh#L77 for https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance
+* The newest need was to publish the given files into htdocs and SPARQL endpoint -- a generalization of [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) for any file type instead of just RDF (they need to get linked into htdocs).
