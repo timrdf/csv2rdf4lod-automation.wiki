@@ -3,7 +3,7 @@
 * [[vload]] - a "provenance-free" shell script wrapper to Virtuoso's isql-vt.
 * [[Naming sparql service description's sd:NamedGraph]], so we can name a SPARQL endpoints' named graph.
 * [[Named graphs that know where they came from]], talks about provenance modeling of named graphs.
-* The shell environment variable [[CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT_SEPARATE_PROVENANCE_NG]]
+* The shell environment variable [[CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT_SEPARATE_NG_PROVENANCE]]
 
 ### What we will cover
 
