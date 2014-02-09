@@ -14,12 +14,12 @@ This page describes how to use [pvload.sh](https://github.com/timrdf/csv2rdf4lod
 
 ```
 $ pvload.sh --help
-usage: pvload.sh [--help] [-n] <url> [-ng <named-graph>] [--separate-provenance [--into (<prov-graph> | 'one')]]
+usage: pvload.sh [--help] [-n] <url> [-ng <graph-name>] [--separate-provenance [--into (<prov-graph> | 'one')]]
   -n                    : dry run - do not download or load into named graph.
   <url>                 : the URL to retrieve and load into a named graph.
-  -ng <named-graph>     : the named graph to place 'url'. (if not provided, -ng == 'url').
+  -ng <graph-name>      : the name of the graph to place <url>. (if not provided, -ng == <url>).
   --separate-provenance [ --into <prov-graph> ] :
-                          store the provenance of loading 'url' in a separate named graph, not in '-ng'.
+                          store the provenance of loading <url> in a separate named graph, not in '-ng'.
                           if <prov-graph> is the value 'one', choose a global graph name.
 
   (Setting envvar CSV2RDF4LOD_CONVERT_DEBUG_LEVEL=finest will leave temporary files after invocation.)
