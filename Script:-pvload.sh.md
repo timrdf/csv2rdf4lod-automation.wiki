@@ -52,7 +52,7 @@ where {
 }
 ```
 
-#### Loading a URL into a graph with a different name
+#### Loading a URL into a graph with a different, custom name
 
 When http://provenanceweb.org/source/same.ttl contains one triple, it can be loaded into a graph named http://example.org/pvload-test-2:
 
