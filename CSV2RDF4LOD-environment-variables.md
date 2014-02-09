@@ -116,6 +116,10 @@ See also [Publishing phase](https://github.com/timrdf/csv2rdf4lod-automation/wik
 
 This will always 'git pull' the csv2rdf4lod-automation repository.
 
+#### CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT_SEPARATE_NG_PROVENANCE
+
+* [[CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT_SEPARATE_NG_PROVENANCE]]
+
 ### See also
 
 From conversion cockpit, conversion trigger will source the following if they exist:
