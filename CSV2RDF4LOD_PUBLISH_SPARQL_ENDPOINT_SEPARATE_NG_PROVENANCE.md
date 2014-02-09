@@ -1,1 +1,1 @@
-[[Script:-pvload.sh]]
+When this environment variable is `true`, csv2rdf4lod-automation uses the `--separate-provenance` parameter when calling [[Script:-pvload.sh]], so that the provenance of the named graph load is stored in a named graph separate from the one loaded.
