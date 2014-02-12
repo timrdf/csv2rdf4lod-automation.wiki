@@ -56,6 +56,25 @@ Uses:
 
 #### html:anchor-labels
 
+Definition:
+
+```
+<xsl:function name="html:anchor-labels">
+   <xsl:param name="anchors"/>
+
+   <xsl:variable name="together">
+      <xsl:for-each select="$anchors">
+         <xsl:if test="position() gt 1">
+            <xsl:value-of select="'||'"/>
+         </xsl:if>
+         <xsl:value-of select="normalize-space(.)"/>
+      </xsl:for-each>
+   </xsl:variable>
+
+   <xsl:value-of select="normalize-space($together)"/>
+</xsl:function>
+```
+
 Uses:
 
 * n2yo-com/satellites/src/html2csv.xsl
