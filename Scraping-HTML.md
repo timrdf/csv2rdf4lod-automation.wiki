@@ -50,9 +50,9 @@ Uses:
 
 * Feb 12 2014 [darpa-mil/open-catalog/src/grddl.xsl]()
 * Dec  5 09:26 2013 n2yo-com/satellites/src/html2csv.xsl (shown above)
-* Dec  4 13:12 2013 n2yo-com/satellite-categories/src/category2csv.xsl (same as above)
-* Dec  3 16:45 2013 n2yo-com/satellite-categories/src/index2csv.xsl (same as above)
-* Dec  1 19:06 2013 n2yo-com/browse/src/html2csv.xsl (same as above)
+* Dec  4 13:12 2013 n2yo-com/satellite-categories/src/category2csv.xsl (same as shown)
+* Dec  3 16:45 2013 n2yo-com/satellite-categories/src/index2csv.xsl (same as shown)
+* Dec  1 19:06 2013 n2yo-com/browse/src/html2csv.xsl (same as shown)
 
 #### html:anchor-labels
 
@@ -104,7 +104,7 @@ Definition:
 Uses:
 
 * Dec  5 09:26 n2yo-com/satellites/src/html2csv.xsl (shown above)
-* Dec  4 13:12 n2yo-com/satellite-categories/src/category2csv.xsl
+* Dec  4 13:12 n2yo-com/satellite-categories/src/category2csv.xsl (same as shown)
 * Dec  3 16:45 n2yo-com/satellite-categories/src/index2csv.xsl
 
 #### html:parse-value
