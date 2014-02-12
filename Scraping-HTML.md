@@ -15,6 +15,8 @@ xmlns:html="http://www.w3.org/1999/xhtml"
 
 #### html:text
 
+Definition:
+
 ```
 <xsl:function name="html:text">
    <xsl:param name="node"/>
@@ -25,6 +27,14 @@ xmlns:html="http://www.w3.org/1999/xhtml"
    </xsl:variable>
    <xsl:value-of select="normalize-space($together)"/>
 </xsl:function>
+```
+
+Usage:
+
+```
+<xsl:template match="html:tr">
+   <xsl:value-of select="concat(html:text(html:td[1]),$NL)"/>
+</xsl:template>
 ```
 
 Uses:
