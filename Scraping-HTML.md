@@ -9,6 +9,18 @@
 
 #### html:text
 
+```
+<xsl:function name="html:text">
+   <xsl:param name="node"/>
+   <xsl:variable name="together">
+      <xsl:for-each select="$node//text()">
+         <xsl:value-of select="normalize-space(.)"/>
+      </xsl:for-each>
+   </xsl:variable>
+   <xsl:value-of select="normalize-space($together)"/>
+</xsl:function>
+```
+
 Uses:
 
 * Dec  5 09:26 n2yo-com/satellites/src/html2csv.xsl
