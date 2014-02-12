@@ -105,7 +105,7 @@ Uses:
 
 * Dec  5 09:26 n2yo-com/satellites/src/html2csv.xsl (shown above)
 * Dec  4 13:12 n2yo-com/satellite-categories/src/category2csv.xsl (same as shown)
-* Dec  3 16:45 n2yo-com/satellite-categories/src/index2csv.xsl
+* Dec  3 16:45 n2yo-com/satellite-categories/src/index2csv.xsl (same as shown)
 
 #### html:parse-value
 
