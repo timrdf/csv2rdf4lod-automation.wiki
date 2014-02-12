@@ -81,9 +81,29 @@ Uses:
 
 #### html:anchor-hrefs
 
+Definition:
+
+```
+<xsl:function name="html:anchor-hrefs">
+   <xsl:param name="anchors"/>
+   <xsl:param name="base"/>
+
+   <xsl:variable name="together">
+      <xsl:for-each select="$anchors">
+         <xsl:if test="position() gt 1">
+            <xsl:value-of select="'||'"/>
+         </xsl:if>
+         <xsl:value-of select="concat($base,normalize-space(@href))"/>
+      </xsl:for-each>
+   </xsl:variable>
+
+   <xsl:value-of select="normalize-space($together)"/>
+</xsl:function>
+```
+
 Uses:
 
-* Dec  5 09:26 n2yo-com/satellites/src/html2csv.xsl
+* Dec  5 09:26 n2yo-com/satellites/src/html2csv.xsl (shown above)
 * Dec  4 13:12 n2yo-com/satellite-categories/src/category2csv.xsl
 * Dec  3 16:45 n2yo-com/satellite-categories/src/index2csv.xsl
 
