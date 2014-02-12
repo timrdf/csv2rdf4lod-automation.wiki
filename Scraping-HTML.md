@@ -24,6 +24,29 @@ We prefer to just produce a CSV from the HTML, instead of trying to model it in 
                                                 concat($DQ,',',$DQ)),$DQ,$NL)"/>
 ```
 
+#### Example inputs
+
+http://www.darpa.mil/OpenCatalog/index.html circa Feb 2014
+
+```
+<tr>
+  <td>Aptima Inc.</td>
+  <td>
+     <a href='http://www.darpa.mil/External_Link.aspx?url=https://github.com/Aptima/pattern-matching'>Network
+Query by Example</a>
+  </td>
+  <td>Analytics</td>
+  <td>2014-07</td>
+  <td>https://github.com/Aptima/pattern-matching.git</td>
+  <td>
+     <a href='stats/pattern-matching/index.html'>stats</a>
+  </td>
+  <td>Hadoop MapReduce-over-Hive based implementation of network
+query by example utilizing attributed network pattern
+matching.</td>
+  <td>ALv2</td>
+</tr>
+```
 #### html:text
 
 Definition:
