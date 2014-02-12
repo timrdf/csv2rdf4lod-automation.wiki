@@ -7,6 +7,12 @@
 
 ### Ours
 
+The following functions help scrape HTML elements into useful strings. It uses the the following namespace.
+
+```
+xmlns:html="http://www.w3.org/1999/xhtml"
+```
+
 #### html:text
 
 ```
