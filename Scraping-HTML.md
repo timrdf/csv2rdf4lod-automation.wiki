@@ -105,7 +105,8 @@ Definition:
 
 Uses:
 
-* n2yo-com/satellites/src/html2csv.xsl
+* Feb 12 18:14 2014 [darpa-mil/open-catalog/src/software.xsl](https://github.com/tetherless-world/iogds/blob/master/data/source/darpa-mil/open-catalog/src/software.xsl) (same as shown)
+* Dec  5 09:26 n2yo-com/satellites/src/html2csv.xsl (shown above)
 
 #### html:anchor-hrefs
 
