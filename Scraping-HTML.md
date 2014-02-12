@@ -13,6 +13,15 @@ The following functions help scrape HTML elements into useful strings. It uses t
 xmlns:html="http://www.w3.org/1999/xhtml"
 ```
 
+We prefer to just produce a CSV from the HTML, instead of trying to model it in RDF directly. There are much nicer mechanisms in csv2rdf4lod to handle URI creation within the SDV paradigm. We write a row of CSV using the following.
+
+```
+   <xsl:value-of select="concat($DQ,string-join((
+                                                 $perigee,$apogee,$inclination,$period,$semi-major-axis,
+                                                ),
+                                                concat($DQ,',',$DQ)),$DQ,$NL)"/>
+```
+
 #### html:text
 
 Definition:
