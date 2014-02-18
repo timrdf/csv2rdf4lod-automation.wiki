@@ -2,6 +2,7 @@
 
 [[Example: vivohack11]]
 
+The ontology no longer defines the terms that everybody uses; they use [a screenshot of a spreadsheet](https://wiki.duraspace.org/display/VIVO/VIVO+Ontology+Classes+and+Properties.v1.4.1) instead.
 
 ### Links
 
