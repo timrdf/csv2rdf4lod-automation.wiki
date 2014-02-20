@@ -70,7 +70,7 @@ sec=$(($RANDOM%15))
 sleep $sec
 ```
 
-Trigger crib sheets are [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#development-notes).
+Trigger crib sheets are [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-development-notes).
 
 #### 2) Preparation triggers
 
