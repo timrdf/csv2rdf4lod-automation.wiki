@@ -161,6 +161,10 @@ Set of tools and scripts for converting raw data (csv, tsv, $sv, and other custo
 
 https://github.com/Data2Semantics/raw2ld
 
+### TabLinker
+
+https://github.com/Data2Semantics/TabLinker
+
 ### RightField
 
 * Homepage: http://rightfield.org.uk
