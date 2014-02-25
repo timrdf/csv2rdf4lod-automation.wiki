@@ -8,7 +8,7 @@ Used as a value for the predicates [[conversion:interpretation]] and [conversion
 
 `conversion:null` should *only* appear as values in enhancement parameters; occurrence of `conversion:null` in conversion *results* is nonsensical.
 
-### Omit ov:csvCol triples
+### Omit ov:csvCol, dcterms:isReferencedBy, or void:inDataset subject annotations
 
 ov:csvCol is asserted, e.g.:
 
@@ -21,5 +21,16 @@ This can be omitted by specifying the following:
 ```
       conversion:enhance [
          ov:csvRow conversion:null;
+      ];
+```
+
+Similar for:
+
+```
+      conversion:enhance [
+         dcterms:isReferencedBy conversion:null;
+      ];
+      conversion:enhance [
+         void:inDataset conversion:null;
       ];
 ```
