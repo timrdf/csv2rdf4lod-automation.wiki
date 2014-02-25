@@ -251,4 +251,4 @@ sudo /etc/init.d/virtuoso-opensource start
 
 Setting up proxy mapping for virtuoso 7 appears to be a little
 different than 6. Instead of setting the output filter to just `proxy-html`, you have to set
-it to `INFLATE;DEFLATE;proxy-html`. Changed the HTMLURLMap as well. See http://docs.openlinksw.com/virtuoso/webserver.html (and [our internal ticket](https://scm.escience.rpi.edu/trac/ticket/2000) and [Hugh's logging suggestion](http://sourceforge.net/mailarchive/message.php?msg_id=32003515))).
+it to `INFLATE;DEFLATE;proxy-html`. Changed the HTMLURLMap as well. See http://docs.openlinksw.com/virtuoso/webserver.html (and [our internal ticket](https://scm.escience.rpi.edu/trac/ticket/2000) and [Hugh's logging suggestion](http://sourceforge.net/mailarchive/message.php?msg_id=32003515)).
