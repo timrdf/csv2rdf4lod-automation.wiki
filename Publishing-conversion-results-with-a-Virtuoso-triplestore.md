@@ -247,10 +247,8 @@ sudo /etc/init.d/virtuoso-opensource start
 
 [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh) could be modified to set `&timeout=<milliseconds>` parameter
 
-### Proxying
-
-
+### Proxying to Virtuoso 7.1
 
 Setting up proxy mapping for virtuoso 7 appears to be a little
 different than 6. Instead of setting the output filter to just `proxy-html`, you have to set
-it to `INFLATE;DEFLATE;proxy-html`. Changed the HTMLURLMap as well. See http://docs.openlinksw.com/virtuoso/webserver.html (and [our ticket](https://scm.escience.rpi.edu/trac/ticket/2000)).
+it to `INFLATE;DEFLATE;proxy-html`. Changed the HTMLURLMap as well. See http://docs.openlinksw.com/virtuoso/webserver.html (and [our internal ticket](https://scm.escience.rpi.edu/trac/ticket/2000) and [Hugh's logging suggestion](http://sourceforge.net/mailarchive/message.php?msg_id=32003515))).
