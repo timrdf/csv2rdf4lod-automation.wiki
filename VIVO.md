@@ -10,6 +10,9 @@ The ontology no longer defines the terms that everybody uses; they use [a screen
 * email listserv <https://lists.sourceforge.net/lists/listinfo/vivo-dev-all>
 * <http://www.vivoweb.org/blog/2011/05/2011-vivo-hackathon-report>
 * <http://www.nsf.gov/od/oci/taskforces/>
+* Feb 2014: https://wiki.duraspace.org/display/VIVO/VIVO-ISF+Ontology
+* Feb 2014: There is also a class 'journal article' that is a subClassOf 'academic article', which in turn is a subclass of 'article', which is a subclass of 'Document'.
+* Feb 2014: There is no class named "Publication" in VIVO-ISF.  Maybe there was at one time, but I don't recall.  There is bibo:Document, whose immediate parent is now Information Content Entity (http://purl.obolibrary.org/obo/IAO_0000030), which comes from the Information Artifact Ontology.  (It used to be vivo:InformationResource, which is now obsolete.)
 
 
 2014 CSHALLs poster
