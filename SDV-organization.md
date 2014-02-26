@@ -47,6 +47,7 @@ The following pages describe how other systems benefit from using SDV organizati
 * Passing SDV params to XSL:
     * `cr-sdv.sh --attribute-value`
 * OPeNDAP += PROV [pingback]
+    * `Prov.cr_base_uri`, `Prov.cr_data_root`, `Prov.cr_source_id`, `Prov.cr_dataset_id`, `Prov.cr_dataset_dir`
     * https://github.com/tetherless-world/opendap/wiki/Use-case:-mockup-tracer#wiki-processing-data-from-opendap-using-http
     * https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module#wiki-configuration
     * Has need to specify a [version-naming template](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module#wiki-request-name-template). 
