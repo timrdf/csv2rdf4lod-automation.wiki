@@ -13,15 +13,15 @@ This page describes how to select different subsets of the all RDF produced duri
 Five types of aggregations are placed in different named graphs for easy access.
 All queries shown on this page can be executed at <http://logd.tw.rpi.edu/sparql>. See also [[Querying datasets created by csv2rdf4lod]].
 
-* [Aggregating DCAT metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-19-dcat) - descriptions for how to access the data files.
-* [Aggregating DROID file metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-29-droid) - Filetypes of any retrieved files.
-* [Aggregating Datasets' Conversion Metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-39-dataset-conversion-metadata-prov-o-dcterms-void) - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
-* [Sitemap](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-49-sitemap) - robots.txt
-* [Aggregating owl:sameAs links](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-59-owlsameas-links) - All owl:sameAs triples.
-* [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#aggregation-69-metadatasets) - Datasets that describe datasets.
-* [Aggregating rdfs:isDefinedBy](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#79-aggregating-rdfsisdefinedby) - Associating every property and class to it's vocabulary namespace.
-* [Aggregating Turtle-in-comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#89-turtle-in-comments) - metadata embedded in comments of other files.
-* [Aggregating full dump](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#99-aggregating-a-full-dump) - everything.
+* [Aggregating DCAT metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-aggregation-19-dcat) - descriptions for how to access the data files.
+* [Aggregating DROID file metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-aggregation-29-droid) - Filetypes of any retrieved files.
+* [Aggregating Datasets' Conversion Metadata](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-aggregation-39-dataset-conversion-metadata-prov-o-dcterms-void) - Provenance and metadata created from retrieval, tweaking, conversion, and aggregation.
+* [Sitemap](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-aggregation-49-sitemap) - robots.txt
+* [Aggregating owl:sameAs links](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-aggregation-59-owlsameas-links) - All owl:sameAs triples.
+* [Aggregating MetaDatasets](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-aggregation-69-metadatasets) - Datasets that describe datasets.
+* [Aggregating rdfs:isDefinedBy](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-79-aggregating-rdfsisdefinedby) - Associating every property and class to it's vocabulary namespace.
+* [Aggregating Turtle-in-comments](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-89-turtle-in-comments) - metadata embedded in comments of other files.
+* [Aggregating full dump](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-99-aggregating-a-full-dump) - everything.
 * (todo) graphics that have been created from the data.
 * (Deriving datasets from existing datasets is discussed at [[Secondary Derivative Datasets]])
 
