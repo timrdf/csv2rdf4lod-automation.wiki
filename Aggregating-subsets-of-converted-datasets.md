@@ -396,6 +396,8 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
     * Hid DROIDing
     * Never `$worthwhile`
     * Hid `$worthwhile` cleanup
+    * FORGETs what version it should create when it's placed in a conversion cockpit.
+    * Adds destruction of version before marching on to do it again.
 * [pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh)
     * Adopted Aggregation exemplar, but need to add verification functionality.
     * Had to switch from `PATH=$PATH'$HOME/bin/util/cr-situate-paths.sh'` to `PATH=$PATH'$HOME/bin/install/paths.sh'` when moving from csv2rdf2lod to Prizms.
