@@ -408,12 +408,14 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 * [bin/dataset/cr-aggregate-dcat.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/dataset/cr-aggregate-dcat.sh) (Aggregation exemplar)+++
     * reused softlink-safe `$this` logic
     * reused dryrun conditional
+    * **cleans out version (as opposed to new dataset exemplar, which increments)**
 * [bin/dataset/pr-neighborlod.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-neighborlod.sh) (New dataset exemplar)+++
     * updated `$this` and `$HOME` logic when is a soft link, augments `PATH` and `CLASSPATH` in-line.
     * updated the "retrieve from local endpoint" pattern to a variable for the query file.
     * removed check to prevent attempt to make worthwhile version (removes itself if not worthwhile)
     * modifies SPARQL template before execution
     * swaps SPARQL query from subject-based to object-based when the former runs dry.
+    * **increments version (as opposed to aggregate exemplar, which increments)**
 * [bin/secondary/cr-aggregate-eparams.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-aggregate-eparams.sh) ++++
     * pushd conversion root
     * more complete "SDV" naming logic
