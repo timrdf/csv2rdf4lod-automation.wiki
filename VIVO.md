@@ -18,3 +18,9 @@ The ontology no longer defines the terms that everybody uses; they use [a screen
 2014 CSHALLs poster
 * https://hackpad.com/Nicks-VIVOPROV-poster-HOmt8Hl43S0
 * https://hackpad.com/Nicks-VIVOPROV-poster-6hj885khfNC
+
+### Installing VIVO
+
+VIVO documentation is scattered, so the general pattern is to wonder around and end up just emailing the main developer.
+
+http://www.vivoweb.org/support/user-guide/installation
