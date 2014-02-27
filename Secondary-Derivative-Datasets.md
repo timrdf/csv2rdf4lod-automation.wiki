@@ -87,7 +87,7 @@ ls -lt us/cr-isdefinedby/version/latest/retrieve.sh
 us/cr-isdefinedby/version/latest/retrieve.sh -> /home/lebot/opt/prizms/repos/csv2rdf4lod-automation/bin/dataset/cr-isdefinedby.sh
 ```
 
-So, it's save to remove it with `git rm us/cr-isdefinedby/version/latest/retrieve.sh`
+So, it's safe to remove it with `git rm us/cr-isdefinedby/version/latest/retrieve.sh`
 
 
 ### What's available
