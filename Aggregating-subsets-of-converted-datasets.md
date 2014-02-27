@@ -8,6 +8,8 @@
 
 This page describes how to select different subsets of the all RDF produced during conversion, so that smaller portions are widely available without imposing the overhead of loading all data triples for datasets.
 
+* Jump to [Development notes](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-development-notes)
+
 ### Let's get to it!
 
 Five types of aggregations are placed in different named graphs for easy access.
