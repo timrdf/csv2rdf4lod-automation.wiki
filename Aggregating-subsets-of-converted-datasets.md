@@ -392,6 +392,10 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 * [pr-whois-domains.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-whois-domains.sh)
     * Adapted from pr-neighborlod.sh
     * Set URL explicitly to the URI node dump.
+    * Hid SPARQL querying rq and rq2
+    * Hid DROIDing
+    * Never `$worthwhile`
+    * Hid `$worthwhile` cleanup
 * [pr-aggregate-pingbacks.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-aggregate-pingbacks.sh)
     * Adopted Aggregation exemplar, but need to add verification functionality.
     * Had to switch from `PATH=$PATH'$HOME/bin/util/cr-situate-paths.sh'` to `PATH=$PATH'$HOME/bin/install/paths.sh'` when moving from csv2rdf2lod to Prizms.
