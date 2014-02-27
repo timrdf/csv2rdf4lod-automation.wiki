@@ -198,6 +198,11 @@ pr-aggregate-pingbacks is incremental, where each version contains those pingbac
 
 The following datasets have been created for special applications and need to be generalized to suit any Prizms node.
 
+* [pr whois domain](https://github.com/timrdf/prizms/wiki/pr-whois-domain) but:
+    * has pay-level-domain calculation issues
+    * whois services throttle quickly
+    * responses are irregularly formatted
+    * massive usage restrictions (republishing, etc.)
 * triple counts on named graphs loaded. By either SELECT COUNT or walking the provenance (or both, and looking for inconsistencies). e.g. http://opendap.tw.rpi.edu/namedGraphs; the void:Datasets mentioned don't have void:triples.
 * those in [cr-cron.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-cron.sh#L276)
     * [cr-mirror-ckan.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-mirror-ckan.py) (hasn't been exercised beyond [healthdata use case](https://github.com/jimmccusker/twc-healthdata/wiki); haven't had much need for it since)
