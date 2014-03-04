@@ -109,6 +109,16 @@ A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermedia
 
 #### 3) Computation triggers
 
+```
+#!/bin/bash
+#
+#3> <> a conversion:ConversionTrigger; # Could also be conversion:Idempotent;
+#3>    foaf:name    "convert.sh";
+#3>    rdfs:seeAlso <https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#3-conversion-triggers>;
+#3> .
+#
+```
+
 Types of computation:
 
 * Transformation via csv2rdf4lod
