@@ -4,6 +4,7 @@
 
 ## What's first
 
+* Naming a dataset should follow [[SDV organization]].
 * [[Installing csv2rdf4lod automation]]
 * [[Conversion process phase: name]]
 * [[Script: pcurl.sh]] can and should be used during the retrieval phase.
