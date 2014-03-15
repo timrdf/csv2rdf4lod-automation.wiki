@@ -21,7 +21,7 @@ The following pages describe how SDV organization is used to automatically creat
 * [[Secondary Derivative Datasets]]
 * [[Triggers]]
 
-Other systems may follow the SDV organization, and receive the aspects using parameters.
+When other systems are situated within SDV organization, they can leverage the naming convention in their processing and results. The following lists the parameter names used to provide the SDV aspects to the systems during invocation.
 
 * **Invoking csv2rdf4lod** was the original "SDV situated" process.
     * Uses shell variable to determine converter, defaults to `edu.rpi.tw.data.csv.CSVtoRDF` ([here](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert.sh#L274))
