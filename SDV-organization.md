@@ -4,9 +4,9 @@ SDV organization uses three aspects of a dataset ("source", "dataset", and "vers
 
 Definitions for each of the three aspects:
 
-* __Source__, the agent (person, organization) providing the dataset. 
-* __Dataset__, an abstract portion of all the agent’s data.
-* __Version__, a concrete portion of an agent’s abstract dataset.
+* __Source__, _the agent (person, organization) providing the dataset._
+* __Dataset__, _an abstract portion of all the agent’s data._
+* __Version__, _a concrete portion of an agent’s abstract dataset._
 
 The following pages describe the basics of "SDV" organization.
 
