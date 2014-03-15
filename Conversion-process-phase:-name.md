@@ -2,6 +2,7 @@
 
 ### What is first
 
+* Naming a dataset should follow [[SDV organization]].
 * [[Conversion process phases]]
 * [[Installing csv2rdf4lod automation]]
 * Know of a dataset that you want to convert to RDF.
