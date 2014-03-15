@@ -63,3 +63,5 @@ When other systems are situated within SDV organization, they can leverage the n
 #### Recognizing that a process is "SDV situated"
 
 ### What is next
+
+* SDV organization is described in our [IPAW 2014 paper](https://github.com/timrdf/prizms/wiki/Publication:-IPAW-2014).
