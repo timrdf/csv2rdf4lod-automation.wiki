@@ -2,6 +2,12 @@ SDV organization uses three aspects of a dataset ("source", "dataset", and "vers
 * ... the many *datasets* that a *source* may have, and 
 * ... the many *versions* that a *source* may issue for a particular *dataset*.
 
+Definitions for each of the three aspects:
+
+* Source, the agent (person, organization) providing the dataset. 
+* Dataset, an abstract portion of all the agent’s data.
+* Version, a concrete portion of an agent’s abstract dataset.
+
 The following pages describe the basics of "SDV" organization.
 
 * [Conversion process phase: name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)
