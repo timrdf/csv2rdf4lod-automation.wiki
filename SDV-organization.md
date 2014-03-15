@@ -8,7 +8,7 @@ Definitions for each of the three aspects:
 * __Dataset__, _an abstract portion of all the agent’s data._
 * __Version__, _a concrete portion of an agent’s abstract dataset._
 
-The following pages describe the basics of applying "SDV" organization to organize datasets.
+The following pages describe the basics of applying "SDV" organization to organize others' datasets.
 
 * [Conversion process phase: name](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-name)
 * [Conversion process phase: retrieve](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Conversion-process-phase:-retrieve)
