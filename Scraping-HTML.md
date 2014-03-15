@@ -1,5 +1,7 @@
 ::sigh::
 
+First, a nice article about [just using the web as an API](http://ruben.verborgh.org/blog/2013/11/29/the-lie-of-the-api/).
+
 ### Others'
 
 * https://scraperwiki.com
