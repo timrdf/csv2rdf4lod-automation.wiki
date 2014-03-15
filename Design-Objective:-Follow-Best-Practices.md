@@ -43,6 +43,7 @@
 * "[Study on Persistent URIs](http://philarcher.org/diary/2013/uripersistence/) with identification of best practices and recommendations on the topic for the Member States and the European Commission" by Phil Archer.
 * http://richard.cyganiak.de/blog/2006/06/an-rdf-design-pattern-inverse-property-labels/
 * http://www.bigdata.com/whitepapers/reifSPARQL.pdf
+* Internet of Trees: http://ibmdatamag.com/2014/03/the-internet-of-trees/
 
 ### 303 Redirects and HTML link
 
