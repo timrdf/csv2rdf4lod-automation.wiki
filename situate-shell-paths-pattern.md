@@ -10,7 +10,7 @@ PATH:
 CLASSPATH:
 * https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-situate-classpaths.sh
 * https://github.com/timrdf/plunk/blob/master/bin/pl-situate-classpath.sh
-* https://github.com/timrdf/vsr/blob/master/src/vsr-situate-classpaths.sh
+* https://github.com/timrdf/vsr/blob/master/bin/vsr-situate-classpaths.sh
 
 Example usage:
 
