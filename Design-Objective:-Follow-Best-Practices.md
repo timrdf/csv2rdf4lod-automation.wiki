@@ -44,6 +44,7 @@
 * http://richard.cyganiak.de/blog/2006/06/an-rdf-design-pattern-inverse-property-labels/
 * http://www.bigdata.com/whitepapers/reifSPARQL.pdf
 * Internet of Trees: http://ibmdatamag.com/2014/03/the-internet-of-trees/
+* http://www.w3.org/TR/ld-bp 
 
 ### 303 Redirects and HTML link
 
