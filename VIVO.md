@@ -24,3 +24,5 @@ The ontology no longer defines the terms that everybody uses; they use [a screen
 VIVO documentation is scattered, so the general pattern is to wonder around and end up just emailing the main developer.
 
 http://www.vivoweb.org/support/user-guide/installation
+
+MySQL: v 5.1 or higher [v1.6 install instructions(http://sourceforge.net/projects/vivo/files/Project%20Documentation/VIVO_Release_V1.6_Installation_Guide.pdf/download)
