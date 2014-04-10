@@ -326,7 +326,7 @@ http://www.w3.org/2001/sw/wiki/D2RQ
 * [Spreadsheet horror stories](http://www.eusprig.org/horror-stories.htm)
 * https://github.com/okfn/datapipes
 * [URI Fragment Identifiers for the text/csv Media Type](http://tools.ietf.org/html/draft-hausenblas-csv-fragment-03)
-* https://github.com/jazzido/tabula-extractor/ - CSV from PDFs.
+* https://github.com/jazzido/tabula-extractor/ - CSV from PDFs. ([blog](http://flowingdata.com/2014/04/08/extract-csv-data-from-pdf-files-with-tabula-2/?utm_content=buffer3334f&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) by flowing data]
 
 ### Triple Store Evaluation
 
