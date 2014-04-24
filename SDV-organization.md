@@ -45,7 +45,7 @@ When other systems are situated within SDV organization, they can leverage the n
     * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves/version/experiment-1/manual`
     * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves/version/experiment-1/automatic`
     * `--cr-dataset-dir=/Users/me/projects/twc-ieeevis/data/source/ieeevis-tw-rpi-edu/data-carves/version/experiment-1/source/part-1`
-* Accepting SDV params via XSL
+* Accepting SDV params via XSL (see also [XSL crib sheet](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-XML-to-RDF-converters#xsl-crib-sheet))
     * `<xsl:param name="cr-base-uri"   select="'http://my.com'"/>`
     * `<xsl:param name="cr-source-id"  select="'epa-gov'"/>`
     * `<xsl:param name="cr-dataset-id" select="'some-dataset'"/>`
