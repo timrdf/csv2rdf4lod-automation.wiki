@@ -50,7 +50,7 @@ When other systems are situated within SDV organization, they can leverage the n
     * `<xsl:param name="cr-source-id"  select="'epa-gov'"/>`
     * `<xsl:param name="cr-dataset-id" select="'some-dataset'"/>`
     * `<xsl:param name="cr-version-id" select="'latest'"/>`
-    * `<xsl:param name="cr-portion-id" select="''"/>` (rename of subject_discriminator)
+    * `<xsl:param name="cr-portion-id" select="''"/>` (rename of [subject_discriminator](conversion:subject_discriminator))
     * `<xsl:variable name="abstract" select="concat($cr-base-uri,'/source/',$cr-source-id,'/dataset/',$cr-dataset-id)"/>`
     * `   <xsl:variable name="sdv" select="concat($cr-base-uri,'/source/', $cr-source-id,'/dataset/',$cr-dataset-id,'/version/',$cr-version-id)"/>`
 * Passing SDV params to XSL:
