@@ -6,3 +6,19 @@
 * SparqPlug, [section 8.1.4.3](https://svn.kwarc.info/repos/swim/doc/phd/phd.pdf)
 * Pentaho Data Integration suite (http://kettle.pentaho.com/) for converting from relational DBs to RDF. They also used it to translate from XML to RDF.
 * https://github.com/srdc/ontmalizer
+
+### XSL crib sheet
+
+(see also [[SDV organization]])
+
+```
+<xsl:variable name="prefixes">
+<xsl:text><![CDATA[
+@prefix prov:    <http://www.w3.org/ns/prov#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix foaf:    <http://xmlns.com/foaf/0.1/>.
+@prefix pext:    <http://www.ontotext.com/proton/protonext#> .
+]]></xsl:text>
+</xsl:variable>
+```
