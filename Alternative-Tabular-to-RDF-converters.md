@@ -333,6 +333,15 @@ http://www.w3.org/2001/sw/wiki/D2RQ
 
 Conversion to RDF is reported by the triple store evaluation literature, where they propose queries as well. Hexastore used as evaluation, but didn't mention how they converted. Library thing a dataset (LUBM?). Rdf4x guys have a non-public dataset. Work did not describe their considerations during the conversion process. (was some of this work from MIT?)
 
+### Bibtex to RDF tools
+
+* http://www.w3.org/wiki/ConverterToRdf#BibTex lists a handful
+* Simile's http://simile.mit.edu/repository/RDFizers/bibtex2rdf/
+* Wolf Siberski's http://www.l3s.de/~siberski/bibtex2rdf/
+* BibBase http://data.bibbase.org/
+* Text::BibTeX module of the [btOOL library](http://starship.python.net/~gward/btOOL/)
+
+
 ### meta
 
 reuse comparison table from <http://www.toodledo.com/info/compare.php>?
