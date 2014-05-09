@@ -260,6 +260,7 @@ GUI version of [Michael Grove's ConvertToRDF](#michael-groves-converttordf)
 http://www.w3.org/TR/r2rml/
 
 * Dave Reynolds' talk (esp slide 26) http://www.slideshare.net/der42/industrialized-linked-data 
+* [in virtuoso](http://docs.openlinksw.com/virtuoso/r2rml.html)
 
 ### D2RQ 
 
