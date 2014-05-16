@@ -94,3 +94,23 @@ I think it's stupid, and clearly has an anti-user feel to it. If you're using Ac
 At the very least our system should include a list of acceptable media types. I'd suggest it should just be picking a canonical one, though, and returning that in case of conneg failure. 
 
 -g
+
+### URI design 
+
+From [DWBP](https://github.com/timrdf/DataFAQs/wiki/W3C-Data-on-the-Web-Best-Practices-Working-Group):
+
+At the begin of the week I've created a wiki page [1] to write our drafts about URI Design. I've been editing this document with some thoughts and some texts found about the topic. In the document I put a snippet about good and bad pratices for persistent URIs extracted from the ''D7.1.3 - Study on persistent URIs" document (co-authored by Phill) [2].
+In addition to that, I was wondering if should we merge this BP URI Doc with the "Data on the Web URI Best Practices (durip)" [3], that is the document written bu Carrasco exposing some good uses and recomendations of URIs to access data on the web. What do you think about it?
+
+[1] https://www.w3.org/2013/dwbp/wiki/URI_Design_and_Management_for_Persistence
+[2] https://joinup.ec.europa.eu/sites/default/files/c0/7d/10/D7.1.3%20-%20Study%20on%20persistent%20URIs.pdf -That is the original, formal publication, yes. A textually identical version in HTML with fragment IDs everywhere for ease of reference is at http://philarcher.org/diary/2013/uripersistence/
+[3] https://www.w3.org/2013/dwbp/wiki/Data_on_the_Web_URI_Best_Practices
+
+Also, please note that the UK work that is referenced by just about everyone is being updated. The latest version is at
+
+https://github.com/UKGovLD/URI-patterns-core/blob/master/URI%20Patterns%20v0.4.md
+
+and includes some important evolutionary steps from the original. There's a closely related doc on URIs for location at
+https://github.com/UKGovLD/URI-patterns-location/blob/master/URI%20for%20Location%20v0.2.md
+
+The main evolution is encapsulated in the diagram showing the left mid and right hand side of the URI. It's a question of governance as much as tech. I've been working on a related document with the EU institutions that I think will be public soon. 
