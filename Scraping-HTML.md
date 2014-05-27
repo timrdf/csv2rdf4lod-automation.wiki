@@ -18,7 +18,7 @@ This page lists some XSL utility functions that we've developed to scrape HTML.
 
 ### Let's get to it
 
-The following functions help scrape HTML elements into useful strings. It uses the the following namespace.
+The following functions help scrape HTML elements into useful strings. It uses the following namespace.
 
 ```
 xmlns:html="http://www.w3.org/1999/xhtml"
