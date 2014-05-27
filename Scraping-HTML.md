@@ -51,6 +51,13 @@ matching.</td>
   <td>ALv2</td>
 </tr>
 ```
+
+##### Visual Analytics Benchmark Repository
+
+http://hcil2.cs.umd.edu/newvarepository/benchmarks.php
+
+
+
 #### html:text
 
 Definition:
