@@ -14,7 +14,9 @@ Other's work:
 
 ### What we will cover
 
-This page lists some XSL utility functions that we've developed to scrape HTML.
+This page lists some XSL utility functions that we've developed to scrape HTML:
+
+* [html:htmltext](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmltext)
 
 ### Let's get to it
 
