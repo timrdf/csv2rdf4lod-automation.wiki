@@ -20,6 +20,7 @@ This page lists some XSL utility functions that we've developed to scrape HTML:
 * [html:anchor-labels](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-labels)
 * [html:anchor-hrefs](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-hrefs)
 * [html:parse-value](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlparse-value)
+
 ### Let's get to it
 
 The following functions help scrape HTML elements into useful strings. It uses the following namespace.
