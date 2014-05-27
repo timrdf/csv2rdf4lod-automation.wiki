@@ -16,8 +16,9 @@ Other's work:
 
 This page lists some XSL utility functions that we've developed to scrape HTML:
 
-* [html:htmltext](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmltext)
-* [html:htmlanchor-labels](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-labels)
+* [html:text](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmltext)
+* [html:anchor-labels](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-labels)
+* [html:anchor-hrefs](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-hrefs)
 
 ### Let's get to it
 
