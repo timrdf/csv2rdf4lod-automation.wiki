@@ -1,15 +1,22 @@
 ::sigh::
 
+### What is first
+
 First, a nice article about [just using the web as an API](http://ruben.verborgh.org/blog/2013/11/29/the-lie-of-the-api/).
 
-### Others'
+Other's work:
 
 * https://scraperwiki.com
 * Python-based parser: [BeautifulSoup](http://www.crummy.com/software/BeautifulSoup/)
 * http://web-xslt.googlecode.com/svn/trunk/htmlparse/htmlparse.xsl parses an HTML string into a DOM object. 
     * It's functions are in `xmlns:d="data:,dpc"`.
 
-### Ours
+
+### What we will cover
+
+This page lists some XSL utility functions that we've developed to scrape HTML.
+
+### Let's get to it
 
 The following functions help scrape HTML elements into useful strings. It uses the the following namespace.
 
