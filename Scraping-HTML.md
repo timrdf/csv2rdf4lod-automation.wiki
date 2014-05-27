@@ -17,8 +17,8 @@ Other's work:
 This page lists some XSL utility functions that we've developed to scrape HTML:
 
 * [html:text](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmltext) - get all of the displayable text within a DOM element's hierarchy.
-* [html:anchor-labels](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-labels)
-* [html:anchor-hrefs](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-hrefs)
+* [html:anchor-labels](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-labels) - get all of the anchors' displayable text, delimited by `||`.
+* [html:anchor-hrefs](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-hrefs) - get all of the anchors' hrefs, delimited by `||`.
 * [html:parse-value](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlparse-value)
 
 ### Let's get to it
