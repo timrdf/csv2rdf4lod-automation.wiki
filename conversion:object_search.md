@@ -46,6 +46,8 @@ from the line in [gene2pubmed](ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.
 205920   3927647  11587856
 ```
 
+(If you want to affect the subject of the triple, see [this](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:subject#example-typing-owlontology-for-protege))
+
 #### Usage pattern 2: Reusing a comma-delimited cell value
 
 NOTE: This should only be used in degenerate cases when you can't do it with [[conversion:delimits_object]] because for some odd reason you want to keep the unparsed value around in your enhancement. [[conversion:delimits_object]] is a much more eloquent way to parse the cell value.
