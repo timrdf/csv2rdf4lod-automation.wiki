@@ -38,6 +38,9 @@ Operators:
 * `[^._]`             - e.g. "HARTFORD HOSPITAL" into "Hartford Hospital"`
 * `><`               - apply `replaceAll("[^a-zA-Z_0-9\\-]","_")` and `while(gsub(/__/,"_"))` (Note: this is [done by default](On Identity) when constructing URIs and will be implemented if we need to relax that assumption). This [was added](https://github.com/timrdf/csv2rdf4lod-automation/commit/4ed814213255536825e93f05b800694d334a8055) for literals to help [conversion:object_search](https://github.com/timrdf/csv2rdf4lod-automation/wiki/conversion:object_search), but only trims spaces.
 * `xsd:decimal([#4])`
+* e.g. `"[/]id/url/md5/md5([#1])"`
+* e.g. `"http://lod.hackerceo.org/VIVO2DOI/bundle/increment([#1])"`
+* e.g. `"domain([#1])`
 
 Regex Contextual:
 
