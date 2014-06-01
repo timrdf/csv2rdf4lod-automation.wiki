@@ -19,6 +19,8 @@ Make a new one:
     * http://sparql.tw.rpi.edu/vocab/between-the-edges.ttl
     * http://sparql.tw.rpi.edu/vocab/between-the-edges.owl
 
+(bte was moved to lodcloud.tw.rpi.edu/purl.org; and [issue 2183](https://scm.escience.rpi.edu/trac/ticket/2183#comment:1) helped handle the redirect correctly).
+
 Add an Apache multi-view:
 
 ```
