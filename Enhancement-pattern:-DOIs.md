@@ -25,3 +25,5 @@ Real example: DOI `10.1109/TVCG.2011.255` on ieeexplore.ieee.org, stitch togethe
 `curl --location --header "Accept: text/turtle" http://dx.doi.org/10.1109/TVCG.2011.255`
 
 http://www.doi2bib.org/
+
+http://www.crosscite.org/cn/
