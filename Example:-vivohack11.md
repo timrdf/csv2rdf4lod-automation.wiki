@@ -75,3 +75,4 @@ Example:
 ### Relate work
 
 * http://www.doi2bib.org/
+* http://www.crosscite.org/cn/
