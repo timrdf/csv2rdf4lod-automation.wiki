@@ -23,3 +23,5 @@ The LD service is quite new and documentation is probably scant at this point. G
 
 Real example: DOI `10.1109/TVCG.2011.255` on ieeexplore.ieee.org, stitch together:
 `curl --location --header "Accept: text/turtle" http://dx.doi.org/10.1109/TVCG.2011.255`
+
+http://www.doi2bib.org/
