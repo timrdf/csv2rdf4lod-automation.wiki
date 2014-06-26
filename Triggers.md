@@ -140,6 +140,10 @@ Types of computation:
 
 `data/source$ cr-publish.sh -n --idempotent`
 
+* [cr-publish.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish.sh)
+* [cr-publish-cockpit.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-cockpit.sh)
+
+
 ### What is next
 
 * Triggers are a central part to producing [[Secondary Derivative Datasets]].
