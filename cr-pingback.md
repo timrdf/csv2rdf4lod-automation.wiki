@@ -17,7 +17,7 @@ This page describes how [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-a
     * and [void:vocabulary](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh#L223)
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L226)
     * [a void:Dataset, dcat:Dataset; void:rootResource; void:dataDump; dcat:distribution...](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L196)
-    * [owl:sameAs datahub](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L227)
+    * [a datafaqs:CKANDataset; owl:sameAs datahub](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L227)
     * [a doap:Project with doap:repository](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L256)
     * [void:exampleResource](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L295)
     * [void:triples and dcterms:date](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L305)
