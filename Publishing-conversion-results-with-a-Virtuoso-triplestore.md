@@ -210,6 +210,8 @@ http://www.linuxfromscratch.org/blfs/view/svn/server/virtuoso.html looks very ni
 
 ### Upgrading VOS 6.1.6 to 7.1
 
+(NOT successful)
+
 First, shut down apache so that virtuoso doesn't get any requests:
 
 ```
