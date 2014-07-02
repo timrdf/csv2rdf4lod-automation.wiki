@@ -12,7 +12,7 @@ This page describes how [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-a
 
 [add-metadata.py](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py) only processes instances of [datafaqs](http://prefix.cc/datafaqs):CKANDataset. `/void` is typed to datafaqs:CKANDataset as part of the processing in the following two places. So, one of them must occur before datahub.io will be updated.
 
-* [bin/secondary/cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/secondary/cr-linksets.sh) asserts:
+* [bin/secondary/cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/secondary/cr-linksets.sh) is [enabled as a secondary derived dataset](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#cr-linksets) and asserts:
     * [owl:sameAs datahub.io; a datafaqs:CKANDataset; void:subset linkset](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/secondary/cr-linksets.sh#L179)
     * [void:vocabulary](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh#L223)
     * [cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) argument [--abstract](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh#L176)
