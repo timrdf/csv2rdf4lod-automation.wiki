@@ -102,6 +102,8 @@ See our documentation for the latest [[vload]].
 
 ### Debugging notes
 
+[version of server](http://boards.openlinksw.com/phpBB3/viewtopic.php?f=12&t=167): `virtuoso-t -?`
+
 ```
 15:09:49 OpenLink Virtuoso Universal Server
 15:09:49 Version 06.01.3126-pthreads for Linux as of Feb 19 2010
