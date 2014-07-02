@@ -25,6 +25,6 @@ This page describes how [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-a
 
 add-metadata.py [only processes instances of datafaqs:CKANDataset](https://github.com/timrdf/DataFAQs/blob/master/services/sadi/ckan/add-metadata.py#L83), which isn't asserted until [cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L228) has a pass.
 
-[cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) asserts `<$CSV2RDF4LOD_BASE_URI/void> a void:Dataset;`, so anything that publishes it response into the triple store will get `/void` to return *some* RDF description.
+[cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) asserts `<$CSV2RDF4LOD_BASE_URI/void> a void:Dataset;`, so anything that publishes its response into the triple store will get `/void` to return *some* RDF description.
 
 ### What is next
