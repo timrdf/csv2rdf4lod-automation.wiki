@@ -208,6 +208,20 @@ Moving from an aptitude-installed to installed-from-source:
 
 http://www.linuxfromscratch.org/blfs/view/svn/server/virtuoso.html looks very nice.
 
+### Upgrading VOS 6.1.6 to 7.1
+
+First, make some backups.
+
+Next, shut it down:
+
+```
+sudo /etc/init.d/virtuoso-opensource stop
+```
+
+```
+sudo find / -name "*virtuoso*" -print | grep -v lebot | grep -v prizms | grep -v xgmatwc
+```
+
 ### Changing the dba password through isql-v
 
 * http://docs.openlinksw.com/virtuoso/newadminui.html
