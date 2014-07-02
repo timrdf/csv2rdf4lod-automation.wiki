@@ -15,6 +15,7 @@ This page describes how [cr-pingback.sh](https://github.com/timrdf/csv2rdf4lod-a
 * [bin/secondary/cr-linksets.sh](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/secondary/cr-linksets.sh) asserts:
     * [owl:sameAs datahub.io; a datafaqs:CKANDataset; void:subset linkset](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/secondary/cr-linksets.sh#L179)
     * [void:vocabulary](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh#L223)
+    * [cr-dataset-uri.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-dataset-uri.sh) argument [--abstract](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/secondary/cr-linksets.sh#L176)
 * [bin/util/cr-full-dump.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L226) asserts:
     * [a void:Dataset, dcat:Dataset; void:rootResource; void:dataDump; dcat:distribution...](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L196)
     * [a datafaqs:CKANDataset; owl:sameAs datahub](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-full-dump.sh#L227)
