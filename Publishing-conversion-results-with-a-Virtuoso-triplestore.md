@@ -210,7 +210,22 @@ http://www.linuxfromscratch.org/blfs/view/svn/server/virtuoso.html looks very ni
 
 ### Upgrading VOS 6.1.6 to 7.1
 
-First, make some backups.
+First, shut down apache so that virtuoso doesn't get any requests:
+
+```
+sudo service apache2 stop
+```
+
+Next, make some backups following http://virtuoso.openlinksw.com:8889/doc/html/backup.html
+(got `Error 42001: [Virtuoso Driver][Virtuoso Server]SR185: Undefined procedure DB.DBA.online_backup.`)
+
+```
+isql-v 1111 dba PASSWORD
+
+SQL> checkpoint_interval (-1);
+SQL> checkpoint;
+SQL> online_backup ('ieeevis-virtuoso-backup-6.1.3-2014-Jul-02_', 500);
+```
 
 Next, shut it down:
 
