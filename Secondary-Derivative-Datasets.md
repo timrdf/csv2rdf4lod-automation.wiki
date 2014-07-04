@@ -214,7 +214,7 @@ The following datasets have been created for special applications and need to be
 * raw analysis
 * https://github.com/timrdf/rdfstats/wiki
 * [AlchemyAPI](https://github.com/timrdf/prizms/wiki/AlchemyAPI) of non-RDF linked data URIs, with dcterms:related for the pointers that alchemy provides. (these need attribution to alchemy)
-* [[#pr-sparql-log]]
+* [pr-sparql-log](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Secondary-Derivative-Datasets#pr-sparql-log)
 
 #### Deriving Between The Edge (BTE) Descriptions
 
