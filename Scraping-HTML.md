@@ -94,9 +94,32 @@ Usage:
 </xsl:template>
 ```
 
+Adding a parameter for a delimiter:
+
+```
+<xsl:function name="html:text">
+   <xsl:param name="node"/>
+   <xsl:param name="delim"/>
+   <xsl:variable name="together">
+      <xsl:for-each select="$node//text()">
+         <xsl:value-of select="concat(normalize-space(.),$delim)"/>
+      </xsl:for-each>
+   </xsl:variable>
+   <xsl:value-of select="normalize-space($together)"/>
+</xsl:function>
+```
+
+Usage:
+
+```
+<xsl:template match="html:tr">
+   <xsl:value-of select="concat(html:text(html:td[1],' '),$NL)"/>
+</xsl:template>
+```
+
 Uses:
 
-* July 2014 [GRDDL svg](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/svg.xsl)
+* July 2014 [GRDDL svg](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/svg.xsl) (added the delimiter)
 * May 27 2014 [hcil-cs-umd-edu/visual-analytics-benchmark-repository](https://github.com/timrdf/ieeevis/blob/master/data/source/hcil-cs-umd-edu/visual-analytics-benchmark-repository/src/benchmark.xsl) (same as shown)
 * Feb 12 18:14 2014 [darpa-mil/open-catalog/src/pubs.xsl](https://github.com/tetherless-world/iogds/blob/master/data/source/darpa-mil/open-catalog/src/pubs.xsl) (same as shown)
 * Feb 12 18:14 2014 [darpa-mil/open-catalog/src/software.xsl](https://github.com/tetherless-world/iogds/blob/master/data/source/darpa-mil/open-catalog/src/software.xsl) (same as shown)
