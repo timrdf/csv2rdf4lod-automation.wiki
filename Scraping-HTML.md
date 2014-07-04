@@ -96,6 +96,7 @@ Usage:
 
 Uses:
 
+* July 2014 [GRDDL svg](https://github.com/timrdf/vsr/blob/master/src/xsl/grddl/svg.xsl)
 * May 27 2014 [hcil-cs-umd-edu/visual-analytics-benchmark-repository](https://github.com/timrdf/ieeevis/blob/master/data/source/hcil-cs-umd-edu/visual-analytics-benchmark-repository/src/benchmark.xsl) (same as shown)
 * Feb 12 18:14 2014 [darpa-mil/open-catalog/src/pubs.xsl](https://github.com/tetherless-world/iogds/blob/master/data/source/darpa-mil/open-catalog/src/pubs.xsl) (same as shown)
 * Feb 12 18:14 2014 [darpa-mil/open-catalog/src/software.xsl](https://github.com/tetherless-world/iogds/blob/master/data/source/darpa-mil/open-catalog/src/software.xsl) (same as shown)
