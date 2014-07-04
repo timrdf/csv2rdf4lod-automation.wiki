@@ -230,7 +230,7 @@ This is done for specifically SVN paths [in opendap.tw](https://github.com/tethe
 
 #### pr-sparql-log
 
-An RDF dataset derived from `grep 'GET /sparql' /var/log/apache2/access.log`. This isn't implemented yet, but inspired by [Mariano Rico's email to dbpedia](http://sourceforge.net/mailarchive/message.php?msg_id=31831303). Some privacy concerns here... 
+An RDF dataset derived from `grep 'GET /sparql' /var/log/apache2/access.log`. This isn't implemented yet, but inspired by [Mariano Rico's email to dbpedia](http://sourceforge.net/mailarchive/message.php?msg_id=31831303). Some privacy/security concerns here... 
 
 Questions we could answer:
 * What clients are accessing my endpoint? (e.g. LODSPeaKr version 20130612, http://sparqles.okfn.org/, sindice?)
