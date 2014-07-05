@@ -99,6 +99,8 @@ where {
 }
 ```
 
+This `--separate-provenance` option is used when [[CSV2RDF4LOD_PUBLISH_SPARQL_ENDPOINT_SEPARATE_NG_PROVENANCE]] is `true`. Otherwise, the provenance goes into the same named graph [and clutters the data].
+
 #### Loading the provenance of the load into a separate named graph, with a different name
 
 Adding the `--into <prov_graph>` argument lets you control which graph to put the provenance into.
