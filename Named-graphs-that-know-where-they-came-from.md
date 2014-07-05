@@ -279,3 +279,7 @@ WHERE {
 * [Design Objective: Capturing and Exposing Provenance](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Design-Objective:-Capturing-and-Exposing-Provenance)
 * <http://webr3.org/blog/semantic-web/rdf-named-graphs-vs-graph-literals/>
 * "How do I refer to the quads that state that a triple was published at a web address yesterday?" [1](http://lists.w3.org/Archives/Public/public-rdf-prov/2011Oct/0000.html)
+
+### What is next
+
+* [[Script: pvload.sh]], the provenance enabled wrapper for [[vload]].
