@@ -391,7 +391,7 @@ Starred `*` scripts are exemplars for the pattern; fewer (non-zero) pluses `+` m
 
 (See [this list](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Directory-Conventions#directory-type-sensitive-processing), too)
 
-* [pr-whois-domains.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-whois-domains.sh)
+* [pr-whois-domain.sh](https://github.com/timrdf/prizms/blob/master/bin/dataset/pr-whois-domain.sh)
     * Adapted from pr-neighborlod.sh
     * Set URL explicitly to the URI node dump.
     * Hid SPARQL querying rq and rq2
