@@ -200,6 +200,9 @@ If you'd like to get more serious and set up a data skeleton so that anybody can
 
     bash-3.2$ vi automatic/uk-offshore-oil-wells.csv.raw.ttl
 
+#### Idempotency
+
+cr-retrieve.sh uses [cr-idempotent.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cr-idempotent.sh) to determine if it is safe to rerun the retrieval.
 
 ### See also
 
