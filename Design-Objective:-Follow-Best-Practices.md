@@ -114,3 +114,10 @@ and includes some important evolutionary steps from the original. There's a clos
 https://github.com/UKGovLD/URI-patterns-location/blob/master/URI%20for%20Location%20v0.2.md
 
 The main evolution is encapsulated in the diagram showing the left mid and right hand side of the URI. It's a question of governance as much as tech. I've been working on a related document with the EU institutions that I think will be public soon. 
+
+
+[The Semantic Web: The Inside Story](https://www.youtube.com/watch?v=3Ap5FsxvjTQ) - Jim Hendler
+* A walk through what the Semantic Web is from a conceptual point-of-view: Why do it?
+* A review of how Semantic Web has been "insanely successful technology" that we use every day
+* A few challenges to the audience
+* Offers to take on *any* questions about the Semantic Web
