@@ -1,5 +1,7 @@
 The Resource Description Framework (RDF) is the "file format" of Linked Data. It is also more than "just" a file format, it is also a way to design information models that live *in* the Web. So, it's pretty powerful stuff. This page tries to point someone new to RDF and Linked Data to some key materials to get up and running quickly.
 
+* The [RDF primer](http://www.w3.org/TR/2014/NOTE-rdf11-primer-20140624/) was updated recently and is worth a look.
+
 * See [Tim Berners-Lee's seminal discussion](http://www.w3.org/DesignIssues/LinkedData.html) for the core principles.
 
 * Heath and Bizer's [Linked Data Book](http://linkeddatabook.com/editions/1.0/) is also a good introduction. 
