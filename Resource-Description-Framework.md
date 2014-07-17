@@ -4,7 +4,7 @@ The Resource Description Framework (RDF) is the "file format" of Linked Data. It
 
 * See Tim Berners-Lee's [seminal discussion](http://www.w3.org/DesignIssues/LinkedData.html) for the core principles.
 
-* Heath and Bizer's [Linked Data Book](http://linkeddatabook.com/editions/1.0/) is also a good introduction. 
+* Heath and Bizer's [Linked Data Book](http://linkeddatabook.com/editions/1.0/) is also a good introduction, and is free online. 
 
 * http://5stardata.info outlines the "5 star" rating system for data representation, and outlines pros/cons for materials within each rating. Once you start using RDF, you get your fourth star. To get a fifth, just include links to other data sites' URIs. It works just like the Web...
 
