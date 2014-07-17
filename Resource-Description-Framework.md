@@ -8,6 +8,6 @@ The Resource Description Framework (RDF) is the "file format" of Linked Data. It
 
 * http://5stardata.info outlines the "5 star" rating system for data representation, and outlines pros/cons for materials within each rating. Once you start using RDF, you get your fourth star. To get a fifth, just include links to other data sites' URIs. It works just like the Web...
 
-See our book chapter [Producing and Using Linked Open Government Data in the TWC LOGD Portal](http://tw.rpi.edu/media/2011/07/26/a409/logd_chapter_jun11.pdf) to see how we use [[SDV Organization]] to organize and curate third party data into a single Linked Data source.
+See our book chapter [Producing and Using Linked Open Government Data in the TWC LOGD Portal](http://tw.rpi.edu/media/2011/07/26/a409/logd_chapter_jun11.pdf) to see how we use [[SDV Organization]] to organize and curate third party data into a single Linked Data source. This methodology evolved into a more general workflow and data organization paradigm that I call "Situated Computation".
 
 Also, see how we're using Linked Data to enable [Content-Preserving Graphics](http://ceur-ws.org/Vol-1034/LeboEtAl_COLD2013.pdf), a technique to avoid "killing data" each time it gets visualized.
