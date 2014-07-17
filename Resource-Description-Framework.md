@@ -1,4 +1,4 @@
-The Resource Description Framework (RDF) is the "file format" of Linked Data. This page tries to point someone new to RDF and Linked Data to some key materials to get up and running quickly.
+The Resource Description Framework (RDF) is the "file format" of Linked Data. It is also more than "just" a file format, it is also a way to design information models that live *in* the Web. So, it's pretty powerful stuff. This page tries to point someone new to RDF and Linked Data to some key materials to get up and running quickly.
 
 * http://5stardata.info outlines the "5 star" rating system for data representation, and outlines pro/con for materials within each rating. Once you start using RDF, you get your fourth star. To get a fifth, just link to other sites' URIs.
 
