@@ -25,6 +25,7 @@
 
 ### Gibberish
 
+For example data in [nsf-gov/awards/version/wget](https://github.com/timrdf/rim/tree/master/data/source/nsf-gov/awards/version/wget)
 Is there a way to combine [[conversion:TemplatedTopicsEnhancement]] with XML as input?
 
 ```
