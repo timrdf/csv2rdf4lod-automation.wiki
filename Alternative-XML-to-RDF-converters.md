@@ -22,3 +22,48 @@
 ]]></xsl:text>
 </xsl:variable>
 ```
+
+### Gibberish
+
+Is there a way to combine [[onversion:TemplatedTopicsEnhancement]] with XML as input?
+
+```
+<xsl:template match="rootTag/Award">
+         conversion:topic [
+            conversion:name "[AwardID]"; ### THIS is an XPath.
+            a foaf:Person;
+            prov:alternateOf [ 
+               a foaf:Person;
+               conversion:name "[#4]";
+            ];
+         ];
+
+         conversion:topic [
+            conversion:name "[#2]";
+            a bibo:Article;
+            prov:alternateOf [
+               a bibo:Article;
+               conversion:name "[#3]";
+            ];
+         ];
+
+         conversion:topic [
+            conversion:name "http://lod.hackerceo.org/VIVO2DOI/bundle/increment([#1])";
+            a prov:Bundle, void:Dataset, void:Linkset;
+            prov:wasDerivedFrom [
+               a prov:Entity, prv:File;
+               conversion:name "[/]id/url/md5/md5([#1])";
+               prv:retrievedBy [ 
+                  conversion:name "[/]id/url/md5/md5([#1])/access";
+                  a prov:Activity, prv:DataAccess;
+                  prv:accessedResource [ conversion:name "[#1]" ];
+               ];
+            ];
+            void:target [ conversion:name "domain([#1])", 
+                                          "domain([#2])", 
+                                          "domain([#3])", 
+                                          "domain([#4])" ];
+            void:linkPredicate prov:alternateOf;
+            sio:has-member [ conversion:name "[#1]", "[#2]", "[#3]", "[#4]" ];
+         ];
+```
