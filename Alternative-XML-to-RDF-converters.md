@@ -25,7 +25,7 @@
 
 ### Gibberish
 
-Is there a way to combine [[onversion:TemplatedTopicsEnhancement]] with XML as input?
+Is there a way to combine [[conversion:TemplatedTopicsEnhancement]] with XML as input?
 
 ```
 <xsl:template match="rootTag/Award">
