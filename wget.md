@@ -12,7 +12,7 @@ mkdir -p source && pushd source
 popd
 ```
 
-wget --mirror -e robots=off -A owl,rdf,ttl,nt,n3 --no-parent $web_directory
+If you're just looking for RDF, `wget --mirror -e robots=off -A owl,rdf,ttl,nt,n3 --no-parent $web_directory`
 
 ### What is next
 
