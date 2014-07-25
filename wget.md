@@ -8,6 +8,7 @@ Options and what they mean is shown [here](https://github.com/timrdf/plunk/blob/
 
 ```
 mkdir -p source && pushd source
+   web_directory='blah'
    wget --mirror -e robots=off --no-parent $web_directory
 popd
 ```
