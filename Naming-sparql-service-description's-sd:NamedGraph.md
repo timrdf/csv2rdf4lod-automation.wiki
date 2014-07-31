@@ -16,7 +16,7 @@ Implementations of the technique introduced on this page:
 Example applications of naming a SPARQL service's named graph:
 
 * [TiNG Triples in Named Graph](https://github.com/timrdf/vsr/wiki/TiNG-Triples-in-Named-Graph) ([implementation](https://github.com/timrdf/vsr/blob/master/bin/vsr-ting.sh#L78))
-* [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh)
+* could be applied in [cache-queries.sh](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Script:-cache-queries.sh)
 * pvload.sh (discussed at [[vload]])
 * [SPO Balance](https://github.com/timrdf/vsr/wiki/SPO-Balance) graph summarizer (PROV) derives a new SIO dataset from a sd:NamedGraph situated within a given endpoint.
 
