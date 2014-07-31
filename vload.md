@@ -52,11 +52,11 @@ vload changes its behavior when the following variables are changed, and does it
 
 ### pvload.sh
 
-[pvload.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pvload.sh) wraps [vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) to include provenance of the RDF download and named graph load.
+[[Script: pvload.sh]] [pvload.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pvload.sh) wraps [vload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/vload) to include provenance of the RDF download and named graph load.
 
 [[Provenance]]
 
 ### What is next?
 
-* [pvload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pvload.sh) loads an RDF file from the web into a named graph in Virtuoso, while recording the provenance of the file retrieval (pcurl) and the load into the graph itself.
+* [[Script: pvload.sh]] [pvload](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pvload.sh) loads an RDF file from the web into a named graph in Virtuoso, while recording the provenance of the file retrieval (pcurl) and the load into the graph itself.
 * [[Named graphs that know where they came from]]
