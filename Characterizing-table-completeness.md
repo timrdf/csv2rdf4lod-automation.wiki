@@ -2,6 +2,8 @@
 
 ### What is first
 
+* Check out http://setosa.io/blog/2014/08/03/csv-fingerprints/
+
 ### What we will cover
 
 ### Let's get to it!
