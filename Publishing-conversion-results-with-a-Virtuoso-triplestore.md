@@ -289,3 +289,7 @@ it to `INFLATE;DEFLATE;proxy-html`. Changed the HTMLURLMap as well. See http://d
 ### Security SPARQL endpoints
 
 http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuideSPARQLEndpoints
+
+### Installing Virtuoso on Mac
+
+(Aug 2014) Follow https://github.com/openlink/virtuoso-opensource/blob/develop/7/README
