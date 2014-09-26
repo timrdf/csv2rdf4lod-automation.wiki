@@ -324,6 +324,7 @@ http://www.w3.org/2001/sw/wiki/D2RQ
 * http://linkdata.org/
 * VIVO Harvester: http://vivo-project.github.com/
 * https://github.com/AKSW/Sparqlify
+* http://grafter.org/
 
 ### Other (non-converter) related work
 
