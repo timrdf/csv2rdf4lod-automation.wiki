@@ -34,3 +34,14 @@ Similar for:
          void:inDataset conversion:null;
       ];
 ```
+
+### Avoid dcterms:isReferencedBy and/or void:inDataset on each row
+
+```
+                     conversion:enhance [
+                        dcterms:isReferencedBy conversion:null;
+                     ];
+                     conversion:enhance [
+                        void:inDataset conversion:null;
+                     ];
+```
