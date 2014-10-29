@@ -156,6 +156,9 @@ In FRIR, when FRBR stacks share a more concrete endeavor, they implicitly share 
 The informational power of FRBR stacks comes when using topic-specific cryptographic hashes to name the individual Endeavors (Work, Expression, Manifestation, and Item). Although the view shown is the result of two independent events, the names used to describe the URL retrieval **align without prior coordination**.
 
 <a href="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/doc/www-and-explore.prov.nt.rdf.manual.pdf"><img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/examples/source/data-gov/1554-frbr-demo-www/version/2011-Sep-19-frbr/doc/www-and-explore.prov.nt.rdf.manual.png" widt="800px"/></a>
+
+(beyond the use case, [this](https://github.com/timrdf/csv2rdf4lod-automation/blob/f0e86204755639ff2634c27ba6a59f50d3e3a435/doc/examples/source/tw-rpi-edu/frir-examples/version/2014-Oct-29/manual/Rm99.html.prov.ttl.graffle.pdf?raw=true) diagrams the FRIR resulting from pcurl.py against a Linked Data URI)
+
 ### Tool 2 of 2: fstack.py
 
 $[[CSV2RDF4LOD_HOME]][/bin/util/fstack.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/fstack.py):
