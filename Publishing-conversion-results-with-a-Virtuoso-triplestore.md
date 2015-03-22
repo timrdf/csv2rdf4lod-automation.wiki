@@ -295,3 +295,9 @@ http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuid
 (Aug 2014) Follow https://github.com/openlink/virtuoso-opensource/blob/develop/7/README
 
 (Mar 2015) Two source code changes before compiling https://gist.github.com/timrdf/7737dd03833e9be2b372
+
+### Enabling SPARQL Update
+
+```
+Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_INSERT_DICT_CONTENT
+```
