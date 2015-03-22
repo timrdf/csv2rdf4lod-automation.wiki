@@ -293,3 +293,5 @@ http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuid
 ### Installing Virtuoso on Mac
 
 (Aug 2014) Follow https://github.com/openlink/virtuoso-opensource/blob/develop/7/README
+
+(Mar 2015) Two source code changes before compiling https://gist.github.com/timrdf/7737dd03833e9be2b372
