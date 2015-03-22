@@ -302,7 +302,7 @@ http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuid
 Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_INSERT_DICT_CONTENT
 ```
 
-Running all 16 GRANTS listed by [Joao Rocha](http://joaorosilva.no-ip.org/wiki/doku.php/mainblog:granting_insert_previleges_to_sparql_user_in_virtuoso)
+Running all 16 GRANTS listed by [Joao Rocha](http://joaorosilva.no-ip.org/wiki/doku.php/mainblog:granting_insert_previleges_to_sparql_user_in_virtuoso) gets it to "work", but I kinda feel like we brought a 52 cal to an arm wrestling match...
 
 ```
 GRANT execute ON SPARQL_INSERT_DICT_CONTENT TO "SPARQL"
