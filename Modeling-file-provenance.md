@@ -3,8 +3,8 @@ I have too many places where I model the provenance of files, and each time I ne
 
 ds:DefaultCaster's inner querylet rounds up a bunch of pointers (including to this page).
 
-2014 Jul: [pvcs:Modeling-VCS-with-PROV](https://github.com/timrdf/pvcs/wiki/Modeling-VCS-with-PROV) leads to [pvcs:Modeling-Wiki-Edits-with-PROV](https://github.com/timrdf/pvcs/wiki/Modeling-Wiki-Edits-with-PROV)
+**2014 Jul:** [pvcs:Modeling-VCS-with-PROV](https://github.com/timrdf/pvcs/wiki/Modeling-VCS-with-PROV) leads to [pvcs:Modeling-Wiki-Edits-with-PROV](https://github.com/timrdf/pvcs/wiki/Modeling-Wiki-Edits-with-PROV)
 
-2013: https://github.com/timrdf/ieeevis/wiki/Querying-for-graphic-files
+**2013:** https://github.com/timrdf/ieeevis/wiki/Querying-for-graphic-files
 
-2012: [prizms:PRONOM](https://github.com/timrdf/prizms/wiki/PRONOM#converting-the-full-droid-output-to-rdf)
+**2012:** [prizms:PRONOM](https://github.com/timrdf/prizms/wiki/PRONOM#converting-the-full-droid-output-to-rdf)
