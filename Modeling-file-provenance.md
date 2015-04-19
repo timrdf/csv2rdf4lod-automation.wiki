@@ -14,4 +14,4 @@ I have too many places where I model the provenance of files, and each time I ne
 
 **2012:** [prizms:PRONOM](https://github.com/timrdf/prizms/wiki/PRONOM#converting-the-full-droid-output-to-rdf)
 
-**2011:**: [[Provenance]]
+**2011:** [[Provenance]]
