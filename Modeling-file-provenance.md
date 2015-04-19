@@ -8,6 +8,7 @@ I have too many places where I model the provenance of files, and each time I ne
 
 * [opendap:OPeNDAP Provenance](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance)
 * [pvcs:Modeling VCS with PROV](https://github.com/timrdf/pvcs/wiki/Modeling-VCS-with-PROV) leads to [pvcs:Modeling Wiki Edits with PROV](https://github.com/timrdf/pvcs/wiki/Modeling-Wiki-Edits-with-PROV)
+* [locv:Using Prizms](https://github.com/timrdf/locv/wiki/Using-Prizms)
 
 **2013:** [ieeevis:Querying for graphic files](https://github.com/timrdf/ieeevis/wiki/Querying-for-graphic-files)
 
