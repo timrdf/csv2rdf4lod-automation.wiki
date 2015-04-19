@@ -8,6 +8,6 @@ ds:DefaultCaster's inner querylet rounds up a bunch of pointers (including to th
 * https://github.com/tetherless-world/opendap/wiki/OPeNDAP-Provenance
 * [pvcs:Modeling-VCS-with-PROV](https://github.com/timrdf/pvcs/wiki/Modeling-VCS-with-PROV) leads to [pvcs:Modeling-Wiki-Edits-with-PROV](https://github.com/timrdf/pvcs/wiki/Modeling-Wiki-Edits-with-PROV)
 
-**2013:** https://github.com/timrdf/ieeevis/wiki/Querying-for-graphic-files
+**2013:** [ieeevis:Querying-for-graphic-files](https://github.com/timrdf/ieeevis/wiki/Querying-for-graphic-files)
 
 **2012:** [prizms:PRONOM](https://github.com/timrdf/prizms/wiki/PRONOM#converting-the-full-droid-output-to-rdf)
