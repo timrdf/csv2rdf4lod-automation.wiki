@@ -321,3 +321,5 @@ Elements_Definitions_v2.2.1.xls.csv.e1.params.ttl'"/>
 ### Notes
 
 <https://trac.kwarc.info/krextor/wiki/Publications>
+
+[history](http://trac.kwarc.info/krextor/timeline?from=2010-09-01T18%3A02%3A20%2B02%3A00&precision=second) [isem](http://semanticweb.org/wiki/I-SEMANTICS_2010)
