@@ -26,6 +26,8 @@
 * `document-uri(/)` gives the file path of the input XML document.
 * `replace(reverse(tokenize(document-uri(/),'/'))[1],'.tidy','')` gives the local name of the input XML document.
 
+See also [[Scraping HTML]]
+
 ### Gibberish
 
 For example data in [nsf-gov/awards/version/wget](https://github.com/timrdf/rim/tree/master/data/source/nsf-gov/awards/version/wget)
