@@ -145,8 +145,11 @@ Types of computation:
 
 ### Trigger argument 'clean'
 
-* `./retrieve.sh clean`
-* `./retrieve.sh clean`
+* `./retrieve.sh clean` removes source/, automatic/
+* `./prepare.sh clean` does not remove source/, but removes automatic/
+* `./convert.sh clean`
+* `./publish.sh clean`
+
 ### What is next
 
 * Triggers are a central part to producing [[Secondary Derivative Datasets]].
