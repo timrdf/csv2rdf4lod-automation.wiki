@@ -145,6 +145,18 @@ Types of computation:
 
 ### Trigger argument 'clean'
 
+```
+if [[ "$1" == 'clean' ]]; then
+   echo rm source/reverts.rq.sparql*
+        rm source/reverts.rq.sparql*
+   if [[ "$2" == 'all' ]]; then
+      echo rm automatic/*
+           rm automatic/*
+   fi
+   exit
+fi
+```
+
 * `./retrieve.sh clean` removes source/, automatic/
 * `./prepare.sh clean` does not remove source/, but removes automatic/
 * `./convert.sh clean`
