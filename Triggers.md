@@ -143,7 +143,10 @@ Types of computation:
 * [cr-publish.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish.sh)
 * [cr-publish-cockpit.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-cockpit.sh)
 
+### Trigger argument 'clean'
 
+* `./retrieve.sh clean`
+* `./retrieve.sh clean`
 ### What is next
 
 * Triggers are a central part to producing [[Secondary Derivative Datasets]].
