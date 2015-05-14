@@ -327,3 +327,7 @@ GRANT execute ON DB.DBA.RDF_OBJ_ADD_KEYWORD_FOR_GRAPH TO SPARQL_UPDATE
 GRANT execute ON DB.DBA.L_O_LOOK TO "SPARQL"
 GRANT execute ON DDB.DBA.L_O_LOOK TO SPARQL_UPDATE
 ```
+
+### Upgrading from v6 to v7
+
+http://sourceforge.net/p/virtuoso/mailman/message/34111851/
