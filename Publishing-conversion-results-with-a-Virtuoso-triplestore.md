@@ -331,3 +331,7 @@ GRANT execute ON DDB.DBA.L_O_LOOK TO SPARQL_UPDATE
 ### Upgrading from v6 to v7
 
 http://sourceforge.net/p/virtuoso/mailman/message/34111851/
+
+### Using Virtuoso to deploy Linked Data
+
+http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtDeployingLinkedDataGuide
