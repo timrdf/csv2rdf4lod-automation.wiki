@@ -7,4 +7,4 @@
 Predecessors to [cr-publish.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish.sh):
 * `bin/`[convert-aggregate.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/convert-aggregate.sh) was the original and is only used in the tabular conversion workflow.
 * `bin/`[aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) assumed *just* rdf input files. `bin/`[cr-publish-cockpit.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish-cockpit.sh) is a wrapper that digs into each conversion cockpit to invoke `aggregate-source-rdf.sh`.
-* [[cr ln to www root.sh]]
+* `bin/`[cr-ln-to-www-root.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-ln-to-www-root.sh) (See [[cr ln to www root.sh]] for more discussion)
