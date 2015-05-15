@@ -185,7 +185,7 @@ The csv2rdf4lod Java converter accepts the following arguments that are related 
 
 ### What's next?
 
-* [cr-publish.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/cr-publish.sh) publishes any kind of file, either as aggregate RDF or linked into htdocs.
+* [[cr-publish.sh]] publishes any kind of file, either as aggregate RDF or linked into htdocs.
 * [[cr-ln-to-www-root.sh]]
 * [aggregate-source-rdf.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/aggregate-source-rdf.sh) provides a consistent way to "concatenate" the given RDF files (no matter what format) and publish using the URL conventions.
 * [[Aggregating subsets of converted datasets]] to publish the metadata before all of the data.
