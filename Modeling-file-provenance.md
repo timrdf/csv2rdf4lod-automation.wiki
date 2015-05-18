@@ -3,6 +3,7 @@ I have too many places where I model the provenance of files, and each time I ne
 **2015:**
 
 * ds:DefaultCaster's inner querylet rounds up a bunch of pointers (including to this page).
+* [nfo-filehash.sh](https://github.com/timrdf/csv2rdf4lod-automation/commits/master/bin/util/nfo-filehash.sh) updated.
 
 **2014:**
 
@@ -14,4 +15,4 @@ I have too many places where I model the provenance of files, and each time I ne
 
 **2012:** [prizms:PRONOM](https://github.com/timrdf/prizms/wiki/PRONOM#converting-the-full-droid-output-to-rdf)
 
-**2011:** [[Provenance]]
+**2011:** [[Provenance]], [nfo-filehash.sh](https://github.com/timrdf/csv2rdf4lod-automation/commits/master/bin/util/nfo-filehash.sh)
