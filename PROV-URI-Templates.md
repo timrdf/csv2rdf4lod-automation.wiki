@@ -1,6 +1,6 @@
 ### prov:Quotation
 
-For [prov:Quotation](http://www.w3.org/TR/prov-o/#Quotation), we hash the URL quoted and append a hierarchical form of the date quoted:
+The two identifying attributes of a [prov:Quotation](http://www.w3.org/TR/prov-o/#Quotation) is the URL requested and the date that it was requested. So, we identify them by hashing the URL quoted and appending a hierarchical form of the date quoted. This is currently done in two places within [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation):
 
 [cache-queries.sh's quotation=](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh#L229)
 
@@ -10,8 +10,8 @@ bash-3.2$ dateInXSDDateTime.sh --uri-path `dateInXSDDateTime.sh`
 ```
 
 ```
-echo ${CSV2RDF4LOD_BASE_URI_OVERRIDE:-$CSV2RDF4LOD_BASE_URI}/id/quotation/`md5.sh -qs "$url"`/`dateInXSDDateTime.sh --uri-path \`dateInXSDDateTime.sh\``
-http://ieeevis.tw.rpi.edu/id/quotation/68b329da9893e34099c7d8ad5cb9c940/2015/05/19/T/16/17/25
+prov:qualifiedQuotation  
+  <http://ieeevis.tw.rpi.edu/id/url/74e11d3d85653cb1167672d7c16fe9de/quoted/2015/05/19/T/16/52/51>;
 ```
 
 [pcurl.sh's quotation=](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh#L194)
