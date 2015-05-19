@@ -6,3 +6,8 @@
 bash-3.2$ dateInXSDDateTime.sh --uri-path `dateInXSDDateTime.sh`
 2015/05/19/T/12/14/14
 ```
+
+```
+echo ${CSV2RDF4LOD_BASE_URI_OVERRIDE:-$CSV2RDF4LOD_BASE_URI}/id/quotation/`md5.sh -qs "$url"`/`dateInXSDDateTime.sh --uri-path \`dateInXSDDateTime.sh\``
+http://ieeevis.tw.rpi.edu/id/quotation/68b329da9893e34099c7d8ad5cb9c940/2015/05/19/T/16/17/25
+```
