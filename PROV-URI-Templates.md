@@ -1,4 +1,6 @@
-### Quotation
+### prov:Quotation
+
+For [prov:Quotation](http://www.w3.org/TR/prov-o/#Quotation), we hash the URL quoted and append a hierarchical form of the date quoted:
 
 [cache-queries.sh's quotation=](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh#L229)
 
