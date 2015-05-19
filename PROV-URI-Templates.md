@@ -15,3 +15,7 @@ http://ieeevis.tw.rpi.edu/id/quotation/68b329da9893e34099c7d8ad5cb9c940/2015/05/
 ```
 
 [pcurl.sh's quotation=](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh#L194)
+
+```
+prov:qualifiedQuotation <http://ieeevis.tw.rpi.edu/id/url/f07948b546481e3d51846539ceedc18d/quoted/2015/05/19/T/16/34/45>;
+```
