@@ -1,13 +1,15 @@
 ### prov:Quotation
 
-The two identifying attributes of a [prov:Quotation](http://www.w3.org/TR/prov-o/#Quotation) is the URL requested and the date that it was requested. So, we identify them by hashing the URL quoted and appending a hierarchical form of the date quoted. This is currently done in two places within [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation):
-
-[cache-queries.sh's quotation=](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh#L229)
+The two identifying attributes of a [prov:Quotation](http://www.w3.org/TR/prov-o/#Quotation) is the URL requested and the date that it was requested. So, we identify them by hashing the URL quoted and appending a hierarchical form of the date quoted. We use [md5.sh -qs](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/md5.sh) to hash the URL, and [dateInXSDDateTime.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dateInXSDDateTime.sh) to get the hierarchical date:
 
 ```
 bash-3.2$ dateInXSDDateTime.sh --uri-path `dateInXSDDateTime.sh`
 2015/05/19/T/12/14/14
 ```
+
+This is currently done in two places within [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation):
+
+[cache-queries.sh's quotation=](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh#L229)
 
 ```
 prov:qualifiedQuotation  
