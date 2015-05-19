@@ -7,7 +7,7 @@ bash-3.2$ dateInXSDDateTime.sh --uri-path `dateInXSDDateTime.sh`
 2015/05/19/T/12/14/14
 ```
 
-This is currently done in two places within [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation):
+This is currently done in two places within [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation), one for executing SPARQL queries and one for retrieving contents of arbitrary URLs:
 
 [cache-queries.sh's quotation=](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/cache-queries.sh#L229)
 
