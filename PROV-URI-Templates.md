@@ -1,6 +1,6 @@
 ### prov:Quotation
 
-The two identifying attributes of a [prov:Quotation](http://www.w3.org/TR/prov-o/#Quotation) are the URL requested and the date that it was requested. So, we identify them by hashing the URL quoted and appending a hierarchical form of the date quoted. We use [md5.sh -qs](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/md5.sh) to hash the URL, and [dateInXSDDateTime.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dateInXSDDateTime.sh) to get the hierarchical date:
+The two identifying attributes of a [prov:Quotation](http://www.w3.org/TR/prov-o/#Quotation) are the URL requested and the date that it was requested. So, we identify them by hashing the URL quoted and appending a hierarchical form of the date that the quoting was performed. We use [md5.sh -qs](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/md5.sh) to hash the URL, and [dateInXSDDateTime.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/dateInXSDDateTime.sh) to get the hierarchical date:
 
 ```
 bash-3.2$ dateInXSDDateTime.sh --uri-path `dateInXSDDateTime.sh`
