@@ -152,7 +152,7 @@ The pvload.sh can be reused (but doesn't model the provenance like [cache-querie
 pvload.sh 'http://dbpedia.org/sparql?query=construct+{+%3Fs+%3Fp+%3Fo+}+where+{+graph+%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23%3E+{%3Fs+%3Fp+%3Fo}+}&format=application%2Frdf%2Bxml' -ng http://www.w3.org/2002/07/owl#
 ```
 
-cache-queries.sh models the query and the endpoint explicitly, so we can shove the query into a file and run:
+`cache-queries.sh` models the query and the endpoint explicitly, so we can shove the query into a file and run:
 
 ```
 cache-queries.sh http://dbpedia.org/sparql -p format -o xml -q all.rq
@@ -190,7 +190,7 @@ $ mirror-endpoint.sh http://dbpedia.org/sparql http://www.w3.org/2002/07/owl#
 
 That gives us two ways to load another endpoint's named graph into our local endpoint:
 * pvload a url-encoded SPARQL CONSTRUCT URL into a named graph
-* cache-queries.sh the url-encoded SPARQL CONSTRUCT URL to local file, then load both into a named graph.
+* `cache-queries.sh` the url-encoded SPARQL CONSTRUCT URL to local file, then load both into a named graph.
 
 ### Mirroring another csv2rdf4lod-automation endpoint's named graph
 
