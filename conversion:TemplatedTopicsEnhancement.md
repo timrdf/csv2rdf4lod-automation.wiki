@@ -20,6 +20,17 @@ public Set<Resource> DefaultEnhancementParameters.getRowTopics() {
             }
          }
 ```
+
+
+```
+public void visit(CSVRecord record, long rowNum) {
+      ...
+      for( Resource topic : topDownTemplate(rowTopics, primary, ancillary) ) {
+         if( topic instanceof URI ) {
+            subjects.add((URI) topic);
+         }
+      }
+```
 ### What is next
 
 * [[Using template variables to construct new values]]
