@@ -31,6 +31,65 @@ public void visit(CSVRecord record, long rowNum) {
          }
       }
 ```
+
+```
+   private Set<Resource> topDownTemplate(Resource topic,
+                                         RepositoryConnection primary,
+                                         RepositoryConnection ancillary,
+                                         String indent) {
+      
+      logger.fine(indent + "topic: " + topic);
+      
+      HashMap<URI, Set<Value>> descriptions = eParams.getTopicDescriptions(topic);
+      
+      Set<Resource> topicRs = new HashSet<Resource>();
+      if( descriptions.containsKey(Conversion.name) ) {
+         for( Value templateV : descriptions.get(Conversion.name) ) {
+            logger.fine(indent+"  name template: " + templateV.stringValue());
+            String filled = this.csvRecordFiller.fillTemplate(templateV.stringValue());
+            if( ResourceValueHandler.isURI(filled) ) {
+               topicRs.add(vf.createURI(filled));
+            }else {
+               // TODO: use ResourceValueHandler's URI creation.
+               topicRs.add(vf.createURI(sdv.getURIUpToVersion()+"/"+filled));
+            }
+         }
+      }
+      if( topicRs.size() == 0 ) {
+         topicRs.add(vf.createURI(sdv.getURIUpToVersion() + NameFactory.getUUIDName()));
+      }
+
+      for( Resource topicR : topicRs ) {
+         for( URI predicate : descriptions.keySet() ) {
+            if( !predicate.equals(Conversion.name) ) {
+               for ( Value object : descriptions.get(predicate)) {
+                  logger.fine(indent+"  " + predicate.stringValue() + " " + object.stringValue());
+                  if( object instanceof URI ) {
+                     try {
+                        primary.add(topicR, predicate, object);
+                     } catch (RepositoryException e) {
+                        e.printStackTrace();
+                     }
+                  }else if( object instanceof Resource ) {
+                     Set<Resource> objectRs = topDownTemplate((Resource) object, primary, ancillary, indent+"  ");
+                     if( objectRs != null ) {
+                        for( Resource objectR : objectRs ) {
+                           if( objectR instanceof URI ) {
+                              try {
+                                 primary.add(topicR, predicate, objectR);
+                              } catch (RepositoryException e) {
+                                 e.printStackTrace();
+                              }
+                           }
+                        }
+                     }
+                  }
+               }
+            }
+         }
+      }
+```
+
 ### What is next
 
 * [[Using template variables to construct new values]]
