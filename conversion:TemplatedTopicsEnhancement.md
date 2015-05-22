@@ -19,6 +19,22 @@ public Set<Resource> DefaultEnhancementParameters.getRowTopics() {
                topics.add((Resource) statement.getObject());
             }
          }
+
+...
+
+public HashMap<URI,Set<Value>> DefaultEnhancementParameters.getTopicDescriptions(Resource topic) {
+      
+      HashMap<URI,Set<Value>> descriptions = new HashMap<URI,Set<Value>>();
+      
+      RepositoryConnection conn = null;
+      try {
+         conn = this.paramsRepository.getConnection();
+         for( Statement statement : Iterations.asList(conn.getStatements(topic, null, null, false)) ) {
+            if( ! descriptions.containsKey(statement.getPredicate()) ) {
+               descriptions.put(statement.getPredicate(), new HashSet<Value>());
+            }
+            descriptions.get(statement.getPredicate()).add(statement.getObject());
+         }
 ```
 
 
