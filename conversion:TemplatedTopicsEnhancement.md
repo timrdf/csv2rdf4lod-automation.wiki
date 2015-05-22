@@ -2,6 +2,8 @@ Example that finally pushed this long-needed feature to implementation: [hackerc
 
 Also done [here](https://github.com/timrdf/provenanceweb/blob/master/data/source/provenanceweb/file-format-mappings/version/file-format-mappings.csv.e1.params.ttl#L113) for file format prov:alternateOfs.
 
+https://github.com/timrdf/csv2rdf4lod-automation/issues/383
+
 ### What is next
 
 * [[Using template variables to construct new values]]
