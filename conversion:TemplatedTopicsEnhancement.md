@@ -46,6 +46,8 @@ public void visit(CSVRecord record, long rowNum) {
             subjects.add((URI) topic);
          }
       }
+
+   // "Normal" tabular-like processing is applied to the set of 'subjects'.
 ```
 
 ```
