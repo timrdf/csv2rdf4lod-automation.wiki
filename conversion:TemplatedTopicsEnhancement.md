@@ -4,6 +4,22 @@ Also done [here](https://github.com/timrdf/provenanceweb/blob/master/data/source
 
 https://github.com/timrdf/csv2rdf4lod-automation/issues/383
 
+```
+public CSVtoRDF(...
+   this.rowTopics = this.eParams.getRowTopics();
+```
+
+```
+public Set<Resource> DefaultEnhancementParameters.getRowTopics() {
+   @Override
+   public Set<Resource> getRowTopics() {
+     ...
+         for( Statement statement : Iterations.asList(conn.getStatements(null, Conversion.topic, null, false)) ) {
+            if( statement.getObject() instanceof Resource ) {
+               topics.add((Resource) statement.getObject());
+            }
+         }
+```
 ### What is next
 
 * [[Using template variables to construct new values]]
