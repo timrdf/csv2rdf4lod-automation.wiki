@@ -4,6 +4,7 @@ I've used Sesame for 5+ years, but some recent (maven-based) changes lead me to 
 * Jars named with "sdk" (e.g. [openrdf-sesame-2.7.9-sdk.tar.gz](http://sourceforge.net/projects/sesame/files/Sesame%202/2.7.9/)) include all lib dependencies.
 * Peter Ansell set up a simple repo https://github.com/ansell/sesame-dependency-copy that will provide the lib dependencies with a single mvn command.
 * `com.fasterxml.jackson.core.JsonFactory` is in `openrdf-sesame-2.7.9-sdk.zip/lib/jackson-core-2.2.1.jar`
+* `org.apache.commons.io.input.BOMInputStream` is in `commons-io-2.4.jar`
 
 #### 17 Apr 2014
 
