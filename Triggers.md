@@ -72,6 +72,8 @@ sleep $sec
 
 Trigger crib sheets are [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-development-notes).
 
+I often use this [wget idiom](https://github.com/timrdf/csv2rdf4lod-automation/wiki/wget) to create a `wget` version, which can be considered an alias for "latest", then a tarball of that version can be made for any particular archive date as another version.
+
 #### 2) Preparation triggers
 
 A global `prepare.sh` (or, historically `2manual.sh`) can encapsulate intermediate tweaks that may be required before conversion. Preparation triggers use files in `source/` and generate files in `manual/`.
