@@ -171,6 +171,7 @@ fi
 * [find ../source -name "btc-*-chunk*.gz" | xargs -n 1 p-and-c.sh -u | gzip > v.gz](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#splitnvc)
 * [cr-convert.sh --xargs | xargs --max-args 1 --max-procs 2 bash](https://github.com/jimmccusker/twc-healthdata/wiki/The-Benefits-of-Mass-Raw-Conversions)
 * [ls -lt | awk '{print $8}' | grep 2014 | head -1 | xargs -I {} cat {}/source/opendap-provenance.ttl](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module)
+* [find tmp -maxdepth 1 -name *.mp3 -print0 | xargs -0 rm](http://www.linuxplanet.com/linuxplanet/tutorials/6522/1)
 
 ### What is next
 
