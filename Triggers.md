@@ -164,6 +164,14 @@ fi
 * `./convert.sh clean`
 * `./publish.sh clean`
 
+### xargs cheat sheet
+
+* [-L1](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Ermilov's-wiki.publicdata.eu-CSV2RDF-Application)
+* [find . -type f -name "[^.]*" | xargs -P 4 -I {} rapper -g -c {} 2>&1 | grep returned > rapper.out](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Unrefined-goobily#xargs)
+* [find ../source -name "btc-*-chunk*.gz" | xargs -n 1 p-and-c.sh -u | gzip > v.gz](https://github.com/timrdf/DataFAQs/wiki/Billion-Triples-Challenge#splitnvc)
+* [cr-convert.sh --xargs | xargs --max-args 1 --max-procs 2 bash](https://github.com/jimmccusker/twc-healthdata/wiki/The-Benefits-of-Mass-Raw-Conversions)
+* [ls -lt | awk '{print $8}' | grep 2014 | head -1 | xargs -I {} cat {}/source/opendap-provenance.ttl](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module)
+
 ### What is next
 
 * Triggers are a central part to producing [[Secondary Derivative Datasets]].
