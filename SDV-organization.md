@@ -62,6 +62,8 @@ When other systems are situated within SDV organization, they can leverage the n
     * Has need to specify a [version-naming template](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module#wiki-request-name-template). 
 * [SemantEco Annotator](https://github.com/timrdf/prizms/wiki/csv2rdf4lod-annotator)
     * TBD
+* Python
+    * dd
 
 #### Recognizing that a process is "SDV situated"
 
