@@ -125,6 +125,7 @@ Types of computation:
 
 * Transformation via csv2rdf4lod
 * Invoking a local SADI service (e.g. from [DataFAQs](https://github.com/timrdf/DataFAQs/wiki/FAqT-Service))
+* [scraping html](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML)
 
 #### 4) Publication triggers
 
