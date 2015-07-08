@@ -11,6 +11,7 @@ Other's work:
 * http://web-xslt.googlecode.com/svn/trunk/htmlparse/htmlparse.xsl parses an HTML string into a DOM object. 
     * It's functions are in `xmlns:d="data:,dpc"`.
 * See also [XSL Crib Sheet](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Alternative-XML-to-RDF-converters#xsl-crib-sheet), [xargs Cheat Sheet](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#xargs-cheat-sheet)
+* Scraping can benefit from [[SDV organization]].
 
 ### What we will cover
 
