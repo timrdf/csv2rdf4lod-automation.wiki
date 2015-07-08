@@ -76,6 +76,7 @@ http://hcil2.cs.umd.edu/newvarepository/benchmarks.php
 Definition:
 
 ```
+<!-- https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmltext -->
 <xsl:function name="html:text">
    <xsl:param name="node"/>
    <xsl:variable name="together">
