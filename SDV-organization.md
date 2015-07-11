@@ -63,10 +63,10 @@ When other systems are situated within SDV organization, they can leverage the n
 * [SemantEco Annotator](https://github.com/timrdf/prizms/wiki/csv2rdf4lod-annotator)
     * TBD
 * Python
-    * dd
+    * See the snippets below,
 
 ```
-def lift(_json, sdv, rel, implicit):
+def lift(_json, sdv):
 
    sdv.source    = sdv.base + '/source/' + sdv.s;
    sdv.abstract  = sdv.base + '/source/' + sdv.s + '/dataset/' + sdv.d;
@@ -84,9 +84,10 @@ if __name__ == '__main__':
    parser.add_argument('json', nargs='+',                  help='Input JSON file');
 
    args = parser.parse_args();
+   sdv = args;
 
    for input in args.json:
-      lift(input, args)
+      lift(input, sdv)
 ```
 
 #### Recognizing that a process is "SDV situated"
