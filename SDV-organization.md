@@ -64,7 +64,7 @@ When other systems are situated within SDV organization, they can leverage the n
     * TBD
 * Python
     * See the snippets below.
-    * Invoke it with arguments using e.g. `python ../../src/json2rdf.py `cr-sdv.sh --attribute-value--` $json > $ttl`
+    * Invoke it with arguments using e.g. `python ../../src/json2rdf.py `cr-sdv.sh --attribute-value--` $json > $ttl` (where the single quotes are back ticks...)
 
 ```
 def lift(_json, sdv):
