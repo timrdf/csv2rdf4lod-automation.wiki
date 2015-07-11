@@ -63,7 +63,8 @@ When other systems are situated within SDV organization, they can leverage the n
 * [SemantEco Annotator](https://github.com/timrdf/prizms/wiki/csv2rdf4lod-annotator)
     * TBD
 * Python
-    * See the snippets below,
+    * See the snippets below.
+    * Invoke it with arguments using e.g. `python ../../src/json2rdf.py `cr-sdv.sh --attribute-value--` $json > $ttl`
 
 ```
 def lift(_json, sdv):
