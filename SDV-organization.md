@@ -92,6 +92,10 @@ if __name__ == '__main__':
 
 #### Recognizing that a process is "SDV situated"
 
+#### Asserting situated instances 
+
+`cr-dataset-uri.sh --void` provides the VoID of the SDV hierarchy.
+
 ### What is next
 
 * SDV organization is described in our [IPAW 2014 paper](https://github.com/timrdf/prizms/wiki/Publication:-IPAW-2014).
