@@ -65,6 +65,30 @@ When other systems are situated within SDV organization, they can leverage the n
 * Python
     * dd
 
+```
+def lift(_json, sdv, rel, implicit):
+
+   sdv.source    = sdv.base + '/source/' + sdv.s;
+   sdv.abstract  = sdv.base + '/source/' + sdv.s + '/dataset/' + sdv.d;
+   sdv.versioned = sdv.base + '/source/' + sdv.s + '/dataset/' + sdv.d + '/version/' + sdv.v;
+...
+
+if __name__ == '__main__':
+
+   HELP='https://github.com/timrdf/csv2rdf4lod-automation/wiki/SDV-organization'
+   parser = argparse.ArgumentParser(description='Load Database from JSON');
+   parser.add_argument('--cr-base-uri',   dest='base',     help=HELP, required=True);
+   parser.add_argument('--cr-source-id',  dest='s',        help=HELP, required=True);
+   parser.add_argument('--cr-dataset-id', dest='d',        help=HELP, required=True);
+   parser.add_argument('--cr-version-id', dest='v',        help=HELP, required=True);
+   parser.add_argument('json', nargs='+',                  help='Input JSON file');
+
+   args = parser.parse_args();
+
+   for input in args.json:
+      lift(input, args)
+```
+
 #### Recognizing that a process is "SDV situated"
 
 ### What is next
