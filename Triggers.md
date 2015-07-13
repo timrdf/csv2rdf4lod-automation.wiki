@@ -112,7 +112,7 @@ Mapping source paths to automatic paths:
 
 ```
 for owl in `find source -name "*.owl"`; do
-   turtle="automatic/${owl#source/}" && turtle="${owl%.owl}.ttl"
+   turtle="automatic/${owl#source/}" && turtle="${turtle%.owl}.ttl"
 ```
 
 #### 3) Computation triggers
