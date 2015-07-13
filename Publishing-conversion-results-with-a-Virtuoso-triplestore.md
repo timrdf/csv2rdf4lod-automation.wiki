@@ -335,3 +335,7 @@ http://sourceforge.net/p/virtuoso/mailman/message/34111851/
 ### Using Virtuoso to deploy Linked Data
 
 http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtDeployingLinkedDataGuide
+
+### Very long roll forwards on start up
+
+[Very long "roll forward" when starting virtuoso-t](http://sourceforge.net/p/virtuoso/mailman/virtuoso-users/?viewmonth=201507&viewday=13)
