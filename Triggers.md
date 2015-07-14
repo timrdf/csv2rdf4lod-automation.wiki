@@ -180,6 +180,22 @@ fi
 * [ls -lt | awk '{print $8}' | grep 2014 | head -1 | xargs -I {} cat {}/source/opendap-provenance.ttl](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module)
 * [find tmp -maxdepth 1 -name *.mp3 -print0 | xargs -0 rm](http://www.linuxplanet.com/linuxplanet/tutorials/6522/1)
 
+Pattern to parallelize processing by calling ourselves recursively:
+
+```
+if [[ -e "$1" ]]; then
+   while [[ $# -gt 0 ]]; do
+      if [[ ! -e $ttl ]]; then
+         mkdir -p `dirname $ttl`
+      fi
+   done
+   exit
+else
+   find -L automatic -name *.json -print0 | \
+      xargs -0 -n 1 -P ${CSV2RDF4LOD_CONCURRENCY:-1} -I json $0 json
+fi
+```
+
 ### What is next
 
 * Triggers are a central part to producing [[Secondary Derivative Datasets]].
