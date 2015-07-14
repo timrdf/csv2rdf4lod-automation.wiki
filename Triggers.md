@@ -185,6 +185,8 @@ Pattern to parallelize processing by calling ourselves recursively:
 ```
 if [[ -e "$1" ]]; then
    while [[ $# -gt 0 ]]; do
+      json="$1" && shift
+      ttl="$json.ttl"
       if [[ ! -e $ttl ]]; then
          mkdir -p `dirname $ttl`
       fi
