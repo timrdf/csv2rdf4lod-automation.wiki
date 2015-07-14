@@ -195,6 +195,7 @@ if [[ -e "$1" ]]; then
    done
    exit
 else
+   # https://github.com/timrdf/csv2rdf4lod-automation/wiki/Triggers#parallelize-with-recursive-calls-via-xargs
    find -L automatic -name *.json -print0 | \
       xargs -0 -n 1 -P ${CSV2RDF4LOD_CONCURRENCY:-1} -I json $0 json
 fi
