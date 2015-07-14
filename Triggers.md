@@ -180,6 +180,8 @@ fi
 * [ls -lt | awk '{print $8}' | grep 2014 | head -1 | xargs -I {} cat {}/source/opendap-provenance.ttl](https://github.com/tetherless-world/opendap/wiki/OPeNDAP-PROV-Module)
 * [find tmp -maxdepth 1 -name *.mp3 -print0 | xargs -0 rm](http://www.linuxplanet.com/linuxplanet/tutorials/6522/1)
 
+### Parallelize with recursive calls via xargs
+
 Pattern to parallelize processing by calling ourselves recursively:
 
 ```
