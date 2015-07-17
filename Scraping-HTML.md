@@ -193,3 +193,16 @@ Uses:
 Uses:
 
 * n2yo-com/satellites/src/html2csv.xsl
+
+
+#### html:capitalize
+
+Definition:
+
+```
+ <xsl:function name="html:capitalize">
+    <xsl:param name="string"/>
+    <xsl:value-of select="concat(upper-case(substring($string,1,1)),
+                                            substring($string, 2))"/>
+ </xsl:function>
+```
