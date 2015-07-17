@@ -135,6 +135,7 @@ Uses:
 Definition:
 
 ```
+<!-- https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-labels -->
 <xsl:function name="html:anchor-labels">
    <xsl:param name="anchors"/>
 
@@ -161,6 +162,7 @@ Uses:
 Definition:
 
 ```
+<!-- https://github.com/timrdf/csv2rdf4lod-automation/wiki/Scraping-HTML#htmlanchor-hrefs -->
 <xsl:function name="html:anchor-hrefs">
    <xsl:param name="anchors"/>
    <xsl:param name="base"/>
