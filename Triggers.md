@@ -70,6 +70,8 @@ sec=$(($RANDOM%15))
 sleep $sec
 ```
 
+[throttling wget or curl](http://unix.stackexchange.com/questions/39218/throttle-the-download-speed-of-wget-or-curl-while-downloading)
+
 Trigger crib sheets are [here](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Aggregating-subsets-of-converted-datasets#wiki-development-notes).
 
 I often use this [wget idiom](https://github.com/timrdf/csv2rdf4lod-automation/wiki/wget) to create a `wget` version, which can be considered an alias for "latest", then a tarball of that version can be made for any particular archive date as another version.
