@@ -65,8 +65,11 @@ Remember to be polite when requesting:
 ```
 #!/bin/bash
 
+bps=$(($RANDOM%2000))
+echo "bps $bps"
+curl --limit-rate ${bps}K -L "$url" > "$here"
 sec=$(($RANDOM%15))
-# Make request
+echo "bps $bps; zzz $sec..."
 sleep $sec
 ```
 
