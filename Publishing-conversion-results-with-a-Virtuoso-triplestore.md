@@ -339,3 +339,7 @@ http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtDeployingLinkedDa
 ### Very long roll forwards on start up
 
 [Very long "roll forward" when starting virtuoso-t](http://sourceforge.net/p/virtuoso/mailman/virtuoso-users/?viewmonth=201507&viewday=13)
+
+### Avoiding DBA 
+
+"If you create a new user with the "Primary Role" assignment of "dba" from the drop down listbox available in the Conductor then they will be able to perform operations under the "Linked Data" and other tabs." -Hugh
