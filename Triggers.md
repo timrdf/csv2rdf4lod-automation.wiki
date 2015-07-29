@@ -207,6 +207,15 @@ else
 fi
 ```
 
+#### dryruns
+
+```
+[[ "$1" == '-n' ]] && dryrun='yes' && shift || dryrun=''
+if [[ -n "$dryrun" ]]; then
+   echo "it's a not a dryrun!"
+fi
+```
+
 ### What is next
 
 * Triggers are a central part to producing [[Secondary Derivative Datasets]].
