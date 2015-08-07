@@ -25,6 +25,10 @@ Structured Sources](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 * [VIVO's listing](https://wiki.duraspace.org/display/VIVO/Alternative+converters+from+tabular+data+to+RDF)
 * [stackexchange.com](http://opendata.stackexchange.com/questions/133/tools-for-merging-similar-datasets-continuously)
 
+### Tabula
+
+https://github.com/tabulapdf/tabula/releases/tag/v1.0.0
+
 ### KARMA
 
 * homepage: http://www.isi.edu/integration/karma/
