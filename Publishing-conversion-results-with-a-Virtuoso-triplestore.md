@@ -364,6 +364,56 @@ The INSERT DATA query works; reporting:
 Insert into <http://example/bookStore>, 1 (or less) triples -- done
 ```
 
+#### SPARUL_CLEAR enables CLEAR GRAPH
+
+Starting with a fresh Virtuoso 7.2 (+`DB.DBA.SPARQL_INSERT_DICT_CONTENT`), running:
+
+```
+CLEAR GRAPH <http://example/bookStore>
+```
+
+```
+Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARUL_CLEAR with user ID 10x, group ID 10x
+```
+
+```
+$ isql-v ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT:-1111} ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME:-dba} ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD:-dba}
+Connected to OpenLink Virtuoso
+Driver: 07.20.3212 OpenLink Virtuoso ODBC Driver
+OpenLink Interactive SQL (Virtuoso), version 0.9849b.
+Type HELP; for help and EXIT; to exit.
+SQL> GRANT execute ON SPARUL_CLEAR TO "SPARQL";
+
+Done. -- 1 msec.
+SQL> 
+```
+
+Leads to:
+
+```
+Virtuoso 42000 Error SQ110: Permission denied for delete from DB.DBA.RDF_QUAD (user ID = 10x)
+```
+
+Chasing after it with:
+
+```
+isql-v ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT:-1111} ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME:-dba} ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD:-dba}
+Connected to OpenLink Virtuoso
+Driver: 07.20.3212 OpenLink Virtuoso ODBC Driver
+OpenLink Interactive SQL (Virtuoso), version 0.9849b.
+Type HELP; for help and EXIT; to exit.
+SQL> GRANT DELETE ON RDF_QUAD TO "SPARQL";
+
+Done. -- 0 msec.
+SQL> exit;
+```
+
+gives success:
+
+```
+Clear graph <http://example/bookStore> -- done
+```
+
 ### Enabling Federated Query
 
 Submitting SPARQL queries with SERVICE keywords requires additional permissions to actually execute.
