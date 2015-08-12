@@ -298,6 +298,8 @@ http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuid
 
 ### Enabling SPARQL Update
 
+#### All 16 GRANTs
+
 If you're in a hurry, blast through these 16 GRANTS and move on with your day. Below, I try to tease out which GRANT does what with more detail than anybody (including myself) should care to explore.
 
 Running all 16 GRANTS listed by [Joao Rocha](http://joaorosilva.no-ip.org/wiki/doku.php/mainblog:granting_insert_previleges_to_sparql_user_in_virtuoso) gets it to "work", but I kinda feel like we brought a 52 cal to an arm wrestling match...
@@ -325,6 +327,8 @@ GRANT execute ON DB.DBA.RDF_OBJ_ADD_KEYWORD_FOR_GRAPH TO SPARQL_UPDATE
 GRANT execute ON DB.DBA.L_O_LOOK TO "SPARQL"
 GRANT execute ON DDB.DBA.L_O_LOOK TO SPARQL_UPDATE
 ```
+
+#### DB.DBA.SPARQL_INSERT_DICT_CONTENT enables INSERT DATA
 
 Starting with a fresh Virtuoso 7.2, running:
 
