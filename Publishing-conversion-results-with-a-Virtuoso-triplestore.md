@@ -298,9 +298,7 @@ http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuid
 
 ### Enabling SPARQL Update
 
-```
-Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_INSERT_DICT_CONTENT
-```
+If you're in a hurry, blast through these 16 GRANTS and move on with your day. Below, I try to tease out which GRANT does what with more detail than anybody (including myself) should care to explore.
 
 Running all 16 GRANTS listed by [Joao Rocha](http://joaorosilva.no-ip.org/wiki/doku.php/mainblog:granting_insert_previleges_to_sparql_user_in_virtuoso) gets it to "work", but I kinda feel like we brought a 52 cal to an arm wrestling match...
 
