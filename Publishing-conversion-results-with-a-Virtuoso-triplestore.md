@@ -328,7 +328,7 @@ GRANT execute ON DB.DBA.L_O_LOOK TO "SPARQL"
 GRANT execute ON DDB.DBA.L_O_LOOK TO SPARQL_UPDATE
 ```
 
-#### DB.DBA.SPARQL_INSERT_DICT_CONTENT enables INSERT DATA
+#### execute ON SPARQL_INSERT_DICT_CONTENT enables INSERT DATA
 
 Starting with a fresh Virtuoso 7.2, running:
 
@@ -364,7 +364,7 @@ The INSERT DATA query works; reporting:
 Insert into <http://example/bookStore>, 1 (or less) triples -- done
 ```
 
-#### SPARUL_CLEAR enables CLEAR GRAPH
+#### execute ON SPARUL_CLEAR and DELETE ON RDF_QUAD enables CLEAR GRAPH
 
 Starting with a fresh Virtuoso 7.2 (+`DB.DBA.SPARQL_INSERT_DICT_CONTENT`), running:
 
