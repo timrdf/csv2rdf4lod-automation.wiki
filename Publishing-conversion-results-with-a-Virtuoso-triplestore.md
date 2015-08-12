@@ -328,6 +328,27 @@ GRANT execute ON DB.DBA.L_O_LOOK TO "SPARQL"
 GRANT execute ON DDB.DBA.L_O_LOOK TO SPARQL_UPDATE
 ```
 
+### Enabling Federated Query
+
+Submitting SPARQL queries with SERVICE keywords requires additional permissions to actually execute.
+
+As indicated at http://boards.openlinksw.com/phpBB3/viewtopic.php?f=14&t=5735
+
+```
+bash$ isql-v 1111 dba linkeddatav
+Connected to OpenLink Virtuoso
+Driver: 07.10.3207 OpenLink Virtuoso ODBC Driver
+OpenLink Interactive SQL (Virtuoso), version 0.9849b.
+Type HELP; for help and EXIT; to exit.
+SQL> grant select on "DB.DBA.SPARQL_SINV_2" to "SPARQL";
+
+Done. -- 0 msec.
+SQL> grant execute on "DB.DBA.SPARQL_SINV_IMP" to "SPARQL";
+
+Done. -- 1 msec.
+SQL> exit;
+```
+
 ### Upgrading from v6 to v7
 
 http://sourceforge.net/p/virtuoso/mailman/message/34111851/
