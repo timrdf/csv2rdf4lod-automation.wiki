@@ -433,6 +433,35 @@ WHERE {
 }
 ```
 
+#### execute ON DB.DBA.L_O_LOOK enables INSERT DATA (from Sesame)
+
+```
+insert data {
+    graph <http://my.name/id/md5/6a1ad551f95c1b618f6283058fe8e52b> {
+      <http://my.name/source/some-com/dataset/some-database/version/YYYY-MMM-dd/42>
+    ...
+```
+
+Gives error:
+
+```
+org.openrdf.query.UpdateExecutionException: Virtuoso 42000 Error SR186: No permission to execute dpipe DB.DBA.L_O_LOOK with user ID 10x, group ID 10x
+```
+
+Running:
+
+```
+$ isql-v ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT:-1111} ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME:-dba} ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD:-dba}
+Connected to OpenLink Virtuoso
+Driver: 07.20.3212 OpenLink Virtuoso ODBC Driver
+OpenLink Interactive SQL (Virtuoso), version 0.9849b.
+Type HELP; for help and EXIT; to exit.
+SQL> GRANT execute ON DB.DBA.L_O_LOOK TO "SPARQL";
+
+Done. -- 1 msec.
+SQL> exit;
+```
+
 ### Enabling Federated Query
 
 Submitting SPARQL queries with SERVICE keywords requires additional permissions to actually execute.
