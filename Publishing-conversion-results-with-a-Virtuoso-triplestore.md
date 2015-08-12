@@ -328,6 +328,40 @@ GRANT execute ON DB.DBA.L_O_LOOK TO "SPARQL"
 GRANT execute ON DDB.DBA.L_O_LOOK TO SPARQL_UPDATE
 ```
 
+Starting with a fresh Virtuoso 7.2, running:
+
+```
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX ns: <http://example.org/ns#>
+INSERT DATA
+{ GRAPH <http://example/bookStore> { <http://example/book1>  ns:price  42 } }
+```
+
+Leads to: 
+
+```
+Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_INSERT_DICT_CONTENT with user ID 10x, group ID 10x
+```
+
+Running:
+
+```
+$ isql-v ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_PORT:-1111} ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_USERNAME:-dba} ${CSV2RDF4LOD_PUBLISH_VIRTUOSO_PASSWORD:-dba}
+Connected to OpenLink Virtuoso
+Driver: 07.20.3212 OpenLink Virtuoso ODBC Driver
+OpenLink Interactive SQL (Virtuoso), version 0.9849b.
+Type HELP; for help and EXIT; to exit.
+SQL> GRANT execute ON SPARQL_INSERT_DICT_CONTENT TO "SPARQL";
+
+Done. -- 1 msec.
+```
+
+The INSERT DATA query works; reporting:
+
+```
+Insert into <http://example/bookStore>, 1 (or less) triples -- done
+```
+
 ### Enabling Federated Query
 
 Submitting SPARQL queries with SERVICE keywords requires additional permissions to actually execute.
