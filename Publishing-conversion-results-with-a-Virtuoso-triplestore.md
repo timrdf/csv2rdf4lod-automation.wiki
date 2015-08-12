@@ -414,6 +414,25 @@ gives success:
 Clear graph <http://example/bookStore> -- done
 ```
 
+#### INSERT WHERE
+
+The following INSERT query works with just the above three (`execute ON SPARQL_INSERT_DICT_CONTENT`, `execute ON SPARUL_CLEAR`, and `DELETE ON RDF_QUAD`) enabled.
+
+```
+PREFIX ns: <http://example.org/ns#>
+INSERT {
+  GRAPH <http://example/bookStore2> {
+   ?book ns:price ?bank
+  }
+}
+WHERE { 
+  GRAPH <http://example/bookStore> { 
+    ?book ns:price ?price 
+  } 
+  BIND ((2 * ?price) AS ?bank)
+}
+```
+
 ### Enabling Federated Query
 
 Submitting SPARQL queries with SERVICE keywords requires additional permissions to actually execute.
