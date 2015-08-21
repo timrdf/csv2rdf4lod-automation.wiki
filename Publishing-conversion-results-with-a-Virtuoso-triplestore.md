@@ -498,3 +498,7 @@ http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtDeployingLinkedDa
 ### Avoiding DBA 
 
 "If you create a new user with the "Primary Role" assignment of "dba" from the drop down listbox available in the Conductor then they will be able to perform operations under the "Linked Data" and other tabs." -Hugh
+
+### 32 bit / 64 bit with DB.DBA.RDF_64BIT_UPGRADE
+
+[Dan Davis' question](http://sourceforge.net/p/virtuoso/mailman/message/34394475/)
