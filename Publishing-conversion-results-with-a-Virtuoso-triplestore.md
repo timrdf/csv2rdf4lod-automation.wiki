@@ -462,6 +462,20 @@ Done. -- 1 msec.
 SQL> exit;
 ```
 
+#### ?? DB.DBA.SPARQL_DELETE_QUAD_DICT_CONTENT enables DELETE 
+
+Not bothering to enable it, but here's the error:
+
+```
+DELETE { GRAPH ?g { <http://my.name/id/md5/b76a28c5da3bbdb208f4251eefdd4a> ?p ?o } } WHERE { graph ?g {<http://my.name/id/md5/b76a28c5da3bbdb208f4251eefdd4a> ?p ?o}}
+```
+
+results in:
+
+```
+Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_DELETE_QUAD_DICT_CONTENT with user ID 10x, group ID 10x
+```
+
 ### Enabling Federated Query
 
 Submitting SPARQL queries with SERVICE keywords requires additional permissions to actually execute.
