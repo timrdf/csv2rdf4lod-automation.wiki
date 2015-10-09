@@ -292,7 +292,7 @@ http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuid
 
 ### Installing Virtuoso on Mac
 
-[install.sh(https://github.com/timrdf/prizms/blob/master/bin/install.sh) does not know to install the mac-specific version of virtuoso, so say ***NO*** to it's offer to install it for you. Then do the following.
+[install.sh](https://github.com/timrdf/prizms/blob/master/bin/install.sh) does not know to install the mac-specific version of virtuoso, so say ***NO*** to it's offer to install it for you. Then do the following.
 
 (Aug 2014) Follow https://github.com/openlink/virtuoso-opensource/blob/develop/7/README
 
