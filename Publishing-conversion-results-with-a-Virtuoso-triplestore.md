@@ -292,11 +292,13 @@ http://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtTipsAndTricksGuid
 
 ### Installing Virtuoso on Mac
 
+[install.sh(https://github.com/timrdf/prizms/blob/master/bin/install.sh) does not know to install the mac-specific version of virtuoso, so say ***NO*** to it's offer to install it for you. Then do the following.
+
 (Aug 2014) Follow https://github.com/openlink/virtuoso-opensource/blob/develop/7/README
 
 (Mar 2015) Two source code changes before compiling https://gist.github.com/timrdf/7737dd03833e9be2b372
 
-(Oct 2015) added [bin/util/virtuoso/mac](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/virtuoso/mac); run [install-virtuoso-on-mac-dependencies.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/mac/install-virtuoso-on-mac-dependencies.sh) first b/c [install-virtuoso-on-mac.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/mac/install-virtuoso-on-mac.sh) doesn't check and offer to do it for you.
+(Oct 2015) Released the scripts at [bin/util/virtuoso/mac](https://github.com/timrdf/csv2rdf4lod-automation/tree/master/bin/util/virtuoso/mac); run [install-virtuoso-on-mac-dependencies.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/mac/install-virtuoso-on-mac-dependencies.sh) first b/c [install-virtuoso-on-mac.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/virtuoso/mac/install-virtuoso-on-mac.sh) doesn't check and offer to do it for you.
 
 ### Enabling SPARQL Update
 
