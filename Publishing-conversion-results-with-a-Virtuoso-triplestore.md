@@ -480,7 +480,7 @@ results in:
 Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_DELETE_QUAD_DICT_CONTENT with user ID 10x, group ID 10x
 ```
 
-#### ?? DB.DBA.??? enables ?? 
+#### DB.DBA.SPARQL_SINV_2 and DB.DBA.SPARQL_SINV_IMP to "SPARQL" enables SERVICE
 
 ```
            prefix prov: <http://www.w3.org/ns/prov#>
