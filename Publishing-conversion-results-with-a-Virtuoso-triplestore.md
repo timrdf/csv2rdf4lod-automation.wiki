@@ -526,7 +526,7 @@ Submitting SPARQL queries with SERVICE keywords requires additional permissions 
 As indicated at http://boards.openlinksw.com/phpBB3/viewtopic.php?f=14&t=5735
 
 ```
-bash$ isql-v 1111 dba linkeddatav
+bash$ isql-v 1111 dba password
 Connected to OpenLink Virtuoso
 Driver: 07.10.3207 OpenLink Virtuoso ODBC Driver
 OpenLink Interactive SQL (Virtuoso), version 0.9849b.
