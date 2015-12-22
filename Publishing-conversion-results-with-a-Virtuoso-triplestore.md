@@ -513,7 +513,7 @@ Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_DEL
            }
 ```
 
-results in error:
+results in the first of two sibling errors:
 
 ```
 Virtuoso 42000 Error SQ200: Must have select privileges on view DB.DBA.SPARQL_SINV_2
@@ -533,13 +533,13 @@ Done. -- 4 msec.
 SQL> exit;
 ```
 
-results in next error:
+then rerunning the same query results in the final of two errors:
 
 ```
 Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_SINV_IMP with user ID 100, group ID 100
 ```
 
-running:
+running the second grant resolves the issue:
 
 ```
 bash-3.2$ isql-v 1111 dba dba
@@ -552,8 +552,6 @@ SQL> grant execute on "DB.DBA.SPARQL_SINV_IMP" to "SPARQL";
 Done. -- 1 msec.
 SQL> exit;
 ```
-
-Resolves the problem.
 
 ### Enabling Federated Query
 
