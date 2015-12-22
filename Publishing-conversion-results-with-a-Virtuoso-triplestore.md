@@ -513,7 +513,7 @@ Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_DEL
            }
 ```
 
-results in:
+results in error:
 
 ```
 Virtuoso 42000 Error SQ200: Must have select privileges on view DB.DBA.SPARQL_SINV_2
@@ -530,6 +530,26 @@ Type HELP; for help and EXIT; to exit.
 SQL> grant select on "DB.DBA.SPARQL_SINV_2" to "SPARQL";
 
 Done. -- 4 msec.
+SQL> exit;
+```
+
+results in next error:
+
+```
+Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_SINV_IMP with user ID 100, group ID 100
+```
+
+running:
+
+```
+bash-3.2$ isql-v 1111 dba dba
+Connected to OpenLink Virtuoso
+Driver: 07.20.3212 OpenLink Virtuoso ODBC Driver
+OpenLink Interactive SQL (Virtuoso), version 0.9849b.
+Type HELP; for help and EXIT; to exit.
+SQL> grant execute on "DB.DBA.SPARQL_SINV_IMP" to "SPARQL";
+
+Done. -- 1 msec.
 SQL> exit;
 ```
 
