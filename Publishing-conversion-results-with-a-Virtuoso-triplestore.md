@@ -480,6 +480,45 @@ results in:
 Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_DELETE_QUAD_DICT_CONTENT with user ID 10x, group ID 10x
 ```
 
+#### ?? DB.DBA.??? enables ?? 
+
+```
+           prefix prov: <http://www.w3.org/ns/prov#>
+       
+           insert {
+               graph <http://...selected> {
+                 <http://...selected>
+                   prov:hadMember ?b_1
+                 .
+               }
+           }
+           using <http://.../dataset/1>
+           where {
+             service <http://some.example:8890/sparql> {
+             values ?b_1 {
+               <http://...Requester>
+             }
+             {
+               ?b_1
+                 ?p []
+               .
+             }
+             union
+             {
+               []
+                 ?d ?b_1
+               .
+             }
+             }
+           }
+```
+
+results in:
+
+```
+Virtuoso 42000 Error SQ200: Must have select privileges on view DB.DBA.SPARQL_SINV_2
+```
+
 ### Enabling Federated Query
 
 Submitting SPARQL queries with SERVICE keywords requires additional permissions to actually execute.
