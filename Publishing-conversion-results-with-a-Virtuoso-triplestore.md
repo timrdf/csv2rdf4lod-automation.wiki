@@ -553,6 +553,8 @@ Done. -- 1 msec.
 SQL> exit;
 ```
 
+Resolves the problem.
+
 ### Enabling Federated Query
 
 Submitting SPARQL queries with SERVICE keywords requires additional permissions to actually execute.
