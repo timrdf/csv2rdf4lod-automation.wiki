@@ -573,9 +573,9 @@ Connected to OpenLink Virtuoso
 Driver: 07.20.3212 OpenLink Virtuoso ODBC Driver
 OpenLink Interactive SQL (Virtuoso), version 0.9849b.
 Type HELP; for help and EXIT; to exit.
-SQL> ???
+SQL> GRANT execute ON DB.DBA.SPARUL_ADD TO "SPARQL";
 
-Done. -- 4 msec.
+Done. -- 1 msec.
 SQL> exit;
 ```
 
