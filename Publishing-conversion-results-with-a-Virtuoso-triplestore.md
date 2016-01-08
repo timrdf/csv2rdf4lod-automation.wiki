@@ -553,6 +553,32 @@ Done. -- 1 msec.
 SQL> exit;
 ```
 
+#### ?? to "SPARQL" enables ADD
+
+```
+add graph <http://example.org/year/2016/week/2> to graph <http://example.org/year/2016/week/3>
+```
+
+results in:
+
+```
+Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARUL_ADD with user ID 100, group ID 100
+```
+
+running:
+
+```
+bash-3.2$ isql-v 1111 dba dba
+Connected to OpenLink Virtuoso
+Driver: 07.20.3212 OpenLink Virtuoso ODBC Driver
+OpenLink Interactive SQL (Virtuoso), version 0.9849b.
+Type HELP; for help and EXIT; to exit.
+SQL> ???
+
+Done. -- 4 msec.
+SQL> exit;
+```
+
 ### Enabling Federated Query
 
 Submitting SPARQL queries with SERVICE keywords requires additional permissions to actually execute.
