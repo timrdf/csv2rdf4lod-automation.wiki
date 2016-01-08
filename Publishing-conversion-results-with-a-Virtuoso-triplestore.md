@@ -553,7 +553,7 @@ Done. -- 1 msec.
 SQL> exit;
 ```
 
-#### ?? to "SPARQL" enables ADD
+#### Nothing enables ADD
 
 ```
 add graph <http://example.org/year/2016/week/2> to graph <http://example.org/year/2016/week/3>
@@ -584,6 +584,8 @@ still results in error:
 ```
 Virtuoso 42000 Error SQ097: No insert or insert/delete permission for insert / insert replacing in table DB.DBA.RDF_QUAD (user ID = 100)
 ```
+
+None of the 16 GRANTS fix it.
 
 ### Enabling Federated Query
 
