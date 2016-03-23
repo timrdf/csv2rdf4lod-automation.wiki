@@ -189,7 +189,16 @@ Fixable using one of the provided [Secondary Derivative Datasets](https://github
 
 ### Dumping N-Quads
 
-http://www.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtRDFDumpNQuad
+http://www.openlinksw.com/dataspace/doc/dav/wiki/Main/VirtRDFDumpNQuad works as described for Virtuoso 07.10.3207, with two gotchas:
+
+1) provide an absolute path to a directory within `DirsAllowed`
+2) make sure the directory given exists.
+
+```
+SQL> dump_nquads ('/home/mydata/myproject/linkeddata/data/dump-2015Nov10', 1, 10000000, 1);
+```
+
+will create files: `/home/mydata/myproject/linkeddata/data/dump-2015Nov10/output000001.nq.gz` etc.
 
 ### SPARQL 1.1 (and 1.1ish)
 
