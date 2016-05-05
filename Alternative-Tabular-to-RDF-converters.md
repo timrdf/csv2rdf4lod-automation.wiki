@@ -330,6 +330,7 @@ http://www.w3.org/2001/sw/wiki/D2RQ
 * VIVO Harvester: http://vivo-project.github.com/
 * https://github.com/AKSW/Sparqlify
 * http://grafter.org/
+* https://www.researchgate.net/publication/300897674_Sheet2RDF_a_Flexible_and_Dynamic_Spreadsheet_ImportLifting_Framework_for_RDF
 
 ### Other (non-converter) related work
 
