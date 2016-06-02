@@ -307,7 +307,7 @@ http://www.w3.org/2001/sw/wiki/D2RQ
 * <http://www.mindswap.org/~rreck/excel2rdf.shtml>
 * Auer's [Triplify](http://aksw.org/Projects/Triplify) / http://aksw.org/Projects/ReDDObservatory/OntoWiki_sCSV2RDFPlugin
     * S ̈oren Auer, Sebastian Dietzold, Jens Lehmann, Sebastian Hellmann, and David Aumueller. Triplify: Light-weight linked data publication from relational databases. In Juan Quemada, Gonzalo Le ́on, Yo ̈elle S. Maarek, and Wolfgang Nejdl, editors, Proceedings of the 18th International Conference on World Wide Web, WWW 2009, Madrid, Spain, April 20-24, 2009, pages 621–630. ACM, 2009. ([eprint](http://www2009.eprints.org/63/))
-* <http://aksw.org/Projects/Stats2RDF>
+* <http://aksw.org/Projects/Stats2RDF> is now at http://aksw.org/Projects/CSVImport.html
 * Leigh Dodds describing his Gridworks reconciliation api hack: <http://www.ldodds.com/blog/2010/08/gridworks-reconciliation-api-implementation/>
 * H2R Michael Krauthammer
 * Mapping Master <http://data.semanticweb.org/conference/iswc/2010/paper/414/html>
