@@ -39,6 +39,7 @@ https://github.com/tabulapdf/tabula/releases/tag/v1.0.0
 * Avoids data preparation - requires it as a preprocessing step.
 * Provides entity matching based on Song and Heflin's entity coreference approach (Silk did not work for them)
 * Permits manual curation of sameAs links. Uses PROV-O to distinguish different sets of links.
+* It’s read data from several different formats, including a relational database.   Then one loads in one or more ontologies and it provides a graphical ui to map source data to the ontology.
 
 Publications:
 
