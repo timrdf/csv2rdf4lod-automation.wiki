@@ -3,7 +3,7 @@
 * "An XML to RDF Java library (open source / apache 2) that’s compatible with  Jena. It’s blazingly fast and highly configurable. Available on GitHub https://github.com/AcandoNorway/XmlToRdf and on Maven http://mvnrepository.com/artifact/no.acando/xmltordf" - [jena list](http://jena.markmail.org/search/#query:+page:1+mid:ymk5axx4rjovdoca+state:results)
 * <http://www.w3.org/2004/02/03-rdal/> - RDAL annotates the RelaxNG schema for some XML to specify how its instances should be cast to RDF. You could use RDAL to create XSLT templates for GRDDL.
 * [[Krextor]] - First time I looked at this page, I skipped passed it. After discussing it with Christoph, I've decided I really should check it out.
-* Jena's [Gloze](http://web.me.com/stevebattle/Gloze/Download.html) [zip](http://sourceforge.net/projects/jena/files/Gloze/) [pdf](http://web.me.com/stevebattle/Gloze/Publications/Entries/2006/4/13_Gloze__XML_to_RDF_and_back_again_files/GlozeJUC.pdf) [jena sourceforge](http://sourceforge.net/projects/jena/files/Gloze/)
+* Jena's [Gloze](http://web.me.com/stevebattle/Gloze/Download.html) [zip](http://sourceforge.net/projects/jena/files/Gloze/) [pdf](http://web.me.com/stevebattle/Gloze/Publications/Entries/2006/4/13_Gloze__XML_to_RDF_and_back_again_files/GlozeJUC.pdf) [jena sourceforge](http://sourceforge.net/projects/jena/files/Gloze/) ([2016 summary](http://jena.markmail.org/search/#query:+page:1+mid:bcxwri2yx3zvlur5+state:results))
 * SparqPlug, [section 8.1.4.3](https://svn.kwarc.info/repos/swim/doc/phd/phd.pdf)
 * Pentaho Data Integration suite (http://kettle.pentaho.com/) for converting from relational DBs to RDF. They also used it to translate from XML to RDF.
 * https://github.com/srdc/ontmalizer
