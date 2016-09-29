@@ -12,6 +12,7 @@ Special thanks to Jim McCusker, Paola, Li, Greg, Christoph, and [Alvaro](http://
 
 ### Other listings
 
+* http://www.lbd.dcc.ufmg.br/colecoes/escience/2016/010.pdf compares Refine, SemantEco, csv2rdf4lod, Any23, RML, SML, and BioDSL
 * circa 2015 W3C draft http://w3c.github.io/csvw/csv2rdf/
 * W3C's wiki: [ConverterToRdf](http://www.w3.org/wiki/ConverterToRdf)
 * MIT SIMILE listing: [RDFizers](http://simile.mit.edu/wiki/RDFizers)
