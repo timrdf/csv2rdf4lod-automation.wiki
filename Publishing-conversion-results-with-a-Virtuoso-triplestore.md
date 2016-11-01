@@ -596,6 +596,16 @@ Virtuoso 42000 Error SQ097: No insert or insert/delete permission for insert / i
 
 None of the 16 GRANTS fix it.
 
+### DB.DBA.SPARQL_DELETE_QUAD_DICT_CONTENT enables DELETE WHERE
+
+Virtuoso 42000 Error SR186: No permission to execute procedure DB.DBA.SPARQL_DELETE_QUAD_DICT_CONTENT with user ID 107, group ID 107
+
+```
+delete where { graph ?g {
+
+?ng <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>	<http://www.w3.org/ns/sparql-service-description#NamedGraph> .
+```
+
 ### Enabling Federated Query
 
 Submitting SPARQL queries with SERVICE keywords requires additional permissions to actually execute.
