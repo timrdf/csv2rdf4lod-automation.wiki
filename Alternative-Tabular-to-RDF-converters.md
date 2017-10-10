@@ -26,6 +26,13 @@ Structured Sources](http://static.lod2.eu/Deliverables/deliverable-3.1.1.pdf)
 * [VIVO's listing](https://wiki.duraspace.org/display/VIVO/Alternative+converters+from+tabular+data+to+RDF)
 * [stackexchange.com](http://opendata.stackexchange.com/questions/133/tools-for-merging-similar-datasets-continuously)
 
+### SETLr
+
+As of Oct 2017, SETLr is still RPI's latest approach to tabular conversions.
+* https://github.com/tetherless-world/setlr/wiki/SETLr-Tutorial
+* https://pypi.python.org/pypi/setlr/0.1.7
+* https://www.youtube.com/watch?v=ocbyTjyBD5w
+
 ### Ontop
 
 expose a relational database content in RDF : Ontop http://ontop.inf.unibz.it/ 
