@@ -17,3 +17,5 @@ Documentation and build process is still poor.
 * Homepage at: http://digital-preservation.github.io/droid/
 * http://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/droid/
 * http://www.nationalarchives.gov.uk/documents/information-management/droid-user-guide.pdf
+
+Submitted [Including file hash in command line profiling](https://github.com/digital-preservation/droid/issues/193)
