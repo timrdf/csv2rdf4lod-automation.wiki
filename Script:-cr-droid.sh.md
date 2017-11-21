@@ -13,7 +13,7 @@ Documentation is still poor.
 
 * [README on GitHub](https://github.com/digital-preservation/droid)
 * [Another README on Github](https://github.com/digital-preservation/droid/blob/master/droid-binary/bin/Running%20DROID.txt)
-    * Talks about 'chmod +x' three specific files, but those files are hidden among the directories and are not where as suggested.
+    * Talks about `chmod +x` three specific files, but those files are hidden among the directories and are not where as suggested.
 * Homepage at: http://digital-preservation.github.io/droid/
 * http://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/droid/
 * http://www.nationalarchives.gov.uk/documents/information-management/droid-user-guide.pdf
