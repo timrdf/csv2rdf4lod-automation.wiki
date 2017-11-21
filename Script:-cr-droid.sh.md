@@ -11,8 +11,8 @@ Overall, we haven't seen many good results from the DROID tool ([homepage](http:
 
 Documentation is still poor.
 
-* Readme at: https://github.com/digital-preservation/droid
-* Another readme at: https://github.com/digital-preservation/droid/blob/master/droid-binary/bin/Running%20DROID.txt
+* [README on GitHub](https://github.com/digital-preservation/droid)
+* [Another README on Github](https://github.com/digital-preservation/droid/blob/master/droid-binary/bin/Running%20DROID.txt)
 * Homepage at: http://digital-preservation.github.io/droid/
 * http://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/droid/
 * http://www.nationalarchives.gov.uk/documents/information-management/droid-user-guide.pdf
