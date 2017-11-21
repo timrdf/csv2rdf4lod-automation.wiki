@@ -9,7 +9,7 @@ Overall, we haven't seen many good results from the DROID tool ([homepage](http:
 
 ### Nov 2017 Revisit
 
-Documentation is still poor.
+Documentation and build process is still poor.
 
 * [README on GitHub](https://github.com/digital-preservation/droid)
 * [Another README on Github](https://github.com/digital-preservation/droid/blob/master/droid-binary/bin/Running%20DROID.txt)
