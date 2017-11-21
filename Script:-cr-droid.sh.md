@@ -13,6 +13,7 @@ Documentation is still poor.
 
 * [README on GitHub](https://github.com/digital-preservation/droid)
 * [Another README on Github](https://github.com/digital-preservation/droid/blob/master/droid-binary/bin/Running%20DROID.txt)
+* [Command Line documentation available in GUI](https://github.com/digital-preservation/droid/blob/master/droid-help/src/main/resources/Web%20pages/Command%20line%20control.html)
 * Homepage at: http://digital-preservation.github.io/droid/
 * http://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/droid/
 * http://www.nationalarchives.gov.uk/documents/information-management/droid-user-guide.pdf
