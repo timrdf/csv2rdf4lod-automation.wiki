@@ -6,6 +6,7 @@ Its namespace is defined at http://prefix.cc/frir
 
 Diagram of the [[FRBR]] ontology: [pdf](https://tw.rpi.edu//proj/portal.wiki/images/9/98/Frbr-core.rdf.manual.graffle.pdf)
 
+The gist of FRIR is that every file is its own distinct frbr:Item, and above it is its own "stack" of frbr:Manifestation, frbr:Expression, and frbr:Work. BUT those stacks can be "pinched" together when they are the same at that level. frbr:Manifestations are identified using message digests (MD5, SHA), while identifying frbr:Expressions requires some assumptions/interpreting the structure of the file to "canonicalize" into a "content digest". frbr:Work is completely abstract and requires "human assertion" based on (often) out-of-band information.
 
 [[frbr:mccusker2012parallel]]
 is the landing page for the “Parallel Identities” journal article that introduces FRIR, its [pdf](http://tw.rpi.edu/media/2012/02/07/d641/EX_ISSI-2011-09-0138.R1_McCusker.pdf) is available.
