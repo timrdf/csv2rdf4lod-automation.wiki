@@ -20,3 +20,4 @@ Implementations:
 
 Capturing http://prefix.cc/htir during the HTTP request is part of the solution to remember the pingback URL when downloading a file, so that you can POST back a pointer to your derived downloaded file (as demonstrated in the [Walking into the Future](https://github.com/timrdf/prizms/wiki/Publication:-IPAW-2014) paper).
 
+Jim's [thesis](https://search.proquest.com/docview/1725107824?pq-origsite=gscholar) adds in a better graph digest algorithm and digital signatures.
