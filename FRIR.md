@@ -6,8 +6,7 @@ Diagram of the [[FRBR]] ontology: [pdf](https://tw.rpi.edu//proj/portal.wiki/ima
 
 
 [[frbr:mccusker2012parallel]]
-is the landing page for the “Parallel Identities” journal article that introduces FRIR.
-The PDF is available [here](http://tw.rpi.edu/media/2012/02/07/d641/EX_ISSI-2011-09-0138.R1_McCusker.pdf).
+is the landing page for the “Parallel Identities” journal article that introduces FRIR, its [pdf](http://tw.rpi.edu/media/2012/02/07/d641/EX_ISSI-2011-09-0138.R1_McCusker.pdf) is available.
 
 IPAW paper came after that, should cover same material but shorter and
 might have some more recent thoughts:
