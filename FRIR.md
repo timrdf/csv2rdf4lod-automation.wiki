@@ -1,5 +1,7 @@
 Functional Requirements for Information Resources is an extension of [[FRBR]] to apply to digital [data files].
 
+Its namespace is defined at http://prefix.cc/frir
+
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/frbr-narration.png" width="80%"/>
 
 Diagram of the [[FRBR]] ontology: [pdf](https://tw.rpi.edu//proj/portal.wiki/images/9/98/Frbr-core.rdf.manual.graffle.pdf)
@@ -16,7 +18,5 @@ Implementations:
 https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh
 https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py
 
-Not sure if those use http://prefix.cc/htir to model the HTTP headers, but that’s part of 
-the solution to capture the pingback URL when downloading a file.
+Capturing http://prefix.cc/htir during the HTTP request is part of the solution to remember the pingback URL when downloading a file, so that you can POST back a pointer to your derived downloaded file.
 
-http://prefix.cc/frir
