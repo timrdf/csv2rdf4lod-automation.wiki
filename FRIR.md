@@ -1,3 +1,5 @@
+Functional Requirements for Information Resources is an extension of [[FRBR]] to apply to digital [data files].
+
 <img src="https://github.com/timrdf/csv2rdf4lod-automation/raw/master/doc/images/frbr-narration.png" width="80%"/>
 
 https://tw.rpi.edu//proj/portal.wiki/images/9/98/Frbr-core.rdf.manual.graffle.pdf
