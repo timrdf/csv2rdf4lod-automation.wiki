@@ -15,8 +15,8 @@ might have some more recent thoughts:
 https://github.com/timrdf/DataFAQs/blob/master/doc/papers/mccusker2012ipaw.pdf
 
 Implementations:
-https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh
-https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py
+* [pcurl.sh](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.sh)
+* [pcurl.py](https://github.com/timrdf/csv2rdf4lod-automation/blob/master/bin/util/pcurl.py)
 
 Capturing http://prefix.cc/htir during the HTTP request is part of the solution to remember the pingback URL when downloading a file, so that you can POST back a pointer to your derived downloaded file (as demonstrated in the [Walking into the Future](https://github.com/timrdf/prizms/wiki/Publication:-IPAW-2014) paper).
 
