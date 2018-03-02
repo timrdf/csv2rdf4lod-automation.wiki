@@ -5,6 +5,12 @@ Functional Requirements for Information Resources is an extension of [[FRBR]] to
 Diagram of the [[FRBR]] ontology:
 <img src="https://tw.rpi.edu//proj/portal.wiki/images/9/98/Frbr-core.rdf.manual.graffle.pdf" width="80%"/>
 
+<object data="https://tw.rpi.edu//proj/portal.wiki/images/9/98/Frbr-core.rdf.manual.graffle.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="https://tw.rpi.edu//proj/portal.wiki/images/9/98/Frbr-core.rdf.manual.graffle.pdf">
+        This browser does not support PDFs. Please download the PDF to view it: <a href="http://yoursite.com/the.pdf">Download PDF</a>.</p>
+    </embed>
+</object>
+
 
 https://github.com/timrdf/csv2rdf4lod-automation/wiki/frbr:mccusker2012parallel
 is the landing page for the “Parallel Identities” journal article that introduces FRIR.
