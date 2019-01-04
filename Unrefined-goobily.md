@@ -103,3 +103,5 @@ http://csvkit.readthedocs.org/en/latest/tutorial/getting_started.html#getting-th
 ```
 find . -type f -name "[^.]*" | xargs -P 4 -I {} rapper -g -c {} 2>&1 | grep returned > rapper.out
 ```
+
+slugs: https://support.squarespace.com/hc/en-us/articles/205814578-Changing-URL-slugs
