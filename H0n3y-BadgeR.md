@@ -19,5 +19,5 @@ num_wires=3
 * "P" becomes the "R" of RDF to turn the format into a furry water-based animal.
 * And, of course [youtube](https://www.youtube.com/watch?v=box0-koAuIY).
 * "e" becomes "[3](https://simple.wikipedia.org/wiki/Leet)" for the number of elements in an unqualified RDF statement.
-* "o" becomes "[0](https://simple.wikipedia.org/wiki/Leet)" for the amount of cares that our furry friend gives.
+* "o" becomes "[0](https://simple.wikipedia.org/wiki/Leet)" for the amount of cares that our furry friend gives about complex mundane file formats.
 * With bees, turtles, and badgers who wouldn't have a good day?
