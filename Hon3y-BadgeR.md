@@ -1,0 +1,22 @@
+# Definition 
+
+A [[BadgeP Format]] that emits valid [[tic turtle in comments]].
+
+# Example
+
+```
+#!/bin/bash
+#3> <> dcterms:format <https://github.com/timrdf/csv2rdf4lod-automation/wiki/BadgeP-Format> .
+#3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/A-guided-tour-of-csv2rdf4lod's-Turtle-dump-file>
+#3>   <prov:wasDerivedFrom <https://docs.oracle.com/cd/E23095_01/Platform.93/ATGProgGuide/html/s0204propertiesfileformat01.html>,
+#3>                        <https://www.linux.com/training-tutorials/writing-simple-bash-script/> .
+num_wires=3
+```
+
+# Etymology
+
+* [[BadgeP Format]], with RDF sweetness added.
+* "P" becomes the "R" of RDF to turn the format into a furry water-based animal.
+* And, of course [youtube](https://www.youtube.com/watch?v=box0-koAuIY).
+* "e" becomes "[3](https://simple.wikipedia.org/wiki/Leet)" for the number of elements in an unqualified RDF statement.
+* With bees, turtles, and badgers who wouldn't have a good day?
