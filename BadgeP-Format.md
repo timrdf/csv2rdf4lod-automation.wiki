@@ -21,3 +21,6 @@ num_wires=3
 * "badge-p" A file format
 * BFP: "Badge P Format"
 * BFP: "BaaJ P Format"
+
+# See also
+* [[Hon3y BadgeR]]
