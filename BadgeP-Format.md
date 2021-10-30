@@ -23,4 +23,4 @@ num_wires=3
 * BFP: "BaaJ P Format"
 
 # See also
-* [[Hon3y BadgeR]]
+* [[H0n3y BadgeR]]
