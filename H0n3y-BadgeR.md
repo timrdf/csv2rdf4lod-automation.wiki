@@ -9,7 +9,7 @@ A [[BadgeP Format]] that emits valid [[tic turtle in comments]].
 #3> <> dcterms:format <https://github.com/timrdf/csv2rdf4lod-automation/wiki/H0n3y-BadgeR> .
 #3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/H0n3y-BadgeR>
 #3>   <prov:wasDerivedFrom <https://github.com/timrdf/csv2rdf4lod-automation/wiki/BadgeP-Format>,
-#3>                  <https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments> .
+#3>                    <https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments> .
 num_wires=3
 ```
 
