@@ -7,9 +7,9 @@ A [[BadgeP Format]] that emits valid [[tic turtle in comments]].
 ```
 #!/bin/bash
 #3> <> dcterms:format <https://github.com/timrdf/csv2rdf4lod-automation/wiki/H0n3y-BadgeR> .
-#3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/A-guided-tour-of-csv2rdf4lod's-Turtle-dump-file>
-#3>   <prov:wasDerivedFrom <https://docs.oracle.com/cd/E23095_01/Platform.93/ATGProgGuide/html/s0204propertiesfileformat01.html>,
-#3>                        <https://www.linux.com/training-tutorials/writing-simple-bash-script/> .
+#3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/H0n3y-BadgeR>
+#3>   <prov:wasDerivedFrom <https://github.com/timrdf/csv2rdf4lod-automation/wiki/BadgeP-Format>,
+#3>                        <https://github.com/timrdf/csv2rdf4lod-automation/wiki/tic-turtle-in-comments> .
 num_wires=3
 ```
 
