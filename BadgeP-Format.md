@@ -13,6 +13,10 @@ A [file format](https://www.dublincore.org/specifications/dublin-core/dcmi-terms
 num_wires=3
 ```
 
+# Recommended file extension
+
+`.properties` to follow suit with the Java half; the first line declares itself as `#!/bin/bash` to complete the hybrid.
+
 # Naming brainstorm 
 
 * ambiguously bash java properties bava pjash bajp
