@@ -7,7 +7,7 @@ A [file format](https://www.dublincore.org/specifications/dublin-core/dcmi-terms
 ```
 #!/bin/bash
 #3> <> dcterms:format <https://github.com/timrdf/csv2rdf4lod-automation/wiki/BadgeP-Format> .
-#3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/A-guided-tour-of-csv2rdf4lod's-Turtle-dump-file>
+#3> <https://github.com/timrdf/csv2rdf4lod-automation/wiki/BadgeP-Format>
 #3>   <prov:wasDerivedFrom <https://docs.oracle.com/cd/E23095_01/Platform.93/ATGProgGuide/html/s0204propertiesfileformat01.html>,
 #3>                        <https://www.linux.com/training-tutorials/writing-simple-bash-script/> .
 num_wires=3
