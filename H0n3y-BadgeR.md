@@ -2,6 +2,10 @@
 
 A [[BadgeP Format]] that emits valid [[tic turtle in comments]].
 
+# Recommended file extension
+
+`.properties` to follow suit with the Java half; the first line declares itself as `#!/bin/bash` to complete the hybrid.
+
 # Example
 
 ```
