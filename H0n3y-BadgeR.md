@@ -13,6 +13,13 @@ A [[BadgeP Format]] that emits valid [[tic turtle in comments]].
 num_wires=3
 ```
 
+# Parser
+
+```
+for device in `find manual -name "*.properties"`; do # <= manual/foo/bar.properties
+   splash "$device"
+```
+
 # Etymology
 
 * [[BadgeP Format]], with RDF sweetness added.
