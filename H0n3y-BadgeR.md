@@ -16,8 +16,9 @@ num_wires=3
 # Parser
 
 ```
-for device in `find manual -name "*.properties"`; do # <= manual/foo/bar.properties
+for device in `find manual -name "*.properties"`; do # <= manual/foo/nas.properties
    splash "$device"
+   echo "Will error out if splash did not parse: ${network?$err}"
 ```
 
 # Etymology
